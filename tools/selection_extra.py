@@ -13,3 +13,18 @@ a("equipo-tc", "US Navy 030309-N-6077T-012 The ship's Computerized Axial Tomogra
 a("equipo-rm", "HITACHI, Magnetic Resonance Imaging System, ECHELON OVAL,.jpg", "equipo", "otro", True, "Equipo de resonancia magnética Hitachi ECHELON OVAL.")
 a("equipo-arco-c", "Mobile X-ray machine.jpg", "equipo", "otro", True, "Arco en C móvil de fluoroscopia.")
 a("equipo-ecografo", "MedicalSonographicScanner.jpg", "equipo", "otro", True, "Ecógrafo Toshiba SSA-270A.")
+
+# ---------- Corrections apres verification visuelle (planches 06-14)
+_ANNOT = {"rx-fx-costal", "rx-neumoperitoneo", "tc-acv-isquemico", "tc-aneurisma-aorta", "tc-apendicitis",
+          "tc-diseccion-aortica", "tc-hematoma-subdural", "tc-litiasis-ureteral", "tc-tep",
+          "angiografia-dsa", "eco-litiasis-vesicular", "rm-artefacto-metal", "rm-artefacto-movimiento",
+          "rm-cerebro-dwi-acv", "rm-hombro", "dexa-densitometria"}
+for _e in S:
+    if _e["id"] in _ANNOT: _e["annotated"] = True
+
+_FIND = {
+ "fluoro-transito-baritado": "Estudio con contraste baritado (serie gastrointestinal alta); las dos imágenes muestran el esófago opacificado con bario. Nota manuscrita en la placa: varón de 42 años con dificultad para tragar.",
+ "rm-hombro": "Artro-RM de hombro derecho, cortes coronales (DP con saturación grasa y T1 con saturación grasa): receso sublabral anterior (variante anatómica), señalado con flecha.",
+}
+for _e in S:
+    if _e["id"] in _FIND: _e["finding"] = _FIND[_e["id"]]

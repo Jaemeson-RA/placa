@@ -258,7 +258,7 @@
   "region": "abdomen",
   "normal": false,
   "finding": "Neumoperitoneo con semiluna de aire sobre el hígado y signo de Rigler (aire dentro y fuera del intestino, que contrasta la pared intestinal).",
-  "annotated": false
+  "annotated": true
  },
  {
   "id": "rx-cuerpo-extrano",
@@ -312,7 +312,7 @@
   "region": "torax",
   "normal": false,
   "finding": "Radiografía de tórax: fractura costal.",
-  "annotated": false
+  "annotated": true
  },
  {
   "id": "tc-cerebro-normal",
@@ -339,7 +339,7 @@
   "region": "cabeza",
   "normal": false,
   "finding": "TC de cráneo axial: gran hematoma subdural frontoparietal izquierdo con desviación de la línea media.",
-  "annotated": false
+  "annotated": true
  },
  {
   "id": "tc-hsa",
@@ -357,7 +357,7 @@
   "region": "cabeza",
   "normal": false,
   "finding": "TC de cráneo axial: infarto en el territorio de la arteria cerebral media derecha.",
-  "annotated": false
+  "annotated": true
  },
  {
   "id": "tc-tep",
@@ -366,7 +366,7 @@
   "region": "torax",
   "normal": false,
   "finding": "Angio-TC de tórax: gran embolia pulmonar en la bifurcación de la arteria pulmonar (émbolo en silla de montar).",
-  "annotated": false
+  "annotated": true
  },
  {
   "id": "tc-neumotorax",
@@ -393,7 +393,7 @@
   "region": "abdomen",
   "normal": false,
   "finding": "TC de abdomen: apendicitis aguda (apéndice de 17,1 mm de diámetro).",
-  "annotated": false
+  "annotated": true
  },
  {
   "id": "tc-litiasis-ureteral",
@@ -402,7 +402,7 @@
   "region": "abdomen",
   "normal": false,
   "finding": "TC de abdomen: cálculo de 3 mm en el uréter.",
-  "annotated": false
+  "annotated": true
  },
  {
   "id": "tc-diseccion-aortica",
@@ -411,7 +411,7 @@
   "region": "torax",
   "normal": false,
   "finding": "TC de tórax con contraste: disección aórtica tipo A.",
-  "annotated": false
+  "annotated": true
  },
  {
   "id": "tc-aneurisma-aorta",
@@ -420,7 +420,7 @@
   "region": "abdomen",
   "normal": false,
   "finding": "TC de abdomen: aneurisma de aorta abdominal de 6,5 cm con luz de 3 cm.",
-  "annotated": false
+  "annotated": true
  },
  {
   "id": "tc-fx-vertebral",
@@ -478,7 +478,7 @@
  },
  {
   "id": "rm-cerebro-flair",
-  "title": "MRI Brain Flair Axial (11).jpg",
+  "title": "Mri Brain Flair Axial (11).jpg",
   "modality": "rm",
   "region": "cabeza",
   "normal": true,
@@ -519,7 +519,7 @@
   "region": "cabeza",
   "normal": false,
   "finding": "RM de cabeza con artefactos por metal.",
-  "annotated": false
+  "annotated": true
  },
  {
   "id": "rm-artefacto-movimiento",
@@ -528,7 +528,7 @@
   "region": "cabeza",
   "normal": false,
   "finding": "RM con artefactos de movimiento.",
-  "annotated": false
+  "annotated": true
  },
  {
   "id": "rm-cervical-sagital",
@@ -582,7 +582,7 @@
   "region": "cabeza",
   "normal": false,
   "finding": "RM de cerebro (montaje de 3 imágenes): infarto de la arteria cerebral anterior izquierda. Izquierda: DWI con hiperintensidad en el lóbulo frontal izquierdo; centro: mapa ADC hipointenso (restricción de la difusión); derecha: angio-RM TOF.",
-  "annotated": false
+  "annotated": true
  },
  {
   "id": "rm-hombro",
@@ -590,8 +590,8 @@
   "modality": "rm",
   "region": "msup",
   "normal": true,
-  "finding": "RM de hombro: receso sublabral anterior (variante anatómica).",
-  "annotated": false
+  "finding": "Artro-RM de hombro derecho, cortes coronales (DP con saturación grasa y T1 con saturación grasa): receso sublabral anterior (variante anatómica), señalado con flecha.",
+  "annotated": true
  },
  {
   "id": "eco-litiasis-vesicular",
@@ -600,7 +600,7 @@
   "region": "abdomen",
   "normal": false,
   "finding": "Ecografía de la vesícula biliar con litiasis (cálculo biliar).",
-  "annotated": false
+  "annotated": true
  },
  {
   "id": "eco-abdomen-higado-normal",
@@ -618,7 +618,7 @@
   "region": "otro",
   "normal": false,
   "finding": "Densitometría ósea (DEXA) del cuello femoral (A) y de la columna lumbar (B): T-scores de -4,2 y -4,3 en un varón de 53 años con enfermedad de Fabry.",
-  "annotated": false
+  "annotated": true
  },
  {
   "id": "pet-tc",
@@ -636,7 +636,7 @@
   "region": "abdomen",
   "normal": false,
   "finding": "Angiografía selectiva renal.",
-  "annotated": false
+  "annotated": true
  },
  {
   "id": "fluoro-transito-baritado",
@@ -644,7 +644,7 @@
   "modality": "fluoro",
   "region": "abdomen",
   "normal": false,
-  "finding": "Serie gastrointestinal alta con contraste baritado.",
+  "finding": "Estudio con contraste baritado (serie gastrointestinal alta); las dos imágenes muestran el esófago opacificado con bario. Nota manuscrita en la placa: varón de 42 años con dificultad para tragar.",
   "annotated": false
  },
  {

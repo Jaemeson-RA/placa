@@ -270,3 +270,5 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
 .sl-range{width:100%;margin:12px 0 10px}
 .sl .seg button{display:flex;align-items:center;justify-content:center;gap:6px}
 .sl .seg svg{width:15px;height:15px}
+.q-opt.picked{border-color:var(--accent);background:var(--accent-soft)} .q-opt.picked i{border-color:var(--accent);background:var(--accent);color:#fff}
+.btn[disabled]{opacity:.45;pointer-events:none}

@@ -2,7 +2,7 @@
 import { esc, ic, $, data, S, save, touchDay, shuffle, figure, imgSync, row } from './core.js';
 
 const CATS = { lectura: 'Lectura de imagen', tecnica: 'Técnica y calidad', seguridad: 'Seguridad', contraste: 'Contraste', paciente: 'Paciente' };
-const MOD = { rx: 'Rx', tc: 'TC', rm: 'RM', mamo: 'Mamografía', fluoro: 'Quirófano', general: 'General' };
+const MOD = { rx: 'Rx', tc: 'TC', rm: 'RM', mamo: 'Mamografía', fluoro: 'Quirófano', est: 'Contrastados', dmo: 'Densitometría', dental: 'Dental', ped: 'Pediatría', angio: 'Angiografía', mn: 'Medicina nuclear', rt: 'Radioterapia', general: 'General' };
 const L = 'ABCDE';
 
 export async function practiceHub(view, page, head, cat = 'todos') {
@@ -13,6 +13,7 @@ export async function practiceHub(view, page, head, cat = 'todos') {
   page(`${head('Entrenamiento', 'Práctica', 'Casos con imágenes reales y preguntas por tema. Todo queda guardado en tu teléfono.')}
     <section class="sec"><div class="grid c2">
       <a class="tile" href="#/practica/quiz/todo"><span class="tic">${ic('shuffle')}</span><b>Quiz mixto</b><span>10 preguntas, prioriza las que fallaste</span></a>
+      <a class="tile amber" href="#/practica/examen"><span class="tic">${ic('timer')}</span><b>Simulacro de examen</b><span>Con tiempo, nota final y repaso</span></a>
       <a class="tile violet" href="#/practica/3d"><span class="tic">${ic('target')}</span><b>Quiz 3D</b><span>Reconocé estructuras en el modelo</span></a>
     </div></section>
     <section class="sec"><div class="sec-h"><h3 class="h-md">Casos prácticos</h3><span class="tiny muted">${done}/${cases.length} resueltos</span></div>
@@ -62,7 +63,7 @@ export async function caseView(id, { setTop, page }) {
     page(`<div class="result"><div class="ring" style="--p:${ok / c.steps.length * 100}"><div>${ok}/${c.steps.length}</div></div><h2 class="h-lg">${esc(c.title)}</h2></div>
       ${c.takeaway ? `<div class="card" style="border-color:var(--accent)"><p class="eyebrow" style="color:var(--accent)">Para llevarte</p><p style="margin-top:4px;line-height:1.5">${esc(c.takeaway)}</p></div>` : ''}
       ${i ? `<div class="block">${figure(c.image, { caption: i.finding })}</div>` : ''}
-      ${(c.links || []).length ? `<div class="block"><div class="rows">${c.links.map(l => row(l.href, l.label, 'Repasar la ficha')).join('')}</div></div>` : ''}
+      ${(c.links || []).length ? `<div class="block"><div class="rows">${c.links.map(l => typeof l === 'string' ? row(l, 'Repasar el tema', 'Abrir la sección de estudio') : row(l.href, l.label, 'Repasar la ficha')).join('')}</div></div>` : ''}
       <div class="grid" style="grid-template-columns:1fr 1fr;margin-top:16px"><a class="btn ghost" href="#/practica">Todos los casos</a>${nxt && nxt !== c ? `<a class="btn" href="#/practica/caso/${nxt.id}">Otro caso</a>` : ''}</div>`);
   };
   draw();
@@ -103,4 +104,81 @@ export async function quizView(topic, { setTop, page }) {
   };
   if (!set.length) return page('<p class="empty">No hay preguntas en este tema.</p>');
   draw();
+}
+
+// ---------- simulacro de examen: con tiempo, sin corrección hasta el final
+let examTimer = 0;
+export async function examView({ setTop, page, head }) {
+  clearInterval(examTimer);
+  const qz = await data('quiz'); setTop('Simulacro de examen', true);
+  if (!qz) return page('<p class="empty">Las preguntas todavía no están disponibles.</p>');
+  const topics = qz.topics.filter(t => qz.questions.some(q => q.topic === t.id));
+  const cfg = { n: 30, topics: new Set(topics.map(t => t.id)), timed: true };
+  const fmt = s => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+  const setup = () => {
+    const hist = (S.exams || []).slice(-5).reverse();
+    const avail = qz.questions.filter(q => cfg.topics.has(q.topic)).length;
+    page(`${head('Práctica', 'Simulacro de examen', 'Respondés todo sin ver las correcciones. Al final tenés la nota, el detalle por tema y el repaso de los errores.')}
+      <section class="sec"><p class="eyebrow" style="margin-bottom:8px">Cantidad de preguntas</p>
+        <div class="chips">${[20, 30, 40, 60].map(n => `<button class="chip ${cfg.n === n ? 'on' : ''}" data-n="${n}">${n}</button>`).join('')}</div></section>
+      <section class="sec"><p class="eyebrow" style="margin-bottom:8px">Tiempo</p>
+        <div class="chips"><button class="chip ${cfg.timed ? 'on' : ''}" data-t="1">1 minuto por pregunta</button><button class="chip ${cfg.timed ? '' : 'on'}" data-t="0">Sin límite</button></div></section>
+      <section class="sec"><div class="sec-h"><p class="eyebrow">Temas</p><button class="chip" data-all="1">${cfg.topics.size === topics.length ? 'Quitar todos' : 'Marcar todos'}</button></div>
+        <div class="chips" style="flex-wrap:wrap;overflow:visible;margin-top:8px">${topics.map(t => `<button class="chip ${cfg.topics.has(t.id) ? 'on' : ''}" data-tp="${esc(t.id)}">${esc(t.name)}</button>`).join('')}</div>
+        <p class="tiny muted" style="margin-top:8px">${avail} preguntas disponibles en los temas elegidos.</p></section>
+      <div class="sticky-b"><button class="btn block" id="go" ${avail ? '' : 'disabled'}>Empezar ${ic('arrow-right')}</button></div>
+      ${hist.length ? `<section class="sec"><p class="eyebrow" style="margin-bottom:8px">Últimos simulacros</p><div class="rows">${hist.map(h => `<div class="row"><span class="rt"><b>${h.ok} de ${h.n} · ${Math.round(h.ok / h.n * 100)}%</b><span>${new Date(h.d).toLocaleDateString('es-AR')} · ${fmt(h.s || 0)} min</span></span><span class="badge ${h.ok / h.n >= 0.6 ? 'ok' : 'acc'}">${(h.ok / h.n * 10).toFixed(1)}</span></div>`).join('')}</div></section>` : ''}`);
+    const v = $('#view');
+    v.onclick = e => {
+      const b = e.target.closest('button'); if (!b) return;
+      if (b.dataset.n) cfg.n = +b.dataset.n; else if (b.dataset.t) cfg.timed = b.dataset.t === '1';
+      else if (b.dataset.all) { if (cfg.topics.size === topics.length) cfg.topics.clear(); else topics.forEach(t => cfg.topics.add(t.id)); }
+      else if (b.dataset.tp) { cfg.topics.has(b.dataset.tp) ? cfg.topics.delete(b.dataset.tp) : cfg.topics.add(b.dataset.tp); }
+      else if (b.id === 'go') return run();
+      else return;
+      const y = v.scrollTop; setup(); v.scrollTop = y;
+    };
+  };
+  const run = () => {
+    $('#view').onclick = null;
+    // reparto parejo entre los temas elegidos
+    const by = {}; shuffle(qz.questions.filter(q => cfg.topics.has(q.topic))).forEach(q => (by[q.topic] ||= []).push(q));
+    const lists = shuffle(Object.values(by)); const pick = [];
+    for (let i = 0; pick.length < cfg.n && lists.some(l => l[i]); i++) for (const l of lists) if (l[i] && pick.length < cfg.n) pick.push(l[i]);
+    const set = shuffle(pick).map(q => { const order = shuffle(q.options.map((_, i) => i)); return { ...q, options: order.map(i => q.options[i]), answer: order.indexOf(q.answer) }; });
+    const ans = new Array(set.length).fill(null); let k = 0; const t0 = Date.now(); const limit = cfg.timed ? set.length * 60 : 0;
+    const left = () => limit - Math.floor((Date.now() - t0) / 1000);
+    const draw = () => {
+      const q = set[k];
+      page(`<div class="sec-h" style="margin-bottom:10px"><p class="tiny muted">Pregunta ${k + 1} de ${set.length}</p><span class="badge" id="clock">${limit ? fmt(Math.max(0, left())) : 'Sin límite'}</span></div>
+        <div class="bar"><i style="width:${ans.filter(a => a !== null).length / set.length * 100}%"></i></div>
+        <h2 class="h-lg" style="margin:14px 0 6px;line-height:1.35">${esc(q.q)}</h2>
+        <div id="opts">${q.options.map((o, i) => `<button class="q-opt ${ans[k] === i ? 'picked' : ''}" data-i="${i}"><i>${L[i]}</i><span>${esc(o)}</span></button>`).join('')}</div>
+        <div class="grid" style="grid-template-columns:1fr 1fr;margin-top:16px"><button class="btn ghost" id="pv" ${k ? '' : 'disabled'}>${ic('chevron-left')}Anterior</button>${k + 1 < set.length ? `<button class="btn" id="nx">Siguiente ${ic('arrow-right')}</button>` : `<button class="btn" id="fin">Entregar</button>`}</div>
+        ${k + 1 < set.length ? `<p style="text-align:center;margin-top:14px"><button class="chip" id="fin">Entregar ahora</button></p>` : ''}`);
+      $('#opts').onclick = e => { const b = e.target.closest('.q-opt'); if (!b) return; ans[k] = +b.dataset.i; $('#opts').querySelectorAll('.q-opt').forEach(x => x.classList.toggle('picked', x === b)); };
+      $('#pv').onclick = () => { k--; draw(); $('#view').scrollTop = 0; };
+      if ($('#nx')) $('#nx').onclick = () => { k++; draw(); $('#view').scrollTop = 0; };
+      $('#fin').onclick = () => { const miss = ans.filter(a => a === null).length; if (!miss || confirm(`Te quedan ${miss} sin responder. ¿Entregar igual?`)) end(); };
+    };
+    const end = () => {
+      clearInterval(examTimer);
+      const secs = Math.floor((Date.now() - t0) / 1000); let ok = 0; const per = {};
+      set.forEach((q, i) => { const good = ans[i] === q.answer; if (good) ok++; const t = per[q.topic] ||= { ok: 0, n: 0 }; t.n++; if (good) t.ok++;
+        if (ans[i] !== null) { const s = S.q[q.id] || { n: 0 }; S.q[q.id] = { ok: good, n: s.n + 1, d: Date.now() }; } });
+      S.exams = [...(S.exams || []), { d: Date.now(), n: set.length, ok, s: secs }].slice(-20); save(); touchDay();
+      const p = Math.round(ok / set.length * 100); const wrong = set.map((q, i) => ({ q, a: ans[i] })).filter(x => x.a !== x.q.answer);
+      page(`<div class="result"><div class="ring" style="--p:${p}"><div>${p}%</div></div><h2 class="h-lg">${ok} de ${set.length} correctas</h2>
+          <p class="lead" style="margin-top:4px">Nota ${(ok / set.length * 10).toFixed(1)} sobre 10 · ${fmt(secs)} min. ${p >= 80 ? 'Muy buen nivel.' : p >= 60 ? 'Aprobado. Mirá los temas más flojos.' : 'Todavía falta. Empezá por los temas más flojos.'}</p></div>
+        <p class="eyebrow" style="margin:6px 0 8px">Por tema</p>
+        <div class="rows">${Object.entries(per).sort((a, b) => a[1].ok / a[1].n - b[1].ok / b[1].n).map(([id, t]) => `<a class="row" href="#/practica/quiz/${esc(id)}"><span class="rt"><b>${esc(qz.topics.find(x => x.id === id)?.name || id)}</b><span>${t.ok} de ${t.n}</span><span class="bar" style="margin-top:6px"><i style="width:${t.ok / t.n * 100}%"></i></span></span>${ic('chevron-right', 'chev')}</a>`).join('')}</div>
+        ${wrong.length ? `<p class="eyebrow" style="margin:18px 0 8px">Para repasar (${wrong.length})</p><div class="rows">${wrong.map(({ q, a }) => `<div class="row" style="display:block"><b style="font-size:14px;font-weight:600">${esc(q.q)}</b>${a !== null ? `<p class="small" style="color:var(--bad, #e5484d);margin-top:4px">Tu respuesta: ${esc(q.options[a])}</p>` : '<p class="small muted" style="margin-top:4px">Sin responder</p>'}<p class="small" style="color:var(--ok);margin-top:4px">${esc(q.options[q.answer])}</p><p class="small muted" style="margin-top:2px">${esc(q.explain || '')}</p></div>`).join('')}</div>` : ''}
+        <div class="grid" style="grid-template-columns:1fr 1fr;margin-top:16px"><a class="btn ghost" href="#/practica">Volver</a><button class="btn" id="again">Otro simulacro</button></div>`);
+      $('#again').onclick = () => { setup(); $('#view').scrollTop = 0; };
+      $('#view').scrollTop = 0;
+    };
+    if (limit) examTimer = setInterval(() => { const c = $('#clock'); if (!c) return clearInterval(examTimer); const l = left(); c.textContent = fmt(Math.max(0, l)); if (l <= 60) c.classList.add('acc'); if (l <= 0) end(); }, 1000);
+    draw();
+  };
+  setup();
 }

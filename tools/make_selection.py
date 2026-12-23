@@ -61,7 +61,7 @@ a("tc-coronal-abdomen", "CT of a normal abdomen and pelvis, coronal plane 100.pn
 # ---------- RM
 a("rm-cerebro-t1-axial", "MRI Brain T1 Axial (11).jpg", "rm", "cabeza", True, "RM de cerebro, secuencia T1, plano axial.")
 a("rm-cerebro-t2-axial", "MRI Brain T2 Axial (11).jpg", "rm", "cabeza", True, "RM de cerebro, secuencia T2, plano axial.")
-a("rm-cerebro-flair", "MRI Brain Flair Axial (11).jpg", "rm", "cabeza", True, "RM de cerebro, secuencia FLAIR, plano axial.")
+a("rm-cerebro-flair", "Mri Brain Flair Axial (11).jpg", "rm", "cabeza", True, "RM de cerebro, secuencia FLAIR, plano axial.")
 a("rm-cerebro-sagital-t1", "MRI Brain T1 Sag (11).jpg", "rm", "cabeza", True, "RM de cerebro, secuencia T1, plano sagital.")
 a("rm-rotura-lca", "MRT VKB-Riss PDW.jpg", "rm", "minf", False, "RM de rodilla, densidad protónica: rotura del ligamento cruzado anterior.")
 a("rm-colangio", "MRCP Normalbefund 66M - MR - 001.jpg", "rm", "abdomen", True, "Colangiopancreatografía por RM (MRCP) normal; se visualiza también el conducto accesorio (de Santorini).")

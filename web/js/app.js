@@ -2,7 +2,7 @@ import { esc, ic, $, $$, norm, S, save, streak, data, images, imgSync, figure, b
 import { openViewer } from './viewer.js';
 import { mountAtlas } from './atlasview.js';
 import { slicesList, slicesView } from './slices.js';
-import { practiceHub, caseView, quizView } from './practice.js';
+import { practiceHub, caseView, quizView, examView } from './practice.js';
 import { toolsHub, toolView } from './tools.js';
 
 const view = $('#view'), top = $('#top'), nav = $('#nav');
@@ -65,15 +65,19 @@ async function home() {
 }
 
 // ===================== ESTUDIO
-function estudio() {
+async function estudio() {
+  const secs = (await data('sections'))?.sections || [];
   setTop('Estudio');
   page(`${head('Biblioteca', 'Estudio', 'Fichas de consulta rápida, pensadas para repasar antes de un estudio o de un examen.')}
-    <section class="sec"><div class="rows">
-      ${row('#/estudio/modalidades', 'Modalidades de imagen', 'Rx, TC, RM, fluoroscopía, mamografía, ecografía y más')}
+    <section class="sec"><p class="eyebrow" style="margin-bottom:8px">Por modalidad</p><div class="rows">
+      ${row('#/estudio/modalidades', 'Modalidades de imagen', 'Cómo se forma cada imagen: panorama general')}
       ${row('#/estudio/rx', 'Radiología convencional', 'Incidencias: posición, rayo central y criterios de calidad')}
       ${row('#/estudio/tc', 'Tomografía computada', 'Protocolos, ventanas, fases de contraste, artefactos')}
       ${row('#/estudio/rm', 'Resonancia magnética', 'Secuencias, protocolos, seguridad y artefactos')}
       ${row('#/estudio/mamografia', 'Mamografía', 'Proyecciones, compresión, calidad, BI-RADS y control de calidad')}
+      ${secs.map(x => row('#/estudio/s/' + x.id, x.title, x.sub || x.lead)).join('')}
+    </div></section>
+    <section class="sec"><p class="eyebrow" style="margin-bottom:8px">Para todas las áreas</p><div class="rows">
       ${row('#/estudio/cortes', 'Visor de cortes', 'Estudios reales de TC y RM en los tres planos, con ventanas')}
       ${row('#/estudio/proteccion', 'Radioprotección', 'Principios, límites de dosis y dosis típicas')}
       ${row('#/estudio/contraste', 'Medios de contraste', 'Yodado, gadolinio, bario, reacciones y extravasación')}
@@ -198,7 +202,7 @@ async function rm(tab = 'protocolos', id) {
       ${block('Cuestionario de cribado', bul(s.screening, 'check'), 'clipboard-check', 'ok')}
       ${block('Implantes y situaciones', `<div class="rows">${(s.implants || []).map(i => acc(i.item, `<p class="small"><b>${esc(i.status)}</b></p>${i.note ? `<p class="small muted" style="margin-top:4px">${esc(i.note)}</p>` : ''}`)).join('')}</div>`, 'magnet', 'amber')}
       ${block('Emergencias', `<div class="rows">${(s.emergencies || []).map(i => acc(i.title, `<p class="small">${esc(i.what)}</p><div style="margin-top:8px">${steps(i.do)}</div>`)).join('')}</div>`, 'triangle-alert', 'bad')}`,
-    artefactos: () => `${['rm-artefacto-metal', 'rm-artefacto-movimiento'].map(i => figure(i, { caption: imgSync(i)?.finding })).filter(Boolean).map(f => `<div style="margin-bottom:12px">${f}</div>`).join('')}${artifacts(d.artifacts)}`,
+    artefactos: () => `${[].map(i => figure(i, { caption: imgSync(i)?.finding })).filter(Boolean).map(f => `<div style="margin-bottom:12px">${f}</div>`).join('')}${artifacts(d.artifacts)}`,
   };
   page(`${head('Estudio', 'Resonancia magnética')}<div style="margin-top:12px">${chips([['protocolos', 'Protocolos'], ['secuencias', 'Secuencias'], ['fundamentos', 'Fundamentos'], ['seguridad', 'Seguridad'], ['artefactos', 'Artefactos']], tab)}</div>${(body[tab] || body.protocolos)()}`);
   view.onclick = e => { const c = e.target.closest('[data-chip]'); if (c) location.replace('#/estudio/rm/' + c.dataset.chip); };
@@ -254,6 +258,47 @@ async function mamografia(tab = 'bases', id) {
     <div style="margin-top:12px">${chips(MAMO_TABS, body[tab] ? tab : 'bases')}</div>${(body[tab] || body.bases)()}
     <section class="sec"><div class="grid" style="grid-template-columns:1fr 1fr"><a class="btn ghost sm" href="#/practica/quiz/mamografia">${ic('clipboard-check')}Preguntas</a><a class="btn ghost sm" href="#/practica">${ic('stethoscope')}Casos</a></div></section>`);
   view.onclick = e => { const c = e.target.closest('[data-chip]'); if (c) location.replace('#/estudio/mamografia/' + c.dataset.chip); };
+}
+// ---------- secciones genéricas (content/sec_<id>.json)
+const sErr = list => (list || []).map(e => { const t = typeof e === 'string' ? e : `${e.issue || e.name || ''}: ${e.fix || e.detail || ''}`; const i = t.indexOf(': '); return i > 0 && i < 90 ? `<div class="fix"><b>${esc(t.slice(0, i))}</b><span>${esc(t.slice(i + 2))}</span></div>` : `<div class="fix"><span>${esc(t)}</span></div>`; }).join('');
+async function seccion(id, tab, sub) {
+  const d = await data('sec_' + id); if (!d) return missing();
+  const tabs = d.tabs || [];
+  if (tab === 'e') {
+    let st, T; for (const t of tabs) if (t.type === 'studies') { const x = (t.items || []).find(i => i.id === sub); if (x) { st = x; T = t; break; } }
+    if (!st) return missing();
+    setTop(d.title, true);
+    const key = `s-${id}-${st.id}`; if (!S.seen[key]) { S.seen[key] = 1; save(); }
+    const its = T.items, ix = its.indexOf(st), pv = its[ix - 1], nx = its[ix + 1];
+    page(`${head((T.groups || []).find(g => g.id === st.group)?.name || d.title, st.name, st.aka)}
+      <div class="block"><div class="card" style="border-color:var(--accent);background:var(--accent-soft)"><p class="eyebrow" style="color:var(--accent)">Para qué sirve</p><p style="margin-top:3px;line-height:1.5">${esc(st.purpose || '')}</p></div></div>
+      ${block('Indicaciones', bul(st.indications), 'list')}
+      ${block('Contraindicaciones y precauciones', bul(st.contra), 'triangle-alert', 'amber')}
+      ${block('Preparación', bul(st.prep), 'clipboard-check')}
+      ${block('Equipo y materiales', bul(st.materials), 'settings')}
+      ${block('Procedimiento', steps(st.steps), 'person-standing')}
+      ${block('Imágenes que se obtienen', steps(st.images), 'image')}
+      ${block('Criterios de calidad', bul(st.criteria, 'check'), 'check', 'ok')}
+      ${block('Errores frecuentes', sErr(st.errors), 'triangle-alert', 'amber')}
+      ${block('Radioprotección', bul(st.protection), 'shield')}
+      ${block('Después del estudio', bul(st.aftercare), 'heart-pulse')}
+      ${block('En la práctica', st.tip ? prose(st.tip) : '', 'zap')}
+      <div class="grid" style="grid-template-columns:1fr 1fr;margin-top:18px">${pv ? `<a class="btn ghost sm" href="#/estudio/s/${id}/e/${pv.id}">${ic('chevron-left')}<span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(pv.name)}</span></a>` : '<span></span>'}${nx ? `<a class="btn ghost sm" href="#/estudio/s/${id}/e/${nx.id}"><span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(nx.name)}</span>${ic('chevron-right')}</a>` : ''}</div>`);
+    return;
+  }
+  setTop(d.title, true);
+  const T = tabs.find(t => t.id === tab) || tabs[0]; if (!T) return missing();
+  const render = {
+    cards: t => `${t.intro ? `<div class="block">${prose(t.intro)}</div>` : ''}${(t.items || []).map(mCard).join('')}`,
+    studies: t => { const rows = l => `<div class="rows">${l.map(x => row(`#/estudio/s/${id}/e/${x.id}`, x.name, x.aka || x.purpose, S.seen[`s-${id}-${x.id}`] ? '<i class="dot" title="Vista"></i>' : '<i class="dot off"></i>')).join('')}</div>`; const its = t.items || []; const gs = (t.groups || []).filter(g => its.some(x => x.group === g.id)); const rest = its.filter(x => !gs.some(g => g.id === x.group));
+      return `${t.intro ? `<div class="block">${prose(t.intro)}</div>` : ''}${gs.map(g => `<p class="eyebrow" style="margin:16px 0 8px">${esc(g.name)}</p>${rows(its.filter(x => x.group === g.id))}`).join('')}${rest.length ? `<div style="margin-top:14px">${rows(rest)}</div>` : ''}`; },
+    table: t => `${t.intro ? `<div class="block">${prose(t.intro)}</div>` : ''}<div style="margin-top:12px">${table(t.heads || [], t.rows || [])}</div>${t.note ? `<p class="small muted" style="margin-top:8px">${esc(t.note)}</p>` : ''}`,
+    artifacts: t => `<div style="margin-top:12px">${artifacts(t.items)}</div>`,
+  };
+  page(`${head('Estudio', d.title, d.lead)}
+    <div style="margin-top:12px">${chips(tabs.map(t => [t.id, t.name]), T.id)}</div>${(render[T.type] || render.cards)(T)}
+    <section class="sec"><div class="grid" style="grid-template-columns:1fr 1fr"><a class="btn ghost sm" href="#/practica/quiz/${id}">${ic('clipboard-check')}Preguntas</a><a class="btn ghost sm" href="#/practica">${ic('stethoscope')}Casos</a></div></section>`);
+  view.onclick = e => { const c = e.target.closest('[data-chip]'); if (c) location.replace(`#/estudio/s/${id}/${c.dataset.chip}`); };
 }
 async function contraste() {
   const d = await data('proteccion'); const c = d?.contrast; if (!c) return missing();
@@ -336,13 +381,14 @@ async function route() {
   if (!a) await home();
   else if (a === 'atlas') { setTop('Atlas 3D'); await mountAtlas(view, params); }
   else if (a === 'estudio') {
-    if (!b) estudio();
+    if (!b) await estudio();
     else if (b === 'modalidades') await modalidades(c);
     else if (b === 'rx') c ? await rxDetail(c) : await rxList();
     else if (b === 'tc') await tc(c, d);
     else if (b === 'rm') await rm(c, d);
     else if (b === 'proteccion') await proteccion(c);
     else if (b === 'mamografia') await mamografia(c, d);
+    else if (b === 's') await seccion(c, d, seg[4]);
     else if (b === 'contraste') await contraste();
     else if (b === 'paciente') await paciente();
     else if (b === 'glosario') await glosario();
@@ -351,6 +397,7 @@ async function route() {
   }
   else if (a === 'practica') {
     if (!b) { setTop('Práctica'); await practiceHub(view, page, head); }
+    else if (b === 'examen') { await examView({ setTop, page, head }); }
     else if (b === 'caso') { await caseView(c, { setTop, page }); }
     else if (b === 'quiz') { await quizView(c, { setTop, page }); }
     else if (b === '3d') { setTop('Quiz 3D', true); await mountAtlas(view, { mode: 'quiz' }); }

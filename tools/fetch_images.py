@@ -18,6 +18,15 @@ ORIG = os.path.join(TMP, "orig")
 PREV = os.path.join(TMP, "prev")
 MAXSIDE, QUALITY = 1400, 82
 
+def clean_author(a):
+    """Nettoie le credit auteur renvoye par Commons (texte de modele en trop)."""
+    import re
+    a = re.sub(r"\s+", " ", a or "").strip()
+    if a.startswith("Mikael Häggström"): return "Mikael Häggström, M.D."
+    m = re.search(r"No machine-readable author provided\. (.+?) assumed", a)
+    if m: return m.group(1)
+    return re.sub(r"\s*\(talk\)$", "", a)
+
 def download(url, dest):
     """True si le fichier est disponible. Respecte Retry-After ; abandonne (False) apres plusieurs essais."""
     if os.path.exists(dest) and os.path.getsize(dest) > 0: return True
@@ -96,7 +105,7 @@ def main():
         w, h = Image.open(dest).size
         out.append({"id": s["id"], "file": "img/" + s["id"] + ".jpg", "w": w, "h": h,
             "modality": s["modality"], "region": s["region"], "normal": s["normal"], "finding": s["finding"],
-            "annotated": s["annotated"], "title": m["title"], "author": s.get("author") or m["author"],
+            "annotated": s["annotated"], "title": m["title"], "author": clean_author(s.get("author") or m["author"]),
             "license": m["license"], "licenseUrl": s.get("licenseUrl") or m["licenseUrl"], "source": m["page"]})
     json.dump({"images": out}, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(len(out), "entrees ; traitees:", len(done))
