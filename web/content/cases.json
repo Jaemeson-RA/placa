@@ -2365,7 +2365,7 @@
     {
      "q": "¿Qué intentás primero para recuperar la serie sin reinyectar?",
      "options": [
-      "Pixel shift o cambio de máscara",
+      "Pixel shift o elegir otra máscara de la serie",
       "Subir el kilovoltaje y volver a adquirir toda la serie",
       "Magnificar el campo sobre la pierna derecha solamente",
       "Borrar la serie y pasar directamente a la del pie"
@@ -2463,7 +2463,7 @@
      "options": [
       "Una reacción tardía y leve al contraste yodado",
       "Una crisis de ansiedad sin relación con la punción",
-      "Una reacción vagal o una pérdida de sangre importante",
+      "Una reacción vagal o un sangrado importante",
       "Un efecto normal de la anestesia local en la ingle"
      ],
      "answer": 2,
@@ -2522,7 +2522,7 @@
      "options": [
       "Que venga con la vejiga llena y sin haber tomado agua",
       "Que haga ejercicio intenso la tarde anterior al turno",
-      "Que venga con ayuno real y la insulina según el médico",
+      "Que cumpla el ayuno y la insulina según el médico",
       "Que suspenda toda su medicación durante una semana"
      ],
      "answer": 2,
@@ -2549,7 +2549,7 @@
       "Una metástasis en las partes blandas del muslo",
       "Una fractura por estrés del fémur derecho",
       "Una falla de un fotomultiplicador del detector",
-      "Una contaminación con orina en la ropa o la piel"
+      "Una contaminación con orina de la ropa o piel"
      ],
      "answer": 3,
      "explain": "Un foco intenso, de bordes netos, fuera del hueso y después de ir al baño sugiere una gota de orina radiactiva."
@@ -2557,7 +2557,7 @@
     {
      "q": "¿Cómo lo confirmás?",
      "options": [
-      "Quitás la prenda, limpiás la piel y repetís la vista",
+      "Quitás la prenda, limpiás y repetís la vista",
       "Esperás 24 horas y repetís el rastreo completo",
       "Cambiás el colimador por uno de alta energía",
       "Le pedís una radiografía de fémur de frente y perfil"
@@ -2596,7 +2596,7 @@
      "options": [
       "La rechazás hasta el día siguiente por seguridad",
       "La dejás esperando en el pasillo junto al público",
-      "La atendés sin demora, con el menor tiempo de cercanía",
+      "La atendés sin demora, limitando la cercanía",
       "Le ponés un delantal plomado para que no irradie"
      ],
      "answer": 2,
@@ -2693,7 +2693,7 @@
       "Que el apellido que dijo coincida con el de la agenda",
       "Que reconozca la sala y recuerde en qué máquina trata",
       "Que traiga la orden médica original con sello y firma",
-      "Nombre completo y fecha de nacimiento, y la foto de la ficha"
+      "Nombre completo, fecha de nacimiento y foto de ficha"
      ],
      "answer": 3,
      "explain": "Se usan dos identificadores dichos por el paciente y la foto. El apellido solo no alcanza, y menos con un homónimo en la agenda."
@@ -2749,7 +2749,7 @@
     {
      "q": "¿Qué le pedís al paciente antes de volver a intentarlo?",
      "options": [
-      "Que camine rápido diez minutos por el pasillo",
+      "Que camine rápido unos diez minutos por el pasillo",
       "Que tome un café para estimular el intestino",
       "Que vuelva mañana sin haber tomado líquido",
       "Que evacue gases y tome el agua del protocolo"
@@ -2760,8 +2760,8 @@
     {
      "q": "El problema se repite tres días seguidos. ¿Qué hacés?",
      "options": [
-      "Lo informás al médico para ajustar dieta y preparación",
-      "Agrandás por tu cuenta la tolerancia de la imagen",
+      "Lo informás al médico para ajustar la preparación",
+      "Agrandás por tu cuenta la tolerancia de la imagen diaria",
       "Dejás de hacer CBCT para no demorar la agenda",
       "Le indicás un laxante que usan otros pacientes"
      ],

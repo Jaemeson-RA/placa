@@ -5233,7 +5233,7 @@
    "q": "¿Cuál es el orden correcto de la técnica de Seldinger?",
    "options": [
     "Guía, aguja de punción, catéter y por último el introductor",
-    "Aguja, guía, retiro de aguja, introductor",
+    "Aguja, guía, retiro de la aguja e introductor",
     "Introductor, aguja, guía y retiro del dilatador al final",
     "Aguja, introductor, guía, retiro de aguja"
    ],
@@ -5248,7 +5248,7 @@
    "options": [
     "0,6 milímetros de diámetro",
     "6 milímetros de diámetro",
-    "2 milímetros",
+    "2 milímetros de diámetro",
     "3 milímetros de diámetro"
    ],
    "answer": 2,
@@ -5274,7 +5274,7 @@
    "level": 2,
    "q": "¿Por qué no se usa sustracción digital en la coronariografía?",
    "options": [
-    "Porque el corazón se mueve todo el tiempo",
+    "Porque el corazón late y la máscara no coincide",
     "Porque las coronarias tienen un calibre demasiado grande",
     "Porque el contraste yodado no se puede sustraer en el tórax",
     "Porque el detector plano no admite sustracción a 15 cuadros"
@@ -5289,7 +5289,7 @@
    "q": "La ventaja principal del arco biplano en neurorradiología es:",
    "options": [
     "Elimina la necesidad de usar la inyectora de contraste",
-    "Dos proyecciones con una sola inyección",
+    "Obtiene dos proyecciones con una sola inyección",
     "Reduce a la mitad el tiempo total de cada procedimiento",
     "Permite trabajar sin blindajes en la sala"
    ],
@@ -5304,7 +5304,7 @@
    "options": [
     "OAD 30 con angulación craneal de 30 grados",
     "Lateral izquierda estricta a 90 grados",
-    "OAI con angulación caudal",
+    "OAI 45 con angulación caudal de 30 grados",
     "AP con angulación craneal de 40 grados"
    ],
    "answer": 2,
@@ -5319,7 +5319,7 @@
     "Judkins derecho, con un único orificio en la punta",
     "Microcatéter de neuro con su microguía de 0,014",
     "Catéter guía coronario de 6 French de luz amplia",
-    "Pigtail con orificios laterales"
+    "Pigtail de 5 French con orificios laterales"
    ],
    "answer": 3,
    "explain": "El pigtail reparte el contraste por varios orificios laterales. Evita el efecto jet y el latigazo de un catéter de orificio terminal."
@@ -5330,7 +5330,7 @@
    "level": 1,
    "q": "El acceso preferido hoy para una coronariografía programada es:",
    "options": [
-    "Arteria radial",
+    "Arteria radial, en la muñeca",
     "Arteria femoral superficial izquierda",
     "Arteria carótida común derecha",
     "Vena yugular interna derecha"
@@ -5345,7 +5345,7 @@
    "q": "El límite de presión (PSI) que se programa en la inyectora sirve para:",
    "options": [
     "Calcular el volumen total de contraste que recibió el paciente",
-    "No superar la presión máxima del catéter",
+    "No superar la presión máxima que tolera el catéter",
     "Sincronizar el disparo de rayos X con la fase arterial",
     "Mantener el contraste a la temperatura corporal"
    ],
@@ -5360,7 +5360,7 @@
    "options": [
     "Arterias de los miembros inferiores en un diabético",
     "Vena cava inferior antes de colocar un filtro",
-    "Arterias cerebrales y coronarias",
+    "Arterias cerebrales, coronarias y aorta torácica",
     "Arterias renales con función renal reducida"
    ],
    "answer": 2,
@@ -5375,7 +5375,7 @@
     "Lateral estricta centrada en la silla turca del paciente",
     "OAI 45 con angulación caudal de 30 grados",
     "AP sin angulación, con los peñascos sobre las órbitas",
-    "AP con angulación craneal tipo Towne"
+    "AP con angulación craneal de 25 a 30 grados (Towne)"
    ],
    "answer": 3,
    "explain": "La angulación tipo Towne despliega la basilar, las cerebrales posteriores y las cerebelosas sobre la fosa posterior."
@@ -5386,7 +5386,7 @@
    "level": 2,
    "q": "El kerma en aire de referencia acumulado sirve sobre todo para estimar:",
    "options": [
-    "El riesgo de lesión en la piel",
+    "El riesgo de lesión en la piel del paciente",
     "La dosis efectiva anual del personal de la sala",
     "El volumen de contraste que se inyectó en el estudio",
     "La calidad de la sustracción digital obtenida"
@@ -5401,7 +5401,7 @@
    "q": "El umbral clásico de dosis en piel para un eritema transitorio es de alrededor de:",
    "options": [
     "20 mGy en una sola exposición",
-    "2 Gy",
+    "2 Gy en la piel irradiada",
     "200 mGy acumulados en el año",
     "20 Gy en una sola exposición"
    ],
@@ -5416,7 +5416,7 @@
    "options": [
     "Reduce la radiación dispersa que recibe el operador",
     "No cambia la dosis, solo cambia el tamaño de la imagen",
-    "Aumenta la tasa de dosis en piel",
+    "Aumenta la tasa de dosis en la piel del paciente",
     "Mejora la sustracción y permite usar menos contraste"
    ],
    "answer": 2,
@@ -5442,7 +5442,7 @@
    "level": 2,
    "q": "Cuando se usan dos dosímetros en hemodinamia, se colocan:",
    "options": [
-    "Uno bajo el delantal y otro fuera, en el cuello",
+    "Uno bajo el delantal y otro por fuera, a la altura del cuello",
     "Los dos bajo el delantal, uno en el tórax y otro en la cintura",
     "Uno en cada muñeca, por fuera de los guantes estériles",
     "Uno en el delantal y otro guardado en la sala de comando"
@@ -5457,7 +5457,7 @@
    "q": "¿Cuál de estos indicadores es el menos útil para estimar la dosis del paciente?",
    "options": [
     "El producto dosis-área acumulado del procedimiento",
-    "El tiempo de fluoroscopía",
+    "El tiempo total de fluoroscopía del estudio",
     "El kerma en aire de referencia acumulado",
     "El mapa de dosis en piel que calcula el equipo"
    ],
@@ -5472,7 +5472,7 @@
    "options": [
     "Caminar enseguida para activar la circulación de la pierna",
     "Sentarse con la cadera flexionada durante seis horas",
-    "Reposar con la pierna extendida",
+    "Reposar en cama varias horas con la pierna extendida",
     "Mantener la pierna elevada y la rodilla flexionada"
    ],
    "answer": 2,
@@ -5487,7 +5487,7 @@
     "Una reacción alérgica tardía al contraste yodado",
     "Una oclusión asintomática de la arteria radial",
     "Un pseudoaneurisma de la arteria femoral",
-    "Un hematoma retroperitoneal"
+    "Un hematoma retroperitoneal por punción alta"
    ],
    "answer": 3,
    "explain": "Una punción alta puede sangrar hacia el retroperitoneo sin que se vea nada en la piel. Es una urgencia y se avisa de inmediato."
@@ -5498,7 +5498,7 @@
    "level": 2,
    "q": "En una arteriografía de miembros inferiores, la serie de las piernas sale sin contraste en los vasos. Lo más probable es que:",
    "options": [
-    "Faltó retardo de rayos X",
+    "Faltó retardo de rayos X o la serie fue corta",
     "El caudal de la inyectora fue demasiado alto",
     "La máscara se tomó con una apnea demasiado larga",
     "El campo de visión elegido fue demasiado grande"
@@ -5513,7 +5513,7 @@
    "q": "Una serie abdominal con sustracción muestra manchas claras y oscuras que cambian de forma. La causa habitual es:",
    "options": [
     "Un límite de presión demasiado bajo en la inyectora",
-    "La peristalsis con gas intestinal",
+    "La peristalsis, que desplaza el gas intestinal",
     "El uso de un catéter pigtail en lugar de uno recto",
     "Una calibración incorrecta de la medición del vaso"
    ],
@@ -5528,7 +5528,7 @@
    "options": [
     "Para aumentar la cadencia de cuadros en la fase arterial",
     "Para guardar la última imagen de fluoroscopía sin adquirir",
-    "Para corregir un movimiento leve en DSA",
+    "Para corregir un movimiento leve en una serie DSA",
     "Para reducir el tamaño del campo sin colimar"
    ],
    "answer": 2,
@@ -5543,7 +5543,7 @@
     "Retirar la mampara plomada y los faldones de la mesa",
     "Bajar la mesa hasta acercar el tubo al paciente",
     "Cambiar el catéter por un pigtail de mayor calibre",
-    "Hacer una prueba de giro sin colisión"
+    "Hacer una prueba de giro lento, sin colisiones"
    ],
    "answer": 3,
    "explain": "El arco gira rápido alrededor del paciente. Se prueba antes el recorrido para que no golpee soportes, tubuladuras, la mesa ni al paciente."
@@ -5554,7 +5554,7 @@
    "level": 2,
    "q": "En un código de ACV para trombectomía mecánica, la prioridad de la técnica es:",
    "options": [
-    "Tener la sala lista antes de que llegue",
+    "Tener la sala y el material listos antes de que llegue",
     "Completar la anamnesis detallada con todos los antecedentes",
     "Rasurar ambas ingles y marcar los pulsos distales",
     "Esperar el resultado completo del laboratorio de rutina"
@@ -5569,7 +5569,7 @@
    "q": "El filtro de vena cava inferior se libera habitualmente:",
    "options": [
     "En la aurícula derecha, sobre la válvula tricúspide",
-    "Por debajo de las venas renales",
+    "En la cava, por debajo de las venas renales",
     "En la vena ilíaca común del lado de la trombosis",
     "Por encima de las venas suprahepáticas"
    ],
@@ -5584,7 +5584,7 @@
    "options": [
     "Con la inyectora, a alto caudal y con presión elevada",
     "Concentrado y en abundancia para ver cálculos chicos",
-    "En poco volumen y diluido",
+    "En poco volumen, diluido y sin distender el sistema",
     "Solo al final, cuando el catéter ya quedó fijado"
    ],
    "answer": 2,
@@ -5599,7 +5599,7 @@
     "Le indica suspenderla por una semana completa",
     "Le duplica la hidratación oral y sigue con el estudio",
     "No hace nada, porque no tiene relación con el contraste",
-    "Informa al médico antes del estudio"
+    "Informa al médico antes de comenzar el estudio"
    ],
    "answer": 3,
    "explain": "La conducta depende de la función renal y del protocolo, y la decide el médico. A la técnica le corresponde detectarlo y avisar."
@@ -5610,7 +5610,7 @@
    "level": 2,
    "q": "¿Cuál de estas medidas reduce la dosis del paciente y del operador al mismo tiempo?",
    "options": [
-    "Bajar la cadencia de pulsos",
+    "Bajar la cadencia de pulsos de la fluoroscopía",
     "Alejar el detector del paciente para ganar espacio",
     "Bajar la mesa para acercar el tubo a la espalda",
     "Usar una OAI muy angulada durante todo el procedimiento"
@@ -5653,9 +5653,9 @@
    "q": "El período de semidesintegración físico del Tc-99m es de alrededor de:",
    "options": [
     "110 minutos, igual que el flúor 18 del PET",
-    "6 horas",
+    "6 horas, con emisión gamma de 140 keV",
     "66 horas, igual que el molibdeno del generador",
-    "8 días"
+    "8 días, igual que el yodo 131 de las terapias"
    ],
    "answer": 1,
    "explain": "El Tc-99m tiene un período de 6 horas y emite gamma de 140 keV. El Mo-99 tiene 66 horas, el F-18 unos 110 minutos y el I-131 unos 8 días."
@@ -5668,7 +5668,7 @@
    "options": [
     "3,7 megabecquerel por cada milicurie",
     "100 megabecquerel por cada milicurie",
-    "37 MBq",
+    "37 megabecquerel por cada milicurie",
     "370 megabecquerel por cada milicurie"
    ],
    "answer": 2,
@@ -5683,7 +5683,7 @@
     "Transforma cada fotón gamma en un destello de luz",
     "Convierte la luz del cristal en una señal eléctrica",
     "Mide la actividad de la jeringa antes de inyectarla",
-    "Deja pasar solo los fotones con la dirección correcta"
+    "Selecciona los fotones según su dirección"
    ],
    "answer": 3,
    "explain": "El colimador es una placa de plomo con orificios que selecciona la dirección de los fotones. El cristal centellea y los fotomultiplicadores convierten la luz."
@@ -5694,7 +5694,7 @@
    "level": 2,
    "q": "En el PET, ¿qué detecta el anillo de detectores?",
    "options": [
-    "Dos fotones de 511 keV en coincidencia",
+    "Dos fotones de 511 keV opuestos y en coincidencia",
     "Un fotón gamma de 140 keV a través de un colimador",
     "Los positrones que salen directamente del paciente",
     "Partículas beta que atraviesan toda la camilla"
@@ -5709,7 +5709,7 @@
    "q": "¿Qué se obtiene al eluir un generador de molibdeno-tecnecio?",
    "options": [
     "Molibdeno 99 disuelto en solución fisiológica estéril",
-    "Tc-99m como pertecnetato",
+    "Tecnecio 99m en forma de pertecnetato de sodio",
     "Un radiofármaco ya marcado y listo para estudiar hueso",
     "Flúor 18 producido dentro de la columna blindada"
    ],
@@ -5724,7 +5724,7 @@
    "options": [
     "Con el dosímetro personal de anillo del operador",
     "Con el monitor portátil de contaminación superficial",
-    "Con el activímetro",
+    "Con el activímetro o calibrador de dosis",
     "Con la sonda de captación tiroidea y su fantoma"
    ],
    "answer": 2,
@@ -5739,7 +5739,7 @@
     "Durante el primer minuto después de la inyección",
     "A los 15 a 20 minutos de la inyección",
     "Al día siguiente, a las 24 horas de la inyección",
-    "Entre 2 y 4 horas después"
+    "Entre 2 y 4 horas después de la inyección"
    ],
    "answer": 3,
    "explain": "El difosfonato necesita ese tiempo para fijarse al hueso y lavarse de las partes blandas. Mientras tanto el paciente se hidrata y orina."
@@ -5750,7 +5750,7 @@
    "level": 2,
    "q": "¿Por qué se le pide al paciente que orine justo antes del rastreo óseo?",
    "options": [
-    "Porque la vejiga llena tapa la pelvis",
+    "Porque la vejiga llena de trazador tapa la pelvis",
     "Porque así el trazador se fija más rápido al hueso",
     "Porque la orina atenúa los fotones de la columna lumbar",
     "Porque disminuye el riesgo de reacción alérgica tardía"
@@ -5765,7 +5765,7 @@
    "q": "Antes de una perfusión miocárdica con dipiridamol, el paciente no debe consumir:",
    "options": [
     "Agua sin gas durante las dos horas previas al estudio",
-    "Café, té, mate ni chocolate",
+    "Café, té, mate, chocolate ni gaseosas cola",
     "Alimentos con grasa durante la semana anterior",
     "Sal ni alimentos con sodio desde el día anterior"
    ],
@@ -5780,7 +5780,7 @@
    "options": [
     "Antes de empezar a caminar, con el paciente en reposo",
     "Diez minutos después de terminar la ergometría",
-    "En el pico del esfuerzo",
+    "En el pico del esfuerzo, y sigue un minuto más",
     "Apenas aparece el primer cambio en la frecuencia"
    ],
    "answer": 2,
@@ -5795,7 +5795,7 @@
     "Una contaminación de la piel del tórax con orina",
     "Una extravasación de la dosis en el pliegue del codo",
     "Un fotomultiplicador con falla en uno de los detectores",
-    "Una atenuación por el diafragma"
+    "Una atenuación de los fotones por el diafragma"
    ],
    "answer": 3,
    "explain": "El diafragma atenúa la cara inferior. Que la pared se mueva y engrose bien apoya el artefacto; una adquisición en prono ayuda a confirmarlo."
@@ -5821,7 +5821,7 @@
    "q": "En el centellograma de paratiroides con MIBI en doble fase, el adenoma se reconoce porque:",
    "options": [
     "Aparece solamente en la fase de flujo del primer minuto",
-    "Retiene el trazador en la imagen tardía",
+    "Retiene el trazador en la imagen tardía del cuello",
     "No capta nada, ni en la temprana ni en la tardía",
     "Se lava antes que la tiroides en la imagen tardía"
    ],
@@ -5851,7 +5851,7 @@
     "Sentado y en apnea después de una espiración forzada",
     "De pie, con los brazos elevados sobre la cabeza",
     "En decúbito prono, con una almohada bajo el abdomen",
-    "Acostado boca arriba y respirando hondo"
+    "Acostado boca arriba y respirando hondo y lento"
    ],
    "answer": 3,
    "explain": "Acostado, las partículas se reparten de forma más pareja entre vértices y bases. Sentado, la gravedad las lleva a las bases."
@@ -5877,7 +5877,7 @@
    "q": "En un HIDA, la vesícula no se ve a los 60 minutos en un paciente que desayunó hace una hora. Lo más probable es:",
    "options": [
     "Una fuga biliar hacia la cavidad abdominal",
-    "Un falso positivo por falta de ayuno",
+    "Un falso positivo por falta de ayuno previo",
     "Una obstrucción completa del colédoco distal",
     "Un error en la ventana de energía del equipo"
    ],
@@ -5892,7 +5892,7 @@
    "options": [
     "Un desayuno liviano con frutas y jugo natural",
     "La vejiga llena y sin haber tomado agua",
-    "Ayuno de 4 a 6 horas, solo con agua",
+    "Ayuno de 4 a 6 horas, tomando solo agua",
     "Una hora de caminata rápida antes del turno"
    ],
    "answer": 2,
@@ -5907,7 +5907,7 @@
     "Caminar por el pasillo para distribuir bien el trazador",
     "Leer o usar el celular para no ponerse ansioso",
     "Conversar con su acompañante en la sala de espera",
-    "Estar en reposo, abrigado y sin hablar"
+    "Estar en reposo, abrigado, en penumbra y sin hablar"
    ],
    "answer": 3,
    "explain": "Cualquier actividad muscular capta FDG: hablar marca la laringe, mascar los maseteros. El frío activa la grasa parda."
@@ -5918,7 +5918,7 @@
    "level": 3,
    "q": "En un PET-TC aparece un foco de captación junto a una prótesis de cadera. Para saber si es un artefacto se revisan:",
    "options": [
-    "Las imágenes sin corrección de atenuación",
+    "Las imágenes del PET sin corrección de atenuación",
     "Las imágenes de TC con ventana de pulmón solamente",
     "Los valores de glucemia medidos antes de inyectar",
     "Los registros de temperatura de la sala de captación"
@@ -5933,7 +5933,7 @@
    "q": "¿Por qué el delantal plomado común no sirve como protección frente a un paciente de PET?",
    "options": [
     "Porque el flúor 18 solo emite partículas alfa de alta energía",
-    "Porque los fotones de 511 keV lo atraviesan",
+    "Porque los fotones de 511 keV lo atraviesan casi todos",
     "Porque el paciente de PET no emite radiación al exterior",
     "Porque el plomo se vuelve radiactivo con los positrones"
    ],
@@ -5988,7 +5988,7 @@
    "level": 1,
    "q": "La radioterapia que se indica después de una cirugía para tratar enfermedad microscópica residual se llama:",
    "options": [
-    "Adyuvante",
+    "Adyuvante, porque completa a la cirugía",
     "Neoadyuvante, porque se da antes del acto quirúrgico",
     "Paliativa, porque solo busca aliviar los síntomas",
     "Profiláctica de todo el cuerpo"
@@ -6003,7 +6003,7 @@
    "q": "¿En qué unidad se expresa la dosis absorbida que se prescribe en radioterapia?",
    "options": [
     "Sievert (Sv), con sus factores de ponderación",
-    "Gray (Gy)",
+    "Gray (Gy), energía absorbida por kilogramo",
     "Becquerel (Bq), por la actividad de la fuente",
     "Kilovoltio pico (kVp)"
    ],
@@ -6019,7 +6019,7 @@
     "Registro, revisión, reproducibilidad y radioprotección",
     "Rotación, reposo, recuperación y radiosensibilidad",
     "Reparación, redistribución, repoblación y reoxigenación",
-    "Reducción, resección, reconstrucción y rehabilitación"
+    "Reducción, resección, reconstrucción y rehabilitación motora"
    ],
    "answer": 2,
    "explain": "Son los procesos biológicos que ocurren entre fracciones y que explican por qué dividir la dosis favorece al tejido sano."
@@ -6033,7 +6033,7 @@
     "Para tumores profundos de la pelvis y del abdomen",
     "Para obtener la tomografía de haz cónico de verificación",
     "Para la radiocirugía de lesiones cerebrales pequeñas",
-    "Para lesiones superficiales"
+    "Para lesiones superficiales, como piel y cicatrices"
    ],
    "answer": 3,
    "explain": "Los electrones depositan la dosis en los primeros centímetros y caen rápido. Para la profundidad se usan fotones de megavoltaje."
@@ -6074,7 +6074,7 @@
    "options": [
     "La IGRT usa electrones y la IMRT usa solo fotones",
     "La IGRT se hace con cobalto y la IMRT con acelerador",
-    "La IGRT verifica la posición con imágenes en la sala",
+    "La IGRT verifica la posición con imágenes diarias",
     "La IGRT entrega toda la dosis en una única sesión"
    ],
    "answer": 2,
@@ -6145,7 +6145,7 @@
     "La imagen portal con el haz de megavoltaje",
     "El par de radiografías ortogonales de kilovoltaje",
     "La fotografía de posicionamiento de la ficha",
-    "La tomografía de haz cónico (CBCT)"
+    "La tomografía de haz cónico (CBCT) en la sala"
    ],
    "answer": 3,
    "explain": "El CBCT es una tomografía hecha en la sala de tratamiento. Las radiografías planas muestran sobre todo hueso."
@@ -6212,7 +6212,7 @@
    "level": 3,
    "q": "Un paciente que va a tratarse el tórax tiene un cardiodesfibrilador implantado. ¿Qué corresponde?",
    "options": [
-    "Avisar para que se planifique y se controle el dispositivo",
+    "Avisar para que se planifique y se controle",
     "Tratar normalmente, porque la radiación no lo afecta",
     "Cubrir el dispositivo con un delantal plomado común",
     "Suspender la radioterapia de forma definitiva"
