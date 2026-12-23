@@ -1,0 +1,520 @@
+{
+  "principles": [
+    {
+      "id": "principios",
+      "title": "Los tres principios: justificación, optimización y limitación",
+      "body": [
+        "Todo el sistema de protección radiológica se apoya en tres principios formulados por la Comisión Internacional de Protección Radiológica (ICRP) y adoptados por la normativa argentina.",
+        "Los dos primeros se aplican a todas las exposiciones, incluidas las del paciente. El tercero, los límites de dosis, se aplica a los trabajadores y al público, pero NO al paciente: en la exposición médica no hay límite, hay justificación del estudio y optimización de la técnica."
+      ],
+      "bullets": [
+        "Justificación: el estudio debe aportar más beneficio que riesgo. La indicación es responsabilidad del médico; la técnica colabora verificando que la orden sea coherente y avisando si el estudio ya fue hecho o si hay una duda razonable.",
+        "Optimización (ALARA: «tan bajo como sea razonablemente posible»): obtener la imagen diagnóstica con la menor dosis compatible. No se trata de la dosis mínima absoluta: una placa subexpuesta que hay que repetir es más dosis.",
+        "Limitación: las dosis de los trabajadores y del público no deben superar los límites establecidos por la autoridad.",
+        "Para el paciente, la herramienta de optimización son los niveles de referencia diagnósticos: valores orientativos por tipo de estudio que, si se superan de forma sistemática, obligan a revisar la técnica."
+      ]
+    },
+    {
+      "id": "tiempo-distancia-blindaje",
+      "title": "Tiempo, distancia y blindaje",
+      "body": [
+        "Son las tres herramientas prácticas para reducir la exposición externa. Funcionan juntas y la distancia suele ser la más efectiva y la más barata."
+      ],
+      "bullets": [
+        "Tiempo: la dosis es proporcional al tiempo de exposición. En fluoroscopía: disparos cortos, modo pulsado, última imagen retenida.",
+        "Distancia: alejarse de la fuente. Para el personal, la fuente principal es el paciente (radiación dispersa), no el tubo.",
+        "Blindaje: interponer material atenuante entre la fuente y la persona: paredes y biombos plomados, mamparas, delantal, protector tiroideo, gafas.",
+        "En la sala de Rx: disparar siempre desde detrás del biombo o desde el comando, con la puerta cerrada.",
+        "Con el portátil: usar todo el largo del cable disparador y delantal plomado, y avisar antes de disparar."
+      ]
+    },
+    {
+      "id": "inverso-cuadrado",
+      "title": "Ley del inverso del cuadrado de la distancia",
+      "body": [
+        "La intensidad de la radiación que proviene de una fuente puntual disminuye con el cuadrado de la distancia: I2 = I1 × (d1 / d2)². Duplicar la distancia reduce la intensidad a la cuarta parte; triplicarla, a la novena.",
+        "Ejemplo: si a 1 m del paciente la tasa de dosis por radiación dispersa es de 4 mSv/h, a 2 m será de 1 mSv/h (4 × (1/2)² = 1) y a 3 m de ≈ 0,44 mSv/h. En sentido inverso, a 0,5 m sube a 16 mSv/h.",
+        "La ley es exacta para fuentes puntuales; el paciente irradiado es una fuente extensa, por lo que cerca de él la caída es algo menor. Como regla práctica igual sirve: cada paso atrás cuenta."
+      ],
+      "bullets": [
+        "De 1 m a 2 m: la dosis baja al 25 %.",
+        "De 1 m a 3 m: baja al 11 %.",
+        "De 1 m a 0,5 m: se multiplica por 4.",
+        "La misma ley explica por qué al cambiar la distancia foco-detector hay que corregir el mAs: nuevo mAs = mAs original × (distancia nueva / distancia original)². De 100 a 180 cm, el mAs se multiplica por ≈ 3,2."
+      ]
+    },
+    {
+      "id": "magnitudes",
+      "title": "Magnitudes y unidades",
+      "body": [
+        "Conviene distinguir qué mide cada magnitud: no es lo mismo la energía depositada en un tejido (Gy) que el riesgo estimado para la persona (Sv). Los equipos informan magnitudes físicas (kerma, PDA, CTDIvol, DLP); la dosis efectiva se calcula a partir de ellas."
+      ],
+      "bullets": [
+        "Dosis absorbida (D): energía depositada por unidad de masa. Unidad: gray (Gy) = 1 J/kg. Se usa para dosis en órganos y para efectos deterministas (piel, cristalino).",
+        "Kerma en aire: energía cinética transferida por los fotones a las partículas cargadas por unidad de masa de aire. Unidad: Gy. En radiodiagnóstico es numéricamente casi igual a la dosis absorbida en aire; es lo que miden los equipos (kerma en la superficie de entrada, kerma en el punto de referencia).",
+        "Dosis equivalente (H): dosis absorbida en un órgano multiplicada por el factor de ponderación de la radiación (wR). Para rayos X, gamma y electrones wR = 1, por lo que 1 Gy equivale a 1 Sv. Unidad: sievert (Sv).",
+        "Dosis efectiva (E): suma de las dosis equivalentes de cada órgano multiplicadas por su factor de ponderación tisular (wT). Estima el riesgo estocástico global y permite comparar estudios distintos. Unidad: Sv. Es una magnitud de protección, no una medida del riesgo individual de un paciente.",
+        "Producto dosis-área (PDA o DAP) o producto kerma-área: kerma en aire multiplicado por el área del haz. Unidad: Gy·cm² (los equipos lo muestran también en cGy·cm², µGy·m² o mGy·cm²; mirar siempre la unidad). No varía con la distancia al foco y refleja tanto la técnica como la colimación.",
+        "En TC: CTDIvol (mGy), indicador de la dosis por corte para un fantoma estándar, y DLP (mGy·cm) = CTDIvol × longitud explorada. Dosis efectiva aproximada = DLP × factor de conversión de la región.",
+        "Dosimetría personal: Hp(10) estima la dosis efectiva; Hp(0,07) la dosis en piel y extremidades; Hp(3) la dosis en cristalino.",
+        "Unidades antiguas que todavía aparecen: 1 rad = 0,01 Gy; 1 rem = 0,01 Sv; 1 R (roentgen) ≈ 8,7 mGy de kerma en aire."
+      ]
+    },
+    {
+      "id": "efectos",
+      "title": "Efectos deterministas y estocásticos",
+      "body": [
+        "Los efectos biológicos de la radiación se clasifican en dos grupos con lógicas distintas, y cada principio de protección apunta a uno de ellos: los límites y la buena técnica evitan los deterministas; la optimización reduce la probabilidad de los estocásticos."
+      ],
+      "bullets": [
+        "Deterministas (reacciones tisulares): tienen umbral de dosis; por debajo no aparecen y por encima su gravedad aumenta con la dosis. Se deben a la muerte de muchas células. Ejemplos: eritema, depilación, radiodermitis, cataratas, esterilidad.",
+        "Umbrales orientativos: eritema transitorio de piel ≈ 2 Gy; depilación temporaria ≈ 3 Gy; opacidades del cristalino ≈ 0,5 Gy según la revisión de la ICRP de 2011 (por eso el límite de cristalino se redujo a 20 mSv/año).",
+        "En radiodiagnóstico general no se alcanzan esos umbrales. Sí pueden alcanzarse en piel del paciente durante procedimientos intervencionistas largos, y en el cristalino del personal que trabaja durante años sin protección.",
+        "Estocásticos: no tienen umbral demostrado; la dosis aumenta la probabilidad de que ocurran, no su gravedad. Son el cáncer radioinducido y los efectos hereditarios. Aparecen tras un período de latencia de años.",
+        "Para protección se adopta el modelo lineal sin umbral: se asume que toda dosis, por pequeña que sea, conlleva un riesgo proporcional. Es una hipótesis prudente para gestionar el riesgo, no una predicción para cada individuo.",
+        "La radiosensibilidad es mayor en los tejidos con alta tasa de división celular y en los niños; el embrión y el feto son especialmente sensibles."
+      ]
+    },
+    {
+      "id": "dispersa",
+      "title": "Radiación dispersa: de dónde viene",
+      "body": [
+        "Fuera del haz primario, casi toda la radiación que recibe el personal es radiación dispersa generada por efecto Compton en el propio paciente. El paciente es la fuente. Una parte mucho menor es la radiación de fuga a través de la coraza del tubo.",
+        "Como regla práctica clásica, a 1 m del paciente y a 90° del haz la radiación dispersa es del orden del 0,1 % de la dosis de entrada en el paciente. Es poco por disparo, pero se acumula en quien trabaja todos los días en fluoroscopía o con el portátil."
+      ],
+      "bullets": [
+        "La dispersa aumenta con el tamaño del campo (colimar la reduce), con el espesor del paciente y con el kV y el mAs.",
+        "Es más intensa del lado por donde el haz entra al paciente (retrodispersión): por eso con arco en C se trabaja con el tubo abajo y, en la proyección lateral, del lado del receptor.",
+        "Acercar el receptor al paciente reduce la dispersa que llega al equipo de trabajo.",
+        "La parrilla antidifusora protege la imagen, no al personal.",
+        "Nunca ubicarse en la dirección del haz primario ni exponer las manos a él."
+      ]
+    },
+    {
+      "id": "elementos",
+      "title": "Elementos de protección personal y su cuidado",
+      "body": [
+        "Los elementos plomados (o de materiales equivalentes sin plomo) están diseñados para atenuar la radiación dispersa, no el haz primario. Su espesor se expresa en milímetros de plomo equivalente (mm Pb eq.)."
+      ],
+      "bullets": [
+        "Delantal plomado: 0,25 a 0,5 mm Pb eq. Atenúa aproximadamente el 90 % o más de la radiación dispersa en los kV habituales; el valor exacto depende del espesor y de la energía. En fluoroscopía e intervencionismo suele exigirse 0,5 mm en el frente, o 0,25 + 0,25 mm en los modelos cruzados.",
+        "Elegir el talle correcto: debe cubrir desde el cuello hasta las rodillas y cerrar bien en las axilas. Los modelos de dos piezas (chaleco y pollera) reparten el peso; los envolventes protegen también la espalda.",
+        "Protector tiroideo: habitualmente 0,5 mm Pb eq.; usarlo siempre en fluoroscopía, bien ajustado.",
+        "Gafas plomadas (≈ 0,5–0,75 mm Pb eq.) con protección lateral: para quien trabaja cerca del paciente en fluoroscopía o hemodinamia.",
+        "Mamparas suspendidas, faldones de mesa y biombos móviles: son la protección más eficaz porque atenúan antes de que la radiación llegue al cuerpo; usarlos siempre que existan.",
+        "Guantes plomados: atenúan solo parcialmente y no deben usarse dentro del haz primario (el control automático aumenta la dosis).",
+        "Cuidado: nunca doblar ni plegar el delantal; colgarlo en su percha o soporte. No sentarse con él ni dejarlo sobre una silla.",
+        "Limpieza: con paño y el producto que indique el fabricante y el comité de control de infecciones; no usar lavandina concentrada ni sumergirlo.",
+        "Control: inspección visual y táctil frecuente y control radiográfico o fluoroscópico periódico (habitualmente anual, y siempre que haya una caída o una sospecha) para detectar fisuras. Los elementos se identifican y se lleva registro; los dañados se retiran de uso."
+      ]
+    },
+    {
+      "id": "dosimetria",
+      "title": "Dosimetría personal",
+      "body": [
+        "El dosímetro personal registra la dosis ocupacional acumulada en un período. No protege: informa. Permite verificar que se respetan los límites y detectar malas prácticas a tiempo.",
+        "Los más usados son los termoluminiscentes (TLD) y los de luminiscencia ópticamente estimulada (OSL), provistos y leídos por un servicio de dosimetría autorizado, con recambio habitualmente mensual."
+      ],
+      "bullets": [
+        "Es personal e intransferible, y se usa durante toda la jornada de trabajo con radiación.",
+        "Ubicación: en el tronco, entre el tórax y la cintura. Cuando se usa delantal y hay un solo dosímetro, la ubicación (debajo o encima del delantal) la define la norma aplicable y el servicio de dosimetría, porque de ella depende cómo se calcula la dosis; en muchos servicios se coloca debajo del delantal. Usarlo siempre en el mismo lugar.",
+        "En intervencionismo se recomienda doble dosimetría: uno debajo del delantal y otro encima, a la altura del cuello, que estima la dosis en cristalino y tiroides.",
+        "Dosímetro de anillo o de muñeca para quienes tienen las manos cerca del haz o manipulan radiofármacos.",
+        "No dejarlo dentro de la sala de rayos ni sobre el delantal colgado, no exponerlo al calor ni al sol, no llevarlo a casa ni usarlo en otra institución (cada empleador debe proveer el suyo) y no usarlo si una misma se realiza un estudio como paciente.",
+        "El dosímetro de control (fondo) se guarda en un lugar sin radiación y se envía junto con los demás.",
+        "Conocer las propias lecturas: el servicio debe informar los resultados y conservar el historial dosimétrico. Una lectura inusual se investiga con el responsable de protección radiológica.",
+        "En servicios con buena práctica, las dosis anuales de las técnicas de radiología general suelen ser muy inferiores al límite, con frecuencia por debajo de 1 mSv."
+      ]
+    },
+    {
+      "id": "paciente-embarazada",
+      "title": "Paciente embarazada o con posible embarazo",
+      "body": [
+        "A toda paciente en edad fértil se le pregunta por la posibilidad de embarazo antes de cualquier estudio en el que el haz primario incluya o roce el abdomen o la pelvis, antes de procedimientos de dosis alta y antes de administrar radiofármacos. La pregunta se hace en privado, con respeto, y se registra.",
+        "La mayoría de los estudios diagnósticos entrega al útero dosis muy inferiores a 100 mGy, valor por debajo del cual no se esperan malformaciones ni otros efectos deterministas en el embrión o el feto. El riesgo que se considera a dosis bajas es un pequeño aumento de la probabilidad de cáncer infantil. Por eso el objetivo es evitar las exposiciones innecesarias, sin negar un estudio que la madre necesita."
+      ],
+      "bullets": [
+        "Preguntar: «¿Está o podría estar embarazada?» y la fecha de la última menstruación. Respetar los carteles de aviso en la sala de espera y en los vestuarios.",
+        "Si el embarazo no puede descartarse (atraso menstrual, duda): no realizar el estudio y avisar al médico radiólogo o al solicitante, que decide si se posterga, se pide una prueba de embarazo, se reemplaza por ecografía o RM, o se hace igual por la urgencia.",
+        "La antigua «regla de los 10 días» (hacer los estudios de abdomen y pelvis en los 10 días posteriores al inicio de la menstruación) fue reemplazada en las recomendaciones actuales por el criterio de considerar posible el embarazo ante un atraso menstrual; algunos servicios la mantienen para estudios de dosis alta en pelvis. Seguir el protocolo institucional.",
+        "Si el estudio está justificado: optimizar al máximo: colimación estricta, la menor cantidad de proyecciones, técnica adecuada y, en TC, rango mínimo y protocolo de baja dosis.",
+        "Estudios alejados de la pelvis (tórax, cráneo, extremidades) con buena colimación entregan al feto una dosis despreciable y pueden realizarse si están indicados.",
+        "Blindaje de contacto sobre el abdomen: no reduce de forma significativa la dosis fetal (proviene sobre todo de la dispersión interna) y puede interferir con el control automático de exposición; varias sociedades científicas recomiendan abandonarlo como rutina. Aplicar la política del servicio y, si la paciente lo pide, colocarlo fuera del campo.",
+        "Si se irradió a una paciente que no sabía que estaba embarazada: no alarmar; registrar la técnica y los datos del estudio y avisar al médico para que el físico médico o el responsable de protección radiológica estime la dosis fetal.",
+        "Contrastes: el yodado puede usarse en el embarazo si es necesario; el gadolinio se evita salvo indicación imprescindible. Decide el médico."
+      ]
+    },
+    {
+      "id": "trabajadora-embarazada",
+      "title": "Trabajadora embarazada",
+      "body": [
+        "El embarazo no obliga a dejar de trabajar con radiaciones, pero sí a garantizar que el embrión o feto reciba una protección comparable a la de un miembro del público. La protección adicional comienza cuando la trabajadora declara el embarazo, por eso conviene informarlo cuanto antes al empleador y al responsable de protección radiológica."
+      ],
+      "bullets": [
+        "Criterio ICRP 103: a partir de la declaración, las condiciones de trabajo deben asegurar que la dosis adicional al embrión o feto no supere aproximadamente 1 mSv en lo que resta del embarazo. Normas anteriores lo expresaban como 2 mSv en la superficie del abdomen; verificar con el responsable de protección radiológica cuál es el texto vigente aplicable a la instalación.",
+        "Se revisa el puesto de trabajo: en radiología general, mamografía, densitometría y TC, trabajando detrás de las barreras, la dosis habitual es compatible con ese criterio.",
+        "Es habitual, y razonable, reasignar a la trabajadora fuera de las tareas con mayor exposición potencial: fluoroscopía, quirófano con arco en C, hemodinamia, portátiles y manipulación de radiofármacos. La normativa laboral y los convenios pueden establecer condiciones adicionales.",
+        "Suele indicarse un dosímetro adicional a la altura del abdomen, debajo del delantal, con lectura mensual.",
+        "En RM no hay radiación ionizante; como precaución, muchas instituciones indican a la trabajadora embarazada no permanecer dentro de la sala del resonador durante la adquisición.",
+        "La decisión de declarar el embarazo es de la trabajadora; una vez declarado, el empleador está obligado a adecuar las condiciones de trabajo sin que eso implique discriminación."
+      ]
+    },
+    {
+      "id": "pediatria",
+      "title": "Pediatría (Image Gently)",
+      "body": [
+        "Los niños son más radiosensibles que los adultos y tienen más años de vida por delante para que un efecto estocástico se manifieste. La campaña internacional Image Gently resume la conducta: «los niños no son adultos pequeños», y la técnica debe ajustarse a su tamaño."
+      ],
+      "bullets": [
+        "Confirmar que el estudio esté justificado y que no pueda resolverse con ecografía o RM.",
+        "Usar siempre protocolos pediátricos, ajustados por peso o por espesor: menos mAs y, en TC, kV y mA adaptados. Una sola fase siempre que sea posible.",
+        "Colimar estrictamente a la región de interés: en un niño pequeño, un campo abierto irradia medio cuerpo.",
+        "Tiempos de exposición muy cortos para evitar la borrosidad por movimiento, y retirar la parrilla antidifusora en regiones de poco espesor (en general menos de 10–12 cm).",
+        "Inmovilizar bien desde el primer intento (dispositivos, vendas, juego, distracción). Si alguien debe sostener, que sea el familiar (no embarazada), con delantal y fuera del haz primario.",
+        "Una imagen por proyección: preparar todo antes de disparar. La repetición es la principal fuente de dosis evitable.",
+        "Protectores de contacto: seguir la política del servicio; no deben tapar la anatomía de interés ni las cámaras del control automático de exposición.",
+        "En fluoroscopía pediátrica: modo pulsado a la menor frecuencia útil, última imagen retenida y sin magnificación salvo necesidad."
+      ]
+    },
+    {
+      "id": "portatil-quirofano",
+      "title": "Equipo portátil y quirófano",
+      "body": [
+        "Fuera de la sala de rayos no hay paredes blindadas ni biombos: la protección depende por completo de la distancia, del delantal y de la organización del disparo. La técnica es quien controla la exposición y, por lo tanto, quien cuida a todos los presentes."
+      ],
+      "bullets": [
+        "Antes de disparar: avisar en voz alta («rayos») y dar tiempo a que salga o se aleje todo el que no sea imprescindible.",
+        "Distancia: ubicarse a 2 m o más del paciente y del tubo, usando todo el largo del cable disparador o el disparador remoto, siempre con delantal plomado.",
+        "Posición: fuera de la dirección del haz primario. La dispersa es menor a 90° del haz y del lado opuesto al de entrada del haz en el paciente; aprovechar eso al elegir dónde pararse.",
+        "Orientar el haz, cuando se pueda, hacia una pared exterior o hacia el piso, no hacia otra cama ni hacia el pasillo.",
+        "Los demás pacientes de la sala que no pueden moverse: máxima distancia posible, colimación estricta y, si están muy cerca, interponer un biombo o un delantal.",
+        "Nadie del personal sostiene el chasis ni al paciente durante el disparo: usar portachasis, almohadillas y soportes.",
+        "En neonatología: colimar al tórax o al abdomen pedido, cuidar que no queden en el campo manos del personal ni otros neonatos, y no retirar al bebé de la incubadora sin acuerdo con enfermería.",
+        "En quirófano con arco en C: tubo abajo, intensificador arriba y cerca del paciente; todo el equipo con delantal y protector tiroideo; fluoroscopía pulsada, colimación y última imagen retenida; registrar tiempo y PDA.",
+        "El portátil no reemplaza a la sala: si el paciente puede trasladarse, el estudio en sala tiene mejor calidad y mejor protección."
+      ]
+    }
+  ],
+  "limits": [
+    {"who": "Trabajador ocupacionalmente expuesto", "quantity": "Dosis efectiva", "limit": "20 mSv/año promediados en 5 años consecutivos (100 mSv en 5 años), sin superar 50 mSv en un solo año"},
+    {"who": "Trabajador ocupacionalmente expuesto", "quantity": "Dosis equivalente en cristalino", "limit": "20 mSv/año promediados en 5 años, sin superar 50 mSv en un solo año (valor recomendado por la ICRP desde 2011; antes era 150 mSv/año)"},
+    {"who": "Trabajador ocupacionalmente expuesto", "quantity": "Dosis equivalente en piel", "limit": "500 mSv/año (promediada sobre 1 cm² de la zona más expuesta)"},
+    {"who": "Trabajador ocupacionalmente expuesto", "quantity": "Dosis equivalente en extremidades (manos y pies)", "limit": "500 mSv/año"},
+    {"who": "Trabajadora embarazada (embrión o feto)", "quantity": "Dosis equivalente adicional al embrión o feto", "limit": "≈ 1 mSv en lo que resta del embarazo, desde la declaración (criterio ICRP 103; normas anteriores: 2 mSv en la superficie del abdomen)"},
+    {"who": "Aprendices y estudiantes de 16 a 18 años", "quantity": "Dosis efectiva", "limit": "6 mSv/año"},
+    {"who": "Aprendices y estudiantes de 16 a 18 años", "quantity": "Dosis equivalente en cristalino / piel y extremidades", "limit": "Cristalino: 20 mSv/año en las normas internacionales actuales (50 mSv/año en ICRP 103 original); piel y extremidades: 150 mSv/año"},
+    {"who": "Público", "quantity": "Dosis efectiva", "limit": "1 mSv/año"},
+    {"who": "Público", "quantity": "Dosis equivalente en cristalino", "limit": "15 mSv/año"},
+    {"who": "Público", "quantity": "Dosis equivalente en piel", "limit": "50 mSv/año"},
+    {"who": "Paciente (exposición médica)", "quantity": "—", "limit": "No se aplican límites de dosis: rigen la justificación del estudio, la optimización y los niveles de referencia diagnósticos"}
+  ],
+  "note": "En Argentina la regulación está repartida: los equipos generadores de rayos X de uso médico (radiología, TC, mamografía, fluoroscopía, hemodinamia) se rigen por la Ley 17.557 y su reglamentación, cuya autoridad de aplicación es el Ministerio de Salud de la Nación junto con las autoridades sanitarias provinciales (áreas de Radiofísica Sanitaria), mientras que la Autoridad Regulatoria Nuclear (ARN, Ley 24.804) regula el uso de material radiactivo y aceleradores (medicina nuclear, radioterapia) mediante normas como la AR 10.1.1. Los valores de la tabla son los recomendados por la ICRP (Publicación 103 y declaración de 2011 sobre cristalino) y recogidos por las normas internacionales del OIEA; el texto exacto vigente para cada instalación debe confirmarse con el responsable de protección radiológica o con la autoridad correspondiente.",
+  "doses": [
+    {"exam": "Rx de extremidad (mano, pie, rodilla)", "msv": "0,001", "equiv": "< 1 día de radiación natural"},
+    {"exam": "Densitometría ósea (DEXA)", "msv": "0,001", "equiv": "< 1 día de radiación natural"},
+    {"exam": "Rx de tórax PA", "msv": "0,02", "equiv": "≈ 3 días de radiación natural"},
+    {"exam": "Rx de tórax frente y perfil", "msv": "0,1", "equiv": "≈ 2 semanas de radiación natural"},
+    {"exam": "Vuelo transatlántico (ida)", "msv": "0,05", "equiv": "≈ 1 semana de radiación natural (≈ 0,03–0,08 mSv según ruta y altitud)"},
+    {"exam": "Mamografía (bilateral, dos proyecciones)", "msv": "0,4", "equiv": "≈ 2 meses de radiación natural"},
+    {"exam": "Rx de pelvis", "msv": "0,6", "equiv": "≈ 3 meses de radiación natural"},
+    {"exam": "Rx de abdomen", "msv": "0,7", "equiv": "≈ 3–4 meses de radiación natural"},
+    {"exam": "Rx de columna lumbar", "msv": "1,5", "equiv": "≈ 7–8 meses de radiación natural"},
+    {"exam": "TC de cerebro", "msv": "2", "equiv": "≈ 10 meses de radiación natural"},
+    {"exam": "Fondo natural anual (promedio mundial)", "msv": "2,4", "equiv": "1 año (varía ≈ 1–10 mSv según la región, sobre todo por el radón)"},
+    {"exam": "Seriada esofagogastroduodenal (fluoroscopía)", "msv": "6", "equiv": "≈ 2,5 años de radiación natural"},
+    {"exam": "TC de tórax", "msv": "7", "equiv": "≈ 3 años de radiación natural"},
+    {"exam": "Cinecoronariografía diagnóstica", "msv": "7", "equiv": "≈ 3 años de radiación natural (rango ≈ 2–16 mSv)"},
+    {"exam": "Colon por enema (fluoroscopía)", "msv": "8", "equiv": "≈ 3 años de radiación natural"},
+    {"exam": "TC de abdomen y pelvis", "msv": "8–10", "equiv": "≈ 3–4 años de radiación natural"},
+    {"exam": "Angio-TC coronaria", "msv": "2–5 (hasta ≈ 16 con técnicas antiguas)", "equiv": "≈ 1–2 años con equipos y protocolos actuales"},
+    {"exam": "PET-TC con FDG de cuerpo entero", "msv": "10–25", "equiv": "≈ 4–10 años de radiación natural, según el protocolo de TC"}
+  ],
+  "dosesNote": "Dosis efectivas típicas de adulto tomadas de la literatura (principalmente Mettler et al., Radiology 2008, y UNSCEAR); son órdenes de magnitud. La dosis real depende del equipo, del protocolo y del paciente, y puede variar varias veces en más o en menos.",
+  "contrast": {
+    "iodinated": {
+      "types": [
+        "Hoy se usan casi exclusivamente contrastes no iónicos. Por su osmolalidad: de baja osmolalidad (≈ 500–900 mOsm/kg: iohexol, iopamidol, ioversol, iopromida, iomeprol, iobitridol) e isoosmolares (≈ 290 mOsm/kg: iodixanol).",
+        "Los iónicos de alta osmolalidad (amidotrizoato o diatrizoato) ya no se usan por vía intravascular por su mayor tasa de reacciones; siguen en uso por vía oral o rectal (por ejemplo, Gastrografin) y en cavidades.",
+        "La concentración se expresa en mg de yodo por ml (por ejemplo 300, 350 o 370 mgI/ml): a mayor concentración, más realce y más viscosidad."
+      ],
+      "body": [
+        "El yodo, por su número atómico alto (53), atenúa los rayos X mucho más que las partes blandas: opacifica los vasos y realza los tejidos según su vascularización.",
+        "Por vía intravenosa se distribuye en el espacio vascular y luego en el intersticial, y se elimina casi por completo por filtración renal; con función renal normal, la mayor parte se excreta en las primeras 24 horas.",
+        "La dosis se ajusta al peso, a la concentración y al estudio; es habitual trabajar en el orden de 1 a 2 ml/kg en TC de cuerpo, según el protocolo del servicio.",
+        "Templar el contraste a 37 °C reduce su viscosidad y mejora la tolerancia a caudales altos. Después de cada inyección se pasa un bolo de solución fisiológica.",
+        "Sensación de calor generalizado, gusto metálico y falsa sensación de orinarse son efectos fisiológicos esperables, no reacciones alérgicas: avisarle al paciente antes de inyectar."
+      ],
+      "screening": [
+        "¿Recibió antes contraste yodado? ¿Tuvo alguna reacción? ¿Cuál y cómo la trataron? (El antecedente de reacción previa al mismo tipo de contraste es el principal factor de riesgo.)",
+        "¿Tiene asma (sobre todo no controlada) o alergias importantes a medicamentos o alimentos? La alergia a mariscos o a la povidona yodada NO contraindica el contraste ni aumenta el riesgo más que cualquier otra alergia.",
+        "¿Tiene enfermedad renal, un solo riñón, trasplante renal, cirugía renal, diálisis? ¿Diabetes, hipertensión en tratamiento?",
+        "¿Toma metformina? ¿Otros medicamentos que afecten al riñón?",
+        "¿Tiene hipertiroidismo o enfermedad tiroidea? ¿Tiene previsto un estudio o un tratamiento con yodo radiactivo?",
+        "¿Está o podría estar embarazada? ¿Está amamantando?",
+        "¿Tiene miastenia gravis, enfermedad cardíaca grave, mieloma, feocromocitoma? (Se informan al médico, que evalúa.)",
+        "Ayuno: muchos servicios piden algunas horas de ayuno de sólidos; las guías actuales no lo consideran necesario antes del contraste intravenoso. Seguir el protocolo institucional y no suspender la hidratación."
+      ],
+      "renal": [
+        "El riesgo de lesión renal aguda poscontraste se evalúa con la tasa de filtrado glomerular estimada (TFGe), calculada a partir de la creatinina, no con la creatinina sola.",
+        "Cuándo pedirla: según las guías (ACR, ESUR), en pacientes con enfermedad renal conocida (TFGe previa menor a 60), cirugía o trasplante renal, riñón único, proteinuria, diabetes, hipertensión o gota, y en pacientes internados o agudos. Muchos servicios la piden a todos los pacientes o a partir de cierta edad: seguir el protocolo propio. La vigencia aceptada del resultado también varía (habitualmente hasta 3 meses en ambulatorios estables y 7 días en internados o con enfermedad aguda).",
+        "TFGe ≥ 45 ml/min/1,73 m²: sin riesgo aumentado para el contraste intravenoso.",
+        "TFGe 30–44: riesgo bajo o no demostrado para la vía intravenosa; precaución. La ESUR considera de riesgo una TFGe menor a 45 cuando la inyección es intraarterial con primer paso renal o el paciente está en terapia intensiva.",
+        "TFGe < 30 (sin diálisis) o lesión renal aguda: paciente de riesgo. El médico evalúa la necesidad del contraste, las alternativas (estudio sin contraste, ecografía, RM) y la hidratación preventiva con solución fisiológica intravenosa.",
+        "Paciente en diálisis crónica sin función renal residual: puede recibir contraste yodado; no se requiere adelantar la sesión de diálisis solo por el contraste, según las guías.",
+        "En todos los casos: usar el menor volumen que permita un estudio diagnóstico y evitar repetir contraste en lapsos cortos si no es imprescindible."
+      ],
+      "metformin": "La metformina no daña el riñón, pero si la función renal cae puede acumularse y, en casos muy raros, producir acidosis láctica. Según las guías actuales (ACR, ESUR): con TFGe ≥ 30 ml/min/1,73 m², sin lesión renal aguda y contraste por vía intravenosa, no hace falta suspenderla. Con TFGe < 30, lesión renal aguda o inyección intraarterial con primer paso renal, se suspende desde el momento del estudio y se reinicia a las 48 horas si la función renal no se modificó. La indicación la da el médico; muchos servicios mantienen protocolos más conservadores (suspender 48 h en todos los casos), que deben respetarse.",
+      "extravasation": {
+        "signs": [
+          "Dolor, ardor o sensación de tensión en el sitio de punción durante la inyección.",
+          "Tumefacción, edema o induración alrededor del acceso; a veces eritema.",
+          "Alarma de presión de la bomba inyectora o curva de presión anormal.",
+          "Ausencia del realce esperado en las imágenes.",
+          "Signos de gravedad: dolor progresivo, ampollas, cambios de color de la piel, hormigueo o pérdida de sensibilidad, disminución del relleno capilar o del pulso (posible síndrome compartimental)."
+        ],
+        "do": [
+          "Detener la inyección de inmediato.",
+          "Evaluar el miembro: extensión de la tumefacción, dolor, sensibilidad, movilidad de los dedos, relleno capilar y pulso.",
+          "Avisar al médico radiólogo, que examina al paciente y decide la conducta.",
+          "Elevar el miembro por encima del nivel del corazón.",
+          "Aplicar compresas frías (o tibias, según el protocolo del servicio; no hay evidencia firme a favor de una u otra), protegiendo la piel.",
+          "Retirar el acceso según indique el médico y marcar el área afectada para controlar su evolución.",
+          "Registrar el volumen estimado extravasado, el tipo de contraste, el sitio y el calibre del acceso, y los síntomas.",
+          "Mantener al paciente en observación hasta que el médico lo autorice a retirarse, con pautas de alarma por escrito: volver si aumenta el dolor o la hinchazón, o si aparecen ampollas, cambios de color, hormigueo o frialdad.",
+          "Interconsulta quirúrgica urgente si hay signos de gravedad."
+        ]
+      },
+      "reactions": [
+        {
+          "grade": "Leve",
+          "signs": [
+            "Urticaria o prurito limitados, eritema escaso.",
+            "Náuseas o vómito aislado.",
+            "Congestión nasal, estornudos, picazón de garganta.",
+            "Calor, rubor, mareo leve o ansiedad que ceden solos."
+          ],
+          "do": [
+            "Detener la inyección si todavía está en curso.",
+            "No dejar solo al paciente; tranquilizarlo y mantener el acceso venoso permeable.",
+            "Controlar signos vitales (presión arterial, frecuencia cardíaca, saturación) y avisar al médico.",
+            "Observar al menos 20–30 minutos o hasta la resolución: una reacción leve puede progresar.",
+            "En general no requiere tratamiento; el médico puede indicar un antihistamínico.",
+            "Registrar la reacción y el contraste utilizado en la historia clínica e informar al paciente para futuros estudios."
+          ]
+        },
+        {
+          "grade": "Moderada",
+          "signs": [
+            "Urticaria generalizada o eritema difuso.",
+            "Edema facial o sensación de opresión en la garganta, sin dificultad respiratoria.",
+            "Broncoespasmo leve: sibilancias, tos, sin hipoxia significativa.",
+            "Vómitos persistentes.",
+            "Reacción vasovagal (hipotensión con bradicardia) que requiere tratamiento y responde a él."
+          ],
+          "do": [
+            "Detener la inyección y llamar de inmediato al médico; no dejar solo al paciente.",
+            "Mantener el acceso venoso y acercar el carro de emergencias.",
+            "Controlar signos vitales y oximetría de forma continua.",
+            "Administrar oxígeno con máscara según indicación médica (habitualmente 6–10 l/min).",
+            "Si hay hipotensión: acostar al paciente y elevar las piernas.",
+            "El médico indica el tratamiento (antihistamínicos, broncodilatador inhalado, líquidos intravenosos, adrenalina si progresa).",
+            "Observación prolongada y registro completo del evento."
+          ]
+        },
+        {
+          "grade": "Grave",
+          "signs": [
+            "Edema laríngeo con estridor o dificultad para respirar.",
+            "Broncoespasmo grave con hipoxia.",
+            "Shock anafiláctico: hipotensión marcada con taquicardia.",
+            "Edema facial o generalizado con disnea.",
+            "Convulsiones, pérdida de conocimiento, arritmias.",
+            "Paro cardiorrespiratorio."
+          ],
+          "do": [
+            "Pedir ayuda y activar el código de emergencia de la institución de inmediato.",
+            "Detener la inyección, mantener el acceso venoso y traer el carro de paro y el desfibrilador.",
+            "Oxígeno a alto flujo con máscara; posición horizontal con piernas elevadas si hay hipotensión.",
+            "El tratamiento de primera línea de la anafilaxia es la adrenalina intramuscular (0,3–0,5 mg en adultos, en la cara anterolateral del muslo), indicada y administrada por el médico según el protocolo institucional.",
+            "Si no responde y no respira o no tiene pulso: iniciar reanimación cardiopulmonar (RCP) hasta que llegue el equipo de emergencias.",
+            "En la sala de RM: retirar al paciente de la sala del resonador antes de reanimar.",
+            "Registrar horarios, signos y medicación administrada."
+          ]
+        }
+      ],
+      "premed": "En pacientes con antecedente de reacción alérgica-símil a un contraste de la misma clase, el médico puede indicar premedicación con corticoides y antihistamínicos; un esquema electivo muy difundido (ACR) es prednisona 50 mg por vía oral 13, 7 y 1 hora antes del estudio, más difenhidramina 50 mg 1 hora antes, y existen esquemas acelerados para urgencias. La premedicación la indica siempre el médico, reduce pero no elimina el riesgo (hay reacciones a pesar de ella) y no reemplaza la vigilancia ni la preparación para tratar una reacción. Cuando es posible, también se cambia a un contraste distinto del que causó la reacción. A la técnica le corresponde verificar, antes de inyectar, que el paciente la haya cumplido."
+    },
+    "gadolinium": {
+      "body": [
+        "El gadolinio es un metal paramagnético que acorta el tiempo de relajación T1 de los protones cercanos: los tejidos que lo captan se ven hiperintensos en las secuencias ponderadas en T1. No se «ve» el gadolinio, sino su efecto sobre el agua.",
+        "El ion libre es tóxico, por eso se administra unido a una molécula quelante. Según la estructura del quelato, los agentes son lineales o macrocíclicos; los macrocíclicos (gadobutrol, gadoterato, gadoteridol) son más estables y hoy son los preferidos.",
+        "Se elimina por vía renal. Algunos agentes tienen además eliminación hepatobiliar (gadoxetato, gadobenato) y se usan para el estudio del hígado.",
+        "Se inyecta por vía intravenosa, manualmente o con bomba inyectora compatible con RM, seguido de un bolo de solución fisiológica."
+      ],
+      "dose": "0,1 mmol/kg (≈ 0,2 ml/kg para la mayoría de los agentes 0,5 M). Excepciones: gadobutrol es 1,0 M (0,1 ml/kg) y el gadoxetato se usa a 0,025 mmol/kg (0,1 ml/kg). Verificar siempre el prospecto del producto en uso.",
+      "risks": [
+        "Reacciones adversas agudas: mucho menos frecuentes que con el contraste yodado (del orden de 1 cada 1.000 inyecciones o menos), pero pueden ser graves; se manejan igual y exigen el mismo cuestionario previo.",
+        "Fibrosis sistémica nefrogénica (FSN): enfermedad fibrosante grave de la piel y los órganos, asociada a los agentes lineales menos estables en pacientes con insuficiencia renal grave (TFGe < 30), diálisis o lesión renal aguda. Con los macrocíclicos el riesgo es extremadamente bajo; aun así, en esos pacientes la indicación y el agente los decide el médico.",
+        "Retención de gadolinio: se depositan cantidades mínimas en cerebro, hueso y otros tejidos, más con los agentes lineales, incluso con función renal normal. No se han demostrado consecuencias clínicas, pero es motivo para usar gadolinio solo cuando aporta y con la dosis mínima eficaz.",
+        "Extravasación: suele ser de poco volumen y bien tolerada; se maneja igual que la del yodado.",
+        "Náuseas, cefalea, sensación de frío en el sitio de inyección y gusto metálico son efectos leves y transitorios."
+      ],
+      "pregnancy": "El gadolinio atraviesa la placenta y pasa al líquido amniótico; se evita durante todo el embarazo y solo se usa si el médico considera que la información es imprescindible y no puede esperar al parto. En la lactancia pasa a la leche una fracción mínima; las guías actuales (ACR, ESUR) no consideran necesario suspenderla tras un agente macrocíclico, aunque la madre puede optar por interrumpirla 24 horas si lo prefiere. La decisión es médica."
+    },
+    "oral": {
+      "body": [
+        "El contraste oral distiende y marca el tubo digestivo para diferenciarlo de colecciones, adenopatías o masas. Su uso depende de la indicación y del protocolo del servicio; en muchos estudios de urgencia hoy no se administra.",
+        "Contraste positivo: yodado hidrosoluble diluido (aproximadamente al 2–3 %) o suspensiones de bario muy diluidas preparadas para TC. Se ve blanco. Se toma de forma fraccionada, habitualmente entre 60 y 90 minutos antes para opacificar el intestino delgado, con una última toma justo antes del estudio para marcar el estómago.",
+        "Contraste neutro: agua, o soluciones como manitol o polietilenglicol en la entero-TC y la entero-RM. Distienden las asas sin ocultar el realce de la pared ni interferir con las reconstrucciones vasculares.",
+        "Contraste negativo: aire o dióxido de carbono, como en la colonoscopía virtual.",
+        "Vía rectal: enema de contraste diluido cuando hay que opacificar colon y recto (por ejemplo, ante sospecha de fístula o de dehiscencia).",
+        "Si se sospecha perforación o fuga anastomótica se usa yodado hidrosoluble, nunca bario.",
+        "Aunque la absorción intestinal del yodado oral es mínima, se interroga igual por reacciones previas al contraste. En pacientes con riesgo de aspiración se evitan los hidrosolubles hiperosmolares, que pueden causar edema pulmonar si se aspiran: avisar al médico."
+      ]
+    },
+    "barium": {
+      "body": [
+        "El sulfato de bario es una suspensión insoluble de número atómico alto (56) que no se absorbe: recubre la mucosa y opacifica la luz del tubo digestivo. Se usa en los estudios fluoroscópicos: tránsito esofágico, seriada esofagogastroduodenal, tránsito de intestino delgado y colon por enema.",
+        "Simple contraste: solo bario, muestra el contorno, el calibre y el tránsito. Doble contraste: bario denso más gas (polvo efervescente por boca o aire por vía rectal), muestra el detalle de la mucosa.",
+        "La técnica prepara la suspensión con la densidad indicada para cada estudio, explica al paciente la secuencia de tragos y posiciones, y asiste al médico durante la fluoroscopía.",
+        "Después del estudio: indicar abundante líquido para evitar la constipación y la impactación, y avisar que la materia fecal será blanquecina durante uno o dos días.",
+        "El bario residual en el intestino produce artefactos en la TC y altera la densitometría: si el paciente tiene varios estudios pedidos, los de bario se programan al final."
+      ],
+      "contra": [
+        "Sospecha de perforación del tubo digestivo o de fuga anastomótica: el bario en peritoneo o mediastino provoca una inflamación grave. Se usa yodado hidrosoluble.",
+        "Cirugía digestiva reciente con sutura o anastomosis, hasta que el cirujano lo autorice.",
+        "Obstrucción colónica conocida o sospechada: no dar bario por boca, porque puede espesarse e impactarse por encima de la obstrucción.",
+        "Megacolon tóxico o colitis grave: contraindicado el enema, por el riesgo de perforación.",
+        "Biopsia profunda o polipectomía de colon o recto reciente: el enema se difiere habitualmente alrededor de una semana, según criterio médico.",
+        "Riesgo alto de aspiración o sospecha de fístula traqueoesofágica: el médico elige el contraste; la aspiración de bario en gran volumen es grave.",
+        "Antecedente de reacción a un preparado de bario o a sus aditivos (rara)."
+      ]
+    },
+    "access": [
+      "Calibres y caudales orientativos: 22 G hasta ≈ 2–3 ml/s, 20 G hasta ≈ 4–5 ml/s, 18 G más de 5 ml/s. Respetar siempre el caudal máximo que figura en el envase del catéter y el protocolo del servicio.",
+      "Para angio-TC y otros estudios con caudales de 4 ml/s o más se prefiere un 20 G o mayor en una vena antecubital o del antebrazo.",
+      "Preferir venas grandes del pliegue del codo o del antebrazo. Las venas de la mano, la muñeca, el pie o el tobillo tienen más riesgo de extravasación: usar caudales menores.",
+      "Antes de conectar la inyectora: comprobar el retorno venoso y hacer una prueba con solución fisiológica (a mano o con la bomba, al caudal previsto), mirando y palpando el sitio de punción.",
+      "Purgar por completo la jeringa y la tubuladura: no debe quedar aire en el sistema.",
+      "Programar el límite de presión de la inyectora según el acceso (habitualmente hasta 300–325 psi para catéteres periféricos aptos; menor en accesos frágiles).",
+      "Catéteres centrales, PICC y reservorios implantables: solo se usan con inyectora los rotulados como aptos para inyección a presión, respetando el caudal y la presión máximos del fabricante, y con la aguja adecuada en los reservorios. Los no aptos pueden romperse: en ese caso, inyección manual o un acceso periférico.",
+      "Un acceso colocado más de 24 horas antes tiene más riesgo de extravasación: probarlo con cuidado o colocar uno nuevo.",
+      "Evitar el brazo del lado de una fístula arteriovenosa para diálisis, de un vaciamiento axilar o con linfedema, salvo indicación médica.",
+      "Vigilar al paciente y el sitio de punción durante los primeros segundos de la inyección, y pedirle que avise de inmediato si siente dolor o ardor.",
+      "Retirar el acceso recién cuando termina el período de observación (habitualmente 15–30 minutos después de la inyección), no antes: es la vía para tratar una reacción."
+    ]
+  },
+  "patient": [
+    {
+      "id": "identificacion",
+      "title": "Identificación correcta del paciente",
+      "bullets": [
+        "Usar siempre al menos dos identificadores: nombre y apellido completos y fecha de nacimiento o número de DNI. El número de cama o de habitación NO es un identificador.",
+        "Preguntar de forma abierta («¿Cómo es su nombre completo?», «¿Cuál es su fecha de nacimiento?») y no «¿Usted es el señor García?».",
+        "Cotejar la respuesta con la orden médica, con la pulsera identificatoria en pacientes internados y con la lista de trabajo del equipo antes de adquirir.",
+        "Paciente inconsciente, confuso, pediátrico o que no habla el idioma: identificar con la pulsera y con el acompañante o el personal de enfermería.",
+        "Verificar además que el estudio sea el correcto: región, lado, con o sin contraste, y que la orden sea coherente con lo que el paciente refiere.",
+        "Seleccionar al paciente correcto en la lista de trabajo: una imagen guardada en otra historia clínica es un incidente de seguridad. Si ocurre, avisar para corregirlo en el PACS; no borrar ni rehacer por cuenta propia."
+      ]
+    },
+    {
+      "id": "consentimiento",
+      "title": "Consentimiento informado",
+      "bullets": [
+        "En Argentina el consentimiento informado está regulado por la Ley 26.529 de Derechos del Paciente y por el Código Civil y Comercial. Como regla es verbal; debe ser por escrito, entre otros casos, en los procedimientos invasivos y en los que implican riesgos.",
+        "En diagnóstico por imágenes se pide por escrito habitualmente para los estudios con contraste intravenoso, los procedimientos intervencionistas, las biopsias y los estudios con sedación; cada institución define su listado.",
+        "Informar y obtener el consentimiento es responsabilidad del profesional médico. La técnica verifica que esté firmado antes de comenzar y explica en qué consiste el estudio.",
+        "Explicar siempre, aunque no haya formulario: qué se va a hacer, cuánto dura, qué va a sentir y qué se necesita del paciente.",
+        "El paciente puede negarse o revocar el consentimiento en cualquier momento: se detiene el estudio, se avisa al médico y se deja constancia.",
+        "Menores y personas que no pueden consentir: firma el representante legal o el acompañante habilitado; igual se le explica al paciente en términos que pueda entender y se tiene en cuenta su opinión.",
+        "En una urgencia con riesgo de vida, cuando no se puede obtener el consentimiento, el médico puede actuar sin él y lo documenta.",
+        "Respetar la confidencialidad y la intimidad: no comentar estudios en pasillos, no fotografiar imágenes con el celular personal, cubrir al paciente y cerrar la puerta."
+      ]
+    },
+    {
+      "id": "movilizacion",
+      "title": "Movilización segura y paciente con trauma",
+      "bullets": [
+        "Antes de mover: preguntar qué puede hacer el paciente por sí mismo, dónde le duele y si tiene vías, sondas, drenajes u oxígeno.",
+        "Trabar los frenos de la camilla y de la silla de ruedas, igualar alturas y usar tabla de transferencia o sábana deslizante. Pedir ayuda: no movilizar a solas a un paciente dependiente.",
+        "Mecánica corporal: espalda recta, rodillas flexionadas, carga cerca del cuerpo, sin girar el tronco con peso.",
+        "Paciente politraumatizado: el collar cervical y la tabla NO se retiran hasta que el médico descarte lesión de columna. Las primeras imágenes se hacen con el paciente tal como llega.",
+        "Si es imprescindible movilizarlo: rotación en bloque, con varias personas y con una de ellas dedicada a sostener la cabeza y el cuello, que es quien da la orden.",
+        "Sospecha de fractura: no forzar la posición. Se adapta el equipo al paciente (rayo horizontal, angulación del tubo, chasis en posición inusual), no el paciente al equipo. No retirar férulas ni inmovilizaciones sin indicación.",
+        "Vigilar al paciente todo el tiempo: nunca dejarlo solo sobre la mesa, usar barandas y cintas de sujeción, y prestar atención al riesgo de caídas (adultos mayores, sedados, hipotensión al incorporarse).",
+        "Cuidar tubos y catéteres al trasladar: bolsa colectora de orina por debajo del nivel de la vejiga, drenajes sin tironear, verificar la carga del tubo de oxígeno antes de salir."
+      ]
+    },
+    {
+      "id": "infecciones",
+      "title": "Control de infecciones y aislamiento",
+      "bullets": [
+        "Higiene de manos en los cinco momentos de la OMS: antes de tocar al paciente, antes de una tarea aséptica, después del riesgo de exposición a fluidos, después de tocar al paciente y después de tocar su entorno. Los guantes no la reemplazan.",
+        "Precauciones estándar con todos los pacientes: guantes ante contacto con fluidos, mucosas o piel no intacta; camisolín, barbijo y protección ocular si hay riesgo de salpicaduras.",
+        "Aislamiento de contacto (por ejemplo, bacterias multirresistentes, Clostridioides difficile): guantes y camisolín; limpieza y desinfección del equipo al salir. Con C. difficile, lavado con agua y jabón, porque el alcohol no elimina las esporas.",
+        "Aislamiento por gotas (gripe, meningococo): barbijo quirúrgico a corta distancia; el paciente se traslada con barbijo.",
+        "Aislamiento respiratorio aéreo (tuberculosis, sarampión, varicela): respirador N95 o equivalente para el personal; barbijo quirúrgico para el paciente durante el traslado; programar el estudio al final del turno cuando sea posible y ventilar la sala.",
+        "Limpiar y desinfectar entre pacientes todo lo que estuvo en contacto: mesa, bucky, chasis o detector, mentonera, almohadillas, delantales y marcadores.",
+        "Portátil en una habitación de aislamiento: cubrir el detector con una funda descartable, trabajar con una segunda persona si es posible (una «limpia» y una «sucia») y desinfectar el equipo antes de salir.",
+        "Material cortopunzante al descartador rígido de inmediato, sin reencapuchar. Ante un accidente punzocortante, avisar y seguir el protocolo institucional sin demora.",
+        "Paciente inmunosuprimido (aislamiento protector): atenderlo con el equipo recién desinfectado, con barbijo y evitando la espera en la sala común."
+      ]
+    },
+    {
+      "id": "pediatrico",
+      "title": "Paciente pediátrico",
+      "bullets": [
+        "Hablarle al niño, además de al adulto: explicarle con palabras simples y sin mentir qué va a pasar («no duele, pero tenés que quedarte quieto como una estatua»).",
+        "Preparar todo antes de hacerlo pasar: técnica cargada, chasis o detector listo, colimación aproximada. El tiempo de colaboración es corto.",
+        "Permitir que un familiar acompañe (previa pregunta por embarazo, con delantal plomado y fuera del haz): tranquiliza al niño y ayuda a sostenerlo.",
+        "Distracción adecuada a la edad: juguetes, canciones, videos, burbujas; en lactantes, alimentarlos y abrigarlos antes del estudio favorece que se queden quietos o dormidos.",
+        "Inmovilización con dispositivos y vendas cuando haga falta, explicándoles a los padres que es para evitar repetir la placa.",
+        "Mantener la temperatura en neonatos y lactantes: sala templada, exposición mínima de la piel, tiempos breves.",
+        "Protocolos de dosis pediátricos, colimación estricta y un solo disparo por proyección.",
+        "En TC y RM puede requerirse sedación o anestesia: la indica y la controla el médico; respetar el ayuno indicado y verificar el consentimiento.",
+        "Si las lesiones no coinciden con el relato o hay signos que sugieren maltrato, no confrontar a la familia: avisar al médico radiólogo, que activa el protocolo correspondiente."
+      ]
+    },
+    {
+      "id": "claustrofobia",
+      "title": "Paciente claustrofóbico o ansioso",
+      "bullets": [
+        "Preguntar antes de empezar si tuvo dificultades en estudios anteriores; detectarlo a tiempo evita un estudio interrumpido.",
+        "Explicar paso a paso: cuánto dura, el ruido, que el túnel está abierto en ambos extremos, iluminado y ventilado, y que puede comunicarse en todo momento.",
+        "Entregar el timbre de llamada, mostrar cómo funciona y hablarle entre secuencias anunciando la duración de cada una («la que sigue dura tres minutos»).",
+        "Medidas que ayudan: ingresar con los pies primero cuando la región lo permite, espejo o prismas para ver hacia afuera, antifaz u ojos cerrados antes de entrar, música, ventilación, y un acompañante en la sala (con el cuestionario de seguridad completo).",
+        "Priorizar las secuencias más importantes al comienzo y acortar el protocolo si el médico lo autoriza.",
+        "Respiración lenta y guiada; no minimizar ni apurar: validar lo que siente y ofrecer pausas.",
+        "Si no tolera: no insistir ni sujetar. Suspender, avisar al médico y reprogramar con ansiolítico o sedación indicados por un médico, o derivar a un resonador abierto o de túnel amplio.",
+        "Un paciente que recibió ansiolíticos o sedación no se retira solo ni conduce: verificar que tenga acompañante."
+      ]
+    },
+    {
+      "id": "hallazgos-criticos",
+      "title": "Comunicación de hallazgos críticos",
+      "bullets": [
+        "La técnica no informa ni comunica diagnósticos al paciente, pero es la primera persona que ve la imagen: si observa algo que puede requerir una acción inmediata, avisa al médico sin demora.",
+        "Ejemplos: neumotórax (sobre todo a tensión), neumoperitoneo, hemorragia intracraneal, signos de ACV agudo, fractura inestable de columna, disección o rotura de aorta, tromboembolismo pulmonar, tubo endotraqueal o catéter mal posicionado, cuerpo extraño en la vía aérea.",
+        "A quién avisar: al médico radiólogo del servicio o, si no está disponible, al médico solicitante o de guardia, según el circuito definido por la institución.",
+        "Cómo: comunicación directa (en persona o por teléfono), identificando al paciente con dos datos y describiendo lo que se ve, sin interpretar más allá de la propia función. Dejar registro de a quién se avisó y a qué hora.",
+        "No dejar que el paciente se retire hasta que el médico lo indique; mantenerlo acompañado y, si corresponde, en camilla.",
+        "Si el paciente pregunta por el resultado: respuesta honesta y prudente, por ejemplo «las imágenes las evalúa el médico especialista; ya le pedí que las vea ahora».",
+        "También se avisa si cambia el estado clínico del paciente durante el estudio (dolor torácico, disnea, pérdida de conocimiento) y ante cualquier reacción al contraste."
+      ]
+    },
+    {
+      "id": "lateralidad",
+      "title": "Marcadores de lateralidad y errores de lado",
+      "bullets": [
+        "Colocar el marcador plomado (D / I) dentro del campo colimado en TODAS las placas, antes de la exposición, sin superponerlo a la anatomía de interés.",
+        "El marcador físico es la referencia; la anotación digital agregada después es menos confiable y, en muchos servicios, solo se acepta como excepción documentada.",
+        "Convención habitual: el marcador indica el lado del paciente; en proyecciones laterales, el lado más cercano al receptor; en oblicuas, según la convención del servicio. En decúbito lateral con rayo horizontal se señala además qué lado queda arriba.",
+        "Confirmar el lado con tres fuentes: la orden médica, el paciente («¿qué lado le duele o le van a estudiar?») y la clínica visible. Si no coinciden, frenar y consultar antes de irradiar.",
+        "Atención a los procesamientos que rotan o espejan la imagen (proyecciones PA frente a AP, detector colocado en otra orientación): verificar que la imagen final coincida con el marcador.",
+        "En quirófano: verificar la orientación del arco en C y del monitor al inicio (derecha-izquierda, craneal-caudal) junto con el cirujano, y participar de la pausa de seguridad previa a la incisión (lista de verificación quirúrgica).",
+        "Columna: contar los niveles desde una referencia segura (sacro o C2) y documentar con una imagen el nivel marcado.",
+        "Si se detecta un error de lado o de paciente en una imagen ya enviada: avisar de inmediato al médico y al responsable del PACS para corregirla de forma trazable; nunca ocultarlo."
+      ]
+    }
+  ]
+}

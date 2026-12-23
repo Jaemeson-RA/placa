@@ -1,0 +1,2520 @@
+{
+ "topics": [
+  {
+   "id": "posicionamiento",
+   "name": "Posicionamiento Rx"
+  },
+  {
+   "id": "fisica",
+   "name": "Física y técnica"
+  },
+  {
+   "id": "tc",
+   "name": "Tomografía"
+  },
+  {
+   "id": "rm",
+   "name": "Resonancia"
+  },
+  {
+   "id": "proteccion",
+   "name": "Radioprotección"
+  },
+  {
+   "id": "contraste",
+   "name": "Contraste"
+  },
+  {
+   "id": "anatomia",
+   "name": "Anatomía radiológica"
+  },
+  {
+   "id": "calidad",
+   "name": "Calidad de imagen y artefactos"
+  },
+  {
+   "id": "paciente",
+   "name": "Paciente y quirófano"
+  }
+ ],
+ "questions": [
+  {
+   "id": "pos-001",
+   "topic": "posicionamiento",
+   "level": 1,
+   "q": "En el tórax PA de pie, ¿a qué nivel se dirige el rayo central?",
+   "options": [
+    "A T3, a la altura de la escotadura yugular del esternón",
+    "A T7, a la altura del ángulo inferior de la escápula",
+    "A C7, a la altura de la vértebra prominente",
+    "A T12, a la altura de la punta del apéndice xifoides"
+   ],
+   "answer": 1,
+   "explain": "El rayo central va perpendicular al receptor a nivel de T7, que coincide aproximadamente con el ángulo inferior de la escápula. Centrar más alto o más bajo corta los vértices o los senos costofrénicos."
+  },
+  {
+   "id": "pos-002",
+   "topic": "posicionamiento",
+   "level": 1,
+   "q": "¿Por qué el tórax PA se hace a 180 cm de distancia foco-receptor?",
+   "options": [
+    "Porque permite trabajar sin parrilla antidifusora",
+    "Porque disminuye la radiación dispersa del paciente",
+    "Porque aumenta el contraste del parénquima pulmonar",
+    "Porque reduce la magnificación de la silueta cardíaca"
+   ],
+   "answer": 3,
+   "explain": "A mayor distancia el haz es menos divergente y el corazón, que queda lejos del receptor, se magnifica menos. Por eso el índice cardiotorácico se valora en la PA a 180 cm."
+  },
+  {
+   "id": "pos-003",
+   "topic": "posicionamiento",
+   "level": 1,
+   "q": "¿En qué fase respiratoria se dispara el tórax PA de rutina?",
+   "options": [
+    "En apnea al final de la espiración",
+    "En espiración forzada sostenida",
+    "En respiración suave y continua",
+    "En inspiración profunda sostenida"
+   ],
+   "answer": 3,
+   "explain": "La inspiración profunda desciende el diafragma y despliega los pulmones. Conviene disparar al final de la segunda inspiración, que suele ser más profunda."
+  },
+  {
+   "id": "pos-004",
+   "topic": "posicionamiento",
+   "level": 1,
+   "q": "En el abdomen AP en decúbito supino, ¿dónde se centra el rayo?",
+   "options": [
+    "En la línea media, a nivel de las crestas ilíacas",
+    "En la línea media, a nivel de las espinas ilíacas",
+    "En la línea media, a nivel del apéndice xifoides",
+    "En la línea media, a nivel de la sínfisis del pubis"
+   ],
+   "answer": 0,
+   "explain": "El centrado en las crestas ilíacas permite incluir desde los polos renales hasta la sínfisis del pubis en un receptor de 35 × 43 cm."
+  },
+  {
+   "id": "pos-005",
+   "topic": "posicionamiento",
+   "level": 1,
+   "q": "En la mano PA, ¿cuál es el punto de centrado del rayo central?",
+   "options": [
+    "La tercera articulación metacarpofalángica",
+    "El centro del carpo, entre las estiloides",
+    "La segunda articulación interfalángica proximal",
+    "La base del primer metacarpiano"
+   ],
+   "answer": 0,
+   "explain": "La mano PA se centra en la tercera metacarpofalángica, con el rayo perpendicular, para incluir desde la punta de los dedos hasta el carpo."
+  },
+  {
+   "id": "pos-006",
+   "topic": "posicionamiento",
+   "level": 1,
+   "q": "En el tórax PA se pide apoyar el dorso de las manos en las caderas y llevar los hombros hacia adelante. ¿Para qué?",
+   "options": [
+    "Para descender el diafragma en la inspiración",
+    "Para reducir la magnificación del mediastino",
+    "Para separar las clavículas de los vértices",
+    "Para sacar las escápulas de los campos pulmonares"
+   ],
+   "answer": 3,
+   "explain": "Rotar los hombros hacia adelante desplaza las escápulas hacia lateral. Si quedan superpuestas a los pulmones pueden simular o tapar patología."
+  },
+  {
+   "id": "pos-007",
+   "topic": "posicionamiento",
+   "level": 1,
+   "q": "En la pelvis AP sin sospecha de fractura, ¿cómo se colocan los miembros inferiores?",
+   "options": [
+    "En abducción de 45° con rodillas flexionadas",
+    "En rotación externa de 15–20°",
+    "En posición neutra, pies verticales",
+    "En rotación interna de 15–20°"
+   ],
+   "answer": 3,
+   "explain": "La rotación interna de 15–20° despliega los cuellos femorales y deja los trocánteres mayores de perfil. No se rota si hay sospecha de fractura o luxación."
+  },
+  {
+   "id": "pos-008",
+   "topic": "posicionamiento",
+   "level": 2,
+   "q": "¿Qué criterio indica que la inspiración fue suficiente en un tórax PA?",
+   "options": [
+    "Los senos costofrénicos quedan a la altura de la décima vértebra",
+    "Se cuentan al menos 10 arcos costales posteriores sobre el diafragma",
+    "Se cuentan al menos 6 arcos costales anteriores sobre las clavículas",
+    "Las clavículas se proyectan por encima de los vértices pulmonares"
+   ],
+   "answer": 1,
+   "explain": "Con buena inspiración se ven al menos 10 arcos posteriores por encima del diafragma. Con menos, las bases se apelotonan y el corazón parece más grande."
+  },
+  {
+   "id": "pos-009",
+   "topic": "posicionamiento",
+   "level": 2,
+   "q": "¿Cómo comprobás que un tórax PA no está rotado?",
+   "options": [
+    "Los arcos costales anteriores se superponen con los arcos posteriores",
+    "Las escápulas se proyectan por completo dentro de los campos pulmonares",
+    "Los dos hemidiafragmas se proyectan exactamente a la misma altura",
+    "Los extremos mediales de las clavículas equidistan de las apófisis espinosas"
+   ],
+   "answer": 3,
+   "explain": "La simetría de las articulaciones esternoclaviculares respecto de la línea de las apófisis espinosas es el criterio de ausencia de rotación."
+  },
+  {
+   "id": "pos-010",
+   "topic": "posicionamiento",
+   "level": 2,
+   "q": "En la proyección PA de escafoides, ¿qué maniobra despliega el hueso?",
+   "options": [
+    "Flexión palmar de la muñeca y rayo perpendicular al centro del carpo",
+    "Supinación completa del antebrazo y rayo angulado 30° hacia distal",
+    "Desviación cubital de la muñeca y rayo angulado 10–15° hacia proximal",
+    "Desviación radial de la muñeca y rayo angulado 10–15° hacia distal"
+   ],
+   "answer": 2,
+   "explain": "La desviación cubital elonga el escafoides y la angulación hacia el codo lo proyecta sin acortamiento, lo que ayuda a ver los trazos de fractura."
+  },
+  {
+   "id": "pos-011",
+   "topic": "posicionamiento",
+   "level": 2,
+   "q": "¿Por qué la columna cervical lateral se hace a 150–180 cm?",
+   "options": [
+    "Para evitar el uso de la parrilla y reducir a la mitad el tiempo de exposición",
+    "Para compensar la distancia entre el cuello y el receptor que impone el hombro",
+    "Para disminuir la dosis en la glándula tiroides y en el cristalino",
+    "Para poder incluir en la misma placa la columna dorsal alta completa hasta T6"
+   ],
+   "answer": 1,
+   "explain": "El hombro aleja la columna del receptor y eso magnifica y desenfoca. Aumentar la distancia foco-receptor reduce esa magnificación y mejora la nitidez."
+  },
+  {
+   "id": "pos-012",
+   "topic": "posicionamiento",
+   "level": 2,
+   "q": "En el tobillo AP de la mortaja, ¿cuánta rotación se aplica y hacia dónde?",
+   "options": [
+    "45° de rotación medial solo del pie, con la pierna fija",
+    "Ninguna rotación: el pie queda vertical y la pierna neutra",
+    "15–20° de rotación lateral de toda la pierna y el pie",
+    "15–20° de rotación medial de toda la pierna y el pie"
+   ],
+   "answer": 3,
+   "explain": "Con 15–20° de rotación interna la línea intermaleolar queda paralela al receptor y se abren los tres lados de la mortaja. La rotación debe salir de la cadera, no solo del pie."
+  },
+  {
+   "id": "pos-013",
+   "topic": "posicionamiento",
+   "level": 2,
+   "q": "En una odontoides transoral los incisivos superiores quedaron superpuestos a la apófisis. ¿Cómo corregís?",
+   "options": [
+    "Descendiendo levemente el mentón, porque hay demasiada extensión",
+    "Angulando el rayo 15° caudal sin mover la cabeza del paciente",
+    "Rotando la cabeza unos 5° hacia el lado de la lesión sospechada",
+    "Elevando levemente el mentón, porque hay demasiada flexión"
+   ],
+   "answer": 3,
+   "explain": "Si los incisivos tapan la odontoides, la cabeza está muy flexionada: se extiende un poco. Si lo que la tapa es la base del occipital, sobra extensión y se desciende el mentón."
+  },
+  {
+   "id": "pos-014",
+   "topic": "posicionamiento",
+   "level": 2,
+   "q": "En la rodilla lateral, ¿para qué se angula el rayo 5–7° hacia cefálico?",
+   "options": [
+    "Para compensar la flexión de 20–30° y mantener el fémur paralelo al receptor",
+    "Para superponer los cóndilos femorales, porque el medial se proyecta más distal",
+    "Para abrir la articulación tibioperonea proximal y separar la cabeza del peroné",
+    "Para proyectar la rótula por encima del surco troclear y evitar que se hunda"
+   ],
+   "answer": 1,
+   "explain": "El cóndilo medial queda más lejos del receptor y se proyecta más abajo por la divergencia del haz. La angulación cefálica lo superpone al lateral y abre la interlínea."
+  },
+  {
+   "id": "pos-015",
+   "topic": "posicionamiento",
+   "level": 2,
+   "q": "Un paciente con sospecha de neumoperitoneo no puede ponerse de pie. ¿Qué proyección lo reemplaza?",
+   "options": [
+    "Decúbito prono con rayo vertical",
+    "Decúbito lateral izquierdo con rayo horizontal",
+    "Decúbito lateral derecho con rayo horizontal",
+    "Decúbito supino con rayo angulado 30° cefálico"
+   ],
+   "answer": 1,
+   "explain": "Sobre el lado izquierdo el aire libre sube y se ve entre el hígado y la pared abdominal, sin confundirse con la cámara gástrica. Hay que esperar varios minutos en esa posición antes de disparar."
+  },
+  {
+   "id": "pos-016",
+   "topic": "posicionamiento",
+   "level": 2,
+   "q": "¿Qué proyección se usa para ver la unión C7–T1 cuando el perfil cervical no la muestra?",
+   "options": [
+    "La AP axial con 15–20° de angulación cefálica",
+    "La lateral cervicotorácica del nadador",
+    "La oblicua posterior a 45° con angulación cefálica",
+    "La AP transoral con la boca abierta"
+   ],
+   "answer": 1,
+   "explain": "En la posición del nadador un brazo se eleva y el otro hombro desciende, lo que libera la unión cervicotorácica de la superposición de los hombros."
+  },
+  {
+   "id": "pos-017",
+   "topic": "posicionamiento",
+   "level": 3,
+   "q": "En el perfil escapular en Y de un hombro sin luxación, ¿dónde se proyecta la cabeza humeral?",
+   "options": [
+    "Por debajo del acromion, desplazada hacia posterior",
+    "Por debajo de la apófisis coracoides, hacia anterior",
+    "Superpuesta al centro de la Y, sobre la cavidad glenoidea",
+    "Por fuera del cuerpo de la escápula, hacia lateral"
+   ],
+   "answer": 2,
+   "explain": "La Y la forman el cuerpo de la escápula, el acromion y la coracoides, y la glenoides queda en su centro. En la luxación anterior la cabeza se desplaza hacia la coracoides; en la posterior, hacia el acromion."
+  },
+  {
+   "id": "pos-018",
+   "topic": "posicionamiento",
+   "level": 3,
+   "q": "En las oblicuas posteriores de columna lumbar (OPD y OPI), ¿qué articulaciones cigapofisarias se demuestran?",
+   "options": [
+    "Las del lado más alejado del receptor",
+    "Solo las del segmento L5–S1",
+    "Las del lado más cercano al receptor",
+    "Las de ambos lados por igual"
+   ],
+   "answer": 2,
+   "explain": "En las oblicuas posteriores a 45° se abren las articulaciones del lado apoyado; en las anteriores, las del lado alejado. El pedículo («ojo» del perrito) centrado en el cuerpo vertebral confirma la rotación correcta."
+  },
+  {
+   "id": "pos-019",
+   "topic": "posicionamiento",
+   "level": 3,
+   "q": "En una Towne el dorso selar quedó proyectado por encima del agujero occipital. ¿Cuál es la corrección?",
+   "options": [
+    "Aumentar la angulación caudal o descender más el mentón",
+    "Rotar la cabeza hasta igualar los bordes de los peñascos",
+    "Centrar el rayo 5 cm más abajo sin cambiar la angulación",
+    "Reducir la angulación caudal o elevar más el mentón"
+   ],
+   "answer": 0,
+   "explain": "Con 30° caudal respecto de la línea orbitomeatal el dorso selar debe verse dentro del agujero occipital. Si queda por encima, falta angulación o flexión de la cabeza."
+  },
+  {
+   "id": "pos-020",
+   "topic": "posicionamiento",
+   "level": 3,
+   "q": "En una proyección de Waters los peñascos tapan la mitad inferior de los senos maxilares. ¿Qué pasó?",
+   "options": [
+    "Sobró extensión del cuello: hay que descender el mentón",
+    "Faltó extensión del cuello: hay que elevar más el mentón",
+    "La cabeza quedó rotada hacia el lado del receptor",
+    "El rayo central salió por el nasión y no por el acantión"
+   ],
+   "answer": 1,
+   "explain": "En la Waters correcta los bordes superiores de los peñascos se proyectan justo por debajo del piso de los senos maxilares. Si los tapan, la extensión fue insuficiente."
+  },
+  {
+   "id": "fis-001",
+   "topic": "fisica",
+   "level": 1,
+   "q": "¿Qué controla principalmente el kilovoltaje (kV)?",
+   "options": [
+    "El tamaño del punto focal sobre el ánodo",
+    "La energía de los fotones y la penetración del haz",
+    "El tiempo durante el cual se emite radiación",
+    "La cantidad total de fotones que emite el tubo"
+   ],
+   "answer": 1,
+   "explain": "El kV define la energía del haz: a más kV, más penetración, menor contraste y más radiación dispersa."
+  },
+  {
+   "id": "fis-002",
+   "topic": "fisica",
+   "level": 1,
+   "q": "¿Qué controla el mAs?",
+   "options": [
+    "La energía máxima de los fotones, sin cambiar su número",
+    "La penetración del haz en las regiones más gruesas",
+    "La cantidad de fotones del haz, sin cambiar su energía",
+    "El contraste entre el hueso y las partes blandas"
+   ],
+   "answer": 2,
+   "explain": "El mAs (corriente por tiempo) determina cuántos fotones se producen. Es proporcional a la dosis del paciente y, si es insuficiente, la imagen sale ruidosa."
+  },
+  {
+   "id": "fis-003",
+   "topic": "fisica",
+   "level": 1,
+   "q": "Según la regla del 15 %, ¿qué produce subir el kV un 15 %?",
+   "options": [
+    "Duplica aproximadamente la exposición del receptor",
+    "Cuadruplica aproximadamente la exposición del receptor",
+    "Reduce aproximadamente a la mitad la exposición del receptor",
+    "Aumenta un 15 % la exposición del receptor"
+   ],
+   "answer": 0,
+   "explain": "Subir el kV un 15 % equivale más o menos a duplicar el mAs en cuanto a exposición del receptor. Por eso, si se sube el kV un 15 %, se puede bajar el mAs a la mitad."
+  },
+  {
+   "id": "fis-004",
+   "topic": "fisica",
+   "level": 1,
+   "q": "¿Cuál es la función de la parrilla antidifusora?",
+   "options": [
+    "Proteger al personal de la radiación dispersa en la sala",
+    "Filtrar los fotones de baja energía a la salida del tubo",
+    "Absorber la radiación dispersa antes de que llegue al receptor",
+    "Limitar el tamaño del campo de radiación sobre el paciente"
+   ],
+   "answer": 2,
+   "explain": "La parrilla se ubica entre el paciente y el receptor y elimina buena parte de la dispersa, lo que mejora el contraste. Protege la imagen, no al personal, y obliga a subir el mAs."
+  },
+  {
+   "id": "fis-005",
+   "topic": "fisica",
+   "level": 1,
+   "q": "Según la ley del inverso del cuadrado, si duplicás la distancia a la fuente, la intensidad del haz:",
+   "options": [
+    "Se mantiene igual",
+    "Cae a la mitad",
+    "Cae a la octava parte",
+    "Cae a la cuarta parte"
+   ],
+   "answer": 3,
+   "explain": "La intensidad es inversamente proporcional al cuadrado de la distancia: al doble de distancia, un cuarto de intensidad."
+  },
+  {
+   "id": "fis-006",
+   "topic": "fisica",
+   "level": 1,
+   "q": "¿Qué efecto tiene colimar el haz al área de interés?",
+   "options": [
+    "Menos dosis, menos dispersa y mejor contraste",
+    "Más nitidez geométrica por reducción del punto focal",
+    "Más penetración del haz y menor tiempo de exposición",
+    "Menos dosis, pero más dispersa y menos contraste"
+   ],
+   "answer": 0,
+   "explain": "Reducir el campo disminuye el volumen de tejido irradiado: baja la dosis y se genera menos radiación dispersa, con lo que mejora el contraste."
+  },
+  {
+   "id": "fis-007",
+   "topic": "fisica",
+   "level": 1,
+   "q": "¿Para qué se usan tiempos de exposición cortos con mA alto?",
+   "options": [
+    "Para prolongar la vida útil del tubo de rayos X",
+    "Para aumentar la penetración del haz",
+    "Para reducir la borrosidad por movimiento",
+    "Para reducir la radiación dispersa que llega al receptor"
+   ],
+   "answer": 2,
+   "explain": "A igual mAs, un tiempo más corto congela el movimiento. Es clave en tórax, pediatría y pacientes que no colaboran."
+  },
+  {
+   "id": "fis-008",
+   "topic": "fisica",
+   "level": 2,
+   "q": "Una técnica de 70 kV y 20 mAs dio buena exposición. Subís a 80 kV para acortar el tiempo. ¿Qué mAs mantiene la exposición?",
+   "options": [
+    "10 mAs",
+    "15 mAs",
+    "40 mAs",
+    "17 mAs"
+   ],
+   "answer": 0,
+   "explain": "De 70 a 80 kV hay un aumento de alrededor del 15 %, que duplica la exposición del receptor. Para compensar se usa la mitad del mAs."
+  },
+  {
+   "id": "fis-009",
+   "topic": "fisica",
+   "level": 2,
+   "q": "Pasás de 100 cm a 180 cm de distancia foco-receptor. Para mantener la exposición, el mAs debe multiplicarse aproximadamente por:",
+   "options": [
+    "2",
+    "3,2",
+    "1,8",
+    "0,55"
+   ],
+   "answer": 1,
+   "explain": "Nuevo mAs = mAs original × (distancia nueva / distancia original)². (180/100)² = 3,24."
+  },
+  {
+   "id": "fis-010",
+   "topic": "fisica",
+   "level": 2,
+   "q": "Agregás una parrilla a una técnica que se hacía sin ella. ¿Qué ajuste corresponde?",
+   "options": [
+    "Aumentar el mAs, porque la parrilla también absorbe radiación útil",
+    "Disminuir el kV, porque la parrilla endurece el haz primario",
+    "Disminuir el mAs, porque la parrilla concentra el haz primario",
+    "Ninguno, porque la parrilla solo actúa sobre la radiación dispersa"
+   ],
+   "answer": 0,
+   "explain": "La parrilla absorbe dispersa y parte del haz primario, por lo que llega menos radiación al receptor. Se compensa con más mAs, lo que aumenta la dosis del paciente: por eso solo se usa en regiones gruesas."
+  },
+  {
+   "id": "fis-011",
+   "topic": "fisica",
+   "level": 2,
+   "q": "¿Cuándo conviene elegir el foco fino?",
+   "options": [
+    "En pacientes obesos, para aumentar la penetración del haz",
+    "En regiones gruesas que requieren mAs muy altos, como la pelvis",
+    "En tórax a 180 cm, para acortar el tiempo de exposición",
+    "En estudios de detalle con poca carga, como las extremidades"
+   ],
+   "answer": 3,
+   "explain": "El foco fino reduce la penumbra geométrica y mejora la nitidez, pero tolera menos carga térmica. Por eso se reserva para técnicas de bajo mAs."
+  },
+  {
+   "id": "fis-012",
+   "topic": "fisica",
+   "level": 2,
+   "q": "Por el efecto anódico (efecto talón), la intensidad del haz es mayor:",
+   "options": [
+    "En los bordes del campo, con un mínimo sobre el rayo central",
+    "Del lado del ánodo, donde conviene ubicar la parte más gruesa",
+    "Del lado del cátodo, donde conviene ubicar la parte más gruesa",
+    "En el centro del campo, con caída simétrica hacia ambos bordes"
+   ],
+   "answer": 2,
+   "explain": "Parte del haz se atenúa en el propio ánodo, de modo que la intensidad es menor de ese lado. Se aprovecha colocando la zona más gruesa de la anatomía hacia el cátodo."
+  },
+  {
+   "id": "fis-013",
+   "topic": "fisica",
+   "level": 2,
+   "q": "¿Qué combinación produce menos magnificación geométrica?",
+   "options": [
+    "Menor distancia foco-receptor y objeto pegado al receptor",
+    "Mayor distancia foco-receptor y objeto alejado del receptor",
+    "Menor distancia foco-receptor y objeto alejado del receptor",
+    "Mayor distancia foco-receptor y objeto pegado al receptor"
+   ],
+   "answer": 3,
+   "explain": "La magnificación aumenta con la distancia objeto-receptor y disminuye con la distancia foco-receptor. Por eso se acerca la región de interés al receptor."
+  },
+  {
+   "id": "fis-014",
+   "topic": "fisica",
+   "level": 2,
+   "q": "¿Qué interacción origina la mayor parte de la radiación dispersa en radiodiagnóstico?",
+   "options": [
+    "La producción de pares",
+    "El efecto fotoeléctrico",
+    "El efecto Compton",
+    "La radiación de frenado"
+   ],
+   "answer": 2,
+   "explain": "En el efecto Compton el fotón cede parte de su energía y cambia de dirección: es la fuente de la dispersa que degrada la imagen e irradia al personal. El efecto fotoeléctrico absorbe el fotón y aporta contraste."
+  },
+  {
+   "id": "fis-015",
+   "topic": "fisica",
+   "level": 3,
+   "q": "¿Qué función cumple la filtración de aluminio del tubo?",
+   "options": [
+    "Elimina fotones de baja energía que solo aportarían dosis en piel",
+    "Reduce la radiación dispersa que se genera dentro del paciente",
+    "Reduce el tamaño efectivo del foco y mejora la nitidez",
+    "Elimina fotones de alta energía que degradarían el contraste"
+   ],
+   "answer": 0,
+   "explain": "Los fotones de muy baja energía se absorben en los primeros centímetros del paciente y no llegan al receptor. La filtración los quita, «endurece» el haz y baja la dosis en piel."
+  },
+  {
+   "id": "fis-016",
+   "topic": "fisica",
+   "level": 3,
+   "q": "En radiografía digital, una sobreexposición moderada suele dar una imagen de buen aspecto. ¿Cuál es el riesgo?",
+   "options": [
+    "Que la dosis suba de a poco sin que nadie lo note; hay que controlar el índice de exposición",
+    "Que aumente el ruido cuántico de la imagen; hay que controlar el tiempo de exposición",
+    "Que el detector se dañe de forma permanente; hay que controlar las horas de uso",
+    "Que la imagen pierda resolución espacial; hay que controlar el tamaño de la matriz"
+   ],
+   "answer": 0,
+   "explain": "El procesamiento digital compensa el exceso de exposición, así que la imagen no se ve «quemada» y además tiene menos ruido. El indicador de exposición del equipo es la forma de detectar ese exceso de dosis."
+  },
+  {
+   "id": "fis-017",
+   "topic": "fisica",
+   "level": 3,
+   "q": "Un paciente no logra quedarse quieto. La técnica es 200 mA × 0,1 s. ¿Qué cambio mantiene la exposición y reduce la borrosidad?",
+   "options": [
+    "400 mA × 0,05 s",
+    "400 mA × 0,1 s",
+    "200 mA × 0,05 s",
+    "100 mA × 0,2 s"
+   ],
+   "answer": 0,
+   "explain": "Las dos combinaciones dan 20 mAs (ley de reciprocidad), pero con la mitad del tiempo hay menos borrosidad cinética."
+  },
+  {
+   "id": "fis-018",
+   "topic": "fisica",
+   "level": 3,
+   "q": "En un perfil lumbar con control automático de exposición, la cámara elegida quedó en parte fuera del paciente. ¿Qué resultado esperás?",
+   "options": [
+    "Imagen con corte de parrilla, porque el haz queda descentrado",
+    "Imagen sobreexpuesta, porque la cámara recibe poco haz y corta más tarde",
+    "Imagen subexpuesta, porque la cámara recibe haz sin atenuar y corta antes",
+    "Imagen correcta, porque el equipo compensa con el tiempo de respaldo"
+   ],
+   "answer": 2,
+   "explain": "La cámara corta la exposición cuando acumula la carga prevista. Si le llega radiación directa, lo hace demasiado pronto y la columna queda subexpuesta y ruidosa."
+  },
+  {
+   "id": "tc-001",
+   "topic": "tc",
+   "level": 1,
+   "q": "En la escala Hounsfield, ¿qué valores corresponden al agua y al aire?",
+   "options": [
+    "Agua 0 UH y aire 1000 UH",
+    "Agua 0 UH y aire −1000 UH",
+    "Agua 100 UH y aire −100 UH",
+    "Agua −1000 UH y aire 0 UH"
+   ],
+   "answer": 1,
+   "explain": "La escala se define con el agua en 0 UH y el aire en −1000 UH. La grasa es negativa y el hueso cortical supera las 1000 UH."
+  },
+  {
+   "id": "tc-002",
+   "topic": "tc",
+   "level": 1,
+   "q": "¿Qué ocurre con los datos de la imagen cuando cambiás la ventana (nivel y ancho)?",
+   "options": [
+    "Se modifica el filtro de reconstrucción",
+    "Nada: solo cambia la forma de mostrarlos",
+    "Se reduce el ruido de la adquisición",
+    "Se recalculan las UH de cada píxel"
+   ],
+   "answer": 1,
+   "explain": "La ventana es solo visualización: el nivel define el centro de la escala de grises y el ancho, el rango de UH que se muestra. El kernel de reconstrucción, en cambio, sí cambia la imagen."
+  },
+  {
+   "id": "tc-003",
+   "topic": "tc",
+   "level": 1,
+   "q": "¿Cómo se define el pitch en la TC helicoidal?",
+   "options": [
+    "Espesor de corte reconstruido dividido por el intervalo de reconstrucción",
+    "Tiempo de rotación del tubo dividido por el tiempo total de barrido",
+    "Campo de visión de la reconstrucción dividido por el tamaño de la matriz",
+    "Avance de la mesa por rotación dividido por el ancho total del haz"
+   ],
+   "answer": 3,
+   "explain": "Con pitch 1 las hélices son contiguas; menor de 1 se superponen y mayor de 1 se separan."
+  },
+  {
+   "id": "tc-004",
+   "topic": "tc",
+   "level": 1,
+   "q": "¿Cuál es el retardo aproximado de la fase portal, la estándar de abdomen y pelvis?",
+   "options": [
+    "Alrededor de 20 segundos",
+    "Alrededor de 5 minutos",
+    "Alrededor de 70 segundos",
+    "Alrededor de 35 segundos"
+   ],
+   "answer": 2,
+   "explain": "La fase portal o venosa se adquiere a unos 65–80 s del inicio de la inyección, cuando el hígado alcanza su máximo realce."
+  },
+  {
+   "id": "tc-005",
+   "topic": "tc",
+   "level": 1,
+   "q": "¿Por qué es importante centrar al paciente en el isocentro del gantry?",
+   "options": [
+    "Porque así se puede trabajar con un pitch más alto y barrer más rápido",
+    "Porque así se evita tener que hacer el topograma",
+    "Porque de eso dependen la modulación de dosis y la calidad de imagen",
+    "Porque de eso depende el retardo de cada una de las fases de contraste"
+   ],
+   "answer": 2,
+   "explain": "Un paciente descentrado altera el cálculo de la modulación automática y el efecto de los filtros del haz: aumenta la dosis o el ruido. El error más frecuente es la altura de la camilla."
+  },
+  {
+   "id": "tc-006",
+   "topic": "tc",
+   "level": 1,
+   "q": "¿Qué características tiene la ventana de pulmón?",
+   "options": [
+    "Nivel negativo (≈ −600) y ancho amplio (≈ 1500)",
+    "Nivel positivo (≈ 40) y ancho medio (≈ 400)",
+    "Nivel positivo (≈ 40) y ancho estrecho (≈ 80)",
+    "Nivel positivo (≈ 500) y ancho amplio (≈ 2000)"
+   ],
+   "answer": 0,
+   "explain": "El pulmón aireado mide entre −900 y −700 UH, por eso el nivel es negativo, y se usa un ancho amplio para ver a la vez aire, vasos y pared bronquial."
+  },
+  {
+   "id": "tc-007",
+   "topic": "tc",
+   "level": 1,
+   "q": "Además de planificar el rango de barrido, ¿para qué usa el equipo el topograma?",
+   "options": [
+    "Para calcular el retardo de la inyección de contraste",
+    "Para corregir los artefactos de endurecimiento del haz",
+    "Para calcular la modulación automática de la corriente",
+    "Para elegir el filtro de reconstrucción más adecuado"
+   ],
+   "answer": 2,
+   "explain": "La modulación se calcula a partir de la atenuación que se ve en el topograma. Por eso debe cubrir toda la región y hacerse con el paciente centrado y en la posición definitiva."
+  },
+  {
+   "id": "tc-008",
+   "topic": "tc",
+   "level": 2,
+   "q": "A igual mA, ¿qué efecto tiene usar un pitch mayor de 1?",
+   "options": [
+    "Barrido más lento y menos dosis, con más volumen parcial",
+    "Barrido más rápido y más dosis, con menos ruido en la imagen",
+    "Barrido más rápido y menos dosis, con más riesgo de artefactos",
+    "Barrido más lento y más dosis, con mejor calidad de imagen"
+   ],
+   "answer": 2,
+   "explain": "Con pitch alto la hélice se estira: se cubre más en menos tiempo. En equipos que trabajan con mAs efectivos, el mA se ajusta solo y la dosis casi no cambia."
+  },
+  {
+   "id": "tc-009",
+   "topic": "tc",
+   "level": 2,
+   "q": "En una angio-TC por sospecha de tromboembolismo pulmonar, ¿dónde se coloca el ROI del bolus tracking?",
+   "options": [
+    "En la aurícula izquierda",
+    "En la aorta abdominal a nivel del diafragma",
+    "En el tronco de la arteria pulmonar",
+    "En la vena cava superior"
+   ],
+   "answer": 2,
+   "explain": "El objetivo es adquirir con el máximo realce del árbol arterial pulmonar, por eso se monitorea el tronco de la pulmonar con un umbral bajo y retardo mínimo."
+  },
+  {
+   "id": "tc-010",
+   "topic": "tc",
+   "level": 2,
+   "q": "¿Qué efecto tiene un filtro de reconstrucción (kernel) duro?",
+   "options": [
+    "Realza los bordes y aumenta el ruido, sin cambiar la dosis",
+    "Suaviza la imagen y aumenta el ruido, con algo menos de dosis",
+    "Suaviza la imagen y reduce el ruido, sin cambiar la dosis",
+    "Realza los bordes y reduce el ruido, con algo más de dosis"
+   ],
+   "answer": 0,
+   "explain": "Los kernels duros se usan para hueso y pulmón; los blandos, para partes blandas y cerebro. Es un paso de reconstrucción: se pueden generar varias series sin volver a irradiar."
+  },
+  {
+   "id": "tc-011",
+   "topic": "tc",
+   "level": 2,
+   "q": "En una TC de cerebro sin contraste, ¿cómo se ve un hematoma agudo?",
+   "options": [
+    "Hiperdenso, de unas 50–80 UH",
+    "Con densidad negativa, similar a la grasa",
+    "Hipodenso, de unas 0–15 UH",
+    "Isodenso con el líquido cefalorraquídeo"
+   ],
+   "answer": 0,
+   "explain": "La sangre coagulada reciente es más densa que el parénquima (sustancia gris ≈ 35–45 UH). Con los días va perdiendo densidad."
+  },
+  {
+   "id": "tc-012",
+   "topic": "tc",
+   "level": 2,
+   "q": "¿Por qué muchas angio-TC se adquieren con 80–100 kV en lugar de 120 kV?",
+   "options": [
+    "Porque a menor kV se reducen los artefactos por implantes metálicos",
+    "Porque a menor kV se puede prescindir del bolus tracking",
+    "Porque a menor kV el yodo atenúa más y el realce vascular aumenta",
+    "Porque a menor kV disminuye el ruido en pacientes corpulentos"
+   ],
+   "answer": 2,
+   "explain": "Con kV bajo la energía del haz se acerca al borde K del yodo y su atenuación aumenta, además de bajar la dosis. La contracara es más ruido, por eso no se usa en pacientes corpulentos."
+  },
+  {
+   "id": "tc-013",
+   "topic": "tc",
+   "level": 2,
+   "q": "¿Qué se gana y qué se pierde al reconstruir cortes más finos?",
+   "options": [
+    "Menos dosis y menos ruido, pero peor resolución en el plano",
+    "Más resolución en el plano y menos ruido, pero más dosis",
+    "Menos volumen parcial y mejor resolución en Z, pero más ruido",
+    "Menos ruido y mejor contraste, pero más volumen parcial"
+   ],
+   "answer": 2,
+   "explain": "El corte fino mejora la resolución longitudinal y los reformateos, pero cada imagen recibe menos fotones y resulta más ruidosa. Para la lectura se suelen sumar cortes más gruesos."
+  },
+  {
+   "id": "tc-014",
+   "topic": "tc",
+   "level": 2,
+   "q": "¿Qué indica el DLP (producto dosis-longitud)?",
+   "options": [
+    "La dosis en piel en el centro del barrido, en mGy",
+    "La dosis efectiva recibida por el paciente, en mSv",
+    "La corriente del tubo multiplicada por el tiempo, en mAs",
+    "El CTDIvol multiplicado por la longitud barrida, en mGy·cm"
+   ],
+   "answer": 3,
+   "explain": "El CTDIvol describe la intensidad de la exposición por corte y el DLP agrega cuánto se barrió. Son los indicadores que se comparan con los niveles de referencia diagnósticos."
+  },
+  {
+   "id": "tc-015",
+   "topic": "tc",
+   "level": 2,
+   "q": "Un reformateo sagital muestra bordes «en escalón». ¿Cómo se soluciona?",
+   "options": [
+    "Repitiendo la adquisición con un pitch más alto y menos mAs",
+    "Abriendo el ancho de ventana hasta que el escalón deje de verse",
+    "Reformateando desde cortes finos reconstruidos con superposición",
+    "Reformateando desde cortes gruesos con un kernel más duro"
+   ],
+   "answer": 2,
+   "explain": "El escalón aparece cuando el MPR parte de cortes gruesos o sin superposición. La serie base debe ser fina (≤ 1–1,25 mm) y, de ser posible, superpuesta."
+  },
+  {
+   "id": "tc-016",
+   "topic": "tc",
+   "level": 2,
+   "q": "¿Para qué se inyecta un bolo de solución fisiológica después del contraste?",
+   "options": [
+    "Para hidratar al paciente y proteger la función renal después del estudio",
+    "Para empujar el contraste que queda en la tubuladura y en las venas del brazo",
+    "Para comprobar que el acceso venoso sigue permeable",
+    "Para diluir el contraste en la vena y disminuir el riesgo de reacción alérgica"
+   ],
+   "answer": 1,
+   "explain": "El lavado salino aprovecha todo el volumen de contraste, compacta el bolo y reduce los artefactos por contraste denso en las venas subclavia y cava superior."
+  },
+  {
+   "id": "tc-017",
+   "topic": "tc",
+   "level": 3,
+   "q": "En un hígado trifásico, ¿en qué fase se detectan mejor las lesiones hipervasculares?",
+   "options": [
+    "Portal venosa, a unos 65–80 segundos",
+    "Excretora, a unos 5–10 minutos",
+    "De equilibrio o tardía, a unos 3–5 minutos",
+    "Arterial tardía, a unos 25–35 segundos"
+   ],
+   "answer": 3,
+   "explain": "En la arterial tardía las lesiones hipervasculares realzan mientras el parénquima hepático, que se nutre sobre todo de la porta, todavía realza poco."
+  },
+  {
+   "id": "tc-018",
+   "topic": "tc",
+   "level": 3,
+   "q": "Después del topograma el paciente bajó los brazos y hubo que volver a subirlos. ¿Qué corresponde hacer?",
+   "options": [
+    "Adquirir la hélice y corregir en la reconstrucción",
+    "Repetir el topograma antes de adquirir la hélice",
+    "Adquirir la hélice con un pitch más bajo",
+    "Adquirir la hélice subiendo el mAs de forma manual"
+   ],
+   "answer": 1,
+   "explain": "La modulación automática y el rango se planifican sobre el topograma. Si la posición cambió, la corriente calculada ya no corresponde a la anatomía real."
+  },
+  {
+   "id": "tc-019",
+   "topic": "tc",
+   "level": 3,
+   "q": "En una uro-TC, ¿cuándo se adquiere la fase excretora?",
+   "options": [
+    "A los 65–80 segundos de la inyección",
+    "A los 90–100 segundos de la inyección",
+    "A los 25–35 segundos de la inyección",
+    "A los 5–10 minutos de la inyección"
+   ],
+   "answer": 3,
+   "explain": "En la fase excretora el contraste ya llena los cálices, la pelvis renal y los uréteres. La nefrográfica (≈ 90–100 s) muestra el parénquima renal con realce homogéneo."
+  },
+  {
+   "id": "tc-020",
+   "topic": "tc",
+   "level": 3,
+   "q": "Una TC de tórax de adulto informa un DLP de 400 mGy·cm. Con el factor k de tórax (0,014 mSv/mGy·cm), la dosis efectiva estimada es:",
+   "options": [
+    "5,6 mSv",
+    "0,56 mSv",
+    "56 mSv",
+    "28 mSv"
+   ],
+   "answer": 0,
+   "explain": "Dosis efectiva ≈ DLP × k = 400 × 0,014 = 5,6 mSv. Es una estimación para un paciente estándar, útil para comparar protocolos, no una dosis individual exacta."
+  },
+  {
+   "id": "rm-001",
+   "topic": "rm",
+   "level": 1,
+   "q": "¿Cómo se reconoce una imagen ponderada en T1?",
+   "options": [
+    "Líquido oscuro y grasa brillante",
+    "Líquido brillante y hueso cortical brillante",
+    "Líquido y grasa oscuros",
+    "Líquido brillante y grasa oscura"
+   ],
+   "answer": 0,
+   "explain": "En T1 el líquido es hipointenso y la grasa hiperintensa, por su T1 corto. En el cerebro la sustancia blanca se ve más clara que la gris."
+  },
+  {
+   "id": "rm-002",
+   "topic": "rm",
+   "level": 1,
+   "q": "En una imagen ponderada en T2, ¿cómo se ve el líquido cefalorraquídeo?",
+   "options": [
+    "Hipointenso (negro)",
+    "Sin señal, como el hueso cortical",
+    "Con señal intermedia (gris)",
+    "Hiperintenso (blanco)"
+   ],
+   "answer": 3,
+   "explain": "El agua tiene T2 largo y es brillante en T2. Por eso el edema y la mayoría de las lesiones resaltan en esta ponderación."
+  },
+  {
+   "id": "rm-003",
+   "topic": "rm",
+   "level": 1,
+   "q": "¿Qué caracteriza a la secuencia FLAIR?",
+   "options": [
+    "Es un T1 en el que se realza la señal de la sangre circulante",
+    "Es un T2 en el que se anula la señal de la sustancia blanca",
+    "Es un T1 en el que se anula la señal de la grasa subcutánea",
+    "Es un T2 en el que se anula la señal del líquido cefalorraquídeo"
+   ],
+   "answer": 3,
+   "explain": "FLAIR usa un pulso de inversión con un TI largo que anula el líquido libre. Las lesiones vecinas a los ventrículos y a los surcos se ven mejor que en el T2 común."
+  },
+  {
+   "id": "rm-004",
+   "topic": "rm",
+   "level": 1,
+   "q": "¿Cuándo está presente el campo magnético de un resonador superconductor?",
+   "options": [
+    "Solo cuando hay un paciente acostado dentro del túnel",
+    "Solo mientras se adquiere una secuencia",
+    "Siempre, las 24 horas, aunque no se esté adquiriendo",
+    "Solo mientras la consola del operador está encendida"
+   ],
+   "answer": 2,
+   "explain": "El imán está siempre encendido. Por eso las reglas de seguridad valen a toda hora y para todas las personas, incluido el personal de limpieza y de mantenimiento."
+  },
+  {
+   "id": "rm-005",
+   "topic": "rm",
+   "level": 1,
+   "q": "En la zonificación de seguridad de RM, ¿qué es la Zona IV?",
+   "options": [
+    "La sala de comando",
+    "La sala del imán",
+    "El vestuario y la sala de preparación",
+    "La sala de espera general"
+   ],
+   "answer": 1,
+   "explain": "La Zona IV es la sala del resonador: se ingresa solo desde la Zona III, con el cribado completo y bajo supervisión directa del personal de RM."
+  },
+  {
+   "id": "rm-006",
+   "topic": "rm",
+   "level": 1,
+   "q": "¿Qué tejido suprime la secuencia STIR?",
+   "options": [
+    "La grasa",
+    "La sangre circulante",
+    "El líquido libre",
+    "El músculo"
+   ],
+   "answer": 0,
+   "explain": "STIR usa un tiempo de inversión corto que anula la grasa. El líquido y el edema quedan muy brillantes, por eso es muy sensible para el edema óseo."
+  },
+  {
+   "id": "rm-007",
+   "topic": "rm",
+   "level": 1,
+   "q": "¿Cuáles son las fuentes de riesgo propias de la RM?",
+   "options": [
+    "El campo magnético estático, el ultrasonido y la radiación gamma",
+    "La radiación ionizante, los gradientes y la radiofrecuencia",
+    "La radiación dispersa, el campo magnético y el ruido acústico",
+    "El campo magnético estático, los gradientes y la radiofrecuencia"
+   ],
+   "answer": 3,
+   "explain": "La RM no usa radiación ionizante. Sus riesgos son la atracción de objetos ferromagnéticos, la estimulación nerviosa y el ruido de los gradientes, y el calentamiento por radiofrecuencia."
+  },
+  {
+   "id": "rm-008",
+   "topic": "rm",
+   "level": 2,
+   "q": "¿Cómo se ve un infarto cerebral agudo en difusión?",
+   "options": [
+    "Hiperintenso en DWI e hipointenso en el mapa ADC",
+    "Hipointenso en DWI e hipointenso en el mapa ADC",
+    "Hipointenso en DWI e hiperintenso en el mapa ADC",
+    "Hiperintenso en DWI e hiperintenso en el mapa ADC"
+   ],
+   "answer": 0,
+   "explain": "El edema citotóxico restringe el movimiento del agua: brilla en DWI y cae en el ADC. Si brilla en ambos, se trata del efecto T2 y no de una restricción verdadera."
+  },
+  {
+   "id": "rm-009",
+   "topic": "rm",
+   "level": 2,
+   "q": "¿Por qué no se usa STIR para la supresión grasa después de inyectar gadolinio?",
+   "options": [
+    "Porque produce artefactos de susceptibilidad en los vasos",
+    "Porque anula todo tejido de T1 corto, incluido el que realzó",
+    "Porque aumenta demasiado el SAR en los pacientes inyectados",
+    "Porque el gadolinio alarga el T1 de la grasa y la supresión falla"
+   ],
+   "answer": 1,
+   "explain": "STIR anula por T1, no por frecuencia. El tejido que captó gadolinio acorta su T1 hasta parecerse al de la grasa y puede quedar suprimido. Con contraste se usa saturación espectral o Dixon."
+  },
+  {
+   "id": "rm-010",
+   "topic": "rm",
+   "level": 2,
+   "q": "¿Qué es un quench?",
+   "options": [
+    "La pérdida brusca de la superconductividad, con evaporación del helio",
+    "La descarga eléctrica de una bobina de superficie mal conectada",
+    "La interrupción de una secuencia por exceso de SAR en el paciente",
+    "El apagado programado de los gradientes al terminar la jornada"
+   ],
+   "answer": 0,
+   "explain": "En el quench el helio líquido hierve y sale por el conducto de evacuación mientras el campo cae. Si el helio entra a la sala desplaza el oxígeno: hay que evacuar al paciente y al personal de inmediato."
+  },
+  {
+   "id": "rm-011",
+   "topic": "rm",
+   "level": 2,
+   "q": "Un paciente sufre un paro cardiorrespiratorio dentro de la sala del resonador. ¿Qué se hace primero?",
+   "options": [
+    "Activar el quench y reanimarlo dentro de la sala",
+    "Sacarlo de la sala del imán y reanimarlo afuera",
+    "Terminar la secuencia en curso y luego pedir ayuda",
+    "Ingresar el carro de paro y reanimarlo sobre la camilla"
+   ],
+   "answer": 1,
+   "explain": "El carro de paro, el desfibrilador y los tubos de oxígeno comunes son ferromagnéticos y no pueden entrar a la Zona IV. Se inicia la asistencia básica mientras se retira al paciente y se reanima fuera de la sala."
+  },
+  {
+   "id": "rm-012",
+   "topic": "rm",
+   "level": 2,
+   "q": "¿Qué medida previene las quemaduras por radiofrecuencia?",
+   "options": [
+    "Evitar el contacto piel con piel y los cables enrollados o cruzados",
+    "Usar siempre la bobina de mayor tamaño que esté disponible",
+    "Cubrir al paciente con mantas gruesas para aislarlo del túnel",
+    "Pedirle que cruce los brazos sobre el pecho y junte los tobillos"
+   ],
+   "answer": 0,
+   "explain": "La RF induce corrientes en circuitos cerrados: manos juntas, tobillos cruzados, piel contra la pared del túnel o cables en lazo. Se usan almohadillas aislantes y los cables se llevan rectos."
+  },
+  {
+   "id": "rm-013",
+   "topic": "rm",
+   "level": 2,
+   "q": "¿Qué significa que un implante sea «RM condicional»?",
+   "options": [
+    "Que es seguro solo si se cumplen las condiciones que fija el fabricante",
+    "Que es seguro siempre que hayan pasado más de seis semanas desde la cirugía",
+    "Que es seguro en cualquier resonador y con cualquier secuencia",
+    "Que es seguro únicamente en los equipos abiertos de bajo campo magnético"
+   ],
+   "answer": 0,
+   "explain": "Las condiciones incluyen la intensidad del campo, el gradiente espacial, el SAR máximo y la región a estudiar. Hay que leerlas y verificarlas para el equipo propio antes de cada estudio."
+  },
+  {
+   "id": "rm-014",
+   "topic": "rm",
+   "level": 2,
+   "q": "¿Qué combinación de parámetros pondera una secuencia espín eco en T1?",
+   "options": [
+    "TR corto y TE largo",
+    "TR largo y TE largo",
+    "TR largo y TE corto",
+    "TR corto y TE corto"
+   ],
+   "answer": 3,
+   "explain": "TR corto resalta las diferencias de T1 y TE corto minimiza el peso del T2. TR largo con TE largo da T2, y TR largo con TE corto, densidad protónica."
+  },
+  {
+   "id": "rm-015",
+   "topic": "rm",
+   "level": 2,
+   "q": "En un axial aparece anatomía de fuera del FOV «doblada» sobre el lado opuesto de la imagen. ¿Cómo se corrige?",
+   "options": [
+    "Aumentando el TE o reduciendo el ancho de banda",
+    "Reduciendo el FOV o aumentando el espesor de corte",
+    "Agregando saturación grasa o aumentando el NEX",
+    "Agrandando el FOV o activando el sobremuestreo de fase"
+   ],
+   "answer": 3,
+   "explain": "Es el aliasing: el tejido que queda fuera del FOV en la dirección de fase se codifica mal y se pliega. También ayuda poner la fase en el eje más angosto de la anatomía."
+  },
+  {
+   "id": "rm-016",
+   "topic": "rm",
+   "level": 2,
+   "q": "¿Por qué las secuencias eco de gradiente T2* y SWI detectan bien microhemorragias y calcio?",
+   "options": [
+    "Porque anulan la señal del líquido cefalorraquídeo",
+    "Porque tienen la mayor resolución espacial en el plano",
+    "Porque son muy sensibles a la susceptibilidad magnética",
+    "Porque suprimen por completo la señal de la grasa"
+   ],
+   "answer": 2,
+   "explain": "Al no tener pulso de refocalización de 180°, no corrigen las inhomogeneidades locales del campo: la hemosiderina y el calcio producen caídas de señal muy visibles."
+  },
+  {
+   "id": "rm-017",
+   "topic": "rm",
+   "level": 3,
+   "q": "El equipo avisa que la secuencia supera el límite de SAR. ¿Qué ajuste lo reduce?",
+   "options": [
+    "Agregar pulsos de saturación grasa",
+    "Aumentar el TR o reducir el número de cortes",
+    "Aumentar el ángulo de refocalización",
+    "Acortar el TR o aumentar el factor turbo"
+   ],
+   "answer": 1,
+   "explain": "El SAR depende de la cantidad de energía de RF por unidad de tiempo. Baja con TR más largo, menos cortes, menor factor turbo, ángulos de refocalización menores o secuencias eco de gradiente."
+  },
+  {
+   "id": "rm-018",
+   "topic": "rm",
+   "level": 3,
+   "q": "¿Qué ocurre al duplicar el número de adquisiciones (NEX)?",
+   "options": [
+    "Se duplica el tiempo y mejora la resolución espacial en el plano",
+    "El tiempo no cambia y la relación señal-ruido mejora cerca de un 40 %",
+    "Se duplica el tiempo y la relación señal-ruido mejora cerca de un 40 %",
+    "Se duplica el tiempo y la relación señal-ruido también se duplica"
+   ],
+   "answer": 2,
+   "explain": "La relación señal-ruido crece con la raíz cuadrada del NEX: duplicarlo cuesta el doble de tiempo y rinde solo un 41 % más de señal-ruido."
+  },
+  {
+   "id": "rm-019",
+   "topic": "rm",
+   "level": 3,
+   "q": "En una rodilla con tornillos metálicos la saturación grasa espectral falla. ¿Qué alternativa conviene?",
+   "options": [
+    "La misma secuencia con TE más largo y menor ancho de banda",
+    "La misma secuencia con FOV más grande y cortes más gruesos",
+    "Eco de gradiente T2*, que tolera mejor la presencia de metal",
+    "STIR o Dixon, que toleran mejor la inhomogeneidad del campo"
+   ],
+   "answer": 3,
+   "explain": "La saturación espectral necesita un campo muy homogéneo y el metal lo distorsiona. STIR suprime por T1 y es poco sensible a ese problema; el eco de gradiente empeora el artefacto."
+  },
+  {
+   "id": "rm-020",
+   "topic": "rm",
+   "level": 3,
+   "q": "Un paciente con marcapasos llega con orden de RM de cerebro. ¿Cuál es la conducta correcta?",
+   "options": [
+    "Ingresarlo con monitoreo de oximetría y la secuencia más corta que esté disponible",
+    "Ingresarlo si el estudio es de cerebro, porque el tórax queda fuera de la bobina",
+    "Ingresarlo si el marcapasos tiene más de seis semanas de implantado y el paciente está estable",
+    "No ingresarlo hasta verificar que el sistema es RM condicional y que se cumplen sus condiciones"
+   ],
+   "answer": 3,
+   "explain": "Un marcapasos es una contraindicación salvo que el generador y los cables sean RM condicionales, verificados con documentación. Aun así requiere el circuito institucional: programación previa por cardiología y monitoreo."
+  },
+  {
+   "id": "pro-001",
+   "topic": "proteccion",
+   "level": 1,
+   "q": "¿Qué significa el principio ALARA?",
+   "options": [
+    "Repetir el estudio hasta lograr la mejor imagen posible",
+    "Mantener las dosis siempre por debajo del límite anual del público",
+    "Usar en todos los casos la dosis mínima absoluta del equipo",
+    "Mantener las dosis tan bajas como sea razonablemente posible"
+   ],
+   "answer": 3,
+   "explain": "ALARA es la optimización: la menor dosis compatible con una imagen diagnóstica. No es la dosis mínima absoluta, porque una placa subexpuesta que se repite termina siendo más dosis."
+  },
+  {
+   "id": "pro-002",
+   "topic": "proteccion",
+   "level": 1,
+   "q": "¿Cuáles son los tres principios de la protección radiológica según la ICRP?",
+   "options": [
+    "Justificación, optimización y limitación de dosis",
+    "Colimación, filtración y blindaje del haz primario",
+    "Tiempo, distancia y blindaje",
+    "Identificación, justificación y registro de dosis"
+   ],
+   "answer": 0,
+   "explain": "Justificación (más beneficio que riesgo), optimización (ALARA) y limitación de dosis para trabajadores y público. Tiempo, distancia y blindaje son las herramientas prácticas para aplicarlos."
+  },
+  {
+   "id": "pro-003",
+   "topic": "proteccion",
+   "level": 1,
+   "q": "¿Cuáles son las tres herramientas básicas para reducir la exposición del personal?",
+   "options": [
+    "Menos tiempo, más distancia y blindaje",
+    "Más filtración, más parrilla y más distancia",
+    "Menos kV, más mAs y colimación",
+    "Menos tiempo, menos distancia y dosimetría"
+   ],
+   "answer": 0,
+   "explain": "La dosis es proporcional al tiempo, cae con el cuadrado de la distancia y se atenúa con barreras: biombo, delantal, protector tiroideo y gafas."
+  },
+  {
+   "id": "pro-004",
+   "topic": "proteccion",
+   "level": 1,
+   "q": "Según la ICRP, ¿cuál es el límite de dosis efectiva para un trabajador expuesto?",
+   "options": [
+    "5 mSv por año promediados en 10 años, sin superar 20 mSv en un año",
+    "1 mSv por año, sin posibilidad de promediar entre distintos años",
+    "50 mSv por año promediados en 5 años, sin superar 100 mSv en un año",
+    "20 mSv por año promediados en 5 años, sin superar 50 mSv en un año"
+   ],
+   "answer": 3,
+   "explain": "La ICRP recomienda 100 mSv en 5 años (20 mSv/año en promedio) con un máximo de 50 mSv en un solo año. El texto vigente para cada instalación se confirma con el responsable de protección radiológica."
+  },
+  {
+   "id": "pro-005",
+   "topic": "proteccion",
+   "level": 1,
+   "q": "Según la ICRP, ¿cuál es el límite anual de dosis efectiva para el público?",
+   "options": [
+    "20 mSv",
+    "1 mSv",
+    "5 mSv",
+    "50 mSv"
+   ],
+   "answer": 1,
+   "explain": "El límite para el público es 1 mSv por año, veinte veces menor que el promedio anual del trabajador expuesto. No incluye la radiación natural ni las exposiciones médicas como paciente."
+  },
+  {
+   "id": "pro-006",
+   "topic": "proteccion",
+   "level": 1,
+   "q": "En una sala de Rx o en quirófano, ¿cuál es la principal fuente de exposición del personal?",
+   "options": [
+    "La radiación residual del receptor de imagen",
+    "El haz primario reflejado en las paredes",
+    "La radiación de fuga de la coraza del tubo",
+    "La radiación dispersa que sale del paciente"
+   ],
+   "answer": 3,
+   "explain": "El paciente es la fuente de dispersa: por eso la distancia se toma respecto del paciente, y colimar reduce también la dosis del equipo de trabajo."
+  },
+  {
+   "id": "pro-007",
+   "topic": "proteccion",
+   "level": 1,
+   "q": "¿Cuál de estas afirmaciones sobre el dosímetro personal es correcta?",
+   "options": [
+    "Es personal e intransferible y se usa durante toda la jornada con radiación",
+    "Puede compartirse entre colegas que trabajan en el mismo turno y sala",
+    "Se deja colgado en la sala de rayos para registrar la dosis del ambiente",
+    "Se usa solamente durante los procedimientos con arco en C en quirófano"
+   ],
+   "answer": 0,
+   "explain": "El dosímetro estima la dosis de una sola persona. Se usa siempre en el mismo lugar del tronco, según indique el servicio de dosimetría, y no se deja dentro de la sala."
+  },
+  {
+   "id": "pro-008",
+   "topic": "proteccion",
+   "level": 1,
+   "q": "Con el equipo portátil, ¿qué conducta es correcta al momento de disparar?",
+   "options": [
+    "Avisar, alejarse 2 m o más con todo el cable y usar delantal plomado",
+    "Disparar desde el pie de la cama sin delantal si el estudio es de tórax",
+    "Disparar sin avisar para no demorar el trabajo de la sala de internación",
+    "Avisar y quedarse junto al paciente con delantal para sostener el chasis"
+   ],
+   "answer": 0,
+   "explain": "Se avisa en voz alta, se da tiempo a que se aleje quien no sea imprescindible y se usa toda la longitud del cable disparador, con delantal y fuera de la dirección del haz."
+  },
+  {
+   "id": "pro-009",
+   "topic": "proteccion",
+   "level": 2,
+   "q": "Si te alejás de 1 m a 2 m del paciente durante la fluoroscopía, la tasa de dosis que recibís baja aproximadamente al:",
+   "options": [
+    "25 %",
+    "10 %",
+    "50 %",
+    "75 %"
+   ],
+   "answer": 0,
+   "explain": "Por la ley del inverso del cuadrado, al duplicar la distancia la dosis cae a un cuarto. A 3 m baja a cerca del 11 %."
+  },
+  {
+   "id": "pro-010",
+   "topic": "proteccion",
+   "level": 2,
+   "q": "Según la ICRP (declaración de 2011), ¿cuál es el límite ocupacional de dosis equivalente en cristalino?",
+   "options": [
+    "20 mSv por año promediados en 5 años, sin superar 50 mSv en un año",
+    "1 mSv por año, igual que el límite de dosis efectiva del público",
+    "150 mSv por año, sin posibilidad de promediar entre distintos años",
+    "500 mSv por año, igual que el límite para piel y extremidades"
+   ],
+   "answer": 0,
+   "explain": "La ICRP redujo el límite de 150 a 20 mSv por año al comprobar que las opacidades del cristalino aparecen con dosis menores que las supuestas. De ahí la importancia de las gafas plomadas en fluoroscopía."
+  },
+  {
+   "id": "pro-011",
+   "topic": "proteccion",
+   "level": 2,
+   "q": "En una proyección vertical con arco en C, ¿cuál es la disposición recomendada?",
+   "options": [
+    "Tubo debajo de la mesa e intensificador arriba, lejos del paciente",
+    "Tubo arriba de la mesa e intensificador abajo, cerca del paciente",
+    "Tubo arriba de la mesa e intensificador abajo, lejos del paciente",
+    "Tubo debajo de la mesa e intensificador arriba, cerca del paciente"
+   ],
+   "answer": 3,
+   "explain": "La dispersa es más intensa del lado por donde el haz entra al paciente. Con el tubo abajo esa retrodispersión va hacia el piso y las piernas, no hacia la cabeza y el cuello del equipo."
+  },
+  {
+   "id": "pro-012",
+   "topic": "proteccion",
+   "level": 2,
+   "q": "En una proyección lateral con arco en C, ¿de qué lado conviene ubicarse?",
+   "options": [
+    "Del lado del intensificador o detector",
+    "En la línea del haz, detrás del tubo",
+    "Del lado del tubo de rayos X",
+    "Es indistinto si se usa delantal"
+   ],
+   "answer": 0,
+   "explain": "La retrodispersión es mayor del lado del tubo, por donde entra el haz. Del lado del receptor la dosis es varias veces menor."
+  },
+  {
+   "id": "pro-013",
+   "topic": "proteccion",
+   "level": 2,
+   "q": "¿Qué límite de dosis se aplica al paciente en una exposición médica?",
+   "options": [
+    "El mismo que al público: 1 mSv por año sumando todos sus estudios",
+    "El mismo que al trabajador expuesto: 20 mSv por año en promedio",
+    "Ninguno: rigen la justificación, la optimización y los niveles de referencia",
+    "Uno propio de 50 mSv por año, fijado por separado para cada modalidad de imagen"
+   ],
+   "answer": 2,
+   "explain": "Los límites de dosis no se aplican a los pacientes, porque podrían impedir un estudio necesario. La protección se basa en que el estudio esté justificado y optimizado, usando los niveles de referencia como guía."
+  },
+  {
+   "id": "pro-014",
+   "topic": "proteccion",
+   "level": 2,
+   "q": "¿Cómo se guarda un delantal plomado para que conserve su protección?",
+   "options": [
+    "Enrollado y apretado sobre una repisa del depósito",
+    "Colgado en su percha o soporte, sin doblarlo",
+    "Apoyado sobre el respaldo de una silla de la sala",
+    "Doblado en cuatro dentro de un armario"
+   ],
+   "answer": 1,
+   "explain": "Los dobleces producen fisuras en la lámina atenuante. Los delantales se cuelgan y se controlan periódicamente, de forma visual y con radioscopía o radiografía."
+  },
+  {
+   "id": "pro-015",
+   "topic": "proteccion",
+   "level": 2,
+   "q": "¿Qué diferencia a los efectos deterministas de los estocásticos?",
+   "options": [
+    "Los deterministas no tienen umbral y su gravedad no depende de la dosis",
+    "Los estocásticos solo aparecen por encima de 2 Gy en la piel",
+    "Los deterministas tienen umbral y su gravedad aumenta con la dosis",
+    "Los estocásticos tienen umbral y su gravedad aumenta con la dosis"
+   ],
+   "answer": 2,
+   "explain": "Los deterministas (eritema, cataratas) aparecen por encima de un umbral. En los estocásticos (cáncer, efectos hereditarios) lo que aumenta con la dosis es la probabilidad, sin umbral demostrado."
+  },
+  {
+   "id": "pro-016",
+   "topic": "proteccion",
+   "level": 2,
+   "q": "¿En qué unidad se expresa la dosis efectiva?",
+   "options": [
+    "Sievert (Sv)",
+    "Culombio por kilogramo (C/kg)",
+    "Becquerel (Bq)",
+    "Gray (Gy)"
+   ],
+   "answer": 0,
+   "explain": "El gray mide la dosis absorbida. El sievert se usa para la dosis equivalente y la efectiva, que ponderan el tipo de radiación y la sensibilidad de cada órgano."
+  },
+  {
+   "id": "pro-017",
+   "topic": "proteccion",
+   "level": 3,
+   "q": "Según la ICRP 103, ¿qué criterio se aplica a una trabajadora que declara su embarazo?",
+   "options": [
+    "La trabajadora debe ser retirada de toda tarea con radiaciones hasta el final de la lactancia",
+    "La dosis efectiva de la trabajadora no debe superar aproximadamente 20 mSv en el resto del embarazo",
+    "La dosis adicional al embrión o feto no debe superar aproximadamente 1 mSv en el resto del embarazo",
+    "La trabajadora mantiene los límites ocupacionales habituales si usa un delantal de 0,5 mm"
+   ],
+   "answer": 2,
+   "explain": "Desde la declaración, el feto recibe una protección comparable a la del público. No implica dejar de trabajar: se revisa el puesto y suele reasignarse fuera de fluoroscopía, quirófano y portátiles."
+  },
+  {
+   "id": "pro-018",
+   "topic": "proteccion",
+   "level": 3,
+   "q": "En fluoroscopía, ¿qué ajuste reduce la dosis de forma casi proporcional?",
+   "options": [
+    "Alejar el intensificador de imagen del paciente",
+    "Bajar la frecuencia de pulsos por segundo",
+    "Activar la magnificación electrónica",
+    "Abrir la colimación hasta el campo completo"
+   ],
+   "answer": 1,
+   "explain": "Pasar de 15 a 7,5 pulsos por segundo reduce la dosis a cerca de la mitad, con una imagen algo menos fluida. Se suma al uso de disparos cortos y de la última imagen retenida."
+  },
+  {
+   "id": "pro-019",
+   "topic": "proteccion",
+   "level": 3,
+   "q": "¿Qué efecto tiene la magnificación electrónica del arco en C sobre la dosis?",
+   "options": [
+    "No modifica la dosis; solo cambia el tamaño en el monitor",
+    "Aumenta la tasa de dosis en la piel del paciente",
+    "Reduce la radiación dispersa hacia el personal",
+    "Reduce la tasa de dosis porque el campo es menor"
+   ],
+   "answer": 1,
+   "explain": "Al usar un campo de entrada más chico, el equipo sube la tasa de dosis para mantener el brillo. Cuando alcanza, conviene el zoom digital sobre la última imagen retenida."
+  },
+  {
+   "id": "pro-020",
+   "topic": "proteccion",
+   "level": 3,
+   "q": "¿Qué geometría del arco en C reduce la dosis en piel del paciente y la dispersa?",
+   "options": [
+    "Tubo cerca del paciente y receptor también cerca",
+    "Tubo lejos del paciente y receptor lo más cerca posible",
+    "Tubo cerca del paciente y receptor lo más lejos posible",
+    "Tubo y receptor a la misma distancia del paciente"
+   ],
+   "answer": 1,
+   "explain": "Alejar el tubo reduce la dosis de entrada en piel; acercar el receptor capta más haz útil, reduce la magnificación y hace de barrera para la dispersa."
+  },
+  {
+   "id": "con-001",
+   "topic": "contraste",
+   "level": 1,
+   "q": "Antes de un contraste yodado endovenoso, ¿con qué parámetro se evalúa el riesgo renal?",
+   "options": [
+    "Con el recuento de plaquetas y el coagulograma",
+    "Con el valor de urea en sangre de la última semana",
+    "Con la glucemia en ayunas del día del estudio",
+    "Con la tasa de filtrado glomerular estimada (TFGe)"
+   ],
+   "answer": 3,
+   "explain": "La TFGe se calcula a partir de la creatinina, la edad y el sexo, y refleja la función renal mejor que la creatinina sola."
+  },
+  {
+   "id": "con-002",
+   "topic": "contraste",
+   "level": 1,
+   "q": "Durante la inyección el paciente refiere dolor y ardor en el sitio de punción, y ves tumefacción. ¿Qué hacés primero?",
+   "options": [
+    "Retirar el acceso sin avisar al médico",
+    "Bajar el caudal y completar la inyección",
+    "Detener la inyección de inmediato",
+    "Terminar la adquisición y revisar después"
+   ],
+   "answer": 2,
+   "explain": "Ante la sospecha de extravasación se detiene la inyección. Después se evalúa el miembro, se avisa al médico radiólogo, se eleva el brazo y se registra el evento."
+  },
+  {
+   "id": "con-003",
+   "topic": "contraste",
+   "level": 1,
+   "q": "¿Cuál es el principal factor de riesgo de una reacción alérgica-símil al contraste yodado?",
+   "options": [
+    "El antecedente de hipertensión arterial en tratamiento",
+    "El uso de antisépticos con yodo sobre la piel del paciente",
+    "Una reacción previa a un contraste de la misma clase",
+    "La alergia a los mariscos o al pescado"
+   ],
+   "answer": 2,
+   "explain": "El antecedente de reacción previa es lo que más aumenta el riesgo y siempre se informa al médico. La alergia a mariscos o a la povidona yodada no contraindica el contraste."
+  },
+  {
+   "id": "con-004",
+   "topic": "contraste",
+   "level": 1,
+   "q": "¿Qué efecto tiene el gadolinio sobre la imagen de RM?",
+   "options": [
+    "Acorta el T2: lo que capta se ve hiperintenso en T2",
+    "Acorta el T1: lo que capta se ve hiperintenso en T1",
+    "Alarga el T1: lo que capta se ve hipointenso en T1",
+    "Aumenta la densidad protónica del tejido que lo capta"
+   ],
+   "answer": 1,
+   "explain": "El gadolinio es paramagnético y acorta la relajación T1 de los protones vecinos. No se ve el gadolinio en sí, sino su efecto sobre el agua."
+  },
+  {
+   "id": "con-005",
+   "topic": "contraste",
+   "level": 1,
+   "q": "¿Cuándo se retira el acceso venoso después de un estudio con contraste?",
+   "options": [
+    "Antes de sacar al paciente de la camilla",
+    "Al terminar el período de observación",
+    "Apenas termina la inyección del contraste",
+    "Cuando el paciente lo pide, sin demora"
+   ],
+   "answer": 1,
+   "explain": "El acceso es la vía para tratar una reacción, y la mayoría de las reacciones agudas ocurre en los primeros minutos. Se mantiene durante la observación, habitualmente 15–30 minutos."
+  },
+  {
+   "id": "con-006",
+   "topic": "contraste",
+   "level": 1,
+   "q": "Tras la inyección el paciente presenta unas pocas ronchas con picazón, sin dificultad respiratoria. ¿Qué corresponde?",
+   "options": [
+    "Administrarle adrenalina intramuscular sin esperar la indicación",
+    "No dejarlo solo, controlar signos vitales, avisar al médico y observarlo",
+    "Darle el alta enseguida, porque las reacciones leves ceden solas",
+    "Retirarle el acceso venoso y enviarlo a la guardia por sus medios"
+   ],
+   "answer": 1,
+   "explain": "Es una reacción leve, que en general no requiere tratamiento, pero puede progresar. Se observa al menos 20–30 minutos con el acceso permeable y se registra para futuros estudios."
+  },
+  {
+   "id": "con-007",
+   "topic": "contraste",
+   "level": 1,
+   "q": "¿Qué se verifica antes de conectar la bomba inyectora al acceso venoso?",
+   "options": [
+    "Retorno venoso y prueba con solución fisiológica, mirando el sitio de punción",
+    "Que el contraste esté recién sacado de la heladera y bien agitado",
+    "Que el límite de presión de la inyectora esté desactivado por completo",
+    "Que el paciente haya orinado y tenga la vejiga completamente vacía"
+   ],
+   "answer": 0,
+   "explain": "Probar el acceso con solución fisiológica detecta una vía mal ubicada antes de inyectar el contraste a presión. También se purga todo el aire de la jeringa y la tubuladura."
+  },
+  {
+   "id": "con-008",
+   "topic": "contraste",
+   "level": 2,
+   "q": "Según las guías ACR/ESUR, ¿a partir de qué TFGe se considera al paciente de riesgo para contraste yodado endovenoso?",
+   "options": [
+    "Menor de 30 ml/min/1,73 m²",
+    "Menor de 15 ml/min/1,73 m²",
+    "Menor de 90 ml/min/1,73 m²",
+    "Menor de 60 ml/min/1,73 m²"
+   ],
+   "answer": 0,
+   "explain": "Con TFGe menor de 30 (sin diálisis) o con lesión renal aguda el médico evalúa la necesidad del contraste, las alternativas y la hidratación. Cada servicio puede tener un protocolo más conservador."
+  },
+  {
+   "id": "con-009",
+   "topic": "contraste",
+   "level": 2,
+   "q": "Paciente que toma metformina, con TFGe de 65 y TC con contraste endovenoso. Según las guías ACR/ESUR:",
+   "options": [
+    "Debe suspenderla 48 horas antes del estudio",
+    "No hace falta suspender la metformina",
+    "Debe suspenderla una semana después del estudio",
+    "No puede recibir contraste yodado endovenoso"
+   ],
+   "answer": 1,
+   "explain": "Con TFGe de 30 o más, sin lesión renal aguda y por vía endovenosa, las guías no indican suspenderla. La decisión es médica y muchos servicios mantienen protocolos más conservadores, que hay que respetar."
+  },
+  {
+   "id": "con-010",
+   "topic": "contraste",
+   "level": 2,
+   "q": "Cuando corresponde suspender la metformina por el contraste yodado, ¿cuándo se reinicia según las guías?",
+   "options": [
+    "Al día siguiente, sin necesidad de ningún control",
+    "A los 7 días, luego de un nuevo control de glucemia",
+    "A las 6 horas, si el paciente toleró bien la comida",
+    "A las 48 horas, si la función renal no se modificó"
+   ],
+   "answer": 3,
+   "explain": "Con TFGe menor de 30, lesión renal aguda o inyección intraarterial con primer paso renal, se suspende desde el estudio y se reinicia a las 48 horas con función renal estable, por indicación médica."
+  },
+  {
+   "id": "con-011",
+   "topic": "contraste",
+   "level": 2,
+   "q": "Después de detener la inyección por una extravasación, ¿qué medidas siguen?",
+   "options": [
+    "Reinyectar por el mismo acceso con un caudal más bajo y vigilar la presión",
+    "Masajear la zona con fuerza para dispersar el contraste en el tejido",
+    "Evaluar el miembro, avisar al médico, elevarlo y aplicar compresas",
+    "Colocar un vendaje compresivo y un lazo por encima del codo"
+   ],
+   "answer": 2,
+   "explain": "Se controla la extensión, la sensibilidad, la movilidad y el relleno capilar; se eleva el miembro y se aplican compresas según el protocolo. Se registra el volumen estimado y se dan pautas de alarma."
+  },
+  {
+   "id": "con-012",
+   "topic": "contraste",
+   "level": 2,
+   "q": "Tras una extravasación, ¿qué hallazgos obligan a una interconsulta quirúrgica urgente?",
+   "options": [
+    "Gusto metálico, náuseas y sensación de calor generalizado durante la inyección",
+    "Enrojecimiento leve y sensación de frío en el sitio de punción, sin dolor",
+    "Hematoma pequeño y molestia al flexionar el codo",
+    "Dolor progresivo, ampollas, hormigueo o disminución del relleno capilar"
+   ],
+   "answer": 3,
+   "explain": "Son signos de compromiso de la piel o de síndrome compartimental. El gusto metálico y el calor son efectos normales del contraste, no de la extravasación."
+  },
+  {
+   "id": "con-013",
+   "topic": "contraste",
+   "level": 2,
+   "q": "En una reacción anafiláctica grave al contraste, ¿cuál es el tratamiento de primera línea?",
+   "options": [
+    "Solución fisiológica endovenosa a goteo lento",
+    "Adrenalina intramuscular, indicada por el médico",
+    "Antihistamínico por vía oral, indicado por el médico",
+    "Corticoide endovenoso como único tratamiento"
+   ],
+   "answer": 1,
+   "explain": "La adrenalina intramuscular en la cara anterolateral del muslo es la primera línea de la anafilaxia. A la técnica le toca pedir ayuda, activar el código de emergencia, mantener el acceso y acercar el carro de paro."
+  },
+  {
+   "id": "con-014",
+   "topic": "contraste",
+   "level": 2,
+   "q": "Para una angio-TC con caudal de 4–5 ml/s, ¿qué acceso venoso se prefiere?",
+   "options": [
+    "Calibre 18–20 G en una vena antecubital o del antebrazo",
+    "Cualquier calibre, si se sube el límite de presión",
+    "Calibre 22 G en una vena de la muñeca o del pie",
+    "Calibre 24 G en una vena del dorso de la mano"
+   ],
+   "answer": 0,
+   "explain": "Los caudales altos requieren un catéter de calibre suficiente en una vena grande. Las venas de la mano, la muñeca o el pie tienen más riesgo de extravasación y exigen caudales menores."
+  },
+  {
+   "id": "con-015",
+   "topic": "contraste",
+   "level": 2,
+   "q": "¿Cuál es el criterio general sobre el gadolinio en la paciente embarazada?",
+   "options": [
+    "Se usa sin restricciones, porque no atraviesa la placenta",
+    "Se usa a mitad de dosis durante el primer trimestre",
+    "Se reemplaza de rutina por contraste yodado endovenoso",
+    "Se evita; solo se usa si el médico lo considera imprescindible"
+   ],
+   "answer": 3,
+   "explain": "El gadolinio atraviesa la placenta y pasa al líquido amniótico. La RM sin contraste puede hacerse con indicación médica; el gadolinio queda para casos excepcionales."
+  },
+  {
+   "id": "con-016",
+   "topic": "contraste",
+   "level": 2,
+   "q": "Ante la sospecha de perforación del tubo digestivo, ¿qué contraste oral está contraindicado?",
+   "options": [
+    "El yodado diluido en agua",
+    "El sulfato de bario",
+    "El agua como contraste neutro",
+    "El yodado hidrosoluble"
+   ],
+   "answer": 1,
+   "explain": "El bario fuera de la luz intestinal produce peritonitis o mediastinitis graves. Si puede haber perforación se usa contraste yodado hidrosoluble."
+  },
+  {
+   "id": "con-017",
+   "topic": "contraste",
+   "level": 3,
+   "q": "¿En qué situación es mayor el riesgo de fibrosis sistémica nefrogénica por gadolinio?",
+   "options": [
+    "Agentes lineales en pacientes con TFGe menor de 30, diálisis o lesión renal aguda",
+    "Cualquier agente en pacientes que recibieron contraste yodado ese mismo día",
+    "Cualquier agente en pacientes con antecedente de asma o de alergias múltiples",
+    "Agentes macrocíclicos en pacientes con función renal normal y dosis única"
+   ],
+   "answer": 0,
+   "explain": "La fibrosis sistémica nefrogénica se asoció a los quelatos lineales menos estables en insuficiencia renal grave. Con los macrocíclicos el riesgo es extremadamente bajo, pero la indicación en esos pacientes es médica."
+  },
+  {
+   "id": "con-018",
+   "topic": "contraste",
+   "level": 3,
+   "q": "Un paciente con reacción previa al contraste viene con premedicación indicada. ¿Qué es correcto?",
+   "options": [
+    "Inyectar sin observación posterior, porque la premedicación elimina el riesgo de reacción",
+    "Omitir el cuestionario previo, porque el antecedente ya fue evaluado por el médico",
+    "Verificar que la cumplió y mantener la vigilancia, porque reduce el riesgo pero no lo elimina",
+    "Duplicar el caudal de inyección para acortar el tiempo de exposición al contraste"
+   ],
+   "answer": 2,
+   "explain": "Hay reacciones a pesar de la premedicación. La indica el médico, no reemplaza la preparación para tratar una reacción y, cuando se puede, se cambia además a un contraste distinto."
+  },
+  {
+   "id": "con-019",
+   "topic": "contraste",
+   "level": 3,
+   "q": "Un paciente tiene un PICC como único acceso y el estudio requiere bomba inyectora. ¿Qué corresponde?",
+   "options": [
+    "Usarlo solo si está rotulado como apto para inyección a presión, respetando sus límites",
+    "Usarlo con el caudal del protocolo y el límite de presión en el máximo",
+    "No usarlo nunca, ni siquiera para una inyección manual lenta",
+    "Usarlo siempre, porque las vías centrales toleran cualquier caudal y presión"
+   ],
+   "answer": 0,
+   "explain": "Los catéteres no aptos pueden romperse con la presión de la bomba. Si no es apto, se hace inyección manual o se coloca un acceso periférico, según indique el médico."
+  },
+  {
+   "id": "con-020",
+   "topic": "contraste",
+   "level": 3,
+   "q": "Paciente en diálisis crónica sin función renal residual que necesita TC con contraste yodado. Según las guías ACR/ESUR:",
+   "options": [
+    "Puede recibirlo solo a mitad de dosis y con inyección manual",
+    "Puede recibirlo solo si se dializa dentro de la primera hora posterior al estudio",
+    "Puede recibirlo y no hace falta adelantar la diálisis solo por el contraste",
+    "No puede recibirlo en ningún caso, por el riesgo de daño renal"
+   ],
+   "answer": 2,
+   "explain": "Sin función renal residual no hay riñón que proteger, y las guías no exigen una sesión extra o adelantada. La indicación y el volumen los define el médico."
+  },
+  {
+   "id": "ana-001",
+   "topic": "anatomia",
+   "level": 1,
+   "q": "¿Cuál es el hueso del carpo que se fractura con más frecuencia?",
+   "options": [
+    "El escafoides",
+    "El pisiforme",
+    "El trapecio",
+    "El semilunar"
+   ],
+   "answer": 0,
+   "explain": "El escafoides se fractura típicamente al caer sobre la mano extendida. Como el trazo puede no verse en las proyecciones básicas, existe una proyección específica con desviación cubital."
+  },
+  {
+   "id": "ana-002",
+   "topic": "anatomia",
+   "level": 1,
+   "q": "En un tórax PA normal, ¿qué hemidiafragma suele estar más alto?",
+   "options": [
+    "El izquierdo, por la cámara gástrica",
+    "El izquierdo, por la presencia del corazón",
+    "Ninguno: están siempre a la misma altura",
+    "El derecho, por la presencia del hígado"
+   ],
+   "answer": 3,
+   "explain": "El hemidiafragma derecho queda habitualmente algo más alto que el izquierdo porque el hígado está debajo."
+  },
+  {
+   "id": "ana-003",
+   "topic": "anatomia",
+   "level": 1,
+   "q": "¿Qué vértebra se conoce como «vértebra prominente» y sirve de reparo palpable?",
+   "options": [
+    "T4",
+    "C2",
+    "C7",
+    "L1"
+   ],
+   "answer": 2,
+   "explain": "La apófisis espinosa de C7 es larga y se palpa en la base del cuello. Sirve como referencia para centrar el tórax y la columna."
+  },
+  {
+   "id": "ana-004",
+   "topic": "anatomia",
+   "level": 1,
+   "q": "¿A qué nivel vertebral corresponden las crestas ilíacas?",
+   "options": [
+    "L1–L2",
+    "T10–T11",
+    "L4–L5",
+    "S2–S3"
+   ],
+   "answer": 2,
+   "explain": "El punto más alto de las crestas ilíacas está a la altura de L4–L5. Es el reparo para centrar el abdomen y la columna lumbar."
+  },
+  {
+   "id": "ana-005",
+   "topic": "anatomia",
+   "level": 1,
+   "q": "¿Qué son los senos costofrénicos en la radiografía de tórax?",
+   "options": [
+    "Los espacios entre las clavículas y la primera costilla",
+    "Los ángulos entre el diafragma y la pared costal",
+    "Los ángulos entre el corazón y el diafragma",
+    "Los espacios entre la tráquea y los bronquios principales"
+   ],
+   "answer": 1,
+   "explain": "Son los recesos pleurales más bajos: allí se acumula primero el derrame pleural, que los borra. Por eso deben quedar incluidos en toda placa de tórax."
+  },
+  {
+   "id": "ana-006",
+   "topic": "anatomia",
+   "level": 1,
+   "q": "En el tobillo, ¿a qué huesos pertenecen los maléolos?",
+   "options": [
+    "El medial al astrágalo y el lateral al calcáneo",
+    "El medial a la tibia y el lateral al peroné",
+    "El medial al peroné y el lateral a la tibia",
+    "Ambos a la tibia, en sus caras medial y lateral"
+   ],
+   "answer": 1,
+   "explain": "La tibia forma el maléolo medial y el peroné el lateral, que desciende más. Junto con el astrágalo forman la mortaja del tobillo."
+  },
+  {
+   "id": "ana-007",
+   "topic": "anatomia",
+   "level": 1,
+   "q": "¿Cuántas vértebras tiene cada segmento móvil de la columna?",
+   "options": [
+    "5 cervicales, 12 dorsales y 7 lumbares",
+    "7 cervicales, 10 dorsales y 7 lumbares",
+    "8 cervicales, 12 dorsales y 4 lumbares",
+    "7 cervicales, 12 dorsales y 5 lumbares"
+   ],
+   "answer": 3,
+   "explain": "Contar bien los niveles es clave para informar y para centrar. El sacro y el cóccix se forman por vértebras fusionadas."
+  },
+  {
+   "id": "ana-008",
+   "topic": "anatomia",
+   "level": 1,
+   "q": "¿A qué vértebra pertenece la apófisis odontoides?",
+   "options": [
+    "A C7",
+    "A C3",
+    "A C1 (atlas)",
+    "A C2 (axis)"
+   ],
+   "answer": 3,
+   "explain": "La odontoides o diente es una proyección del cuerpo de C2 que se articula con el arco anterior de C1. Se estudia con la proyección transoral."
+  },
+  {
+   "id": "ana-009",
+   "topic": "anatomia",
+   "level": 2,
+   "q": "¿A qué nivel vertebral se proyecta la escotadura yugular del esternón?",
+   "options": [
+    "T10–T11",
+    "T2–T3",
+    "C5–C6",
+    "T7–T8"
+   ],
+   "answer": 1,
+   "explain": "La escotadura yugular, en el borde superior del manubrio, corresponde a T2–T3. T7 queda unos 8–10 cm por debajo."
+  },
+  {
+   "id": "ana-010",
+   "topic": "anatomia",
+   "level": 2,
+   "q": "¿Cuál es el orden de los huesos de la fila proximal del carpo, de lateral a medial?",
+   "options": [
+    "Semilunar, escafoides, pisiforme y piramidal",
+    "Escafoides, semilunar, piramidal y pisiforme",
+    "Escafoides, trapecio, semilunar y ganchoso",
+    "Trapecio, trapezoide, grande y ganchoso"
+   ],
+   "answer": 1,
+   "explain": "La fila proximal va del lado radial al cubital: escafoides, semilunar, piramidal y pisiforme. La distal: trapecio, trapezoide, grande y ganchoso."
+  },
+  {
+   "id": "ana-011",
+   "topic": "anatomia",
+   "level": 2,
+   "q": "En una TC de cerebro sin contraste, ¿cómo se comparan la sustancia gris y la blanca?",
+   "options": [
+    "La blanca es algo más densa que la gris",
+    "Tienen exactamente la misma densidad",
+    "La blanca tiene densidad negativa, como la grasa",
+    "La gris es algo más densa que la blanca"
+   ],
+   "answer": 3,
+   "explain": "La sustancia gris mide unas 35–45 UH y la blanca 20–30 UH. La pérdida de esa diferencia es un signo precoz de isquemia, y por eso se usa una ventana estrecha."
+  },
+  {
+   "id": "ana-012",
+   "topic": "anatomia",
+   "level": 2,
+   "q": "¿Qué venas se unen para formar la vena porta?",
+   "options": [
+    "Las hepáticas derecha, media e izquierda",
+    "La mesentérica inferior y la gonadal",
+    "La renal izquierda y la cava inferior",
+    "La esplénica y la mesentérica superior"
+   ],
+   "answer": 3,
+   "explain": "La porta nace detrás del cuello del páncreas por la confluencia esplenomesentérica. Las venas hepáticas, en cambio, drenan el hígado hacia la cava inferior."
+  },
+  {
+   "id": "ana-013",
+   "topic": "anatomia",
+   "level": 2,
+   "q": "En la oblicua lumbar, ¿a qué estructura corresponde el «cuello» del perrito escocés?",
+   "options": [
+    "Al pedículo vertebral",
+    "A la pars interarticularis",
+    "A la apófisis espinosa",
+    "A la apófisis transversa"
+   ],
+   "answer": 1,
+   "explain": "El ojo es el pedículo, el hocico la apófisis transversa, la oreja la articular superior y el cuello la pars interarticularis. Un «collar» en el cuello indica espondilólisis."
+  },
+  {
+   "id": "ana-014",
+   "topic": "anatomia",
+   "level": 2,
+   "q": "En el tórax PA, ¿qué cavidad forma el borde derecho de la silueta cardíaca?",
+   "options": [
+    "El ventrículo derecho",
+    "La aurícula derecha",
+    "El ventrículo izquierdo",
+    "La aurícula izquierda"
+   ],
+   "answer": 1,
+   "explain": "El borde derecho lo forma la aurícula derecha y el borde izquierdo inferior, el ventrículo izquierdo. El ventrículo derecho es anterior y se valora en el perfil."
+  },
+  {
+   "id": "ana-015",
+   "topic": "anatomia",
+   "level": 2,
+   "q": "¿Cuántos lóbulos tiene cada pulmón?",
+   "options": [
+    "Tres cada uno de los pulmones",
+    "Dos cada uno de los pulmones",
+    "Dos el derecho y tres el izquierdo",
+    "Tres el derecho y dos el izquierdo"
+   ],
+   "answer": 3,
+   "explain": "El pulmón derecho tiene cisura mayor y cisura menor (horizontal), que delimitan tres lóbulos. El izquierdo solo tiene cisura mayor; la língula forma parte del lóbulo superior."
+  },
+  {
+   "id": "ana-016",
+   "topic": "anatomia",
+   "level": 2,
+   "q": "¿Qué arterias se unen para formar la arteria basilar?",
+   "options": [
+    "Las dos cerebrales posteriores",
+    "Las dos carótidas internas",
+    "Las dos cerebrales anteriores",
+    "Las dos arterias vertebrales"
+   ],
+   "answer": 3,
+   "explain": "Las vertebrales se unen por delante del tronco encefálico para formar la basilar, que termina dividiéndose en las cerebrales posteriores. Es la circulación posterior del polígono de Willis."
+  },
+  {
+   "id": "ana-017",
+   "topic": "anatomia",
+   "level": 2,
+   "q": "¿Cuáles son las tres ramas clásicas del tronco celíaco?",
+   "options": [
+    "Mesentérica superior, renal derecha y esplénica",
+    "Hepática común, cólica media y gastroduodenal",
+    "Gástrica derecha, renal izquierda y frénica",
+    "Gástrica izquierda, hepática común y esplénica"
+   ],
+   "answer": 3,
+   "explain": "El tronco celíaco es la primera rama visceral anterior de la aorta abdominal. Es un reparo habitual para ubicar el ROI del bolus tracking en estudios de abdomen."
+  },
+  {
+   "id": "ana-018",
+   "topic": "anatomia",
+   "level": 3,
+   "q": "En la segmentación hepática de Couinaud, ¿cuántos segmentos hay y qué estructuras los delimitan?",
+   "options": [
+    "Cuatro segmentos, delimitados por el ligamento falciforme y la vesícula",
+    "Diez segmentos, delimitados por los conductos biliares principales",
+    "Ocho segmentos, delimitados por las venas hepáticas y el plano de la porta",
+    "Seis segmentos, delimitados por las arterias hepáticas derecha e izquierda"
+   ],
+   "answer": 2,
+   "explain": "Las tres venas hepáticas dividen el hígado en sectores verticales y el plano de las ramas portales los separa en superiores e inferiores. El segmento I es el lóbulo caudado."
+  },
+  {
+   "id": "ana-019",
+   "topic": "anatomia",
+   "level": 3,
+   "q": "En una RM de rodilla, ¿cómo se ven los meniscos normales?",
+   "options": [
+    "Hiperintensos en densidad protónica",
+    "Hipointensos en todas las secuencias",
+    "Con señal intermedia, igual que el músculo",
+    "Hiperintensos en T1 e hipointensos en T2"
+   ],
+   "answer": 1,
+   "explain": "El fibrocartílago tiene pocos protones móviles y T2 muy corto, igual que tendones y ligamentos. Una señal lineal brillante que llega a la superficie articular sugiere rotura."
+  },
+  {
+   "id": "ana-020",
+   "topic": "anatomia",
+   "level": 3,
+   "q": "En un perfil de codo con flexión de 90°, ¿qué significa ver la almohadilla grasa posterior?",
+   "options": [
+    "Es un hallazgo normal cuando la flexión del codo es exactamente de 90°",
+    "Indica que el antebrazo quedó en pronación en lugar de quedar de perfil",
+    "Indica sobreexposición de las partes blandas que rodean la articulación",
+    "Derrame articular; en trauma sugiere una fractura aunque no se vea el trazo"
+   ],
+   "answer": 3,
+   "explain": "La almohadilla posterior queda oculta en la fosa olecraneana y normalmente no se ve. Si aparece, hay distensión de la cápsula. Para valorarla hacen falta un perfil estricto y partes blandas bien expuestas."
+  },
+  {
+   "id": "cal-001",
+   "topic": "calidad",
+   "level": 1,
+   "q": "Una radiografía de tórax salió borrosa por movimiento. ¿Qué medida es la más útil al repetirla?",
+   "options": [
+    "Acortar el tiempo de exposición y ensayar la apnea",
+    "Aumentar el kV y alargar el tiempo de exposición",
+    "Abrir la colimación y retirar la parrilla",
+    "Cambiar a foco fino y bajar los mA"
+   ],
+   "answer": 0,
+   "explain": "La borrosidad cinética se reduce con tiempos cortos, buena explicación de la apnea e inmovilización. El foco fino obliga a bajar los mA y alargar el tiempo: empeora el problema."
+  },
+  {
+   "id": "cal-002",
+   "topic": "calidad",
+   "level": 1,
+   "q": "Una imagen digital se ve granulada, con moteado. ¿Cuál es la causa más probable?",
+   "options": [
+    "Exposición excesiva (demasiados fotones en el receptor)",
+    "Distancia foco-receptor demasiado corta",
+    "Colimación demasiado cerrada sobre la región",
+    "Exposición insuficiente (pocos fotones en el receptor)"
+   ],
+   "answer": 3,
+   "explain": "El moteado cuántico aparece cuando llegan pocos fotones al receptor. Se corrige aumentando el mAs o revisando el kV y el uso de la parrilla."
+  },
+  {
+   "id": "cal-003",
+   "topic": "calidad",
+   "level": 1,
+   "q": "En TC, ¿qué artefacto producen las prótesis y otros objetos metálicos?",
+   "options": [
+    "Escalones en los bordes de los reformateos coronales",
+    "Estrías claras y oscuras que irradian desde el metal",
+    "Bandas brillantes en la periferia del cuerpo del paciente",
+    "Anillos concéntricos centrados en el isocentro"
+   ],
+   "answer": 1,
+   "explain": "El metal atenúa casi todo el haz y genera estrías. Se retira todo el metal removible y, si no se puede, se usan los algoritmos de reducción de artefactos metálicos."
+  },
+  {
+   "id": "cal-004",
+   "topic": "calidad",
+   "level": 1,
+   "q": "¿Qué produce una parrilla descentrada o inclinada respecto del rayo central?",
+   "options": [
+    "Magnificación desigual entre el centro y los bordes del campo",
+    "Doble contorno de las estructuras óseas por borrosidad cinética",
+    "Corte de parrilla: pérdida de señal, sobre todo hacia los bordes",
+    "Moteado cuántico uniforme en toda la superficie de la imagen"
+   ],
+   "answer": 2,
+   "explain": "Si el haz no coincide con la orientación de las láminas, estas absorben radiación primaria. El rayo debe estar centrado y perpendicular a la parrilla, y a la distancia focal indicada."
+  },
+  {
+   "id": "cal-005",
+   "topic": "calidad",
+   "level": 1,
+   "q": "En una TC de tórax hay estrías y mucho ruido a la altura de los hombros. ¿Qué medida simple lo mejora?",
+   "options": [
+    "Elevar los brazos por encima de la cabeza",
+    "Reconstruir con cortes más finos y kernel de pulmón",
+    "Usar un kernel más duro",
+    "Bajar el kV de 120 a 80 para mejorar el contraste"
+   ],
+   "answer": 0,
+   "explain": "Con los brazos al costado el haz atraviesa mucho más tejido y llegan pocos fotones a los detectores. Elevarlos reduce el ruido y la dosis."
+  },
+  {
+   "id": "cal-006",
+   "topic": "calidad",
+   "level": 1,
+   "q": "¿Qué es el efecto de volumen parcial en TC?",
+   "options": [
+    "El detector queda descalibrado y repite el mismo error en cada giro",
+    "El vóxel contiene más de un tejido y muestra el promedio de sus densidades",
+    "El haz pierde sus fotones de baja energía al atravesar hueso denso",
+    "El paciente queda fuera del campo de medición y se pierde información"
+   ],
+   "answer": 1,
+   "explain": "Cuanto más grueso es el corte, más se promedian estructuras distintas dentro del mismo vóxel. Se reduce con cortes finos y midiendo con el ROI bien adentro de la estructura."
+  },
+  {
+   "id": "cal-007",
+   "topic": "calidad",
+   "level": 2,
+   "q": "En RM, ¿cómo se manifiesta el movimiento del paciente o el flujo pulsátil?",
+   "options": [
+    "Como una línea de puntos en la dirección de frecuencia",
+    "Como plegamiento de la anatomía de fuera del FOV",
+    "Como imágenes fantasma repetidas en la dirección de fase",
+    "Como vacío de señal con distorsión alrededor del metal"
+   ],
+   "answer": 2,
+   "explain": "El ghosting se propaga en la dirección de codificación de fase. Se reduce inmovilizando, con secuencias más rápidas, sincronización o bandas de saturación, o cambiando la dirección de fase."
+  },
+  {
+   "id": "cal-008",
+   "topic": "calidad",
+   "level": 2,
+   "q": "En las imágenes de TC aparece un anillo centrado en el isocentro en todos los cortes. ¿Qué hacés?",
+   "options": [
+    "Pedirle al paciente que mantenga mejor la apnea y repetir la adquisición",
+    "Subir el mAs y reconstruir con un kernel más blando",
+    "Repetir la calibración de aire y, si persiste, llamar al servicio técnico",
+    "Volver a centrar al paciente en el isocentro y repetir el topograma completo"
+   ],
+   "answer": 2,
+   "explain": "El artefacto en anillo se debe a un detector descalibrado o defectuoso, no al paciente. Si compromete el diagnóstico no se sigue trabajando hasta resolverlo."
+  },
+  {
+   "id": "cal-009",
+   "topic": "calidad",
+   "level": 2,
+   "q": "En una TC de cerebro se ven bandas oscuras entre los peñascos, en la fosa posterior. ¿A qué se deben?",
+   "options": [
+    "Al endurecimiento del haz al atravesar hueso muy denso",
+    "A que la cabeza quedó parcialmente fuera del campo de medición",
+    "A una ventana demasiado estrecha para la región",
+    "A un detector descalibrado que repite el error en cada rotación"
+   ],
+   "answer": 0,
+   "explain": "El haz es polienergético: el hueso denso absorbe más los fotones de baja energía y el equipo interpreta mal la atenuación. Ayudan los cortes finos, angular el gantry y los algoritmos de corrección."
+  },
+  {
+   "id": "cal-010",
+   "topic": "calidad",
+   "level": 2,
+   "q": "En la TC de un paciente obeso se ven bandas brillantes en la periferia, donde los flancos tocan el borde. ¿Qué artefacto es?",
+   "options": [
+    "Truncamiento: parte del paciente quedó fuera del campo de medición",
+    "Volumen parcial: el corte reconstruido resultó demasiado grueso",
+    "Escalón: el reformateo se hizo sin superposición de los cortes",
+    "Anillo: un canal del detector quedó descalibrado en la rotación"
+   ],
+   "answer": 0,
+   "explain": "El equipo no tiene datos completos de lo que queda fuera del campo de medición. Se centra bien, se elevan los brazos, se elige el campo más grande y se usa la reconstrucción de campo extendido."
+  },
+  {
+   "id": "cal-011",
+   "topic": "calidad",
+   "level": 2,
+   "q": "En una RM aparece una línea de puntos brillantes que cruza la imagen (artefacto en cremallera). ¿Qué revisás primero?",
+   "options": [
+    "Que el paciente no haya tragado ni se haya movido durante la adquisición",
+    "Que la puerta de la sala esté bien cerrada y no haya equipos electrónicos adentro",
+    "Que el FOV sea suficiente para cubrir toda la anatomía en la dirección de fase",
+    "Que la saturación grasa haya quedado bien centrada en el isocentro"
+   ],
+   "answer": 1,
+   "explain": "La cremallera se debe a radiofrecuencia externa que entra a la sala o se genera dentro de ella. Si persiste con la puerta cerrada y la sala vacía, se avisa al servicio técnico."
+  },
+  {
+   "id": "cal-012",
+   "topic": "calidad",
+   "level": 2,
+   "q": "¿Qué ajustes reducen el artefacto de susceptibilidad por un implante metálico en RM?",
+   "options": [
+    "Eco de gradiente, TE corto, FOV amplio y vóxeles grandes",
+    "Turbo espín eco, TE corto, ancho de banda alto y STIR para suprimir grasa",
+    "Eco de gradiente, TE largo, ancho de banda bajo y saturación espectral",
+    "Turbo espín eco, TE largo, cortes gruesos y saturación espectral"
+   ],
+   "answer": 1,
+   "explain": "Los pulsos de 180° del espín eco corrigen parte de la inhomogeneidad. El ancho de banda alto y los vóxeles chicos reducen la distorsión, y STIR o Dixon suprimen la grasa donde la saturación espectral falla."
+  },
+  {
+   "id": "cal-013",
+   "topic": "calidad",
+   "level": 2,
+   "q": "En un tórax PA bien penetrado, ¿qué debe poder verse a través de la silueta cardíaca?",
+   "options": [
+    "Los cuerpos vertebrales con todo el detalle de sus pedículos y apófisis",
+    "Los arcos costales anteriores superpuestos a los posteriores",
+    "Los cuerpos vertebrales dorsales y la trama vascular, apenas insinuados",
+    "Solo la silueta cardíaca, completamente blanca y homogénea"
+   ],
+   "answer": 2,
+   "explain": "Si no se adivina la columna detrás del corazón, la placa está subpenetrada y puede ocultar patología retrocardíaca."
+  },
+  {
+   "id": "cal-014",
+   "topic": "calidad",
+   "level": 2,
+   "q": "En una pelvis AP los trocánteres menores se ven muy prominentes y los cuellos femorales acortados. ¿Qué faltó?",
+   "options": [
+    "La apnea en espiración durante el disparo",
+    "La angulación cefálica del rayo de 30–35°",
+    "La rotación interna de 15–20° de los miembros inferiores",
+    "La nivelación de las espinas ilíacas anterosuperiores"
+   ],
+   "answer": 2,
+   "explain": "En rotación externa el cuello femoral se proyecta acortado y el trocánter menor queda de perfil. La rotación interna lo corrige, si no hay sospecha de fractura."
+  },
+  {
+   "id": "cal-015",
+   "topic": "calidad",
+   "level": 2,
+   "q": "En un perfil de codo los epicóndilos no quedaron superpuestos. ¿Cuál es la corrección habitual?",
+   "options": [
+    "Bajar el hombro a la altura de la mesa, con húmero y antebrazo en un mismo plano",
+    "Extender el codo por completo y apoyar la mano con la palma hacia abajo",
+    "Elevar el codo sobre un suplemento y dejar la muñeca colgando",
+    "Angular el rayo 45° hacia el hombro y centrar en la cabeza del radio"
+   ],
+   "answer": 0,
+   "explain": "El perfil estricto exige codo a 90°, hombro, codo y muñeca a la misma altura, y pulgar hacia arriba. Así se superponen los epicóndilos y se pueden valorar las almohadillas grasas."
+  },
+  {
+   "id": "cal-016",
+   "topic": "calidad",
+   "level": 3,
+   "q": "En un sagital de columna cervical se ven líneas finas paralelas a la médula que simulan una cavidad. ¿Qué artefacto es y cómo se reduce?",
+   "options": [
+    "Gibbs o truncamiento: se reduce aumentando la matriz",
+    "Ángulo mágico: se reduce alargando el TE",
+    "Cremallera: se reduce cerrando bien la puerta",
+    "Aliasing: se reduce agrandando el campo de visión"
+   ],
+   "answer": 0,
+   "explain": "El artefacto de Gibbs aparece junto a interfaces de alto contraste cuando el muestreo es insuficiente. Vóxeles más chicos, sobre todo en la dirección de fase, lo atenúan."
+  },
+  {
+   "id": "cal-017",
+   "topic": "calidad",
+   "level": 3,
+   "q": "Un tendón normal se ve brillante en una secuencia de TE corto. ¿Cómo confirmás que es ángulo mágico y no patología?",
+   "options": [
+    "Mirando una secuencia de TE largo: el artefacto desaparece",
+    "Repitiendo con saturación grasa: el artefacto se suprime",
+    "Mirando una secuencia de TE más corto: el artefacto desaparece",
+    "Repitiendo con más NEX: el artefacto se promedia"
+   ],
+   "answer": 0,
+   "explain": "Las fibras orientadas a unos 55° del campo principal ganan señal con TE corto (T1, densidad protónica). En T2 la señal del ángulo mágico desaparece y la de una lesión real persiste."
+  },
+  {
+   "id": "cal-018",
+   "topic": "calidad",
+   "level": 3,
+   "q": "En la interfaz entre el riñón y la grasa perirrenal se ve una banda oscura de un lado y una brillante del otro. ¿Qué es y cómo se reduce?",
+   "options": [
+    "Desplazamiento químico: aumentar el ancho de banda de recepción",
+    "Susceptibilidad magnética: aumentar el tiempo de eco de la secuencia",
+    "Aliasing: aumentar el número de adquisiciones",
+    "Volumen parcial: aumentar el espesor de corte y el campo de visión"
+   ],
+   "answer": 0,
+   "explain": "La grasa y el agua precesan a frecuencias algo distintas y se registran desplazadas en la dirección de frecuencia. Un ancho de banda mayor o la saturación grasa lo reducen."
+  },
+  {
+   "id": "cal-019",
+   "topic": "calidad",
+   "level": 3,
+   "q": "En una angio-TC pulmonar la arteria pulmonar realza poco aunque la cava superior y la aorta están bien opacificadas. ¿Qué causa evitable hay que pensar?",
+   "options": [
+    "Un pitch demasiado bajo, que alarga el barrido y diluye el contraste en la aorta",
+    "Una maniobra de Valsalva durante la apnea, que trae sangre sin contraste de la cava inferior",
+    "Un campo de visión demasiado chico, que deja la arteria pulmonar fuera de la imagen",
+    "Un kV demasiado bajo, que reduce la atenuación del yodo dentro de los vasos"
+   ],
+   "answer": 1,
+   "explain": "Una inspiración profunda con Valsalva aumenta el retorno de sangre no opacificada desde la cava inferior e interrumpe la columna de contraste. Se indica una inspiración suave, sin pujar."
+  },
+  {
+   "id": "pac-001",
+   "topic": "paciente",
+   "level": 1,
+   "q": "¿Cuántos identificadores se usan como mínimo para identificar a un paciente, y cuál de estos no vale?",
+   "options": [
+    "Tres; siempre nombre, número de cama y diagnóstico presuntivo",
+    "Dos; el número de cama y el apellido son la combinación ideal",
+    "Uno; alcanza con el apellido si coincide con la orden médica",
+    "Dos; el número de cama o de habitación no es un identificador"
+   ],
+   "answer": 3,
+   "explain": "Se usan al menos dos identificadores, como nombre y apellido completos más fecha de nacimiento o DNI. La cama no identifica a la persona: los pacientes cambian de lugar."
+  },
+  {
+   "id": "pac-002",
+   "topic": "paciente",
+   "level": 1,
+   "q": "¿Cuál es la forma correcta de preguntar la identidad?",
+   "options": [
+    "«¿Usted es el señor García, el de la cama doce?»",
+    "«¿Viene por la tomografía de abdomen, no es cierto?»",
+    "«¿Cómo es su nombre completo y su fecha de nacimiento?»",
+    "«García, ¿me confirma que es usted, por favor?»"
+   ],
+   "answer": 2,
+   "explain": "La pregunta abierta obliga al paciente a dar el dato. Ante una pregunta cerrada, un paciente confundido, nervioso o que oye mal puede contestar que sí."
+  },
+  {
+   "id": "pac-003",
+   "topic": "paciente",
+   "level": 1,
+   "q": "Una paciente dice que tiene un atraso menstrual y la orden es una Rx de pelvis no urgente. ¿Qué hacés?",
+   "options": [
+    "Realizás el estudio bajando el mAs a la mitad de lo habitual",
+    "Le indicás que vuelva recién después del parto, sin consultar",
+    "No realizás el estudio y avisás al médico para que decida",
+    "Realizás el estudio con un delantal plomado sobre el abdomen"
+   ],
+   "answer": 2,
+   "explain": "Si el embarazo no puede descartarse, la decisión es médica: postergar, pedir una prueba, cambiar de método o hacerlo igual si la urgencia lo justifica."
+  },
+  {
+   "id": "pac-004",
+   "topic": "paciente",
+   "level": 1,
+   "q": "¿Cómo se indica el lado en una radiografía?",
+   "options": [
+    "Con un marcador plomado dentro del campo, colocado antes de disparar",
+    "Con una anotación digital agregada después, al procesar la imagen",
+    "Con una aclaración escrita a mano en la orden médica del paciente",
+    "No hace falta si la orden ya especifica el lado a estudiar"
+   ],
+   "answer": 0,
+   "explain": "El marcador físico es la referencia más confiable y va en todas las placas, sin tapar la anatomía. La anotación digital posterior es más propensa a error."
+  },
+  {
+   "id": "pac-005",
+   "topic": "paciente",
+   "level": 1,
+   "q": "¿Cuál de estas afirmaciones sobre la higiene de manos es correcta?",
+   "options": [
+    "No hace falta si se usan guantes durante todo el contacto con el paciente",
+    "Alcanza con hacerla al empezar el turno y antes de cada descanso",
+    "Solo se hace después de atender a un paciente que está en aislamiento",
+    "Se hace antes y después de tocar al paciente; los guantes no la reemplazan"
+   ],
+   "answer": 3,
+   "explain": "Los cinco momentos de la OMS incluyen antes y después del contacto con el paciente y con su entorno. Los guantes pueden contaminarse o tener defectos, y las manos se higienizan al sacárselos."
+  },
+  {
+   "id": "pac-006",
+   "topic": "paciente",
+   "level": 1,
+   "q": "Un politraumatizado llega con collar cervical y la placa se ve mejor sin él. ¿Qué corresponde?",
+   "options": [
+    "Retirarlo durante el disparo y volver a colocarlo después",
+    "Retirarlo si el paciente dice que no le duele el cuello",
+    "Aflojarlo y pedirle al paciente que extienda el cuello",
+    "No retirarlo hasta que el médico descarte lesión de columna"
+   ],
+   "answer": 3,
+   "explain": "Las primeras imágenes se hacen con el paciente tal como llega. Movilizar una columna inestable puede causar una lesión medular."
+  },
+  {
+   "id": "pac-007",
+   "topic": "paciente",
+   "level": 1,
+   "q": "En quirófano, antes de cada disparo con el arco en C, ¿qué hacés?",
+   "options": [
+    "Disparar en silencio para no distraer al cirujano durante la maniobra",
+    "Pedir que todo el equipo, incluido el anestesista, salga del quirófano",
+    "Esperar a que el cirujano pida la imagen dos veces antes de disparar",
+    "Avisar en voz alta y verificar que todos tengan protección o se hayan alejado"
+   ],
+   "answer": 3,
+   "explain": "El aviso permite que cada persona se aleje o se proteja. Quien debe quedarse junto al paciente usa delantal y protector tiroideo."
+  },
+  {
+   "id": "pac-008",
+   "topic": "paciente",
+   "level": 1,
+   "q": "Antes de pasar a un paciente dependiente de la camilla a la mesa, ¿qué es imprescindible?",
+   "options": [
+    "Tirar de los brazos mientras otro empuja los pies",
+    "Pedirle que se pase solo para evaluar su fuerza",
+    "Hacerlo rápido y sin ayuda para no demorar la sala",
+    "Trabar los frenos, igualar las alturas y pedir ayuda"
+   ],
+   "answer": 3,
+   "explain": "Los frenos, la altura igualada y una tabla de transferencia o sábana deslizante evitan caídas y lesiones. Antes se revisan vías, sondas, drenajes y oxígeno."
+  },
+  {
+   "id": "pac-009",
+   "topic": "paciente",
+   "level": 2,
+   "q": "En un tórax de control ves un neumotórax grande que no figura en la orden. ¿Qué corresponde?",
+   "options": [
+    "Comunicarle el diagnóstico al paciente y enviarlo a la guardia",
+    "Repetir la placa en espiración y esperar el informe escrito",
+    "Avisar al médico sin demora y no dejar que el paciente se retire",
+    "Dejar la imagen en la lista para que se informe en el orden habitual"
+   ],
+   "answer": 2,
+   "explain": "La técnica no informa diagnósticos, pero es la primera persona que ve la imagen. Un hallazgo crítico se comunica de inmediato al médico radiólogo o al de guardia, y se registra a quién y cuándo."
+  },
+  {
+   "id": "pac-010",
+   "topic": "paciente",
+   "level": 2,
+   "q": "¿De quién es la responsabilidad de informar al paciente y obtener el consentimiento informado?",
+   "options": [
+    "De la técnica radióloga, porque es quien realiza el estudio",
+    "Del profesional médico; la técnica verifica que esté firmado",
+    "Del familiar o allegado que acompaña al paciente al servicio",
+    "Del personal administrativo que recibe la orden"
+   ],
+   "answer": 1,
+   "explain": "Explicar riesgos y alternativas es un acto médico. Antes de un estudio con contraste o un procedimiento invasivo, la técnica comprueba que el consentimiento exista y, si el paciente tiene dudas, llama al médico."
+  },
+  {
+   "id": "pac-011",
+   "topic": "paciente",
+   "level": 2,
+   "q": "Un niño pequeño no se queda quieto y alguien debe sostenerlo durante la placa. ¿Quién es la persona indicada?",
+   "options": [
+    "La técnica de turno, que por su trabajo ya está habituada a la radiación",
+    "Otro paciente de la sala de espera que se ofrezca voluntariamente",
+    "Un familiar no embarazada, con delantal plomado y fuera del haz primario",
+    "Cualquier acompañante, sin delantal si la exposición es muy corta"
+   ],
+   "answer": 2,
+   "explain": "El personal expuesto no debe sostener pacientes de forma habitual, porque acumularía dosis. Se intenta primero con dispositivos de inmovilización; si no alcanza, sostiene el familiar, protegido."
+  },
+  {
+   "id": "pac-012",
+   "topic": "paciente",
+   "level": 2,
+   "q": "En pediatría, ¿cuándo conviene retirar la parrilla antidifusora?",
+   "options": [
+    "Solo en los estudios con equipo portátil en neonatología",
+    "En todos los estudios de abdomen, sin importar la edad",
+    "En regiones de poco espesor, en general menores de 10–12 cm",
+    "Nunca: la parrilla siempre mejora la relación dosis-calidad"
+   ],
+   "answer": 2,
+   "explain": "Un espesor pequeño genera poca dispersa, y la parrilla solo obligaría a aumentar el mAs. Sin ella se puede bajar la dosis sin perder calidad diagnóstica."
+  },
+  {
+   "id": "pac-013",
+   "topic": "paciente",
+   "level": 2,
+   "q": "En quirófano, ¿qué regla de asepsia corresponde al manejo del arco en C?",
+   "options": [
+    "Pasar entre el cirujano y la mesa de instrumental para ahorrar tiempo de cirugía",
+    "Cubrir con fundas estériles lo que entra al campo y no tocar la zona estéril",
+    "Limpiar el arco con alcohol al final de la cirugía, sin usar fundas",
+    "Mover el arco por encima del campo quirúrgico sin avisarle antes al equipo"
+   ],
+   "answer": 1,
+   "explain": "La técnica no está estéril: se mueve por fuera del campo y avisa cada desplazamiento del arco. Si algo no estéril toca el campo, se informa de inmediato para que se corrija."
+  },
+  {
+   "id": "pac-014",
+   "topic": "paciente",
+   "level": 2,
+   "q": "Durante una cirugía de columna, ¿cómo se ubica el intensificador o detector del arco en C?",
+   "options": [
+    "A la misma distancia que el tubo",
+    "Lo más lejos posible del paciente",
+    "Lo más cerca posible del paciente",
+    "Debajo de la mesa, junto al tubo"
+   ],
+   "answer": 2,
+   "explain": "Con el receptor pegado al paciente baja la dosis en piel, hay menos dispersa hacia el equipo, menos magnificación y un campo útil mayor."
+  },
+  {
+   "id": "pac-015",
+   "topic": "paciente",
+   "level": 2,
+   "q": "Una paciente claustrofóbica debe hacerse una RM. ¿Qué medida ayuda más a completar el estudio?",
+   "options": [
+    "No avisarle cuánto dura el estudio, para que no se ponga ansiosa",
+    "Sujetarle los brazos con cinchas para que no intente moverse",
+    "Explicar cada paso, darle el timbre y hablarle entre secuencias",
+    "Apagar la luz y la ventilación del túnel para que se duerma"
+   ],
+   "answer": 2,
+   "explain": "La información y la sensación de control reducen la ansiedad. También ayudan entrar con los pies primero cuando se puede, el espejo, la música y un acompañante cribado dentro de la sala."
+  },
+  {
+   "id": "pac-016",
+   "topic": "paciente",
+   "level": 2,
+   "q": "Tras atender a un paciente con Clostridioides difficile, ¿cómo se higienizan las manos?",
+   "options": [
+    "No hace falta si se usaron guantes y camisolín",
+    "Con agua y jabón, porque el alcohol no elimina las esporas",
+    "Con alcohol en gel aplicado sobre los guantes puestos",
+    "Con alcohol en gel, porque es más rápido y más eficaz"
+   ],
+   "answer": 1,
+   "explain": "Las esporas de C. difficile resisten el alcohol: se eliminan por arrastre con agua y jabón. El equipo se desinfecta con un producto esporicida según el protocolo de la institución."
+  },
+  {
+   "id": "pac-017",
+   "topic": "paciente",
+   "level": 3,
+   "q": "Llega de internación un paciente confuso, sin pulsera identificatoria y sin acompañante. ¿Qué corresponde?",
+   "options": [
+    "No hacer el estudio hasta que enfermería del sector confirme la identidad y le coloque la pulsera",
+    "Hacer el estudio si el paciente responde que sí cuando se le dice su apellido",
+    "Hacer el estudio guiándose por el número de cama que figura en la orden médica",
+    "Hacer el estudio y dejar la identificación pendiente para el momento del informe"
+   ],
+   "answer": 0,
+   "explain": "Un paciente que no puede identificarse se identifica con la pulsera y con el personal a cargo. Un estudio hecho al paciente equivocado es dosis injustificada y puede llevar a un error de tratamiento."
+  },
+  {
+   "id": "pac-018",
+   "topic": "paciente",
+   "level": 3,
+   "q": "La orden dice «Rx de rodilla derecha», pero el paciente señala que el dolor y el golpe fueron en la izquierda. ¿Qué hacés?",
+   "options": [
+    "Hacer las dos rodillas para cubrir cualquiera de las dos posibilidades",
+    "Detenerte y confirmar el lado con el médico solicitante antes de irradiar",
+    "Hacer la derecha, porque la orden médica escrita es la que manda",
+    "Hacer la izquierda, porque el paciente sabe mejor dónde le duele"
+   ],
+   "answer": 1,
+   "explain": "El lado se confirma con la orden, con el paciente y con la clínica. Si no coinciden no se irradia: se aclara con quien pidió el estudio y se deja registro."
+  },
+  {
+   "id": "pac-019",
+   "topic": "paciente",
+   "level": 3,
+   "q": "Un paciente en hemodiálisis tiene una fístula arteriovenosa en el brazo izquierdo y necesita contraste endovenoso. ¿Qué corresponde?",
+   "options": [
+    "Canalizar el otro brazo y no usar el de la fístula, salvo indicación médica",
+    "Canalizar el brazo de la fístula, pero en una vena del dorso de la mano",
+    "Canalizar la fístula, porque su calibre tolera caudales más altos",
+    "Colocar el lazo y el manguito de presión en el brazo de la fístula"
+   ],
+   "answer": 0,
+   "explain": "La fístula es el acceso vital del paciente para dializarse: no se punza ni se comprime. Lo mismo vale para un brazo con vaciamiento axilar o linfedema."
+  },
+  {
+   "id": "pac-020",
+   "topic": "paciente",
+   "level": 3,
+   "q": "Una embarazada politraumatizada necesita una TC de abdomen por indicación del médico de guardia. ¿Cuál es la conducta correcta?",
+   "options": [
+    "Postergarla hasta el segundo trimestre, cuando el riesgo es menor",
+    "Negarse a realizarla, porque el embarazo la contraindica siempre",
+    "Realizarla optimizando la técnica, porque la urgencia la justifica",
+    "Realizarla solo si la paciente firma que renuncia a todo reclamo"
+   ],
+   "answer": 2,
+   "explain": "La justificación es médica: cuando la vida de la madre está en juego, el estudio se hace. A la técnica le toca optimizar: una sola fase si alcanza, rango ajustado y protocolo de baja dosis."
+  }
+ ]
+}

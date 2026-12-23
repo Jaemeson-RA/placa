@@ -1,0 +1,1618 @@
+{
+  "basics": [
+    {
+      "id": "unidades-hounsfield",
+      "title": "Unidades Hounsfield (UH)",
+      "body": [
+        "Cada vóxel de una imagen de TC tiene un número que expresa cuánto atenúa los rayos X ese tejido en comparación con el agua. La escala se define con dos puntos fijos: agua = 0 UH y aire = −1000 UH. Lo que atenúa más que el agua da valores positivos (partes blandas, sangre, hueso, contraste yodado, metal) y lo que atenúa menos da valores negativos (grasa, pulmón, aire).",
+        "Medir la densidad con un ROI es una herramienta de trabajo diaria: permite distinguir grasa de líquido, líquido simple de sangre, y comprobar si una estructura realza después del contraste. Los valores de la tabla son orientativos: cambian con el kV, la calibración del equipo, el endurecimiento del haz y el volumen parcial."
+      ],
+      "bullets": [
+        "El ROI debe quedar completamente dentro de la estructura, lejos de los bordes, para evitar el volumen parcial.",
+        "Para evaluar realce, medir siempre en el mismo lugar en la serie sin contraste y en la serie con contraste.",
+        "La sangre aguda coagulada es hiperdensa (≈ 50–80 UH); con los días va perdiendo densidad.",
+        "A menor kV, el yodo y el hueso dan valores de UH más altos (mayor contraste), por eso las angio-TC se hacen frecuentemente con 80–100 kV.",
+        "El equipo se calibra con aire (calibración diaria) y se controla con fantoma de agua: el agua debe medir 0 ± unos pocos UH."
+      ],
+      "hu": [
+        {"tissue": "Aire", "hu": "−1000"},
+        {"tissue": "Pulmón aireado", "hu": "−900 a −700"},
+        {"tissue": "Grasa", "hu": "−120 a −60"},
+        {"tissue": "Agua", "hu": "0"},
+        {"tissue": "Líquido cefalorraquídeo", "hu": "0 a 15"},
+        {"tissue": "Sustancia blanca", "hu": "20 a 30"},
+        {"tissue": "Sustancia gris", "hu": "35 a 45"},
+        {"tissue": "Sangre circulante (sin contraste)", "hu": "30 a 45"},
+        {"tissue": "Hematoma agudo (sangre coagulada)", "hu": "50 a 80"},
+        {"tissue": "Músculo", "hu": "40 a 60"},
+        {"tissue": "Hígado (sin contraste)", "hu": "50 a 65"},
+        {"tissue": "Calcificación", "hu": "> 130"},
+        {"tissue": "Hueso esponjoso", "hu": "100 a 400"},
+        {"tissue": "Hueso cortical", "hu": "> 1000"},
+        {"tissue": "Vaso con contraste yodado (fase arterial)", "hu": "250 a 400 o más"},
+        {"tissue": "Metal", "hu": "> 3000 (satura la escala)"}
+      ]
+    },
+    {
+      "id": "ventana",
+      "title": "Ventana: nivel (WL) y ancho (WW)",
+      "body": [
+        "La TC registra miles de valores de UH, pero el monitor y el ojo solo distinguen una cantidad limitada de grises. La ventana elige qué porción de la escala se muestra. El nivel o centro (WL) es el valor de UH que queda en el gris medio; el ancho (WW) es el rango de UH repartido entre el negro y el blanco. Todo lo que está por debajo de WL − WW/2 se ve negro y todo lo que está por encima de WL + WW/2 se ve blanco.",
+        "Regla práctica: el nivel se pone cerca de la densidad del tejido que interesa, y el ancho se elige según cuánto contraste se necesita. Una ventana angosta aumenta el contraste entre tejidos de densidad parecida (cerebro, hígado) pero muestra más el ruido; una ventana ancha permite ver juntas estructuras de densidades muy distintas (pulmón, hueso)."
+      ],
+      "bullets": [
+        "La ventana no modifica los datos: es solo la forma de mostrarlos. El kernel de reconstrucción, en cambio, sí cambia la imagen.",
+        "Ejemplo: cerebro WL 40 / WW 80 muestra de 0 a 80 UH; el hueso queda blanco y el aire negro.",
+        "En trauma de cráneo revisar siempre tres ventanas: cerebro, subdural y hueso.",
+        "En tórax revisar siempre pulmón y mediastino; en abdomen agregar ventana de pulmón en las bases y ventana ósea.",
+        "Con contraste endovenoso conviene subir un poco el nivel y abrir el ancho para no saturar los vasos.",
+        "Al imprimir o enviar imágenes clave, grabar cada serie con la ventana que corresponde a su kernel (ventana de pulmón con kernel de pulmón, ventana ósea con kernel óseo)."
+      ]
+    },
+    {
+      "id": "pitch-colimacion-espesor",
+      "title": "Pitch, colimación y espesor de corte",
+      "body": [
+        "En la adquisición helicoidal la camilla avanza mientras el tubo gira. La colimación total del haz es el número de filas de detectores activas multiplicado por el ancho de cada fila (por ejemplo 64 × 0,6 mm = 38,4 mm). El pitch es el avance de la camilla en una rotación dividido por la colimación total del haz.",
+        "El espesor de adquisición (ancho de la fila de detectores) fija el corte más fino que se puede reconstruir después: se puede reconstruir más grueso que lo adquirido, nunca más fino. Por eso se adquiere fino (≤ 1–1,25 mm) y se reconstruye grueso para lectura (3–5 mm) y fino para MPR y 3D."
+      ],
+      "bullets": [
+        "Pitch = 1: las hélices son contiguas. Pitch < 1: se superponen (mejor calidad, más dosis si no se compensa el mAs). Pitch > 1: la hélice se estira (barrido más rápido, menos dosis a igual mA, más riesgo de artefactos).",
+        "Valores usuales (orientativos): cerebro 0,5–0,9; cuerpo 0,8–1,2; angio-TC y trauma 1–1,4.",
+        "Muchos equipos trabajan con mAs efectivos (mAs dividido por el pitch): al cambiar el pitch, el equipo ajusta el mA para mantener el ruido, y la dosis casi no cambia.",
+        "Corte fino: más resolución en el eje Z y menos volumen parcial, pero más ruido por imagen. Corte grueso: menos ruido, más volumen parcial.",
+        "Para MPR y 3D de buena calidad reconstruir fino con superposición (incremento de reconstrucción ≈ 50–80 % del espesor).",
+        "El tiempo de rotación (0,33–1 s) define la resolución temporal: rotación rápida para tórax, angio y pacientes que no colaboran."
+      ]
+    },
+    {
+      "id": "kv-mas-modulacion",
+      "title": "kV, mAs y modulación de dosis",
+      "body": [
+        "El kV determina la energía (la penetración) del haz y el contraste de la imagen. El mAs (corriente del tubo por tiempo de rotación) determina la cantidad de fotones: a más mAs, menos ruido y más dosis. La dosis es proporcional al mAs; para bajar el ruido a la mitad hay que multiplicar el mAs por cuatro.",
+        "La modulación automática de corriente (control automático de exposición: CARE Dose4D, AutoMA / SmartmA, DoseRight, SureExposure según el fabricante) ajusta el mA a lo largo del paciente (eje Z) y alrededor de él (angular) usando la atenuación medida en el topograma. El operador no fija un mAs sino un nivel de calidad: mAs de referencia, índice de ruido o desviación estándar."
+      ],
+      "bullets": [
+        "120 kV es el estándar en adultos. 100 kV (u 80 kV en pacientes delgados y niños) aumenta el realce del yodo y baja la dosis: es lo habitual en angio-TC. 140 kV se reserva para pacientes muy corpulentos o para reducir artefactos de metal.",
+        "Bajar el kV sin compensar aumenta el ruido: en pacientes corpulentos no conviene bajar de 120 kV.",
+        "La modulación depende del topograma: hay que hacerlo completo, con el paciente centrado y con los brazos en la posición definitiva.",
+        "Si el paciente se mueve o cambia la posición de los brazos después del topograma, hay que repetir el topograma.",
+        "No cambiar el kV entre el topograma y la hélice si el fabricante no lo permite: en algunos equipos altera el cálculo de la modulación.",
+        "La reconstrucción iterativa permite trabajar con menos mAs manteniendo el ruido: los protocolos de baja dosis se apoyan en ella."
+      ]
+    },
+    {
+      "id": "reconstruccion",
+      "title": "Reconstrucción: kernels, MPR, MIP y VR",
+      "body": [
+        "El kernel (filtro o algoritmo de reconstrucción) define el compromiso entre nitidez y ruido. Los kernels blandos o estándar suavizan la imagen y bajan el ruido: se usan para partes blandas (cerebro, mediastino, abdomen). Los kernels duros o de alta resolución realzan los bordes y aumentan el ruido: se usan para pulmón y hueso. De una misma adquisición se reconstruyen las series que hagan falta con distintos kernels, sin irradiar de nuevo.",
+        "A partir de los cortes finos se generan los reformateos: MPR (reconstrucción multiplanar en coronal, sagital, oblicuo o curvo), MIP (proyección de máxima intensidad: muestra el vóxel más denso de un espesor dado), MinIP (proyección de mínima intensidad) y VR (representación volumétrica 3D)."
+      ],
+      "bullets": [
+        "Los nombres cambian según el fabricante: por ejemplo B30f (blando) y B70f (duro) en Siemens; Standard, Lung y Bone en GE.",
+        "La reconstrucción iterativa (ASIR, SAFIRE / ADMIRE, iDose, AIDR 3D) reduce el ruido respecto de la retroproyección filtrada; en niveles altos puede dar un aspecto artificial o «plástico».",
+        "MPR: partir siempre de cortes finos (≤ 1–1,25 mm) con superposición; si se reformatea desde cortes gruesos aparece el artefacto en escalón.",
+        "MIP: ideal para vasos en angio-TC y para detectar nódulos pulmonares (MIP fino de 8–10 mm). Limitación: el hueso y el calcio tapan los vasos.",
+        "MinIP: útil para la vía aérea y el atrapamiento aéreo.",
+        "VR: da una visión 3D de conjunto (fracturas complejas, vasos, planificación quirúrgica). No reemplaza la lectura de los cortes axiales y los MPR.",
+        "MPR curvo: «estira» un vaso o un conducto a lo largo de su eje (coronarias, arterias de miembros inferiores, conducto pancreático).",
+        "El FOV de reconstrucción (DFOV) debe ajustarse a la región: un FOV chico mejora la resolución espacial en el plano."
+      ]
+    },
+    {
+      "id": "fases-contraste",
+      "title": "Fases de contraste endovenoso y tiempos",
+      "body": [
+        "Después de la inyección, el contraste yodado pasa primero por las cavidades derechas y las arterias pulmonares, luego por la aorta y las arterias, después por los parénquimas y las venas, y finalmente se elimina por el riñón. El retardo (delay) entre el inicio de la inyección y el barrido define la fase. Los tiempos que siguen son orientativos para un adulto con inyección por vena antecubital a 3–4 ml/s; dependen del gasto cardíaco, del caudal y de la duración de la inyección.",
+        "La intensidad del realce arterial depende sobre todo del caudal de yodo (caudal en ml/s por concentración del contraste). El realce de los parénquimas (hígado) depende sobre todo de la dosis total de yodo, por eso el volumen se ajusta al peso."
+      ],
+      "bullets": [
+        "Arterial pulmonar: ≈ 12–20 s (en la práctica, por bolus tracking sobre el tronco de la arteria pulmonar).",
+        "Arterial temprana o angiográfica: ≈ 15–25 s (angio-TC; en la práctica, por bolus tracking sobre la aorta).",
+        "Arterial tardía: ≈ 25–35 s (lesiones hepáticas hipervasculares).",
+        "Pancreática o parenquimatosa: ≈ 40–45 s.",
+        "Portal (venosa): ≈ 65–80 s. Es la fase estándar de abdomen y pelvis.",
+        "Nefrográfica: ≈ 90–100 s (realce homogéneo de corteza y médula renal).",
+        "Equilibrio o tardía hepática: ≈ 3–5 min.",
+        "Excretora o urográfica: ≈ 5–10 min (puede prolongarse hasta 15 min si hay obstrucción).",
+        "Cerebro con contraste (rotura de barrera, tumores, infección): ≈ 3–5 min.",
+        "Bolo de solución fisiológica (30–40 ml al mismo caudal) después del contraste: empuja el contraste que queda en la tubuladura y en las venas del brazo, y reduce artefactos en la vena subclavia y la vena cava superior.",
+        "Si el paciente tiene bajo gasto cardíaco, todo se retrasa: preferir bolus tracking a un tiempo fijo."
+      ]
+    },
+    {
+      "id": "bolus-tracking-test-bolus",
+      "title": "Bolus tracking y test bolus",
+      "body": [
+        "Bolus tracking (seguimiento del bolo; SmartPrep, CARE Bolus, Bolus Pro, SureStart según el fabricante): se coloca un ROI en el vaso de interés sobre un corte de referencia. Al iniciar la inyección, el equipo hace cortes de monitoreo de baja dosis cada 1–2 s y, cuando la densidad del ROI supera el umbral elegido (habitualmente 100–150 UH), dispara la hélice después de un retardo fijo, que incluye el tiempo de desplazamiento de la camilla y la orden de respiración.",
+        "Test bolus (bolo de prueba): se inyecta un bolo pequeño (10–20 ml de contraste seguidos de solución fisiológica) y se adquieren cortes seriados de baja dosis en un solo nivel. Con la curva tiempo-densidad se calcula el tiempo al pico, y con ese dato se programa el retardo del estudio completo."
+      ],
+      "bullets": [
+        "ROI según el estudio: tronco de la arteria pulmonar (TEP), aorta ascendente o arco aórtico (vasos de cuello y cerebro, aorta torácica, coronarias), aorta abdominal a nivel del diafragma o del tronco celíaco (abdomen, miembros inferiores).",
+        "El ROI debe ser más chico que la luz del vaso y no tocar la pared ni placas calcificadas.",
+        "Mirar siempre los cortes de monitoreo: si el ROI quedó mal ubicado o el paciente se movió, disparar manualmente cuando se ve llegar el contraste.",
+        "Dar la orden de respiración durante el retardo, sin Valsalva.",
+        "Ventaja del bolus tracking: una sola inyección y adaptación automática al gasto cardíaco. Es el método de rutina.",
+        "Ventaja del test bolus: se comprueba el acceso venoso antes del bolo principal y el tiempo se calcula para ese paciente; a cambio usa algo más de contraste y lleva más tiempo.",
+        "Antes de cualquier inyección con bomba: probar la vía con solución fisiológica al caudal previsto y vigilar el sitio de punción."
+      ]
+    },
+    {
+      "id": "indicadores-dosis",
+      "title": "Indicadores de dosis: CTDIvol, DLP y niveles de referencia",
+      "body": [
+        "El CTDIvol (mGy) expresa la dosis que entrega el equipo por unidad de longitud barrida, medida en un fantoma estándar (16 cm para cabeza, 32 cm para cuerpo). No es la dosis que recibe el paciente: en un paciente delgado o en un niño la dosis real es mayor que la que sugiere el CTDIvol de cuerpo. El DLP (mGy·cm) es el CTDIvol multiplicado por la longitud explorada y representa la radiación total del barrido; el DLP del estudio es la suma de todas las series.",
+        "Los niveles de referencia diagnósticos (NRD) son valores orientativos de CTDIvol y DLP para cada tipo de estudio, obtenidos de relevamientos de muchos centros. No son límites ni se aplican a un paciente individual: sirven para detectar protocolos que están sistemáticamente por encima de lo habitual y optimizarlos."
+      ],
+      "bullets": [
+        "El equipo muestra el CTDIvol y el DLP estimados antes de adquirir: mirarlos antes de irradiar es el mejor control.",
+        "Valores orientativos en adultos (varían según país, equipo y año de la referencia): cerebro CTDIvol ≈ 50–60 mGy; tórax ≈ 8–15 mGy; abdomen y pelvis ≈ 12–25 mGy. Usar los NRD que adopte el servicio.",
+        "Dosis efectiva aproximada (mSv) = DLP × factor k de la región. Adultos: cabeza 0,0021; cuello 0,0059; tórax 0,014; abdomen y pelvis 0,015 mSv/(mGy·cm).",
+        "Cada fase adicional suma dosis: adquirir solo las fases que responden la pregunta clínica.",
+        "Limitar la longitud del barrido a la región de interés: el DLP es proporcional a la longitud.",
+        "El informe de dosis (dose report) debe archivarse con el estudio en el PACS.",
+        "Principio ALARA: la dosis más baja que permita una imagen diagnóstica. Una imagen con algo de ruido pero diagnóstica es mejor que una imagen «linda» con dosis innecesaria."
+      ]
+    },
+    {
+      "id": "topograma-isocentro",
+      "title": "Topograma y centrado en isocentro",
+      "body": [
+        "El topograma (scout, scanograma, surview) es la radiografía digital de planificación que se obtiene con el tubo fijo mientras la camilla se desplaza. Sirve para definir el inicio y el fin del barrido y el FOV y, además, es la base con la que el equipo calcula la modulación automática de corriente.",
+        "El paciente debe quedar centrado en el isocentro del gantry, tanto en altura como lateralmente. Los filtros de forma (bowtie) están diseñados para un paciente centrado: unos pocos centímetros de descentrado aumentan la dosis en superficie y el ruido, y alteran el tamaño aparente del paciente en el topograma, con lo que la modulación calcula de más o de menos."
+      ],
+      "bullets": [
+        "Usar los láseres: el láser sagital sobre la línea media y el láser coronal a la altura de la línea axilar media (mitad del espesor del paciente).",
+        "Controlar la altura de la camilla en cada paciente: es el error de centrado más frecuente.",
+        "El topograma debe cubrir toda la región a estudiar con un margen: la modulación no tiene información de lo que quedó afuera.",
+        "Hacer el topograma en la misma posición (brazos) y con la misma fase respiratoria que la hélice.",
+        "Retirar del campo los objetos metálicos (cadenas, corpiño con aro, cierres, audífonos, prótesis dentales removibles) y, si se puede, cables y tubuladuras.",
+        "Verificar la orientación cargada en consola (cabeza primero o pies primero, supino o prono): un error invierte derecha e izquierda en las imágenes.",
+        "En cabeza: sin rotación ni inclinación, con apoyacabezas e inmovilización."
+      ]
+    },
+    {
+      "id": "contraste-yodado-seguridad",
+      "title": "Contraste yodado endovenoso: controles antes y después",
+      "body": [
+        "Antes de inyectar hay que revisar el pedido, confirmar la identidad del paciente y completar el cuestionario del servicio: antecedentes de reacción a contrastes, asma o alergias importantes, función renal, medicación (metformina), enfermedad tiroidea y posibilidad de embarazo. Ante cualquier factor de riesgo se consulta al médico radiólogo antes de inyectar; las conductas concretas (premedicación, suspensión de fármacos, valores límite de función renal) dependen del protocolo institucional.",
+        "Durante la inyección se vigila el sitio de punción y al paciente. Después del estudio el paciente queda en observación con la vía colocada, según la norma del servicio (habitualmente unos 15–30 min), porque la mayoría de las reacciones graves ocurre en los primeros minutos."
+      ],
+      "bullets": [
+        "Función renal: pedir creatinina o filtrado glomerular estimado reciente en pacientes con factores de riesgo (enfermedad renal conocida, diabetes, monorreno, edad avanzada). El riesgo aumenta sobre todo con filtrado menor de 30 ml/min/1,73 m².",
+        "Metformina: en pacientes con filtrado glomerular disminuido o insuficiencia renal aguda se suspende desde el momento de la inyección y se reinicia según indicación médica (habitualmente a las 48 h con función renal controlada).",
+        "Antecedente de reacción previa a contraste yodado: es el principal factor de riesgo. Siempre avisar al médico.",
+        "Acceso venoso: catéter periférico corto 18–20 G en vena antecubital para caudales de 3–5 ml/s; 22 G solo para caudales bajos (≤ 2–2,5 ml/s). Probar con solución fisiológica.",
+        "Catéteres centrales y reservorios (port): usar con bomba solo si son aptos para alta presión y según el protocolo institucional.",
+        "Avisar al paciente que es normal sentir calor, gusto metálico y sensación de orinarse; así se evita que se mueva.",
+        "Extravasación: detener la inyección, avisar al médico, elevar el miembro, aplicar compresas según protocolo, registrar el volumen estimado y dar pautas de alarma (dolor creciente, ampollas, cambios de color o de sensibilidad).",
+        "Reacción adversa: detener la inyección, mantener la vía, pedir ayuda y avisar de inmediato al médico; conocer la ubicación del carro de paro y de la medicación de urgencia.",
+        "Calentar el contraste a 37 °C reduce su viscosidad y facilita los caudales altos."
+      ]
+    }
+  ],
+  "windows": [
+    {"name": "Cerebro", "wl": 40, "ww": 80, "use": "Parénquima cerebral: diferenciación entre sustancia gris y blanca, hemorragia, efecto de masa, edema. Es la ventana estándar de cráneo."},
+    {"name": "ACV (stroke)", "wl": 35, "ww": 35, "use": "Ventana angosta para detectar signos precoces de isquemia: pérdida de diferenciación gris-blanca, borramiento de la ínsula o del núcleo lenticular. Orientativa: se usan anchos de 30–40 e incluso menores."},
+    {"name": "Subdural", "wl": 75, "ww": 200, "use": "Ventana intermedia para separar un hematoma extraaxial fino de la tabla interna del cráneo, que en ventana de cerebro quedan los dos blancos. Orientativa: WL 50–100 / WW 130–300."},
+    {"name": "Hueso", "wl": 500, "ww": 2000, "use": "Cortical y trabécula ósea: fracturas, lesiones líticas o blásticas. Usar con la serie reconstruida con kernel óseo. Orientativa: WL 400–500 / WW 1500–2000."},
+    {"name": "Peñascos", "wl": 700, "ww": 4000, "use": "Ventana ósea muy ancha para hueso temporal y estructuras finas: cadena osicular, cóclea, conductos semicirculares, conducto del facial. Orientativa: WL 600–700 / WW 3000–4000."},
+    {"name": "Pulmón", "wl": -600, "ww": 1500, "use": "Parénquima pulmonar, vía aérea, neumotórax, nódulos. Usar con la serie fina de kernel de pulmón."},
+    {"name": "Mediastino", "wl": 40, "ww": 400, "use": "Mediastino, corazón, grandes vasos, pleura, pared torácica y adenopatías. Con contraste puede subirse algo el nivel."},
+    {"name": "Abdomen / partes blandas", "wl": 50, "ww": 350, "use": "Órganos abdominales y pelvianos, retroperitoneo, pared, y partes blandas en general (cuello, miembros). Orientativa: WL 40–60 / WW 350–400."},
+    {"name": "Hígado", "wl": 60, "ww": 150, "use": "Ventana angosta para aumentar el contraste entre el parénquima hepático y lesiones focales poco evidentes. Con contraste subir el nivel (≈ 80–100) según el realce."},
+    {"name": "Angio", "wl": 200, "ww": 700, "use": "Angio-TC: permite diferenciar la luz contrastada de las calcificaciones parietales, los stents y los trombos. Orientativa: ajustar según el realce para que la luz del vaso no sature."},
+    {"name": "Columna", "wl": 40, "ww": 300, "use": "Partes blandas de la columna: discos, saco dural, forámenes y musculatura paravertebral. Se complementa siempre con la ventana de hueso. Orientativa: WL 40–50 / WW 250–350."}
+  ],
+  "protocols": [
+    {
+      "id": "tc-cerebro-sc",
+      "region": "cabeza",
+      "name": "Cerebro sin contraste",
+      "indications": [
+        "Traumatismo craneoencefálico",
+        "Sospecha de ACV (primer estudio: descartar hemorragia)",
+        "Cefalea aguda intensa, sospecha de hemorragia subaracnoidea",
+        "Deterioro del sensorio, convulsiones, déficit neurológico agudo",
+        "Control de hidrocefalia, de válvula de derivación o posquirúrgico"
+      ],
+      "prep": [
+        "Sin ayuno ni acceso venoso",
+        "Retirar aros, hebillas, audífonos, anteojos, prótesis dental removible y piercings",
+        "Explicar que debe permanecer inmóvil; inmovilizar la cabeza con cinchas y cuñas",
+        "En trauma con collar cervical: no retirar el collar ni movilizar el cuello"
+      ],
+      "position": "Decúbito supino, cabeza primero, cabeza en el apoyacabezas, brazos a los costados. Sin rotación ni inclinación lateral. Mentón levemente flexionado para que el plano de corte quede paralelo a la línea supraorbitomeatal y el cristalino quede fuera del haz cuando sea posible.",
+      "topogram": "Lateral",
+      "range": "Desde la base del cráneo (foramen magno) hasta el vértex",
+      "contrast": {"use": false},
+      "params": {
+        "kv": "120",
+        "mas": "≈ 250–350 mAs efectivos (orientativo) o modulación automática con la referencia de cráneo del equipo",
+        "slice": "Adquisición 0,6–1,25 mm; reconstrucción 5 mm (opcional 2,5–3 mm en fosa posterior) y 1 mm para MPR",
+        "pitch": "0,5–0,9 (o adquisición secuencial)",
+        "kernel": "Blando de cerebro + óseo"
+      },
+      "recon": [
+        "Axial 5 mm con kernel de cerebro",
+        "Axial fino (≈ 1 mm) con kernel óseo",
+        "MPR coronal y sagital",
+        "VR de calota en trauma (según pedido)"
+      ],
+      "windows": ["Cerebro", "ACV (stroke)", "Subdural", "Hueso"],
+      "breath": "No aplica",
+      "tips": [
+        "Una cabeza simétrica facilita la comparación entre hemisferios: corregir la rotación antes de adquirir.",
+        "En paciente agitado usar la rotación más rápida disponible y pitch más alto: es preferible una imagen con algo más de ruido que una movida.",
+        "En código ACV el objetivo es el tiempo: el paciente pasa directo a la camilla y se adquiere sin demoras.",
+        "Si el equipo permite angular el gantry, angular según la línea supraorbitomeatal reduce la dosis al cristalino y los artefactos de fosa posterior.",
+        "En trauma revisar en consola la ventana ósea y la subdural antes de liberar al paciente."
+      ],
+      "pitfalls": [
+        "Artefacto de endurecimiento del haz en fosa posterior (banda hipodensa entre los peñascos): no confundir con lesión.",
+        "Movimiento: genera estrías que pueden simular o tapar una hemorragia.",
+        "No incluir el vértex o el foramen magno.",
+        "Cabeza rotada: asimetrías falsas.",
+        "Volumen parcial en la convexidad alta y en la base del cráneo con cortes gruesos."
+      ],
+      "image": "tc-cerebro-normal"
+    },
+    {
+      "id": "tc-cerebro-cc",
+      "region": "cabeza",
+      "name": "Cerebro con contraste",
+      "indications": [
+        "Sospecha de tumor primario o metástasis cuando no se dispone de RM o está contraindicada",
+        "Infección: absceso, empiema, complicaciones de sinusitis u otomastoiditis",
+        "Estudio de lesión detectada en la TC sin contraste",
+        "Sospecha de trombosis venosa cerebral (venografía por TC, con protocolo específico)"
+      ],
+      "prep": [
+        "Cuestionario de contraste yodado: alergias, función renal, metformina, embarazo",
+        "Ayuno según protocolo del servicio",
+        "Acceso venoso periférico 20–22 G",
+        "Retirar objetos metálicos de cabeza y cuello"
+      ],
+      "position": "Decúbito supino, cabeza primero, cabeza en el apoyacabezas e inmovilizada, brazos a los costados.",
+      "topogram": "Lateral",
+      "range": "Desde la base del cráneo (foramen magno) hasta el vértex",
+      "contrast": {
+        "use": true,
+        "volume": "50–70 ml (≈ 1 ml/kg)",
+        "rate": "1–2 ml/s",
+        "access": "20–22 G antecubital o antebrazo",
+        "saline": "20–30 ml",
+        "phases": [
+          {"name": "Sin contraste", "delay": "previa a la inyección"},
+          {"name": "Tardía parenquimatosa", "delay": "≈ 3–5 min"}
+        ]
+      },
+      "params": {
+        "kv": "120",
+        "mas": "≈ 250–350 mAs efectivos (orientativo) o modulación automática",
+        "slice": "Adquisición 0,6–1,25 mm; reconstrucción 5 mm y 1 mm para MPR",
+        "pitch": "0,5–0,9",
+        "kernel": "Blando de cerebro (+ óseo en la serie sin contraste)"
+      },
+      "recon": [
+        "Axial 5 mm sin contraste y con contraste, mismos niveles y mismo espesor",
+        "MPR coronal y sagital con contraste",
+        "Ventana ósea de la serie sin contraste"
+      ],
+      "windows": ["Cerebro", "Subdural", "Hueso"],
+      "breath": "No aplica",
+      "tips": [
+        "El realce de las lesiones depende de la rotura de la barrera hematoencefálica y necesita tiempo: respetar la espera de varios minutos.",
+        "Hacer siempre la serie sin contraste antes: sin ella no se puede distinguir realce de hemorragia o calcificación.",
+        "Mantener idéntica posición entre las dos series para poder compararlas corte a corte.",
+        "Para venografía por TC el retardo es más corto (≈ 40–45 s) y el caudal más alto: es otro protocolo."
+      ],
+      "pitfalls": [
+        "Adquirir demasiado temprano: se ven los vasos pero no el realce de la lesión.",
+        "Omitir la serie sin contraste.",
+        "Movimiento del paciente entre series.",
+        "Confundir estructuras que realzan normalmente (plexos coroideos, hipófisis, senos venosos, hoz) con patología."
+      ],
+      "image": null
+    },
+    {
+      "id": "tc-angio-cerebro-cuello",
+      "region": "vascular",
+      "name": "Angio-TC de cerebro y cuello (código ACV)",
+      "indications": [
+        "ACV isquémico agudo: búsqueda de oclusión de gran vaso para decidir trombectomía",
+        "Estenosis o disección carotídea o vertebral",
+        "Hemorragia subaracnoidea: búsqueda de aneurisma",
+        "Hematoma intraparenquimatoso: búsqueda de malformación vascular o de sangrado activo"
+      ],
+      "prep": [
+        "En código ACV no demorar el estudio por laboratorio, salvo indicación médica",
+        "Acceso venoso 18–20 G, preferentemente antecubital derecho",
+        "Probar la vía con solución fisiológica al caudal previsto",
+        "Retirar objetos metálicos de cabeza, cuello y tórax superior",
+        "Explicar que no debe tragar ni moverse durante la adquisición"
+      ],
+      "position": "Decúbito supino, cabeza primero, cabeza en el apoyacabezas e inmovilizada, brazos a los costados y hombros descendidos.",
+      "topogram": "Lateral (y AP según equipo)",
+      "range": "Desde el arco aórtico hasta el vértex, en sentido caudocraneal",
+      "contrast": {
+        "use": true,
+        "volume": "50–70 ml de contraste de alta concentración (350–370 mg I/ml)",
+        "rate": "4–5 ml/s",
+        "access": "18–20 G antecubital derecho",
+        "saline": "40 ml al mismo caudal",
+        "phases": [
+          {"name": "Cerebro sin contraste", "delay": "previa a la inyección"},
+          {"name": "Arterial", "delay": "bolus tracking en arco aórtico o aorta ascendente, umbral 100–150 UH, retardo mínimo (≈ 15–25 s desde el inicio de la inyección)"}
+        ]
+      },
+      "params": {
+        "kv": "100–120",
+        "mas": "Modulación automática",
+        "slice": "Adquisición 0,6–0,75 mm; reconstrucción 0,75–1 mm con superposición",
+        "pitch": "0,8–1,2",
+        "kernel": "Blando / vascular"
+      },
+      "recon": [
+        "Axial fino 0,75–1 mm",
+        "MIP de 8–10 mm en axial, coronal y sagital (polígono de Willis)",
+        "MPR coronal y sagital de los vasos del cuello; MPR curvo de carótidas y vertebrales",
+        "VR del polígono de Willis y de las bifurcaciones carotídeas"
+      ],
+      "windows": ["Angio", "Cerebro", "ACV (stroke)"],
+      "breath": "Respiración suave o apnea; no tragar",
+      "tips": [
+        "Inyectar por el brazo derecho: por el izquierdo, el contraste denso en la vena braquiocefálica izquierda genera artefactos sobre el origen de los troncos supraaórticos.",
+        "El bolo de solución fisiológica reduce el contraste venoso denso en el tórax superior.",
+        "Adquirir en sentido caudocraneal, siguiendo el bolo.",
+        "Según el protocolo del centro se agrega una segunda fase tardía (angio multifásica para valorar colaterales) o perfusión cerebral.",
+        "Hacer las reconstrucciones MIP apenas termina la adquisición: son las primeras que mira el equipo de ACV."
+      ],
+      "pitfalls": [
+        "Disparo tardío: contaminación venosa (yugulares y senos venosos muy densos) que dificulta la lectura de las arterias.",
+        "Disparo temprano: opacificación insuficiente de las arterias intracraneales.",
+        "No incluir el arco aórtico o el vértex.",
+        "Artefactos por amalgamas dentales a nivel de las bifurcaciones carotídeas.",
+        "Movimiento o deglución durante la hélice.",
+        "En paciente con bajo gasto cardíaco o fibrilación auricular el bolo llega más tarde: vigilar los cortes de monitoreo."
+      ],
+      "image": null
+    },
+    {
+      "id": "tc-macizo-facial-spn",
+      "region": "cabeza",
+      "name": "Macizo facial / senos paranasales",
+      "indications": [
+        "Sinusitis crónica o recurrente, planificación de cirugía endoscópica",
+        "Traumatismo facial: fracturas de órbita, malar, maxilar, nasal y mandíbula",
+        "Poliposis, mucocele, variantes anatómicas",
+        "Con contraste: complicaciones orbitarias o intracraneales de sinusitis, tumores, abscesos"
+      ],
+      "prep": [
+        "Sin ayuno ni acceso venoso en el estudio sin contraste",
+        "Retirar prótesis dentales removibles, aros, piercings, anteojos y audífonos",
+        "Pedir al paciente que se suene la nariz antes del estudio de senos",
+        "Explicar que no debe moverse ni tragar durante la adquisición"
+      ],
+      "position": "Decúbito supino, cabeza primero, cabeza en el apoyacabezas, sin rotación; paladar duro perpendicular a la camilla. Boca cerrada, respiración nasal suave.",
+      "topogram": "Lateral",
+      "range": "Senos paranasales: desde el techo de los senos frontales hasta el reborde alveolar superior. Macizo facial en trauma: desde el techo de los senos frontales hasta el mentón (mandíbula completa).",
+      "contrast": {"use": false},
+      "params": {
+        "kv": "100–120",
+        "mas": "Baja dosis para senos paranasales (alto contraste natural entre hueso y aire); modulación automática en trauma",
+        "slice": "Adquisición 0,6–1 mm; reconstrucción 1–2 mm",
+        "pitch": "0,8–1",
+        "kernel": "Óseo + partes blandas"
+      },
+      "recon": [
+        "Axial 1–2 mm con kernel óseo",
+        "MPR coronal perpendicular al paladar duro, 1–2 mm (plano clave para el complejo osteomeatal)",
+        "MPR sagital",
+        "Serie con kernel de partes blandas (órbitas, complicaciones)",
+        "VR 3D en trauma facial"
+      ],
+      "windows": ["Hueso", "Abdomen / partes blandas"],
+      "breath": "Respiración suave; no tragar",
+      "tips": [
+        "El plano coronal es el que usa el cirujano: debe ser simétrico y perpendicular al paladar duro.",
+        "En el estudio de senos se puede bajar mucho la dosis sin perder información diagnóstica.",
+        "En trauma incluir siempre la mandíbula completa, con cóndilos y articulaciones temporomandibulares.",
+        "Con amalgamas, una leve extensión o flexión de la cabeza saca el artefacto de la zona de interés.",
+        "Si hay sospecha de complicación orbitaria o intracraneal, consultar con el médico por contraste y por extensión del barrido al cerebro."
+      ],
+      "pitfalls": [
+        "Artefactos por amalgamas o implantes dentales.",
+        "Cabeza rotada o inclinada: los reformateos coronales quedan asimétricos.",
+        "Cortar los senos frontales o la mandíbula.",
+        "Usar solo kernel óseo cuando hay patología de partes blandas."
+      ],
+      "image": null
+    },
+    {
+      "id": "tc-penascos",
+      "region": "cabeza",
+      "name": "Peñascos (hueso temporal / oídos)",
+      "indications": [
+        "Otitis media crónica, colesteatoma",
+        "Hipoacusia de conducción; otoesclerosis",
+        "Fractura de peñasco",
+        "Malformaciones del oído; evaluación previa al implante coclear",
+        "Control posquirúrgico de mastoidectomía"
+      ],
+      "prep": [
+        "Sin ayuno ni acceso venoso (estudio habitualmente sin contraste)",
+        "Retirar aros, audífonos, hebillas y piercings",
+        "Inmovilizar bien la cabeza: el estudio es muy sensible al movimiento"
+      ],
+      "position": "Decúbito supino, cabeza primero, cabeza en el apoyacabezas e inmovilizada, sin rotación ni inclinación; mentón levemente flexionado.",
+      "topogram": "Lateral",
+      "range": "Desde la punta de la mastoides hasta el borde superior del peñasco (por encima de la eminencia arcuata)",
+      "contrast": {"use": false},
+      "params": {
+        "kv": "120–140",
+        "mas": "mAs fijo relativamente alto según el protocolo del equipo (orientativo); región pequeña",
+        "slice": "Adquisición 0,5–0,625 mm; reconstrucción 0,5–0,625 mm con superposición",
+        "pitch": "0,5–0,9",
+        "kernel": "Óseo de muy alta resolución"
+      },
+      "recon": [
+        "Axial fino de cada oído por separado, con FOV pequeño (≈ 9–10 cm)",
+        "MPR coronal de cada oído",
+        "Reformateos oblicuos específicos según pedido (por ejemplo, plano del conducto semicircular superior)",
+        "Serie de partes blandas solo si se indicó contraste"
+      ],
+      "windows": ["Peñascos", "Hueso"],
+      "breath": "No aplica",
+      "tips": [
+        "Reconstruir cada lado por separado con FOV pequeño es lo que da la resolución necesaria para ver la cadena osicular.",
+        "Orientar el plano axial paralelo al conducto semicircular lateral (o al paladar duro) facilita reconocer la anatomía.",
+        "La simetría entre ambos lados permite comparar: corregir la inclinación de la cabeza.",
+        "Limitar el barrido a los peñascos reduce la dosis al cristalino."
+      ],
+      "pitfalls": [
+        "Movimiento mínimo: borra el estribo y las ventanas oval y redonda.",
+        "Reconstruir con FOV de todo el cráneo: se pierde resolución.",
+        "Usar ventana ósea común en lugar de una ventana muy ancha.",
+        "No cubrir la punta de la mastoides o el techo del peñasco."
+      ],
+      "image": null
+    },
+    {
+      "id": "tc-cuello-cc",
+      "region": "cuello",
+      "name": "Cuello con contraste",
+      "indications": [
+        "Masa cervical, adenopatías",
+        "Estadificación de tumores de cabeza y cuello",
+        "Absceso periamigdalino, retrofaríngeo o de espacios profundos",
+        "Patología de glándulas salivales y de laringe",
+        "Extensión endotorácica de bocio"
+      ],
+      "prep": [
+        "Cuestionario de contraste yodado: alergias, función renal, metformina, patología tiroidea",
+        "Ayuno según protocolo del servicio",
+        "Acceso venoso 20 G antecubital",
+        "Retirar cadenas, aros, piercings y prótesis dental removible",
+        "Explicar que no debe tragar, toser ni hablar durante la adquisición"
+      ],
+      "position": "Decúbito supino, cabeza primero, cuello en leve extensión, brazos a los costados y hombros lo más descendidos posible.",
+      "topogram": "Lateral y AP",
+      "range": "Desde la base del cráneo hasta el arco aórtico",
+      "contrast": {
+        "use": true,
+        "volume": "80–100 ml",
+        "rate": "2–3 ml/s",
+        "access": "20 G antecubital",
+        "saline": "30–40 ml",
+        "phases": [
+          {"name": "Venosa / parenquimatosa", "delay": "≈ 60–80 s"}
+        ]
+      },
+      "params": {
+        "kv": "120",
+        "mas": "Modulación automática",
+        "slice": "Adquisición ≤ 1 mm; reconstrucción 2–3 mm y 1 mm para MPR",
+        "pitch": "0,8–1",
+        "kernel": "Blando (+ óseo si hay sospecha de compromiso óseo)"
+      },
+      "recon": [
+        "Axial 2–3 mm de partes blandas",
+        "MPR coronal y sagital",
+        "Ventana ósea (base de cráneo, mandíbula, columna cervical)",
+        "Ventana de pulmón en los ápices incluidos"
+      ],
+      "windows": ["Abdomen / partes blandas", "Hueso", "Pulmón"],
+      "breath": "Respiración suave, sin tragar (o apnea si lo indica el protocolo)",
+      "tips": [
+        "Un retardo de 60–80 s da realce simultáneo de mucosa, ganglios y vasos; algunos servicios usan inyección bifásica (split bolus) con el mismo objetivo.",
+        "Bajar los hombros traccionando los brazos reduce el artefacto en la base del cuello.",
+        "Maniobras dinámicas según pedido: mejillas infladas (cavidad oral), fonación o Valsalva modificado (laringe e hipofaringe).",
+        "Si las amalgamas tapan la orofaringe, repetir un tramo corto con otra angulación (boca abierta o cuello flexionado)."
+      ],
+      "pitfalls": [
+        "Deglución durante la adquisición: borra la laringe y la faringe.",
+        "Artefactos dentales sobre la cavidad oral y la orofaringe.",
+        "Estrías por los hombros en el cuello inferior.",
+        "Contraste venoso muy denso en la vena subclavia del lado de la inyección: usar bolo de solución fisiológica.",
+        "Barrido demasiado temprano: buenos vasos pero poco realce de lesiones y ganglios."
+      ],
+      "image": null
+    },
+    {
+      "id": "tc-torax-sc",
+      "region": "torax",
+      "name": "Tórax sin contraste",
+      "indications": [
+        "Nódulo pulmonar: caracterización y seguimiento",
+        "Neumonía y sus complicaciones; infecciones en inmunocomprometidos",
+        "Tamizaje de cáncer de pulmón con baja dosis",
+        "Enfermedad de la vía aérea, bronquiectasias, enfisema",
+        "Pacientes con contraindicación para contraste yodado"
+      ],
+      "prep": [
+        "Sin ayuno ni acceso venoso",
+        "Retirar cadenas, corpiño con aro, piercings y ropa con cierres o botones metálicos",
+        "Ensayar la apnea inspiratoria antes de adquirir"
+      ],
+      "position": "Decúbito supino, brazos elevados por encima de la cabeza, centrado en el isocentro.",
+      "topogram": "AP (y lateral según equipo)",
+      "range": "Desde los ápices pulmonares (por encima de las clavículas) hasta los senos costofrénicos posteriores; incluir las glándulas suprarrenales en pacientes oncológicos",
+      "contrast": {"use": false},
+      "params": {
+        "kv": "100–120",
+        "mas": "Modulación automática; protocolo de baja dosis para tamizaje y controles de nódulo",
+        "slice": "Adquisición ≤ 1–1,25 mm; reconstrucción 1–1,25 mm (pulmón) y 3–5 mm (mediastino)",
+        "pitch": "1–1,4",
+        "kernel": "Duro de pulmón + blando de mediastino"
+      },
+      "recon": [
+        "Axial fino 1–1,25 mm con kernel de pulmón",
+        "Axial 3–5 mm con kernel blando",
+        "MPR coronal y sagital",
+        "MIP axial de 8–10 mm para búsqueda de nódulos"
+      ],
+      "windows": ["Pulmón", "Mediastino", "Hueso"],
+      "breath": "Inspiración profunda sostenida",
+      "tips": [
+        "Una buena inspiración es la mitad del estudio: explicar y ensayar la apnea.",
+        "Si el paciente no puede mantener la apnea, adquirir en sentido caudocraneal, porque las bases son las que más se mueven.",
+        "Los cortes finos con kernel de pulmón son imprescindibles para valorar nódulos e intersticio.",
+        "Si el paciente no puede elevar los brazos, dejarlos sobre el abdomen o a los costados y aceptar algo más de ruido."
+      ],
+      "pitfalls": [
+        "Artefacto respiratorio en las bases: doble contorno de vasos y diafragma que simula bronquiectasias o nódulos.",
+        "Adquisición en espiración: aumento de densidad en vidrio esmerilado en zonas dependientes, que simula patología.",
+        "Cortar los ápices o los senos costofrénicos posteriores.",
+        "Mirar el pulmón en una serie de kernel blando y corte grueso."
+      ],
+      "image": "tc-torax-pulmon-normal"
+    },
+    {
+      "id": "tc-torax-cc",
+      "region": "torax",
+      "name": "Tórax con contraste",
+      "indications": [
+        "Estadificación y seguimiento oncológico",
+        "Masa o ensanchamiento mediastinal, adenopatías hiliares",
+        "Derrame pleural complicado, empiema, patología pleural",
+        "Masa pulmonar: relación con vasos y pared",
+        "Patología de la pared torácica"
+      ],
+      "prep": [
+        "Cuestionario de contraste yodado: alergias, función renal, metformina",
+        "Ayuno según protocolo del servicio",
+        "Acceso venoso 20 G antecubital",
+        "Retirar objetos metálicos del tórax",
+        "Ensayar la apnea inspiratoria"
+      ],
+      "position": "Decúbito supino, brazos elevados por encima de la cabeza, centrado en el isocentro.",
+      "topogram": "AP (y lateral según equipo)",
+      "range": "Desde los ápices pulmonares hasta las glándulas suprarrenales",
+      "contrast": {
+        "use": true,
+        "volume": "60–80 ml",
+        "rate": "2,5–3 ml/s",
+        "access": "20 G antecubital",
+        "saline": "30–40 ml",
+        "phases": [
+          {"name": "Mediastinal", "delay": "≈ 35–45 s (orientativo)"},
+          {"name": "Alternativa: venosa", "delay": "≈ 60–70 s cuando interesa la pleura o se continúa con abdomen en fase portal"}
+        ]
+      },
+      "params": {
+        "kv": "100–120",
+        "mas": "Modulación automática",
+        "slice": "Adquisición ≤ 1–1,25 mm; reconstrucción 3–5 mm (mediastino) y 1–1,25 mm (pulmón)",
+        "pitch": "1–1,4",
+        "kernel": "Blando de mediastino + duro de pulmón"
+      },
+      "recon": [
+        "Axial 3–5 mm con kernel blando",
+        "Axial fino 1–1,25 mm con kernel de pulmón",
+        "MPR coronal y sagital",
+        "MIP axial para nódulos"
+      ],
+      "windows": ["Mediastino", "Pulmón", "Hueso"],
+      "breath": "Inspiración profunda sostenida",
+      "tips": [
+        "El bolo de solución fisiológica reduce el artefacto en estrías del contraste denso en la vena subclavia y la vena cava superior.",
+        "Inyectar por el brazo derecho cuando sea posible.",
+        "Si el estudio es de tórax, abdomen y pelvis, puede hacerse una sola hélice en fase portal (≈ 70 s) o tórax a los 35–45 s y abdomen a los 70 s, según el protocolo del servicio.",
+        "Este protocolo no reemplaza a la angio-TC pulmonar: si la pregunta es TEP, usar el protocolo específico."
+      ],
+      "pitfalls": [
+        "Artefacto por contraste denso en la vena cava superior que tapa el mediastino superior y la arteria pulmonar derecha.",
+        "Flujo mezclado en venas y cavidades derechas (sangre con y sin contraste) que simula trombos.",
+        "Artefacto respiratorio.",
+        "No incluir las suprarrenales en pacientes oncológicos."
+      ],
+      "image": "tc-torax-mediastino"
+    },
+    {
+      "id": "tc-tcar",
+      "region": "torax",
+      "name": "Tórax de alta resolución (TCAR)",
+      "indications": [
+        "Enfermedad pulmonar intersticial difusa: diagnóstico y seguimiento",
+        "Bronquiectasias",
+        "Enfisema; enfermedad de la pequeña vía aérea (atrapamiento aéreo)",
+        "Disnea o alteración funcional con radiografía normal",
+        "Enfermedades del colágeno con sospecha de compromiso pulmonar"
+      ],
+      "prep": [
+        "Sin ayuno, sin contraste, sin acceso venoso",
+        "Retirar objetos metálicos del tórax",
+        "Ensayar con el paciente la inspiración profunda sostenida y la espiración sostenida"
+      ],
+      "position": "Decúbito supino, brazos elevados. Series adicionales según pedido: supino en espiración y decúbito prono en inspiración.",
+      "topogram": "AP (repetirlo al pasar a prono)",
+      "range": "Desde los ápices pulmonares hasta los senos costofrénicos posteriores",
+      "contrast": {"use": false},
+      "params": {
+        "kv": "100–120",
+        "mas": "Modulación automática; baja dosis en las series de espiración y de prono",
+        "slice": "Adquisición volumétrica ≤ 1 mm; reconstrucción 1–1,25 mm",
+        "pitch": "1–1,4",
+        "kernel": "Duro de alta resolución (pulmón)"
+      },
+      "recon": [
+        "Axial fino 1–1,25 mm con kernel de alta resolución",
+        "MPR coronal y sagital finos",
+        "MinIP para vía aérea y atrapamiento aéreo",
+        "Serie de mediastino 3–5 mm con kernel blando"
+      ],
+      "windows": ["Pulmón", "Mediastino"],
+      "breath": "Inspiración profunda sostenida; serie adicional en espiración sostenida",
+      "tips": [
+        "Las tres condiciones de la alta resolución: corte fino, kernel duro e inspiración máxima.",
+        "La serie en espiración muestra el atrapamiento aéreo: áreas que no aumentan de densidad al espirar.",
+        "La serie en prono sirve para distinguir las opacidades por gravedad en las regiones posteriores (desaparecen en prono) de una enfermedad intersticial incipiente (persisten).",
+        "Las series en espiración y en prono pueden hacerse con dosis reducida o con cortes no contiguos, según el protocolo del servicio.",
+        "La técnica clásica (cortes de 1 mm cada 10 mm, secuencial) fue reemplazada en los equipos multicorte por la adquisición volumétrica, que permite MPR y no deja zonas sin explorar."
+      ],
+      "pitfalls": [
+        "Inspiración insuficiente: aumento de densidad difuso que simula vidrio esmerilado.",
+        "Movimiento respiratorio o latido cardíaco: doble contorno bronquial que simula bronquiectasias (sobre todo en língula y lóbulo inferior izquierdo).",
+        "Reconstruir con kernel blando o con corte grueso: se pierde el detalle del intersticio.",
+        "Opacidades dependientes en supino interpretadas como fibrosis."
+      ],
+      "image": null
+    },
+    {
+      "id": "tc-angio-pulmonar",
+      "region": "vascular",
+      "name": "Angio-TC pulmonar (TEP)",
+      "indications": [
+        "Sospecha de tromboembolismo de pulmón agudo",
+        "Control de TEP; hipertensión pulmonar tromboembólica crónica",
+        "Evaluación de las arterias pulmonares"
+      ],
+      "prep": [
+        "Cuestionario de contraste yodado; en la urgencia las conductas las decide el médico",
+        "Acceso venoso 18–20 G antecubital, preferentemente derecho; probar con solución fisiológica al caudal previsto",
+        "Retirar objetos metálicos del tórax",
+        "Ensayar la respiración: inspiración suave y mantener, sin pujar"
+      ],
+      "position": "Decúbito supino, brazos elevados por encima de la cabeza, centrado en el isocentro.",
+      "topogram": "AP (y lateral según equipo)",
+      "range": "Desde los ápices pulmonares hasta el diafragma (senos costofrénicos). Sentido caudocraneal preferible.",
+      "contrast": {
+        "use": true,
+        "volume": "50–70 ml de contraste de alta concentración (350–370 mg I/ml)",
+        "rate": "4–5 ml/s",
+        "access": "18–20 G antecubital",
+        "saline": "30–40 ml al mismo caudal",
+        "phases": [
+          {"name": "Arterial pulmonar", "delay": "bolus tracking con ROI en el tronco de la arteria pulmonar, umbral ≈ 100–120 UH, retardo mínimo (≈ 4–6 s)"}
+        ]
+      },
+      "params": {
+        "kv": "100 (80 en pacientes delgados; 120 en pacientes corpulentos)",
+        "mas": "Modulación automática",
+        "slice": "Adquisición ≤ 1 mm; reconstrucción 1–1,5 mm y 3 mm",
+        "pitch": "1–1,4, con la rotación más rápida disponible",
+        "kernel": "Blando / vascular + pulmón"
+      },
+      "recon": [
+        "Axial fino 1–1,5 mm con kernel blando",
+        "MPR coronal y sagital",
+        "MIP fino de arterias pulmonares",
+        "Serie de pulmón 1–1,25 mm con kernel duro"
+      ],
+      "windows": ["Angio", "Mediastino", "Pulmón"],
+      "breath": "Inspiración suave sostenida, sin Valsalva",
+      "tips": [
+        "Evitar la inspiración profunda forzada: aumenta bruscamente el retorno de sangre sin contraste desde la vena cava inferior y puede interrumpir transitoriamente la columna de contraste en las arterias pulmonares.",
+        "Adquirir en sentido caudocraneal: las bases, que son las que más se mueven, se estudian primero, y al llegar al tórax superior ya pasó el contraste denso de la vena cava superior.",
+        "Con barridos rápidos (equipos de 64 filas) alcanza con 50–60 ml; lo importante es el caudal y el bolo de solución fisiológica.",
+        "Objetivo de calidad orientativo: más de 200–250 UH en el tronco de la arteria pulmonar.",
+        "En embarazadas y pacientes jóvenes: reducir kV y longitud de barrido, según el protocolo específico del servicio.",
+        "Si el paciente está disneico y no puede mantener la apnea, indicar respiración superficial."
+      ],
+      "pitfalls": [
+        "Mal timing: opacificación insuficiente de las arterias pulmonares (estudio no diagnóstico).",
+        "Interrupción transitoria del contraste por inspiración profunda o Valsalva.",
+        "Artefacto respiratorio: simula defectos de relleno en ramas segmentarias de las bases.",
+        "Estrías desde la vena cava superior sobre la arteria pulmonar derecha y las ramas del lóbulo superior.",
+        "Volumen parcial con ganglios hiliares o con bronquios con moco, que simulan trombos.",
+        "Extravasación por vía inadecuada para el caudal."
+      ],
+      "image": "tc-tep"
+    },
+    {
+      "id": "tc-angio-aorta",
+      "region": "vascular",
+      "name": "Angio-TC de aorta (torácica y abdominal)",
+      "indications": [
+        "Síndrome aórtico agudo: disección, hematoma intramural, úlcera penetrante",
+        "Aneurisma de aorta: diagnóstico, seguimiento y planificación del tratamiento",
+        "Sospecha de rotura aórtica; traumatismo aórtico",
+        "Control de endoprótesis (búsqueda de endofugas)"
+      ],
+      "prep": [
+        "Cuestionario de contraste yodado; en la urgencia las conductas las decide el médico",
+        "Acceso venoso 18–20 G antecubital, preferentemente derecho; probar con solución fisiológica",
+        "Retirar objetos metálicos de tórax, abdomen y pelvis",
+        "Paciente potencialmente inestable: monitoreo y acompañamiento médico según el caso"
+      ],
+      "position": "Decúbito supino, brazos elevados por encima de la cabeza, centrado en el isocentro.",
+      "topogram": "AP (y lateral según equipo)",
+      "range": "Aorta completa: desde los ápices pulmonares (por encima del arco aórtico y el origen de los troncos supraaórticos) hasta las arterias femorales comunes (trocánteres menores). Ajustar si se pide solo aorta torácica o solo abdominal.",
+      "contrast": {
+        "use": true,
+        "volume": "80–100 ml de contraste de alta concentración",
+        "rate": "4–5 ml/s",
+        "access": "18–20 G antecubital derecho",
+        "saline": "40 ml al mismo caudal",
+        "phases": [
+          {"name": "Sin contraste", "delay": "previa a la inyección (hematoma intramural, calcificaciones)"},
+          {"name": "Arterial", "delay": "bolus tracking en aorta (ascendente o descendente según el segmento a estudiar), umbral 100–150 UH, retardo mínimo (≈ 20–30 s desde el inicio de la inyección)"},
+          {"name": "Tardía (según indicación)", "delay": "≈ 60–90 s (endofugas, falsa luz de llenado lento, sangrado)"}
+        ]
+      },
+      "params": {
+        "kv": "100–120",
+        "mas": "Modulación automática; baja dosis en la serie sin contraste",
+        "slice": "Adquisición ≤ 1 mm; reconstrucción 1–1,5 mm y 3 mm",
+        "pitch": "1–1,4",
+        "kernel": "Blando / vascular"
+      },
+      "recon": [
+        "Axial 3 mm y axial fino 1–1,5 mm",
+        "MPR coronal, sagital y sagital oblicuo en el plano del arco aórtico",
+        "MIP y VR de la aorta y sus ramas",
+        "MPR perpendicular al eje del vaso para medir diámetros"
+      ],
+      "windows": ["Angio", "Mediastino", "Abdomen / partes blandas"],
+      "breath": "Inspiración sostenida",
+      "tips": [
+        "La serie sin contraste es clave: el hematoma intramural se ve como una semiluna hiperdensa en la pared, que después del contraste pasa inadvertida.",
+        "Inyectar por el brazo derecho para evitar artefactos de la vena braquiocefálica izquierda sobre el arco y los troncos supraaórticos.",
+        "Si el equipo lo permite, la sincronización con ECG de la aorta torácica elimina el artefacto de pulsación de la raíz aórtica.",
+        "En disección, la fase tardía muestra el llenado lento de la falsa luz y la perfusión de los órganos.",
+        "En control de endoprótesis: sin contraste, arterial y tardía, según el protocolo del servicio."
+      ],
+      "pitfalls": [
+        "Artefacto de pulsación en la aorta ascendente: doble contorno que simula un colgajo (flap) de disección.",
+        "Omitir la serie sin contraste.",
+        "No incluir los troncos supraaórticos o las arterias femorales.",
+        "Estrías por contraste denso en la vena braquiocefálica.",
+        "Disparo temprano con ROI en la falsa luz o en una luz muy comprimida: vigilar los cortes de monitoreo."
+      ],
+      "image": "tc-diseccion-aortica"
+    },
+    {
+      "id": "tc-abdomen-pelvis-portal",
+      "region": "abdomen",
+      "name": "Abdomen y pelvis con contraste (fase portal)",
+      "indications": [
+        "Dolor abdominal en estudio",
+        "Estadificación y seguimiento oncológico",
+        "Fiebre o sospecha de colección o absceso",
+        "Control posquirúrgico",
+        "Estudio general de órganos sólidos y retroperitoneo"
+      ],
+      "prep": [
+        "Ayuno de sólidos de 4–6 h según protocolo del servicio; puede tomar agua",
+        "Cuestionario de contraste yodado: alergias, función renal, metformina",
+        "Acceso venoso 20 G antecubital",
+        "Contraste oral o agua según la indicación del servicio",
+        "Retirar objetos metálicos de abdomen y pelvis (cinturón, cierres, piercing de ombligo)"
+      ],
+      "position": "Decúbito supino, brazos elevados por encima de la cabeza, centrado en el isocentro.",
+      "topogram": "AP (y lateral según equipo)",
+      "range": "Desde las cúpulas diafragmáticas hasta la sínfisis pubiana",
+      "contrast": {
+        "use": true,
+        "volume": "80–120 ml (≈ 1,2–1,5 ml/kg)",
+        "rate": "2,5–3 ml/s",
+        "access": "20 G antecubital",
+        "saline": "30–40 ml",
+        "phases": [
+          {"name": "Portal", "delay": "≈ 70 s (65–80 s)"}
+        ],
+        "oral": "Agua 500–1000 ml durante los 30–45 min previos, o contraste oral positivo diluido 60–90 min antes, según el protocolo del servicio y la indicación"
+      },
+      "params": {
+        "kv": "100–120",
+        "mas": "Modulación automática",
+        "slice": "Adquisición ≤ 1–1,25 mm; reconstrucción 3–5 mm y 1–1,25 mm para MPR",
+        "pitch": "0,8–1,2",
+        "kernel": "Blando / estándar"
+      },
+      "recon": [
+        "Axial 3–5 mm de partes blandas",
+        "MPR coronal y sagital",
+        "Ventana de pulmón en las bases",
+        "Ventana ósea"
+      ],
+      "windows": ["Abdomen / partes blandas", "Hígado", "Pulmón", "Hueso"],
+      "breath": "Inspiración sostenida",
+      "tips": [
+        "La fase portal da el máximo realce del parénquima hepático y es la fase única más rendidora para el abdomen general.",
+        "Ajustar el volumen al peso: el realce hepático depende de la dosis total de yodo.",
+        "El agua como contraste oral neutro distiende el estómago y el intestino sin tapar el realce de la pared ni interferir con reconstrucciones vasculares.",
+        "Incluir siempre las cúpulas diafragmáticas completas y llegar hasta por debajo de la sínfisis.",
+        "Si se sospecha patología urológica o lesión de la vía urinaria, consultar por una fase excretora."
+      ],
+      "pitfalls": [
+        "Barrido temprano: realce heterogéneo del bazo y vena cava inferior sin opacificar, que simulan lesión o trombo.",
+        "Brazos a los costados: estrías sobre el hígado y el bazo.",
+        "Artefacto respiratorio en el abdomen superior.",
+        "Cortar las cúpulas diafragmáticas o la pelvis.",
+        "Contraste oral positivo denso o bario residual: estrías."
+      ],
+      "image": "tc-abdomen-portal-normal"
+    },
+    {
+      "id": "tc-higado-trifasico",
+      "region": "abdomen",
+      "name": "Hígado trifásico",
+      "indications": [
+        "Caracterización de lesión focal hepática",
+        "Vigilancia y diagnóstico de hepatocarcinoma en hígado cirrótico",
+        "Metástasis hipervasculares",
+        "Evaluación previa y posterior a tratamientos locales (quimioembolización, ablación)",
+        "Evaluación vascular hepática prequirúrgica"
+      ],
+      "prep": [
+        "Ayuno de sólidos de 4–6 h según protocolo del servicio",
+        "Cuestionario de contraste yodado: alergias, función renal, metformina",
+        "Acceso venoso 18–20 G antecubital; probar con solución fisiológica al caudal previsto",
+        "Agua por boca antes del estudio (500 ml)",
+        "Registrar el peso del paciente para calcular el volumen"
+      ],
+      "position": "Decúbito supino, brazos elevados por encima de la cabeza, centrado en el isocentro.",
+      "topogram": "AP (y lateral según equipo)",
+      "range": "Sin contraste y arterial: desde las cúpulas diafragmáticas hasta las crestas ilíacas (hígado completo). Portal: desde las cúpulas hasta la sínfisis pubiana. Tardía: hígado completo.",
+      "contrast": {
+        "use": true,
+        "volume": "100–120 ml (≈ 1,5 ml/kg) de contraste de alta concentración",
+        "rate": "4–5 ml/s",
+        "access": "18–20 G antecubital",
+        "saline": "30–40 ml al mismo caudal",
+        "phases": [
+          {"name": "Sin contraste (según protocolo)", "delay": "previa a la inyección"},
+          {"name": "Arterial tardía", "delay": "≈ 30–35 s, o bolus tracking en aorta abdominal (umbral 100–150 UH) más 15–20 s"},
+          {"name": "Portal", "delay": "≈ 70 s (65–80 s)"},
+          {"name": "Tardía / equilibrio", "delay": "≈ 3–5 min"}
+        ],
+        "oral": "Agua"
+      },
+      "params": {
+        "kv": "100–120",
+        "mas": "Modulación automática",
+        "slice": "Adquisición ≤ 1–1,25 mm; reconstrucción 3 mm (hasta 5 mm) y 1–1,25 mm para MPR",
+        "pitch": "0,8–1,2",
+        "kernel": "Blando / estándar"
+      },
+      "recon": [
+        "Axial 3 mm de cada fase, con el mismo espesor y los mismos niveles",
+        "MPR coronal en fase portal",
+        "MIP arterial si se pide mapa vascular",
+        "Axial fino de la fase arterial para lesiones pequeñas"
+      ],
+      "windows": ["Hígado", "Abdomen / partes blandas"],
+      "breath": "Inspiración sostenida, igual en todas las fases",
+      "tips": [
+        "El hepatocarcinoma típico realza en la fase arterial tardía y se lava en las fases portal y tardía: el timing de la arterial es el punto crítico.",
+        "Una fase arterial tardía correcta muestra la arteria hepática bien opacificada y la vena porta ya con contraste, con las venas suprahepáticas todavía sin opacificar.",
+        "El caudal alto (4–5 ml/s) es lo que da un buen realce arterial; el volumen ajustado al peso da un buen realce portal.",
+        "El bolus tracking compensa las diferencias de gasto cardíaco y es preferible al tiempo fijo.",
+        "Pedir siempre la misma profundidad de inspiración para que las fases sean comparables."
+      ],
+      "pitfalls": [
+        "Arterial demasiado temprana: solo se ven arterias y las lesiones hipervasculares pasan inadvertidas.",
+        "Arterial demasiado tarde: el parénquima ya realzó y la lesión queda isodensa.",
+        "Distinto nivel de inspiración entre fases.",
+        "Caudal insuficiente por vía de poco calibre.",
+        "Omitir la fase tardía en pacientes cirróticos: no se puede valorar el lavado."
+      ],
+      "image": null
+    },
+    {
+      "id": "tc-pancreas",
+      "region": "abdomen",
+      "name": "Páncreas (bifásico)",
+      "indications": [
+        "Sospecha y estadificación de tumor de páncreas",
+        "Evaluación de resecabilidad (relación con arteria y vena mesentéricas, tronco celíaco, vena porta)",
+        "Pancreatitis aguda y sus complicaciones (necrosis, colecciones)",
+        "Pancreatitis crónica; lesiones quísticas",
+        "Ictericia obstructiva en estudio"
+      ],
+      "prep": [
+        "Ayuno de sólidos de 4–6 h según protocolo del servicio",
+        "Cuestionario de contraste yodado: alergias, función renal, metformina",
+        "Acceso venoso 18–20 G antecubital",
+        "Agua por boca: 500–1000 ml en los 20–30 min previos, con el último vaso en la camilla",
+        "No usar contraste oral positivo"
+      ],
+      "position": "Decúbito supino, brazos elevados por encima de la cabeza, centrado en el isocentro.",
+      "topogram": "AP (y lateral según equipo)",
+      "range": "Fase pancreática: desde las cúpulas diafragmáticas hasta las crestas ilíacas. Fase portal: desde las cúpulas diafragmáticas hasta la sínfisis pubiana.",
+      "contrast": {
+        "use": true,
+        "volume": "100–120 ml (≈ 1,5 ml/kg) de contraste de alta concentración",
+        "rate": "4 ml/s",
+        "access": "18–20 G antecubital",
+        "saline": "30–40 ml al mismo caudal",
+        "phases": [
+          {"name": "Sin contraste (opcional)", "delay": "previa a la inyección (calcificaciones, hemorragia)"},
+          {"name": "Pancreática (parenquimatosa)", "delay": "≈ 40–45 s"},
+          {"name": "Portal", "delay": "≈ 70 s (65–80 s)"}
+        ],
+        "oral": "Agua (contraste neutro) para distender estómago y duodeno"
+      },
+      "params": {
+        "kv": "100–120",
+        "mas": "Modulación automática",
+        "slice": "Adquisición ≤ 1 mm; reconstrucción 2–3 mm y 1 mm para MPR",
+        "pitch": "0,8–1,2",
+        "kernel": "Blando / estándar"
+      },
+      "recon": [
+        "Axial 2–3 mm de cada fase",
+        "MPR coronal y sagital finos",
+        "MPR curvo a lo largo del conducto pancreático",
+        "MIP de la fase pancreática para arterias y de la fase portal para el eje venoso mesentérico-portal"
+      ],
+      "windows": ["Abdomen / partes blandas", "Hígado", "Angio"],
+      "breath": "Inspiración sostenida",
+      "tips": [
+        "En la fase pancreática el parénquima normal alcanza su máximo realce, y el adenocarcinoma, que es hipovascular, se ve hipodenso.",
+        "La fase portal sirve para las venas mesentérica y porta y para buscar metástasis hepáticas.",
+        "El agua distiende el duodeno y permite delimitar la cabeza del páncreas y la papila.",
+        "Los cortes finos son imprescindibles para valorar el contacto del tumor con los vasos."
+      ],
+      "pitfalls": [
+        "Contraste oral positivo: tapa cálculos del colédoco y dificulta las reconstrucciones vasculares.",
+        "Fase pancreática demasiado temprana (solo arterias) o demasiado tardía (se pierde el contraste entre tumor y parénquima).",
+        "Cortes gruesos: no permiten valorar la relación con los vasos.",
+        "Artefacto respiratorio.",
+        "Estómago y duodeno colapsados."
+      ],
+      "image": null
+    },
+    {
+      "id": "tc-urotc-litiasis",
+      "region": "abdomen",
+      "name": "Uro-TC / pielo-TC sin contraste (litiasis)",
+      "indications": [
+        "Cólico renal",
+        "Sospecha de litiasis renal o ureteral",
+        "Control de litiasis conocida; evaluación previa o posterior a litotricia",
+        "Hematuria con sospecha de litiasis (primer paso)"
+      ],
+      "prep": [
+        "Sin ayuno, sin contraste oral ni endovenoso",
+        "Vejiga moderadamente llena (no orinar inmediatamente antes del estudio)",
+        "Retirar objetos metálicos de abdomen y pelvis"
+      ],
+      "position": "Decúbito supino, brazos elevados por encima de la cabeza. En algunos servicios se adquiere en decúbito prono.",
+      "topogram": "AP",
+      "range": "Desde el polo superior de los riñones (por encima de T11–T12) hasta por debajo de la sínfisis pubiana (base de la vejiga)",
+      "contrast": {"use": false},
+      "params": {
+        "kv": "100–120",
+        "mas": "Protocolo de baja dosis con modulación automática (los cálculos tienen alto contraste natural)",
+        "slice": "Adquisición ≤ 1–1,25 mm; reconstrucción 2–3 mm y 1–1,25 mm para MPR",
+        "pitch": "1–1,4",
+        "kernel": "Blando / estándar"
+      },
+      "recon": [
+        "Axial 2–3 mm",
+        "MPR coronal y sagital",
+        "MPR coronal oblicuo o curvo siguiendo el uréter (según pedido)",
+        "Ventana ósea para medir el cálculo"
+      ],
+      "windows": ["Abdomen / partes blandas", "Hueso"],
+      "breath": "Inspiración sostenida",
+      "tips": [
+        "Es un estudio de baja dosis: muchos pacientes son jóvenes y repiten estudios.",
+        "El MPR coronal es el plano que mejor muestra la ubicación del cálculo y la dilatación de la vía urinaria.",
+        "El decúbito prono permite distinguir un cálculo enclavado en la unión ureterovesical (no se desplaza) de uno ya caído en la vejiga (cae hacia la pared anterior).",
+        "Informar al médico el tamaño y la densidad del cálculo (medidos en ventana ósea), porque orientan el tratamiento.",
+        "Cubrir todo el trayecto ureteral hasta la base de la vejiga."
+      ],
+      "pitfalls": [
+        "Flebolitos pelvianos que simulan cálculos ureterales.",
+        "Cortes gruesos: los cálculos pequeños se pierden por volumen parcial.",
+        "No incluir la base de la vejiga o el polo superior renal.",
+        "Vejiga vacía: difícil valorar la unión ureterovesical.",
+        "Exceso de ruido en pacientes corpulentos con protocolo de baja dosis: adaptar la referencia de calidad."
+      ],
+      "image": "tc-litiasis-ureteral"
+    },
+    {
+      "id": "tc-urotc-excretora",
+      "region": "abdomen",
+      "name": "Uro-TC con fase excretora",
+      "indications": [
+        "Hematuria en estudio",
+        "Sospecha de tumor del urotelio (pelvis renal, uréter, vejiga)",
+        "Masa renal: caracterización",
+        "Malformaciones de la vía urinaria",
+        "Traumatismo o lesión quirúrgica de la vía urinaria (fuga de orina)"
+      ],
+      "prep": [
+        "Ayuno de sólidos según protocolo del servicio; buena hidratación previa (agua por boca 500–1000 ml)",
+        "Cuestionario de contraste yodado, con especial atención a la función renal",
+        "Acceso venoso 20 G antecubital",
+        "No usar contraste oral positivo",
+        "Vejiga moderadamente llena"
+      ],
+      "position": "Decúbito supino, brazos elevados por encima de la cabeza, centrado en el isocentro.",
+      "topogram": "AP",
+      "range": "Desde las cúpulas diafragmáticas (o el polo superior renal) hasta por debajo de la sínfisis pubiana, en todas las fases que incluyan la vía urinaria",
+      "contrast": {
+        "use": true,
+        "volume": "100–120 ml (≈ 1,5 ml/kg)",
+        "rate": "2,5–3 ml/s",
+        "access": "20 G antecubital",
+        "saline": "30–40 ml",
+        "phases": [
+          {"name": "Sin contraste", "delay": "previa a la inyección (litiasis, densidad basal de las masas)"},
+          {"name": "Nefrográfica", "delay": "≈ 90–100 s"},
+          {"name": "Excretora", "delay": "≈ 8–10 min (5–10 min, hasta 15 min si hay obstrucción)"}
+        ],
+        "oral": "Agua para hidratación; sin contraste oral positivo"
+      },
+      "params": {
+        "kv": "100–120",
+        "mas": "Modulación automática; baja dosis en la fase sin contraste y, si el protocolo lo prevé, en la excretora",
+        "slice": "Adquisición ≤ 1–1,25 mm; reconstrucción 3 mm y 1–1,25 mm para MPR",
+        "pitch": "0,8–1,2",
+        "kernel": "Blando / estándar"
+      },
+      "recon": [
+        "Axial 3 mm de cada fase",
+        "MPR coronal de las fases nefrográfica y excretora",
+        "MIP coronal grueso y VR de la fase excretora (imagen tipo urograma)",
+        "Axial fino de la fase excretora"
+      ],
+      "windows": ["Abdomen / partes blandas", "Hueso"],
+      "breath": "Inspiración sostenida",
+      "tips": [
+        "La fase nefrográfica es la mejor para detectar y caracterizar masas renales; la excretora es la que muestra el urotelio.",
+        "La hidratación mejora la distensión y la opacificación de los uréteres; algunos servicios agregan solución fisiológica endovenosa.",
+        "Hacer caminar al paciente o rotarlo en la camilla antes de la fase excretora mezcla el contraste en la vejiga y mejora el relleno ureteral.",
+        "Protocolo de bolo dividido (split bolus): se inyecta una parte del contraste, se esperan unos minutos y se inyecta el resto, para obtener nefrograma y excreción en una sola hélice, con menos dosis. Se usa según el protocolo del servicio.",
+        "En la fase excretora mirar la vía urinaria con ventana ancha (tipo hueso) para que el contraste denso no tape lesiones pequeñas."
+      ],
+      "pitfalls": [
+        "Fase excretora demasiado temprana: uréteres sin opacificar.",
+        "Segmentos ureterales sin contraste por peristaltismo, que se confunden con lesiones.",
+        "Contraste excretado muy denso con ventana angosta: tapa los defectos de relleno.",
+        "Nivel de contraste sin mezclar en la vejiga.",
+        "Sumar fases sin indicación: es un estudio de dosis alta."
+      ],
+      "image": null
+    },
+    {
+      "id": "tc-abdomen-agudo",
+      "region": "abdomen",
+      "name": "Abdomen agudo / apendicitis",
+      "indications": [
+        "Sospecha de apendicitis aguda",
+        "Diverticulitis",
+        "Oclusión intestinal",
+        "Sospecha de perforación de víscera hueca",
+        "Dolor abdominal agudo sin diagnóstico claro"
+      ],
+      "prep": [
+        "En la urgencia no se demora el estudio por el ayuno; la decisión es médica",
+        "Cuestionario de contraste yodado: alergias, función renal, metformina",
+        "Acceso venoso 20 G antecubital",
+        "Contraste oral habitualmente no necesario; se usa solo si lo indica el protocolo del servicio",
+        "Retirar objetos metálicos de abdomen y pelvis"
+      ],
+      "position": "Decúbito supino, brazos elevados por encima de la cabeza, centrado en el isocentro.",
+      "topogram": "AP (y lateral según equipo)",
+      "range": "Desde las cúpulas diafragmáticas hasta la sínfisis pubiana",
+      "contrast": {
+        "use": true,
+        "volume": "80–120 ml (≈ 1,2–1,5 ml/kg)",
+        "rate": "2,5–3 ml/s",
+        "access": "20 G antecubital",
+        "saline": "30–40 ml",
+        "phases": [
+          {"name": "Portal", "delay": "≈ 70 s (65–80 s)"}
+        ],
+        "oral": "No de rutina"
+      },
+      "params": {
+        "kv": "100–120",
+        "mas": "Modulación automática",
+        "slice": "Adquisición ≤ 1–1,25 mm; reconstrucción 3 mm y 1–1,25 mm para MPR",
+        "pitch": "0,8–1,2",
+        "kernel": "Blando / estándar"
+      },
+      "recon": [
+        "Axial 3 mm de partes blandas",
+        "MPR coronal y sagital",
+        "Ventana de pulmón en todo el abdomen para buscar neumoperitoneo",
+        "Ventana ósea"
+      ],
+      "windows": ["Abdomen / partes blandas", "Pulmón", "Hueso"],
+      "breath": "Inspiración sostenida",
+      "tips": [
+        "El MPR coronal ayuda a encontrar el apéndice siguiendo el ciego y la válvula ileocecal.",
+        "El aire libre se ve mucho mejor con ventana de pulmón: revisarla siempre.",
+        "Incluir las bases pulmonares: una neumonía basal puede presentarse como dolor abdominal.",
+        "Si se sospecha isquemia mesentérica o sangrado digestivo, el protocolo cambia (se agregan series sin contraste y arterial): consultar antes de inyectar.",
+        "En pacientes jóvenes y embarazadas se prioriza la ecografía y la RM: verificar la indicación con el médico."
+      ],
+      "pitfalls": [
+        "No cubrir la pelvis completa: el apéndice puede ser pelviano.",
+        "Paciente con dolor que no mantiene la apnea: artefacto respiratorio.",
+        "Poca grasa intraabdominal (pacientes delgados): difícil identificar el apéndice.",
+        "Cortes gruesos sin MPR.",
+        "Esperar contraste oral y demorar un estudio urgente."
+      ],
+      "image": "tc-apendicitis"
+    },
+    {
+      "id": "tc-politrauma",
+      "region": "torax",
+      "name": "Politrauma (cuerpo entero)",
+      "indications": [
+        "Traumatismo de alta energía",
+        "Paciente politraumatizado, después de la evaluación y estabilización inicial",
+        "Mecanismo de riesgo con examen físico no confiable (inconsciente, intubado)"
+      ],
+      "prep": [
+        "Paciente monitoreado y acompañado por el equipo médico; el traslado a la camilla se hace en bloque, con tabla y collar cervical",
+        "Acceso venoso 18–20 G; comprobar la permeabilidad antes de conectar la bomba",
+        "Retirar del campo todo lo que se pueda: cables, electrodos metálicos, tubuladuras, ropa con metal",
+        "Ordenar tubuladuras y cables para que no se enganchen con el recorrido largo de la camilla",
+        "Tener cargados de antemano el protocolo y la bomba inyectora"
+      ],
+      "position": "Decúbito supino, sobre la tabla si corresponde. Cerebro y columna cervical con los brazos a los costados; tórax, abdomen y pelvis con los brazos elevados si las lesiones lo permiten.",
+      "topogram": "AP y lateral, de cuerpo entero",
+      "range": "Cerebro: foramen magno a vértex. Columna cervical: base del cráneo a T1–T2. Tórax, abdomen y pelvis: desde los ápices pulmonares (o desde el polígono de Willis si se pide angio de cuello) hasta por debajo de la sínfisis pubiana o los trocánteres menores.",
+      "contrast": {
+        "use": true,
+        "volume": "100–120 ml",
+        "rate": "3–4 ml/s",
+        "access": "18–20 G",
+        "saline": "30–40 ml",
+        "phases": [
+          {"name": "Cerebro y columna cervical sin contraste", "delay": "previas a la inyección"},
+          {"name": "Arterial de tórax (o de tórax, abdomen y pelvis)", "delay": "≈ 25–35 s o bolus tracking en aorta"},
+          {"name": "Portal de abdomen y pelvis", "delay": "≈ 70 s (65–80 s)"},
+          {"name": "Tardía (según hallazgos)", "delay": "≈ 5–10 min: lesión renal o de la vía urinaria, sangrado activo"}
+        ]
+      },
+      "params": {
+        "kv": "120",
+        "mas": "Modulación automática",
+        "slice": "Adquisición ≤ 1–1,25 mm; reconstrucción 5 mm (cerebro), 3–5 mm (cuerpo) y finos para columna y MPR",
+        "pitch": "0,8–1,4 según la región",
+        "kernel": "Blando (cerebro, cuerpo) + óseo + pulmón"
+      },
+      "recon": [
+        "Cerebro: axial 5 mm y ventana ósea",
+        "Columna cervical: axial fino óseo, MPR sagital y coronal",
+        "Tórax: mediastino y pulmón",
+        "Abdomen y pelvis: axial 3–5 mm, MPR coronal y sagital",
+        "Columna dorsal y lumbar: MPR sagital y coronal con kernel óseo, a partir de la misma adquisición del cuerpo",
+        "Pelvis ósea: axial óseo y VR si hay fractura"
+      ],
+      "windows": ["Cerebro", "Subdural", "Hueso", "Pulmón", "Mediastino", "Abdomen / partes blandas", "Angio"],
+      "breath": "Inspiración sostenida si el paciente colabora; si está intubado, coordinar la apnea con el médico a cargo",
+      "tips": [
+        "Las series y las fases varían mucho entre centros (bifásico, fase única, bolo dividido): conocer de memoria el protocolo del servicio.",
+        "La columna dorsal y lumbar se reconstruye del mismo volumen de tórax, abdomen y pelvis: no hay que irradiar de nuevo.",
+        "Revisar las imágenes en consola antes de bajar al paciente: si hay lesión renal, hematuria o sangrado activo, el médico puede pedir la fase tardía.",
+        "Brazos elevados para el tronco siempre que se pueda: mejora la calidad y baja la dosis. Si quedan a los costados, colocarlos sobre una almohada, por delante del abdomen.",
+        "El tiempo es crítico: preparar todo antes de que el paciente entre a la sala."
+      ],
+      "pitfalls": [
+        "Estrías por los brazos a los costados sobre hígado y bazo.",
+        "Artefactos por tabla, cables y electrodos.",
+        "Olvidar las reconstrucciones de columna o la ventana ósea de la pelvis.",
+        "Movilizar el cuello o retirar el collar antes de descartar lesión cervical.",
+        "Desconexión de la vía o de la tubuladura al desplazarse la camilla.",
+        "Movimiento del paciente agitado: priorizar la velocidad de adquisición."
+      ],
+      "image": null
+    },
+    {
+      "id": "tc-columna-cervical",
+      "region": "columna",
+      "name": "Columna cervical",
+      "indications": [
+        "Traumatismo cervical",
+        "Fractura o luxación vista o sospechada en la radiografía",
+        "Patología degenerativa ósea: uncoartrosis, estenosis foraminal, osificación ligamentaria",
+        "Control posquirúrgico de artrodesis",
+        "Pacientes con contraindicación para RM"
+      ],
+      "prep": [
+        "Sin ayuno ni acceso venoso",
+        "Retirar aros, cadenas, piercings y prótesis dental removible",
+        "En trauma: no retirar el collar cervical ni movilizar el cuello",
+        "Explicar que no debe tragar ni moverse"
+      ],
+      "position": "Decúbito supino, cabeza primero, cabeza en posición neutra, brazos a los costados y hombros lo más descendidos posible.",
+      "topogram": "Lateral y AP",
+      "range": "Desde la base del cráneo (incluyendo los cóndilos occipitales) hasta T1–T2",
+      "contrast": {"use": false},
+      "params": {
+        "kv": "120",
+        "mas": "Modulación automática",
+        "slice": "Adquisición ≤ 1 mm; reconstrucción 1–2 mm",
+        "pitch": "0,8–1",
+        "kernel": "Óseo + blando"
+      },
+      "recon": [
+        "Axial 1–2 mm con kernel óseo",
+        "MPR sagital y coronal de 1–2 mm",
+        "Axial 2–3 mm con kernel blando (discos, partes blandas prevertebrales)",
+        "VR 3D en fracturas complejas (según pedido)"
+      ],
+      "windows": ["Hueso", "Columna"],
+      "breath": "Respiración suave; no tragar",
+      "tips": [
+        "El MPR sagital de línea media es la imagen clave para valorar la alineación.",
+        "Incluir siempre la unión craneocervical y la unión cervicotorácica: son las zonas que la radiografía no muestra bien.",
+        "Descender los hombros (tracción suave de los brazos si no está contraindicada) mejora la calidad de C6 a T1.",
+        "Ajustar el FOV de reconstrucción a la columna.",
+        "El MPR sagital debe hacerse sobre el eje real de la columna, aunque el paciente esté rotado."
+      ],
+      "pitfalls": [
+        "Estrías por los hombros en C6–T1, sobre todo en pacientes corpulentos o de cuello corto.",
+        "Deglución o movimiento: dobles contornos que simulan fracturas.",
+        "No incluir los cóndilos occipitales o T1.",
+        "Artefactos dentales en C1–C3.",
+        "MPR sagital oblicuo por mala orientación."
+      ],
+      "image": null
+    },
+    {
+      "id": "tc-columna-lumbar",
+      "region": "columna",
+      "name": "Columna lumbar",
+      "indications": [
+        "Traumatismo; fractura vertebral",
+        "Espondilólisis y espondilolistesis",
+        "Estenosis de canal de causa ósea",
+        "Control posquirúrgico de instrumentación y artrodesis",
+        "Patología discal cuando la RM está contraindicada o no está disponible"
+      ],
+      "prep": [
+        "Sin ayuno ni acceso venoso",
+        "Retirar cinturón, cierres metálicos y piercings",
+        "En trauma: movilizar en bloque"
+      ],
+      "position": "Decúbito supino, brazos elevados o cruzados sobre el tórax, almohadón bajo las rodillas para aplanar la lordosis (si no es trauma).",
+      "topogram": "Lateral y AP",
+      "range": "Desde T12 hasta S1–S2 (incluir el sacro completo si lo pide el médico)",
+      "contrast": {"use": false},
+      "params": {
+        "kv": "120 (140 en pacientes muy corpulentos o con instrumentación metálica)",
+        "mas": "Modulación automática",
+        "slice": "Adquisición ≤ 1–1,25 mm; reconstrucción 2 mm",
+        "pitch": "0,8–1",
+        "kernel": "Óseo + blando"
+      },
+      "recon": [
+        "Axial 2 mm con kernel óseo",
+        "MPR sagital y coronal de 2 mm",
+        "Axial 2–3 mm con kernel blando, con reformateo paralelo a cada disco si el estudio es por patología discal",
+        "VR 3D en fracturas o instrumentación (según pedido)"
+      ],
+      "windows": ["Hueso", "Columna"],
+      "breath": "Apnea (inspiración o espiración sostenida)",
+      "tips": [
+        "Usar el topograma lateral para contar las vértebras desde el sacro y confirmar los niveles incluidos.",
+        "Ajustar el FOV de reconstrucción a la columna para ganar resolución.",
+        "Con instrumentación metálica: subir el kV, usar el algoritmo de reducción de artefactos de metal si el equipo lo tiene y ventana ósea ancha.",
+        "El MPR sagital muestra el muro posterior y la altura de los cuerpos vertebrales; el coronal muestra las apófisis transversas y los pedículos.",
+        "Si el paciente ya tiene una TC de abdomen y pelvis reciente, la columna puede reconstruirse de ese volumen: avisar al médico antes de irradiar de nuevo."
+      ],
+      "pitfalls": [
+        "Mucho ruido en pacientes corpulentos (photon starvation).",
+        "Error en el conteo de niveles cuando hay vértebra de transición.",
+        "Artefactos metálicos por tornillos y barras.",
+        "No incluir la charnela toracolumbar o el sacro.",
+        "Volumen parcial en reformateos hechos desde cortes gruesos."
+      ],
+      "image": "tc-fx-vertebral"
+    },
+    {
+      "id": "tc-angio-mmii",
+      "region": "vascular",
+      "name": "Angio-TC de miembros inferiores",
+      "indications": [
+        "Enfermedad arterial periférica: claudicación intermitente, isquemia crítica",
+        "Isquemia arterial aguda",
+        "Planificación de revascularización",
+        "Control de bypass o de stent",
+        "Traumatismo vascular; aneurisma poplíteo"
+      ],
+      "prep": [
+        "Cuestionario de contraste yodado: alergias, función renal (frecuentemente alterada en estos pacientes), metformina",
+        "Acceso venoso 18–20 G antecubital; probar con solución fisiológica",
+        "Retirar objetos metálicos; vaciar los bolsillos",
+        "Explicar que no debe mover las piernas"
+      ],
+      "position": "Decúbito supino, pies primero, brazos elevados o sobre el tórax. Piernas juntas y paralelas, rodillas extendidas, pies en leve rotación interna, fijados con cinta o cincha. Centrado en el isocentro.",
+      "topogram": "AP, desde el diafragma hasta los pies",
+      "range": "Desde el diafragma (por encima del tronco celíaco y de las arterias renales) hasta la punta de los pies, en sentido craneocaudal",
+      "contrast": {
+        "use": true,
+        "volume": "100–120 ml de contraste de alta concentración",
+        "rate": "4 ml/s",
+        "access": "18–20 G antecubital",
+        "saline": "40 ml al mismo caudal",
+        "phases": [
+          {"name": "Arterial", "delay": "bolus tracking en aorta abdominal, umbral 100–150 UH, retardo mínimo"},
+          {"name": "Segunda pasada (opcional, preprogramada)", "delay": "inmediatamente después, de rodillas a pies, si los vasos distales no se opacificaron"}
+        ]
+      },
+      "params": {
+        "kv": "100–120",
+        "mas": "Modulación automática",
+        "slice": "Adquisición ≤ 1–1,25 mm; reconstrucción 1–1,5 mm con superposición",
+        "pitch": "Ajustado para que el barrido completo dure ≈ 30–40 s",
+        "kernel": "Blando / vascular"
+      },
+      "recon": [
+        "Axial fino 1–1,5 mm",
+        "MIP coronal y sagital por segmentos",
+        "VR de todo el árbol arterial",
+        "MPR curvo de cada eje arterial",
+        "Axiales de las zonas calcificadas"
+      ],
+      "windows": ["Angio", "Abdomen / partes blandas", "Hueso"],
+      "breath": "Inspiración sostenida en el segmento abdominal; luego respiración libre",
+      "tips": [
+        "El error típico con equipos rápidos es que la camilla «se adelanta» al bolo: programar una velocidad de camilla moderada (barrido de 30–40 s) para acompañar al contraste.",
+        "Dejar preprogramada una segunda hélice de rodillas a pies y lanzarla de inmediato si los vasos de la pierna no se llenaron.",
+        "En pacientes con enfermedad grave o aneurismas el flujo es lento y asimétrico entre los dos miembros.",
+        "Inmovilizar bien los pies: el movimiento arruina las reconstrucciones MIP y VR.",
+        "Con calcificación extensa, el MIP y el VR sobrestiman la estenosis: son imprescindibles los cortes axiales y el MPR curvo."
+      ],
+      "pitfalls": [
+        "Barrido más rápido que el bolo: arterias distales sin contraste.",
+        "Contaminación venosa en las piernas por barrido tardío o por inflamación.",
+        "Calcificaciones parietales y stents que impiden valorar la luz.",
+        "Movimiento de las piernas.",
+        "Artefactos por prótesis de cadera o de rodilla.",
+        "No incluir las arterias renales o los pies."
+      ],
+      "image": null
+    },
+    {
+      "id": "tc-coronario-score-calcio",
+      "region": "vascular",
+      "name": "Score de calcio y angio-TC coronaria (ficha general)",
+      "indications": [
+        "Score de calcio: estratificación de riesgo cardiovascular en pacientes asintomáticos seleccionados",
+        "Angio-TC coronaria: dolor torácico con probabilidad baja o intermedia de enfermedad coronaria",
+        "Anomalías del origen y el trayecto de las arterias coronarias",
+        "Control de puentes (bypass) coronarios",
+        "Evaluación previa a procedimientos (por ejemplo, anatomía de venas pulmonares o de la raíz aórtica), con protocolos específicos"
+      ],
+      "prep": [
+        "Requiere equipo con sincronización electrocardiográfica (para angio coronaria, 64 filas o más)",
+        "Evitar cafeína, mate, tabaco y otros estimulantes durante las 12 h previas",
+        "Frecuencia cardíaca objetivo: menor de 60–65 latidos por minuto y regular; betabloqueantes solo por indicación y bajo control médico",
+        "Nitroglicerina sublingual antes de la angio coronaria solo por indicación médica (preguntar por el uso de sildenafil y similares, que la contraindican)",
+        "Acceso venoso 18 G antecubital derecho; probar con solución fisiológica al caudal previsto",
+        "Electrodos de ECG fuera del campo de barrido, con buen contacto; verificar que el equipo reconoce bien la onda R",
+        "Ensayar la apnea varias veces y observar cómo cambia la frecuencia cardíaca durante la apnea"
+      ],
+      "position": "Decúbito supino, pies primero o cabeza primero según el equipo, brazos elevados. Corazón centrado en el isocentro (paciente levemente desplazado hacia su derecha).",
+      "topogram": "AP (y lateral según equipo)",
+      "range": "Desde la carina hasta la base del corazón (por debajo del diafragma). Con puentes coronarios: desde las clavículas (origen de las arterias mamarias).",
+      "contrast": {
+        "use": true,
+        "volume": "60–80 ml de contraste de alta concentración (solo para la angio coronaria; el score de calcio es sin contraste)",
+        "rate": "5–6 ml/s",
+        "access": "18 G antecubital derecho",
+        "saline": "40–50 ml al mismo caudal",
+        "phases": [
+          {"name": "Score de calcio (sin contraste)", "delay": "previa a la inyección"},
+          {"name": "Arterial coronaria", "delay": "bolus tracking en aorta ascendente (umbral 100–150 UH) o test bolus"}
+        ]
+      },
+      "params": {
+        "kv": "Score de calcio: 120 (requisito del método de Agatston). Angio coronaria: 100–120",
+        "mas": "Modulación sincronizada con el ECG; según el fabricante",
+        "slice": "Score de calcio: reconstrucción 2,5–3 mm. Angio coronaria: adquisición 0,5–0,625 mm; reconstrucción 0,6–0,75 mm",
+        "pitch": "Bajo (≈ 0,2–0,3) en adquisición helicoidal retrospectiva; no aplica en adquisición secuencial prospectiva",
+        "kernel": "Blando / cardíaco (kernel más definido para stents y calcificaciones)"
+      },
+      "recon": [
+        "Score de calcio: axial 2,5–3 mm y cuantificación con el método de Agatston (umbral de 130 UH)",
+        "Angio coronaria: reconstrucción en la fase del ciclo con menos movimiento (habitualmente mesodiástole, ≈ 70–75 % del intervalo R-R; telesístole si la frecuencia es alta)",
+        "MPR curvo de cada arteria coronaria",
+        "MIP fino y VR del árbol coronario",
+        "Fases adicionales del ciclo si hay artefacto de movimiento"
+      ],
+      "windows": ["Angio", "Mediastino", "Pulmón"],
+      "breath": "Inspiración suave sostenida, sin Valsalva",
+      "tips": [
+        "La calidad del estudio depende de la frecuencia cardíaca: baja y regular. Preparar al paciente es más importante que cualquier parámetro.",
+        "Sincronización prospectiva (se irradia solo en una parte del ciclo): mucha menos dosis; requiere ritmo regular y frecuencia baja.",
+        "Sincronización retrospectiva (helicoidal durante todo el ciclo): más dosis, pero permite reconstruir varias fases y editar el ECG si hay latidos irregulares.",
+        "El score de calcio se hace con 120 kV y cortes de 2,5–3 mm porque así está definido el método: no cambiar esos parámetros.",
+        "Los valores de esta ficha son orientativos: cada fabricante tiene su propio protocolo cardíaco."
+      ],
+      "pitfalls": [
+        "Frecuencia alta o arritmia: artefacto de movimiento y de escalón (desalineación entre latidos).",
+        "Calcificación extensa o stents: artefacto de blooming que sobrestima la estenosis.",
+        "Respiración o Valsalva durante la adquisición.",
+        "Electrodos mal colocados: sincronización errónea.",
+        "Barrido temprano o tardío: coronarias poco opacificadas."
+      ],
+      "image": null
+    },
+    {
+      "id": "tc-pediatrico",
+      "region": "cabeza",
+      "name": "TC pediátrica: principios de adaptación de dosis",
+      "indications": [
+        "Solo cuando la ecografía o la RM no pueden responder la pregunta clínica (justificación caso por caso)",
+        "Traumatismo de cráneo según criterios clínicos",
+        "Politrauma",
+        "Patología pulmonar compleja; estadificación oncológica",
+        "Abdomen agudo con ecografía no concluyente"
+      ],
+      "prep": [
+        "Confirmar con el médico que el estudio está justificado y que no hay alternativa sin radiación",
+        "Explicar el procedimiento al niño y a los padres con palabras simples; un acompañante puede permanecer en la sala con protección plomada",
+        "Inmovilización adecuada a la edad: envolver al lactante, cinchas, almohadillas; aprovechar el sueño posprandial en lactantes",
+        "Sedación o anestesia solo por indicación médica, con el ayuno que corresponda",
+        "Acceso venoso 22–24 G colocado con anticipación, fuera de la sala si es posible",
+        "Registrar peso y edad para elegir el protocolo y calcular el contraste"
+      ],
+      "position": "Decúbito supino, centrado estricto en el isocentro (en pacientes pequeños el descentrado altera mucho la dosis y el ruido). Brazos elevados para tórax y abdomen si la inmovilización lo permite.",
+      "topogram": "Uno solo (AP o lateral según el protocolo), con la dosis más baja disponible y limitado a la región",
+      "range": "Estrictamente limitado a la región de interés",
+      "contrast": {
+        "use": true,
+        "volume": "≈ 1,5–2 ml/kg, sin superar la dosis del adulto (según indicación médica)",
+        "rate": "≈ 0,5–2 ml/s según el calibre del acceso; inyección manual en accesos pequeños o frágiles",
+        "access": "22–24 G",
+        "saline": "5–20 ml según el peso",
+        "phases": [
+          {"name": "Fase única elegida según la pregunta clínica", "delay": "según región; en niños pequeños la circulación es más rápida y el volumen es bajo: preferir bolus tracking o los tiempos del protocolo pediátrico"}
+        ]
+      },
+      "params": {
+        "kv": "70–100 para el cuerpo según el tamaño; cráneo según el protocolo pediátrico por edad",
+        "mas": "Protocolos por peso o por edad, con modulación automática y referencia de calidad pediátrica",
+        "slice": "Adquisición fina; reconstrucción 2–3 mm (cuerpo) y 3–5 mm (cerebro)",
+        "pitch": "Alto (≥ 1) y rotación rápida para acortar el tiempo de barrido",
+        "kernel": "Según la región; con reconstrucción iterativa si está disponible"
+      },
+      "recon": [
+        "Mismas series que en el adulto, a partir de una sola adquisición",
+        "MPR en lugar de adquisiciones adicionales",
+        "FOV de reconstrucción ajustado al tamaño del paciente"
+      ],
+      "windows": ["Cerebro", "Hueso", "Pulmón", "Mediastino", "Abdomen / partes blandas"],
+      "breath": "Apnea si colabora (en general, a partir de los 5–6 años); respiración tranquila en los más chicos, con barrido rápido",
+      "tips": [
+        "Justificar, optimizar y limitar: el niño es más radiosensible y tiene más años de vida por delante.",
+        "Usar siempre los protocolos pediátricos del equipo, por peso o por edad; nunca un protocolo de adulto.",
+        "Una sola fase: las series múltiples casi nunca se justifican en pediatría.",
+        "Limitar la longitud del barrido: en un niño, unos pocos centímetros de más son una proporción grande del cuerpo.",
+        "Bajar el kV en pacientes pequeños reduce la dosis y mejora el contraste del yodo.",
+        "Un barrido rápido puede evitar la sedación.",
+        "El CTDIvol calculado con fantoma de 32 cm subestima la dosis en un niño: comparar siempre con referencias pediátricas.",
+        "El uso de protectores de bismuto o plomados sobre el paciente dentro del campo se rige por la norma del servicio: pueden interferir con la modulación automática."
+      ],
+      "pitfalls": [
+        "Usar parámetros de adulto.",
+        "Repetir la adquisición por movimiento: preparar e inmovilizar bien antes.",
+        "Descentrado.",
+        "Extravasación por acceso frágil y caudal excesivo.",
+        "Topograma más largo de lo necesario.",
+        "Sumar fases «por las dudas»."
+      ],
+      "image": null
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "Endurecimiento del haz",
+      "look": "Bandas o estrías oscuras entre dos estructuras muy densas (por ejemplo entre los peñascos, en la fosa posterior) y efecto de «copa» (cupping): el centro de un objeto homogéneo se ve más oscuro que la periferia.",
+      "cause": "El haz de rayos X es polienergético: al atravesar material denso se absorben más los fotones de baja energía y el haz que queda es más «duro». El equipo interpreta esa menor atenuación como menor densidad.",
+      "fix": "Los equipos aplican correcciones automáticas (filtración, calibración y algoritmos). El operador puede subir el kV, usar cortes más finos, angular el gantry o reposicionar para sacar el hueso denso del plano, elevar los brazos en el tronco y evitar contraste demasiado concentrado en las venas (bolo de solución fisiológica)."
+    },
+    {
+      "name": "Metal / estrías",
+      "look": "Estrías brillantes y oscuras que irradian desde un objeto metálico (amalgamas, prótesis, tornillos, clips, electrodos) y zonas negras sin información a su alrededor.",
+      "cause": "El metal atenúa casi por completo el haz: se combinan falta de fotones, endurecimiento del haz, radiación dispersa y volumen parcial.",
+      "fix": "Retirar todo el metal removible. Angular el gantry o cambiar la posición para sacar el metal del plano de interés. Subir el kV y el mAs, usar cortes finos, activar el algoritmo de reducción de artefactos metálicos (MAR, O-MAR, iMAR, SEMAR según el fabricante), reconstruir con kernel más blando y mirar con ventana ancha."
+    },
+    {
+      "name": "Movimiento",
+      "look": "Borrosidad, dobles contornos, estrías y bandas; en los MPR, contornos en escalón. En tórax, el movimiento respiratorio o cardíaco puede simular bronquiectasias, nódulos o un colgajo de disección.",
+      "cause": "Movimiento voluntario (paciente que no colabora, respiración, deglución) o involuntario (latido cardíaco, peristaltismo, temblor) durante la adquisición.",
+      "fix": "Explicar y ensayar la apnea, inmovilizar con cinchas y almohadillas, acortar el barrido (rotación más rápida, pitch más alto), adquirir en sentido caudocraneal en tórax si la apnea es dudosa, sincronización con ECG para corazón y raíz aórtica, y sedación por indicación médica cuando corresponda."
+    },
+    {
+      "name": "Volumen parcial",
+      "look": "Densidades intermedias falsas y bordes mal definidos; lesiones pequeñas que se «diluyen» o miden menos UH de lo real; pseudolesiones donde una estructura densa entra parcialmente en el corte.",
+      "cause": "El vóxel contiene más de un tejido y el valor mostrado es el promedio de sus densidades. Es mayor cuanto más grueso es el corte.",
+      "fix": "Adquirir y reconstruir con cortes finos, revisar los hallazgos dudosos en los MPR y medir densidades con el ROI bien adentro de la estructura, en cortes finos."
+    },
+    {
+      "name": "Anillo",
+      "look": "Uno o varios círculos o arcos concéntricos centrados en el isocentro, visibles en varios cortes consecutivos.",
+      "cause": "Un detector (o un canal) descalibrado o defectuoso que da una lectura errónea constante en todas las proyecciones.",
+      "fix": "Repetir la calibración de aire. Si persiste, llamar al servicio técnico y no seguir trabajando si el artefacto compromete el diagnóstico. No es un problema del paciente ni del protocolo."
+    },
+    {
+      "name": "Truncamiento (paciente fuera del campo)",
+      "look": "Banda brillante en el borde de la imagen, donde el cuerpo se sale del campo, con densidades alteradas (UH falsas) en las zonas vecinas.",
+      "cause": "Parte del paciente (brazos, flancos en pacientes obesos) queda fuera del campo de medición (SFOV): el equipo no tiene datos completos de esa zona en todas las proyecciones.",
+      "fix": "Centrar bien al paciente, elevar los brazos, elegir el campo de medición más grande y usar la reconstrucción de campo extendido si el equipo la tiene. Sacar del campo tubuladuras y objetos."
+    },
+    {
+      "name": "Ruido / falta de fotones (photon starvation)",
+      "look": "Imagen granulada; en regiones anchas y densas (hombros, pelvis, caderas) aparecen estrías horizontales que siguen el eje de mayor espesor.",
+      "cause": "Llegan muy pocos fotones a los detectores: mAs insuficiente, kV bajo para el tamaño del paciente, paciente obeso, brazos a los costados o corte muy fino.",
+      "fix": "Usar la modulación automática con una referencia de calidad adecuada, subir el mAs o el kV en pacientes corpulentos, elevar los brazos, reconstruir con cortes más gruesos y kernel más blando, y usar reconstrucción iterativa."
+    },
+    {
+      "name": "Escalón en MPR",
+      "look": "Bordes dentados, en «escalera», en los reformateos coronales, sagitales u oblicuos y en las imágenes 3D, sobre todo en estructuras oblicuas al eje Z.",
+      "cause": "Reformateo hecho a partir de cortes gruesos o sin superposición; también puede deberse a movimiento entre cortes.",
+      "fix": "Reconstruir cortes finos (≤ 1–1,25 mm) con superposición (incremento del 50–80 % del espesor) y hacer los MPR y el 3D a partir de esa serie fina."
+    },
+    {
+      "name": "Mal timing del contraste",
+      "look": "Vasos poco opacificados; arterias y venas con la misma densidad (contaminación venosa); realce heterogéneo del bazo o del riñón; sangre sin contraste mezclada en la vena cava inferior que simula un trombo.",
+      "cause": "Retardo inadecuado para la fase buscada, bajo gasto cardíaco, caudal insuficiente, ROI del bolus tracking mal ubicado, extravasación o maniobra de Valsalva durante la inyección.",
+      "fix": "Usar bolus tracking o test bolus en lugar de tiempos fijos, vigilar los cortes de monitoreo y disparar manualmente si hace falta, usar un acceso de calibre adecuado y probado, bolo de solución fisiológica, indicar la respiración sin Valsalva y, si es necesario, repetir la fase o agregar una fase tardía por indicación médica."
+    }
+  ]
+}

@@ -1,0 +1,2016 @@
+{
+ "notes": [
+  {
+   "match": [
+    "frontal bone"
+   ],
+   "title": "Hueso frontal",
+   "what": "Hueso impar que forma la frente y el techo de las órbitas. Contiene los senos frontales y se articula con los parietales por la sutura coronal.",
+   "rx": "Cráneo frente y perfil; los senos frontales se estudian en frontonasoplaca (Caldwell). Los senos son muy variables en tamaño y pueden ser asimétricos o estar ausentes.",
+   "tc": "Método de elección en trauma (ventana ósea, reconstrucciones multiplanares y 3D). Importa diferenciar el compromiso de la pared anterior y de la pared posterior del seno frontal.",
+   "rm": "Poco útil para la cortical; se usa para valorar complicaciones intracraneales u orbitarias de una sinusitis o un tumor.",
+   "patho": [
+    "Fractura de la bóveda o del seno frontal",
+    "Sinusitis frontal",
+    "Osteoma del seno frontal",
+    "Mucocele"
+   ]
+  },
+  {
+   "match": [
+    "parietal bone"
+   ],
+   "title": "Hueso parietal",
+   "what": "Hueso par que forma la mayor parte de la bóveda craneal. Se une al frontal por la sutura coronal, al contralateral por la sagital y al occipital por la lambdoidea.",
+   "rx": "Cráneo frente y perfil. No confundir suturas ni surcos vasculares (arteria meníngea media) con trazos de fractura: la fractura es más radiolúcida, de bordes netos y no tiene bordes esclerosos.",
+   "tc": "TC sin contraste con ventana ósea es el estudio inicial en trauma de cráneo; con ventana de parénquima muestra el hematoma asociado.",
+   "rm": "La médula ósea del diploe se valora en T1; útil ante sospecha de lesión infiltrativa.",
+   "patho": [
+    "Fractura lineal o con hundimiento",
+    "Hematoma extradural asociado a fractura",
+    "Lesiones líticas (metástasis, mieloma)",
+    "Cefalohematoma calcificado"
+   ]
+  },
+  {
+   "match": [
+    "occipital bone"
+   ],
+   "title": "Hueso occipital",
+   "what": "Hueso impar posteroinferior del cráneo. Rodea el foramen magno y sus cóndilos se articulan con el atlas; la protuberancia occipital externa es palpable.",
+   "rx": "Incidencia de Towne (frontal con angulación caudal) y perfil. En niños hay suturas accesorias y huesos wormianos que simulan fracturas.",
+   "tc": "Evalúa fracturas de la escama y de los cóndilos occipitales y la unión craneocervical con reconstrucciones sagitales y coronales.",
+   "rm": "Estudio de la unión craneocervical y de la fosa posterior (plano sagital).",
+   "patho": [
+    "Fractura occipital",
+    "Fractura de cóndilo occipital",
+    "Malformación de Chiari (descenso amigdalino por el foramen magno)",
+    "Invaginación basilar"
+   ]
+  },
+  {
+   "match": [
+    "temporal bone"
+   ],
+   "title": "Hueso temporal",
+   "what": "Hueso par de la base y la pared lateral del cráneo. Aloja el oído medio e interno en el peñasco; incluye la apófisis mastoides (palpable detrás de la oreja) y la cavidad glenoidea de la articulación temporomandibular.",
+   "rx": "Las incidencias clásicas de mastoides (Schüller, Stenvers) han sido reemplazadas casi por completo por la TC.",
+   "tc": "TC de alta resolución de peñascos, cortes finos (≤1 mm) con algoritmo óseo y reconstrucciones axiales y coronales: cadena osicular, celdas mastoideas, conducto auditivo interno.",
+   "rm": "RM de ángulo pontocerebeloso y conducto auditivo interno con secuencias T2 de alta resolución y T1 con gadolinio para nervios VII y VIII y laberinto.",
+   "patho": [
+    "Fractura del peñasco",
+    "Otomastoiditis",
+    "Colesteatoma",
+    "Schwannoma vestibular"
+   ]
+  },
+  {
+   "match": [
+    "sphenoid bone"
+   ],
+   "title": "Esfenoides",
+   "what": "Hueso impar central de la base del cráneo. Su cuerpo contiene el seno esfenoidal y la silla turca (aloja la hipófisis); las alas mayores y menores forman parte de la órbita y de la fosa craneal media.",
+   "rx": "En el perfil de cráneo se ve la silla turca y el seno esfenoidal.",
+   "tc": "Valora fracturas de base de cráneo, neumatización del seno y forámenes (canal óptico, redondo, oval). Indispensable antes de la cirugía endoscópica.",
+   "rm": "Estudio de la región selar y de los senos cavernosos (cortes finos sagitales y coronales).",
+   "patho": [
+    "Fractura de base de cráneo",
+    "Sinusitis esfenoidal",
+    "Agrandamiento o erosión de la silla turca por adenoma hipofisario",
+    "Meningioma del ala esfenoidal"
+   ]
+  },
+  {
+   "match": [
+    "ethmoid"
+   ],
+   "title": "Etmoides",
+   "what": "Hueso impar, liviano, situado entre las órbitas. La lámina cribosa forma el techo de las fosas nasales; las masas laterales contienen las celdillas etmoidales.",
+   "rx": "Frontonasoplaca y mentonasoplaca dan una visión limitada por superposición.",
+   "tc": "TC de senos paranasales sin contraste con reconstrucción coronal: complejo osteomeatal, lámina papirácea y lámina cribosa. Es el mapa prequirúrgico de la cirugía endoscópica.",
+   "rm": "Diferencia secreciones de tumor y valora la extensión orbitaria o intracraneal.",
+   "patho": [
+    "Sinusitis etmoidal",
+    "Poliposis nasosinusal",
+    "Fractura de la pared medial de la órbita (lámina papirácea)",
+    "Fístula de LCR por la lámina cribosa"
+   ]
+  },
+  {
+   "match": [
+    "maxilla"
+   ],
+   "title": "Maxilar",
+   "what": "Hueso par del tercio medio de la cara. Contiene el seno maxilar, forma el piso de la órbita y la mayor parte del paladar duro, y aloja los dientes superiores.",
+   "rx": "Mentonasoplaca (Waters) para senos maxilares y piso de órbita; radiografía panorámica para la arcada dentaria.",
+   "tc": "TC de macizo facial con reconstrucciones coronales y 3D en trauma; TC de senos paranasales para patología inflamatoria.",
+   "rm": "Caracteriza masas y su extensión a partes blandas.",
+   "patho": [
+    "Sinusitis maxilar (nivel hidroaéreo, engrosamiento mucoso)",
+    "Fracturas de Le Fort",
+    "Fractura del piso de la órbita (blow-out)",
+    "Quiste de retención o pólipo"
+   ]
+  },
+  {
+   "match": [
+    "zygomatic bone"
+   ],
+   "title": "Hueso cigomático (malar)",
+   "what": "Hueso par que forma el pómulo y parte del reborde y la pared lateral de la órbita. Su apófisis temporal se une al temporal para formar el arco cigomático.",
+   "rx": "Mentonasoplaca (Waters) y submentovértex (Hirtz) para los arcos cigomáticos.",
+   "tc": "TC de macizo facial con reconstrucción 3D: define el desplazamiento del complejo cigomático-maxilar.",
+   "rm": null,
+   "patho": [
+    "Fractura del complejo cigomático-maxilar (trípode)",
+    "Fractura aislada del arco cigomático"
+   ]
+  },
+  {
+   "match": [
+    "nasal bone"
+   ],
+   "title": "Huesos nasales (propios de la nariz)",
+   "what": "Dos pequeños huesos que forman el dorso óseo de la nariz; se articulan con el frontal y con la apófisis frontal del maxilar.",
+   "rx": "Perfil de huesos propios con técnica de partes blandas (bajo kV) y, como complemento, mentonasoplaca. Las suturas y el surco del nervio nasociliar no deben confundirse con fracturas.",
+   "tc": "Indicada si se sospechan fracturas asociadas del macizo facial o del tabique.",
+   "rm": null,
+   "patho": [
+    "Fractura de huesos propios",
+    "Fractura naso-órbito-etmoidal",
+    "Desviación o hematoma del tabique asociados"
+   ]
+  },
+  {
+   "match": [
+    "mandible"
+   ],
+   "title": "Mandíbula",
+   "what": "Único hueso móvil de la cara. Consta de cuerpo, ángulo, rama, apófisis coronoides y cóndilo, que se articula con el temporal (ATM). El conducto mandibular lleva el nervio alveolar inferior.",
+   "rx": "Radiografía panorámica (ortopantomografía) como base; PA de mandíbula, oblicuas laterales y Towne para cóndilos. Por ser un arco, suele fracturarse en dos sitios: buscar siempre el segundo trazo.",
+   "tc": "TC con reconstrucciones multiplanares y 3D en trauma; TC de haz cónico (cone beam) en odontología e implantes.",
+   "rm": "RM de ATM (boca cerrada y abierta) para el disco articular; también para la médula ósea y tumores.",
+   "patho": [
+    "Fractura de cóndilo, ángulo o parasínfisis",
+    "Luxación temporomandibular",
+    "Quistes y tumores odontogénicos",
+    "Osteomielitis / osteonecrosis"
+   ]
+  },
+  {
+   "match": [
+    "hyoid bone"
+   ],
+   "title": "Hueso hioides",
+   "what": "Hueso impar en forma de U, situado en el cuello a la altura de C3, sin articulación con otros huesos. Da inserción a los músculos supra e infrahioideos.",
+   "rx": "Visible en el perfil de columna cervical y de cuello con técnica de partes blandas.",
+   "tc": "Reparo anatómico en TC de cuello (separa los compartimentos supra e infrahioideo). Las fracturas se ven mejor en TC.",
+   "rm": null,
+   "patho": [
+    "Fractura (trauma cervical, estrangulamiento)",
+    "Quiste tirogloso en relación con el hioides"
+   ]
+  },
+  {
+   "match": [
+    "tooth"
+   ],
+   "title": "Dientes (dentición permanente)",
+   "what": "La dentición permanente completa tiene 32 piezas: por hemiarcada, 2 incisivos, 1 canino, 2 premolares y 3 molares. El modelo representa hasta el segundo molar. Nomenclatura FDI: cuadrante (1 a 4) + pieza (1 a 8).",
+   "rx": "Radiografía panorámica como visión global; periapicales y bite-wing (aleta de mordida) para detalle; telerradiografía de perfil en ortodoncia.",
+   "tc": "TC de haz cónico (cone beam) para implantes, piezas retenidas y relación con el conducto mandibular. Los metales (amalgamas, implantes) producen artefactos en TC.",
+   "rm": "Los materiales dentales metálicos generan artefactos de susceptibilidad en RM de cara y cráneo.",
+   "patho": [
+    "Caries",
+    "Lesión periapical (granuloma, absceso)",
+    "Piezas retenidas o impactadas (terceros molares)",
+    "Enfermedad periodontal con pérdida ósea"
+   ]
+  },
+  {
+   "match": [
+    "thyroid cartilage"
+   ],
+   "title": "Cartílago tiroides (laringe)",
+   "what": "Mayor cartílago de la laringe, formado por dos láminas que se unen adelante en la prominencia laríngea (nuez de Adán), aproximadamente a la altura de C4-C5. Protege las cuerdas vocales. La glándula tiroides se ubica por debajo, a los lados de la tráquea (no está representada en el modelo).",
+   "rx": "En el perfil de cuello puede verse calcificado u osificado en el adulto, de forma irregular: no confundir con un cuerpo extraño.",
+   "tc": "TC de cuello con contraste: referencia para estadificar el cáncer de laringe (invasión del cartílago) y para el trauma laríngeo.",
+   "rm": "Mayor sensibilidad que la TC para la invasión tumoral del cartílago.",
+   "patho": [
+    "Fractura laríngea",
+    "Invasión por carcinoma de laringe",
+    "Osificación fisiológica asimétrica (variante normal)"
+   ]
+  },
+  {
+   "match": [
+    "=atlas"
+   ],
+   "title": "Atlas (C1)",
+   "what": "Primera vértebra cervical. No tiene cuerpo ni apófisis espinosa: es un anillo con dos masas laterales que se articulan arriba con los cóndilos occipitales y abajo con el axis.",
+   "rx": "Frente transoral (boca abierta): las masas laterales deben alinearse con las del axis y ser simétricas respecto de la odontoides. En el perfil, el espacio atlanto-odontoideo anterior mide hasta 3 mm en el adulto (hasta 5 mm en el niño).",
+   "tc": "Estudio de elección en trauma cervical: cortes finos con reconstrucciones sagital y coronal.",
+   "rm": "Valora el ligamento transverso, la médula y las partes blandas.",
+   "patho": [
+    "Fractura de Jefferson (estallido del anillo)",
+    "Subluxación atlantoaxoidea (trauma, artritis reumatoidea)",
+    "Fusión occipitoatloidea congénita"
+   ]
+  },
+  {
+   "match": [
+    "=axis"
+   ],
+   "title": "Axis (C2)",
+   "what": "Segunda vértebra cervical. Su apófisis odontoides (diente) se proyecta hacia arriba y actúa como pivote sobre el que rota el atlas. Su apófisis espinosa es grande y bífida.",
+   "rx": "Frente transoral para la odontoides y perfil. La superposición de los incisivos o del occipital puede simular una fractura de la base de la odontoides (efecto Mach).",
+   "tc": "TC con reconstrucciones sagital y coronal: clasifica las fracturas de odontoides y de los pedículos.",
+   "rm": "Médula, ligamentos y edema óseo; útil para datar una fractura.",
+   "patho": [
+    "Fractura de odontoides (tipo II la más frecuente)",
+    "Fractura del ahorcado (espondilolistesis traumática de C2)",
+    "Os odontoideum"
+   ]
+  },
+  {
+   "match": [
+    "=third cervical vertebra",
+    "=fourth cervical vertebra",
+    "=fifth cervical vertebra",
+    "=sixth cervical vertebra",
+    "=seventh cervical vertebra"
+   ],
+   "title": "Vértebras cervicales (C3–C7)",
+   "what": "Vértebras pequeñas con foramen transverso (paso de la arteria vertebral, habitualmente de C6 hacia arriba), apófisis unciformes y espinosas bífidas. C7 es la vértebra prominente, palpable en la base del cuello.",
+   "rx": "Frente, perfil (debe verse hasta el borde superior de T1; si no, incidencia del nadador) y oblicuas para los forámenes. En el perfil se controlan las líneas vertebral anterior, vertebral posterior y espinolaminar y las partes blandas prevertebrales.",
+   "tc": "Primera elección en trauma con criterios de riesgo: detecta fracturas que la radiografía no muestra. Reconstrucciones sagitales y coronales.",
+   "rm": "Médula, discos, ligamentos y raíces. Sagital T1, T2 y STIR; axial T2.",
+   "patho": [
+    "Fracturas y luxaciones facetarias",
+    "Uncoartrosis y artrosis facetaria con estenosis foraminal",
+    "Hernia de disco cervical",
+    "Mielopatía cervical espondilótica"
+   ]
+  },
+  {
+   "match": [
+    "=first thoracic vertebra",
+    "=second thoracic vertebra",
+    "=third thoracic vertebra",
+    "=fourth thoracic vertebra",
+    "=fifth thoracic vertebra",
+    "=sixth thoracic vertebra",
+    "=seventh thoracic vertebra",
+    "=eighth thoracic vertebra",
+    "=ninth thoracic vertebra",
+    "=tenth thoracic vertebra",
+    "=eleventh thoracic vertebra",
+    "=twelfth thoracic vertebra"
+   ],
+   "title": "Vértebras torácicas (T1–T12)",
+   "what": "Doce vértebras con carillas costales en el cuerpo y en las apófisis transversas para articularse con las costillas. Forman la cifosis torácica. Referencias: T4-T5 ángulo esternal y carina; T7 ángulo inferior de la escápula.",
+   "rx": "Frente y perfil. La columna torácica alta queda superpuesta por los hombros en el perfil (incidencia del nadador). En el frente, buscar los pedículos de cada vértebra: su borramiento sugiere lesión lítica.",
+   "tc": "Caracteriza fracturas (compromiso del muro posterior y del canal) con reconstrucciones sagitales.",
+   "rm": "Diferencia fractura osteoporótica de patológica y valora médula y espacio epidural. El STIR muestra el edema óseo de una fractura reciente.",
+   "patho": [
+    "Fractura por compresión osteoporótica (acuñamiento)",
+    "Metástasis vertebrales",
+    "Espondilodiscitis",
+    "Enfermedad de Scheuermann"
+   ]
+  },
+  {
+   "match": [
+    "=first lumbar vertebra",
+    "=second lumbar vertebra",
+    "=third lumbar vertebra",
+    "=fourth lumbar vertebra",
+    "=fifth lumbar vertebra"
+   ],
+   "title": "Vértebras lumbares (L1–L5)",
+   "what": "Cinco vértebras de cuerpo grande, sin carillas costales. Referencias: L1 cono medular y plano transpilórico; L4 plano de las crestas ilíacas y bifurcación de la aorta.",
+   "rx": "Frente y perfil; el perfil localizado de L5-S1 y las oblicuas («perrito escocés», con el cuello en la pars interarticularis) son complementarios. Son frecuentes las vértebras de transición lumbosacra: aclarar cómo se numeró.",
+   "tc": "Fracturas, espondilólisis y estenosis ósea del canal; reconstrucciones sagitales y coronales.",
+   "rm": "Estudio de elección para lumbalgia con signos de alarma o radiculopatía: sagital T1 y T2, axial T2, STIR si se sospecha fractura, infección o tumor.",
+   "patho": [
+    "Espondilólisis y espondilolistesis",
+    "Fractura por compresión o estallido",
+    "Artrosis facetaria y estenosis de canal",
+    "Metástasis / espondilodiscitis"
+   ]
+  },
+  {
+   "match": [
+    "sacrum"
+   ],
+   "title": "Sacro",
+   "what": "Cinco vértebras fusionadas que forman la pared posterior de la pelvis. Se articula con L5, con ambos ilíacos (articulaciones sacroilíacas) y con el cóccix, que no está representado en el modelo. El promontorio es su borde anterosuperior.",
+   "rx": "Frente con angulación craneal del rayo (aprox. 15°) y perfil; incidencia de Ferguson para sacroilíacas. El gas y el contenido intestinal dificultan la lectura: las fracturas por insuficiencia pasan inadvertidas con frecuencia.",
+   "tc": "Muy superior a la radiografía para fracturas del sacro y del anillo pelviano posterior.",
+   "rm": "Sacroilíacas en plano coronal oblicuo con T1 y STIR: edema óseo en sacroilitis. Detecta fracturas por insuficiencia.",
+   "patho": [
+    "Fractura traumática o por insuficiencia",
+    "Sacroilitis (espondiloartritis)",
+    "Lumbarización / sacralización",
+    "Tumores (cordoma, metástasis)"
+   ]
+  },
+  {
+   "match": [
+    "intervertebral disk"
+   ],
+   "title": "Discos intervertebrales",
+   "what": "Fibrocartílago entre dos cuerpos vertebrales, con un núcleo pulposo central y un anillo fibroso periférico. No hay disco entre el occipital, el atlas y el axis; el primero es C2-C3. Se nombran por las vértebras que unen (p. ej. L4-L5).",
+   "rx": "El disco no se ve en la radiografía: se evalúa de forma indirecta por la altura del espacio intervertebral, la esclerosis de los platillos, los osteofitos y el fenómeno de vacío (gas).",
+   "tc": "Muestra hernias, calcificaciones y gas discal; alternativa cuando la RM está contraindicada.",
+   "rm": "Método de elección. El disco normal es hiperintenso en T2; la degeneración lo deshidrata y lo vuelve hipointenso («disco negro»). Sagital T1/T2 y axial T2; gadolinio en columna operada o sospecha de infección.",
+   "patho": [
+    "Protrusión y extrusión discal (hernia)",
+    "Discopatía degenerativa",
+    "Espondilodiscitis",
+    "Cambios Modic en los platillos vertebrales"
+   ]
+  },
+  {
+   "match": [
+    "manubrium",
+    "body of sternum",
+    "xiphoid process"
+   ],
+   "title": "Esternón",
+   "what": "Hueso plano anterior del tórax formado por manubrio, cuerpo y apófisis xifoides. El ángulo esternal (de Louis), entre manubrio y cuerpo, es palpable, corresponde al segundo cartílago costal y se proyecta a la altura de T4-T5.",
+   "rx": "Perfil estricto y oblicua anterior derecha (proyecta el esternón sobre la sombra cardíaca). En el frente queda superpuesto a la columna y al mediastino.",
+   "tc": "Método de elección para fracturas, articulaciones esternoclaviculares y control posesternotomía; reconstrucción sagital.",
+   "rm": "Útil en infección (osteomielitis) y tumores.",
+   "patho": [
+    "Fractura de esternón (trauma por volante o cinturón)",
+    "Dehiscencia y mediastinitis posesternotomía",
+    "Pectus excavatum / carinatum",
+    "Luxación esternoclavicular"
+   ]
+  },
+  {
+   "match": [
+    " rib"
+   ],
+   "title": "Costillas",
+   "what": "Doce pares. Las 7 primeras son verdaderas (se unen al esternón por su propio cartílago), de la 8.ª a la 10.ª falsas (se unen al cartílago superior) y la 11.ª y 12.ª flotantes. Cada una tiene un arco posterior, casi horizontal, y uno anterior, oblicuo hacia abajo.",
+   "rx": "Parrilla costal frente y oblicuas, más tórax frente para descartar neumotórax o hemotórax. En un tórax bien inspirado se cuentan 9-10 arcos posteriores sobre el diafragma. Las costillas bajas requieren técnica de abdomen (mayor kV, en espiración). Las fracturas sin desplazamiento a menudo no se ven en la primera radiografía.",
+   "tc": "Mucho más sensible para fracturas y lesiones asociadas (pulmón, hígado, bazo); las reconstrucciones 3D ayudan a contarlas.",
+   "rm": null,
+   "patho": [
+    "Fracturas costales simples o múltiples (tórax inestable)",
+    "Metástasis y mieloma",
+    "Costilla cervical",
+    "Muescas costales en la coartación de aorta"
+   ]
+  },
+  {
+   "match": [
+    "costal cartilage"
+   ],
+   "title": "Cartílagos costales",
+   "what": "Cartílago hialino que prolonga cada costilla hacia adelante. Los siete primeros se unen al esternón; los de las costillas 8 a 10 se unen entre sí formando el reborde costal.",
+   "rx": "Son radiolúcidos y solo se ven cuando se calcifican, algo habitual con la edad; el primero es el que antes lo hace. La calcificación del primer cartílago puede simular un nódulo pulmonar apical.",
+   "tc": "Muestra fracturas del cartílago y calcificaciones.",
+   "rm": null,
+   "patho": [
+    "Calcificación fisiológica",
+    "Fractura condral o disyunción condrocostal",
+    "Condrosarcoma (raro)"
+   ]
+  },
+  {
+   "match": [
+    "clavicle"
+   ],
+   "title": "Clavícula",
+   "what": "Hueso largo en forma de S itálica, subcutáneo y palpable en toda su longitud. Une el esternón (articulación esternoclavicular) con el acromion (articulación acromioclavicular).",
+   "rx": "Frente y frente con angulación craneal del rayo (15-30°), que la despeja de las costillas y la escápula. Para la acromioclavicular, frente comparativo de ambos lados.",
+   "tc": "Indicada para el tercio medial y la articulación esternoclavicular, mal vistos en radiografía.",
+   "rm": "Lesiones ligamentarias acromioclaviculares y osteólisis distal.",
+   "patho": [
+    "Fractura del tercio medio (la más frecuente)",
+    "Luxación acromioclavicular",
+    "Luxación esternoclavicular",
+    "Osteólisis distal de clavícula"
+   ]
+  },
+  {
+   "match": [
+    "=left scapula",
+    "=right scapula"
+   ],
+   "title": "Escápula (omóplato)",
+   "what": "Hueso plano triangular apoyado sobre la pared posterior del tórax, entre la 2.ª y la 7.ª costilla. Presenta la espina, el acromion, la apófisis coracoides y la cavidad glenoidea, que se articula con la cabeza humeral.",
+   "rx": "Frente y perfil de escápula (en Y); la incidencia en Y muestra además la relación de la cabeza humeral con la glena.",
+   "tc": "Método de elección para fracturas del cuerpo, del cuello y de la glena, con reconstrucción 3D.",
+   "rm": "Labrum y reborde glenoideo en el estudio de la inestabilidad (RM o artro-RM).",
+   "patho": [
+    "Fractura del cuerpo o del cuello (trauma de alta energía)",
+    "Fractura del reborde glenoideo (Bankart óseo)",
+    "Os acromiale",
+    "Escápula alada"
+   ]
+  },
+  {
+   "match": [
+    "=left humerus",
+    "=right humerus"
+   ],
+   "title": "Húmero",
+   "what": "Hueso del brazo. Proximal: cabeza, cuello anatómico, tubérculos mayor y menor (troquíter y troquín) y cuello quirúrgico. Distal: epicóndilos palpables, tróclea y cóndilo (capítulo). El nervio radial recorre la cara posterior de la diáfisis.",
+   "rx": "Húmero frente y perfil incluyendo ambas articulaciones. Hombro: frente verdadero (Grashey), axilar o Y escapular; ante una luxación se necesitan siempre dos planos. Codo: frente y perfil a 90°.",
+   "tc": "Planificación de fracturas articulares del húmero proximal y distal, con reconstrucciones 3D.",
+   "rm": "Manguito rotador, labrum y médula ósea; detecta fracturas ocultas del troquíter.",
+   "patho": [
+    "Fractura del cuello quirúrgico",
+    "Luxación glenohumeral anterior (lesión de Hill-Sachs)",
+    "Fractura supracondílea en el niño",
+    "Fractura de la diáfisis con lesión del nervio radial"
+   ]
+  },
+  {
+   "match": [
+    "=left radius",
+    "=right radius"
+   ],
+   "title": "Radio",
+   "what": "Hueso lateral del antebrazo (lado del pulgar). La cabeza se articula con el cóndilo humeral y con el cúbito; el extremo distal, ancho, se articula con el escafoides y el semilunar y termina en la apófisis estiloides.",
+   "rx": "Antebrazo frente y perfil con ambas articulaciones; muñeca frente y perfil. En el perfil, la superficie articular distal tiene una inclinación palmar normal de unos 11°. En el codo, el signo de la almohadilla grasa posterior indica derrame y obliga a buscar una fractura oculta.",
+   "tc": "Fracturas articulares del radio distal y de la cabeza del radio.",
+   "rm": "Fracturas ocultas, fibrocartílago triangular y ligamentos.",
+   "patho": [
+    "Fractura de Colles (desplazamiento dorsal)",
+    "Fractura de Smith",
+    "Fractura de la cabeza del radio",
+    "Fractura de Galeazzi"
+   ]
+  },
+  {
+   "match": [
+    "=left ulna",
+    "=right ulna"
+   ],
+   "title": "Cúbito (ulna)",
+   "what": "Hueso medial del antebrazo (lado del meñique). El olécranon forma la punta del codo y es palpable, igual que todo su borde posterior; distalmente termina en la cabeza y la apófisis estiloides.",
+   "rx": "Antebrazo frente y perfil incluyendo codo y muñeca: una fractura aislada de un hueso del antebrazo obliga a descartar la luxación de la articulación vecina.",
+   "tc": "Fracturas complejas del olécranon y de la apófisis coronoides.",
+   "rm": "Fibrocartílago triangular y síndromes de impactación cubital.",
+   "patho": [
+    "Fractura de olécranon",
+    "Fractura de Monteggia (cúbito + luxación de la cabeza del radio)",
+    "Fractura de la estiloides cubital",
+    "Fractura por golpe directo de la diáfisis"
+   ]
+  },
+  {
+   "match": [
+    "scaphoid"
+   ],
+   "title": "Escafoides (carpo)",
+   "what": "Hueso más lateral de la fila proximal del carpo; se palpa en el fondo de la tabaquera anatómica. Su irrigación entra por el polo distal, de modo que el polo proximal queda expuesto a la necrosis tras una fractura.",
+   "rx": "Muñeca frente y perfil más incidencias de escafoides (PA con desviación cubital y oblicuas). Una radiografía inicial normal no descarta fractura: con clínica positiva se inmoviliza y se repite a los 10-14 días o se indica RM o TC.",
+   "tc": "Cortes finos en el eje largo del escafoides: desplazamiento, consolidación y seudoartrosis.",
+   "rm": "Método más sensible para la fractura oculta (edema óseo) y para valorar la vitalidad del polo proximal.",
+   "patho": [
+    "Fractura de la cintura del escafoides",
+    "Seudoartrosis",
+    "Necrosis avascular del polo proximal",
+    "Disociación escafolunar"
+   ]
+  },
+  {
+   "match": [
+    "lunate",
+    "triquetral",
+    "pisiform",
+    "trapezium",
+    "trapezoid",
+    "capitate",
+    "hamate"
+   ],
+   "title": "Huesos del carpo",
+   "what": "Ocho huesos en dos filas. Proximal, de lateral a medial: escafoides, semilunar, piramidal y pisiforme. Distal: trapecio, trapezoide, grande y ganchoso. El pisiforme se palpa en la base de la eminencia hipotenar.",
+   "rx": "Muñeca frente (PA), perfil y oblicua. En el frente se trazan los tres arcos de Gilula, que deben ser continuos; en el perfil estricto, radio, semilunar, hueso grande y tercer metacarpiano quedan alineados. Incidencia del túnel carpiano para la apófisis unciforme del ganchoso y el pisiforme.",
+   "tc": "Fracturas ocultas (apófisis unciforme del ganchoso, piramidal) y luxaciones complejas.",
+   "rm": "Ligamentos intrínsecos, necrosis del semilunar y túnel carpiano.",
+   "patho": [
+    "Luxación del semilunar y luxación perilunar",
+    "Fractura dorsal del piramidal",
+    "Enfermedad de Kienböck (necrosis del semilunar)",
+    "Rizartrosis (articulación trapeciometacarpiana)"
+   ]
+  },
+  {
+   "match": [
+    "metacarpal bone"
+   ],
+   "title": "Metacarpianos",
+   "what": "Cinco huesos largos que forman el esqueleto de la palma; se numeran del 1 (pulgar) al 5 (meñique). Cada uno tiene base, diáfisis y cabeza (nudillo).",
+   "rx": "Mano frente (PA) y oblicua; el perfil estricto sirve para valorar la angulación y las luxaciones carpometacarpianas. El pulgar necesita sus propias incidencias (frente y perfil del primer rayo).",
+   "tc": "Fracturas articulares de la base y luxaciones carpometacarpianas.",
+   "rm": null,
+   "patho": [
+    "Fractura del cuello del 5.º metacarpiano (del boxeador)",
+    "Fractura de Bennett y de Rolando (base del 1.º)",
+    "Fracturas diafisarias espiroideas",
+    "Luxación carpometacarpiana"
+   ]
+  },
+  {
+   "match": [
+    "finger",
+    "thumb"
+   ],
+   "title": "Falanges de la mano",
+   "what": "Catorce falanges: proximal, media y distal en cada dedo, salvo el pulgar, que solo tiene proximal y distal.",
+   "rx": "Dedo frente y perfil estricto del dedo aislado (la mano de perfil superpone los dedos). Buscar pequeñas avulsiones en las bases de las falanges.",
+   "tc": null,
+   "rm": "Poleas, tendones y ligamentos colaterales (p. ej. ligamento colateral cubital del pulgar).",
+   "patho": [
+    "Fractura del penacho de la falange distal",
+    "Dedo en martillo (avulsión del extensor)",
+    "Avulsión de la placa volar",
+    "Artrosis interfalángica / erosiones de artritis"
+   ]
+  },
+  {
+   "match": [
+    "hip bone"
+   ],
+   "title": "Hueso coxal (ilíaco)",
+   "what": "Formado por la fusión de ilion, isquion y pubis, que confluyen en el acetábulo. Reparos palpables: cresta ilíaca (su punto más alto está a la altura de L4), espina ilíaca anterosuperior, tuberosidad isquiática y sínfisis del pubis.",
+   "rx": "Pelvis frente con rotación interna de los pies de unos 15°. Oblicuas alar y obturatriz (Judet) para el acetábulo; inlet y outlet para el anillo pelviano. En el frente se revisan las líneas iliopectínea e ilioisquiática y la simetría de los agujeros obturadores.",
+   "tc": "Indispensable en fracturas de acetábulo y de anillo pelviano (reconstrucciones 3D); con contraste en el politraumatizado para detectar sangrado activo.",
+   "rm": "Fracturas ocultas, sacroilíacas, edema óseo y tumores.",
+   "patho": [
+    "Fractura de ramas ilio e isquiopubianas",
+    "Fractura de acetábulo",
+    "Avulsiones apofisarias en adolescentes",
+    "Metástasis / enfermedad de Paget"
+   ]
+  },
+  {
+   "match": [
+    "femur"
+   ],
+   "title": "Fémur",
+   "what": "Hueso más largo del cuerpo. Proximal: cabeza, cuello y trocánteres mayor (palpable) y menor. Distal: cóndilos medial y lateral. El ángulo cervicodiafisario normal ronda los 125-130°.",
+   "rx": "Cadera: pelvis frente con rotación interna de 15° y perfil (axial o Lauenstein). Fémur frente y perfil incluyendo cadera y rodilla. Ante sospecha de fractura no se fuerza la posición de rana: se hace perfil axial con rayo horizontal. Mirar la continuidad del arco de Shenton.",
+   "tc": "Fracturas de cabeza y cuello, conminución y planificación quirúrgica.",
+   "rm": "Método de elección para la fractura oculta de cadera y la necrosis avascular: T1 y STIR coronales.",
+   "patho": [
+    "Fractura del cuello femoral y pertrocantérea",
+    "Necrosis avascular de la cabeza femoral",
+    "Coxartrosis y gonartrosis",
+    "Epifisiólisis de la cabeza femoral en el adolescente"
+   ]
+  },
+  {
+   "match": [
+    "patella"
+   ],
+   "title": "Rótula (patela)",
+   "what": "Mayor hueso sesamoideo del cuerpo, incluido en el tendón del cuádriceps. Su cara posterior, cartilaginosa, se articula con la tróclea femoral.",
+   "rx": "Rodilla frente y perfil más axial de rótula. Una rótula bipartita (fragmento superolateral de bordes redondeados y corticados, a menudo bilateral) no debe confundirse con una fractura. En el perfil con rayo horizontal, un nivel grasa-líquido indica fractura intraarticular.",
+   "tc": "Fracturas conminutas y estudio de la alineación femoropatelar.",
+   "rm": "Cartílago rotuliano, retináculos y tendones cuadricipital y rotuliano.",
+   "patho": [
+    "Fractura transversa de rótula",
+    "Luxación lateral de rótula",
+    "Condropatía rotuliana",
+    "Rótula alta o baja"
+   ]
+  },
+  {
+   "match": [
+    "=left tibia",
+    "=right tibia"
+   ],
+   "title": "Tibia",
+   "what": "Hueso medial y de carga de la pierna. Su cara anteromedial y la tuberosidad anterior son subcutáneas y palpables; distalmente forma el maléolo medial y el pilón tibial.",
+   "rx": "Pierna frente y perfil incluyendo rodilla y tobillo. Rodilla: frente y perfil; tobillo: frente, mortaja (rotación interna de 15-20°) y perfil. Las fracturas del platillo tibial pueden ser muy sutiles: buscar lipohemartrosis en el perfil con rayo horizontal.",
+   "tc": "Fracturas de platillo tibial y de pilón: mide el hundimiento articular; reconstrucciones coronales, sagitales y 3D.",
+   "rm": "Fracturas por estrés, edema óseo, meniscos y ligamentos de la rodilla.",
+   "patho": [
+    "Fractura de platillo tibial",
+    "Fractura de la diáfisis (a menudo expuesta)",
+    "Fractura por estrés",
+    "Enfermedad de Osgood-Schlatter"
+   ]
+  },
+  {
+   "match": [
+    "=left fibula",
+    "=right fibula"
+   ],
+   "title": "Peroné (fíbula)",
+   "what": "Hueso lateral y delgado de la pierna, que casi no soporta carga. Su cabeza se palpa bajo la rodilla (el nervio peroneo común la rodea por el cuello) y su extremo distal forma el maléolo lateral.",
+   "rx": "Pierna frente y perfil con ambas articulaciones. Ante una fractura del maléolo medial o un ensanchamiento de la mortaja sin fractura distal del peroné, radiografiar toda la pierna para descartar una fractura proximal.",
+   "tc": "Sindesmosis tibioperonea y fracturas complejas de tobillo.",
+   "rm": "Ligamentos del tobillo y sindesmosis.",
+   "patho": [
+    "Fractura del maléolo lateral (clasificación de Weber)",
+    "Fractura de Maisonneuve",
+    "Fractura del cuello con lesión del nervio peroneo común",
+    "Fractura por estrés"
+   ]
+  },
+  {
+   "match": [
+    "talus"
+   ],
+   "title": "Astrágalo (talus)",
+   "what": "Hueso del tarso que transmite el peso de la tibia al pie; no tiene inserciones musculares. Consta de cabeza, cuello y cuerpo, cuya cúpula se articula con la mortaja tibioperonea. Su irrigación es precaria.",
+   "rx": "Tobillo frente, mortaja y perfil. Las lesiones osteocondrales de la cúpula y las fracturas de la apófisis lateral pasan inadvertidas con facilidad.",
+   "tc": "Define las fracturas del cuello y del cuerpo y el compromiso subastragalino.",
+   "rm": "Lesiones osteocondrales, edema óseo y necrosis.",
+   "patho": [
+    "Fractura del cuello del astrágalo",
+    "Necrosis avascular",
+    "Lesión osteocondral de la cúpula",
+    "Fractura de la apófisis lateral"
+   ]
+  },
+  {
+   "match": [
+    "calcaneus"
+   ],
+   "title": "Calcáneo",
+   "what": "Mayor hueso del tarso; forma el talón y recibe la inserción del tendón de Aquiles. Se articula con el astrágalo (articulación subastragalina) y con el cuboides.",
+   "rx": "Perfil y axial de calcáneo. En el perfil se mide el ángulo de Böhler (normal aproximadamente 20-40°): su disminución indica hundimiento por fractura. En caídas de altura, estudiar también el otro calcáneo y la columna toracolumbar.",
+   "tc": "Indispensable para clasificar las fracturas intraarticulares (plano coronal de la faceta posterior).",
+   "rm": "Fracturas por estrés, fascitis plantar y entesopatía aquílea.",
+   "patho": [
+    "Fractura por compresión axial (caída de altura)",
+    "Fractura por estrés",
+    "Espolón calcáneo / entesopatía",
+    "Coalición calcaneonavicular"
+   ]
+  },
+  {
+   "match": [
+    "navicular bone",
+    "cuboid",
+    "cuneiform"
+   ],
+   "title": "Huesos del tarso medio (navicular, cuboides y cuñas)",
+   "what": "El navicular se ubica medialmente, delante del astrágalo; el cuboides lateralmente, delante del calcáneo; las tres cuñas (medial, intermedia y lateral) se articulan con los tres primeros metatarsianos. Forman con ellos la articulación tarsometatarsiana (de Lisfranc).",
+   "rx": "Pie frente (dorsoplantar), oblicua y perfil. El borde medial del 2.º metatarsiano debe alinearse con el borde medial de la cuña intermedia en el frente; si hay duda, radiografías con carga. Huesos accesorios frecuentes: navicular accesorio, os peroneum.",
+   "tc": "Lesiones de Lisfranc y fracturas del mediopié, subestimadas en la radiografía.",
+   "rm": "Fractura por estrés del navicular y lesión del ligamento de Lisfranc.",
+   "patho": [
+    "Fractura-luxación de Lisfranc",
+    "Fractura por estrés del navicular",
+    "Navicular accesorio sintomático",
+    "Artropatía neuropática (pie de Charcot)"
+   ]
+  },
+  {
+   "match": [
+    "metatarsal bone"
+   ],
+   "title": "Metatarsianos",
+   "what": "Cinco huesos largos del antepié, numerados de medial (1.º, el más grueso) a lateral (5.º). La base del 5.º tiene una tuberosidad palpable en el borde lateral del pie, donde se inserta el peroneo corto.",
+   "rx": "Pie frente, oblicua y perfil. En la base del 5.º, la fractura es transversal al eje del hueso; la apófisis normal del niño es paralela al eje. Las fracturas por estrés pueden no verse al inicio y manifestarse después por el callo perióstico.",
+   "tc": null,
+   "rm": "Detecta la fractura por estrés antes que la radiografía (edema óseo).",
+   "patho": [
+    "Fractura por avulsión de la base del 5.º",
+    "Fractura de Jones",
+    "Fractura por estrés (de la marcha) del 2.º o 3.º",
+    "Hallux valgus"
+   ]
+  },
+  {
+   "match": [
+    "toe"
+   ],
+   "title": "Falanges del pie",
+   "what": "Catorce falanges: el dedo gordo tiene dos (proximal y distal) y los demás tres. En el 5.º dedo, la falange media y la distal están fusionadas con frecuencia (variante normal).",
+   "rx": "Antepié frente y oblicua; el perfil es poco útil por la superposición.",
+   "tc": null,
+   "rm": null,
+   "patho": [
+    "Fractura de falange por trauma directo",
+    "Luxación interfalángica",
+    "Osteomielitis en el pie diabético",
+    "Artropatía gotosa del dedo gordo"
+   ]
+  },
+  {
+   "match": [
+    "sesamoid bone"
+   ],
+   "title": "Sesamoideos del pie",
+   "what": "Dos pequeños huesos (medial y lateral) situados bajo la cabeza del primer metatarsiano, dentro de los tendones del flexor corto del dedo gordo.",
+   "rx": "Pie frente y oblicua; incidencia axial de sesamoideos. El sesamoideo bipartito (más a menudo el medial, de bordes lisos y corticados) no debe confundirse con una fractura.",
+   "tc": null,
+   "rm": "Diferencia sesamoiditis, fractura por estrés y necrosis (edema óseo).",
+   "patho": [
+    "Sesamoiditis",
+    "Fractura o fractura por estrés",
+    "Sesamoideo bipartito (variante normal)"
+   ]
+  },
+  {
+   "match": [
+    "lobe of left lung",
+    "lobe of right lung",
+    "lobe of lung"
+   ],
+   "title": "Pulmones",
+   "what": "El pulmón derecho tiene tres lóbulos (superior, medio e inferior), separados por las cisuras mayor (oblicua) y menor (horizontal); el izquierdo tiene dos (superior, con la língula, e inferior), separados por la cisura mayor. Los vértices sobrepasan la clavícula.",
+   "rx": "Tórax frente (PA) en bipedestación e inspiración profunda y perfil izquierdo. Criterios de calidad: escápulas fuera de los campos, clavículas equidistantes de las espinosas, 9-10 arcos posteriores visibles. Signo de la silueta: una opacidad que borra un borde (corazón, diafragma) está en contacto con él. El lóbulo medio y la língula borran el borde cardíaco; los lóbulos inferiores, el diafragma.",
+   "tc": "Ventana de pulmón para el parénquima y ventana de mediastino para el resto. TC de alta resolución (cortes finos) para intersticio; con contraste para estadificación; angio-TC para tromboembolismo; TC de baja dosis para tamizaje de cáncer de pulmón.",
+   "rm": "Papel limitado en el parénquima por su baja densidad de protones y los artefactos de movimiento.",
+   "patho": [
+    "Neumonía (consolidación con broncograma aéreo)",
+    "Neumotórax y derrame pleural",
+    "Nódulo y cáncer de pulmón",
+    "Atelectasia / enfisema"
+   ]
+  },
+  {
+   "match": [
+    "trachea"
+   ],
+   "title": "Tráquea",
+   "what": "Tubo de unos 10-12 cm sostenido por anillos cartilaginosos en C abiertos hacia atrás. Va del cartílago cricoides (C6) a la carina, donde se bifurca a la altura de T4-T5.",
+   "rx": "Columna aérea central en el tórax frente; el arco aórtico la desplaza levemente a la derecha. Controlar su posición (desviación) y calibre. El extremo de un tubo endotraqueal debe quedar unos 3-5 cm por encima de la carina, con la cabeza en posición neutra.",
+   "tc": "Estenosis, tumores y compresiones extrínsecas; las reconstrucciones multiplanares y la broncoscopía virtual muestran la extensión.",
+   "rm": null,
+   "patho": [
+    "Desviación traqueal (bocio, masa mediastinal, neumotórax hipertensivo)",
+    "Estenosis posintubación",
+    "Cuerpo extraño",
+    "Tumores traqueales"
+   ]
+  },
+  {
+   "match": [
+    "bronchus"
+   ],
+   "title": "Bronquios",
+   "what": "La tráquea se divide en la carina en dos bronquios principales. El derecho es más corto, ancho y vertical, por lo que los cuerpos extraños y la intubación selectiva se producen más a menudo de ese lado. Luego se dividen en bronquios lobares (3 a la derecha, 2 a la izquierda) y segmentarios.",
+   "rx": "Normalmente solo se ven los bronquios principales. El broncograma aéreo (bronquios visibles dentro de una opacidad) indica ocupación alveolar. Ante sospecha de cuerpo extraño radiolúcido, radiografías en inspiración y espiración muestran el atrapamiento aéreo.",
+   "tc": "La TC de alta resolución muestra bronquiectasias (bronquio más ancho que su arteria acompañante: signo del anillo de sello) y engrosamiento parietal.",
+   "rm": null,
+   "patho": [
+    "Bronquiectasias",
+    "Aspiración de cuerpo extraño",
+    "Carcinoma broncogénico central con atelectasia",
+    "Impactación mucosa"
+   ]
+  },
+  {
+   "match": [
+    "wall of heart"
+   ],
+   "title": "Corazón",
+   "what": "Órgano muscular de cuatro cavidades situado en el mediastino medio, con el ápex dirigido a la izquierda. En el frente, el borde derecho corresponde a la aurícula derecha y el izquierdo, de arriba abajo, al botón aórtico, el tronco pulmonar, la orejuela izquierda y el ventrículo izquierdo. El ventrículo derecho es anterior y la aurícula izquierda, posterior.",
+   "rx": "Tórax PA y perfil. El índice cardiotorácico normal es menor de 0,5 en la PA en bipedestación; la proyección AP y el decúbito magnifican la silueta, y la inspiración insuficiente también la agranda falsamente.",
+   "tc": "TC cardíaca sincronizada con el ECG: puntaje de calcio coronario (sin contraste) y angio-TC coronaria. Requiere frecuencia cardíaca baja y regular y buena apnea.",
+   "rm": "RM cardíaca sincronizada: secuencias cine para función y volúmenes, y realce tardío con gadolinio para fibrosis e infarto.",
+   "patho": [
+    "Cardiomegalia e insuficiencia cardíaca",
+    "Derrame pericárdico",
+    "Infarto y miocardiopatías",
+    "Calcificaciones valvulares o pericárdicas"
+   ]
+  },
+  {
+   "match": [
+    "mitral valve",
+    "tricuspid valve",
+    "pulmonary valve"
+   ],
+   "title": "Válvulas cardíacas",
+   "what": "Las válvulas auriculoventriculares (mitral, a la izquierda, con dos valvas; tricúspide, a la derecha, con tres) y las sigmoideas (aórtica y pulmonar) aseguran el flujo unidireccional. Las cuerdas tendinosas unen las valvas auriculoventriculares a los músculos papilares.",
+   "rx": "No se ven salvo que estén calcificadas o reemplazadas por una prótesis. La ecocardiografía es el método de primera línea.",
+   "tc": "Muestra calcificaciones valvulares y del anillo mitral; la angio-TC sincronizada se usa en la planificación del implante valvular aórtico percutáneo.",
+   "rm": "Cine y secuencias de contraste de fase cuantifican flujos y regurgitaciones.",
+   "patho": [
+    "Estenosis e insuficiencia valvular",
+    "Calcificación del anillo mitral",
+    "Endocarditis",
+    "Disfunción protésica"
+   ]
+  },
+  {
+   "match": [
+    "coronary artery"
+   ],
+   "title": "Arterias coronarias",
+   "what": "Nacen de la aorta ascendente, por encima de la válvula aórtica. El tronco de la coronaria izquierda se divide en descendente anterior (interventricular anterior) y circunfleja; la coronaria derecha recorre el surco auriculoventricular derecho y, en la mayoría de las personas, da la descendente posterior (dominancia derecha).",
+   "rx": "No se ven, salvo calcificaciones extensas. La coronariografía (hemodinamia, bajo radioscopía) es el estudio invasivo de referencia y permite la angioplastia.",
+   "tc": "Puntaje de calcio (Agatston) sin contraste y angio-TC coronaria con contraste yodado en fase arterial y sincronización con el ECG.",
+   "rm": "La RM de estrés y el realce tardío evalúan la isquemia y la viabilidad del miocardio.",
+   "patho": [
+    "Aterosclerosis y estenosis coronaria",
+    "Oclusión aguda (infarto)",
+    "Anomalías de origen o trayecto",
+    "Aneurismas coronarios (enfermedad de Kawasaki)"
+   ]
+  },
+  {
+   "match": [
+    "ascending aorta"
+   ],
+   "title": "Aorta ascendente",
+   "what": "Primer segmento de la aorta, de unos 5 cm, desde la válvula aórtica hasta el origen del tronco braquiocefálico. De su raíz nacen las arterias coronarias. Está casi toda dentro del pericardio.",
+   "rx": "Forma parte del borde derecho del mediastino solo cuando está dilatada o elongada.",
+   "tc": "Angio-TC de aorta en fase arterial, idealmente sincronizada con el ECG para evitar artefactos de pulsación en la raíz; una fase previa sin contraste permite ver el hematoma intramural. Diámetro habitual por debajo de 4 cm.",
+   "rm": "Angio-RM y cine para seguimiento sin radiación.",
+   "patho": [
+    "Aneurisma de aorta ascendente",
+    "Disección tipo A de Stanford",
+    "Hematoma intramural",
+    "Dilatación en válvula aórtica bicúspide o síndrome de Marfan"
+   ]
+  },
+  {
+   "match": [
+    "arch of aorta"
+   ],
+   "title": "Arco aórtico (cayado)",
+   "what": "Segmento curvo que pasa por delante y a la izquierda de la tráquea. Da habitualmente tres ramas: tronco braquiocefálico, carótida común izquierda y subclavia izquierda. Variante frecuente: origen común del tronco braquiocefálico y la carótida izquierda.",
+   "rx": "Forma el botón aórtico, primer arco del borde izquierdo del mediastino en el tórax frente. En trauma, un mediastino ensanchado o un botón aórtico borrado obligan a indicar angio-TC.",
+   "tc": "Angio-TC en fase arterial con reconstrucciones sagitales oblicuas (en «bastón de caramelo») y 3D.",
+   "rm": "Angio-RM como alternativa.",
+   "patho": [
+    "Lesión traumática de la aorta (istmo)",
+    "Aneurisma del arco",
+    "Disección aórtica",
+    "Arco aórtico derecho y otras anomalías"
+   ]
+  },
+  {
+   "match": [
+    "descending aorta"
+   ],
+   "title": "Aorta descendente (torácica y abdominal)",
+   "what": "Continúa el arco desde el istmo, desciende por el mediastino posterior a la izquierda de la columna, atraviesa el diafragma a la altura de T12 y, ya como aorta abdominal, se bifurca en las ilíacas comunes a la altura de L4. Ramas abdominales principales: tronco celíaco, mesentéricas superior e inferior y arterias renales.",
+   "rx": "En el tórax frente, su borde izquierdo forma la línea paraaórtica. En el abdomen, las calcificaciones parietales pueden delinear un aneurisma (mejor en el perfil).",
+   "tc": "Angio-TC en fase arterial: mide el diámetro (aorta abdominal normal hasta 3 cm) y muestra trombo mural, disección y signos de rotura. Fase tardía en el control de endoprótesis (endofugas).",
+   "rm": "Angio-RM con o sin gadolinio para seguimiento.",
+   "patho": [
+    "Aneurisma de aorta abdominal",
+    "Disección tipo B de Stanford",
+    "Rotura de aneurisma (hematoma retroperitoneal)",
+    "Ateromatosis y trombosis"
+   ]
+  },
+  {
+   "match": [
+    "vena cava"
+   ],
+   "title": "Venas cavas",
+   "what": "La vena cava superior se forma por la unión de las dos venas braquiocefálicas y drena cabeza, cuello y miembros superiores en la aurícula derecha. La inferior se forma por la unión de las ilíacas comunes a la altura de L5, asciende a la derecha de la aorta, pasa por detrás del hígado y cruza el diafragma a la altura de T8.",
+   "rx": "La cava superior forma el borde superior derecho del mediastino. El extremo de un catéter venoso central debe proyectarse sobre la cava superior, cerca de su unión con la aurícula derecha.",
+   "tc": "Se opacifican en fase venosa. En fase arterial o portal precoz, la mezcla de sangre con y sin contraste en la cava inferior produce defectos de relleno falsos que no deben interpretarse como trombos.",
+   "rm": "Venografía por RM como alternativa sin radiación.",
+   "patho": [
+    "Síndrome de vena cava superior (compresión tumoral, trombosis)",
+    "Trombosis de vena cava inferior",
+    "Invasión tumoral (carcinoma renal)",
+    "Filtro de vena cava: control de posición"
+   ]
+  },
+  {
+   "match": [
+    "pulmonary artery"
+   ],
+   "title": "Arterias pulmonares",
+   "what": "El tronco pulmonar sale del ventrículo derecho y se divide, por debajo del arco aórtico, en arteria pulmonar derecha e izquierda, que llevan sangre desoxigenada a los pulmones y se ramifican junto con los bronquios.",
+   "rx": "Forman los hilios pulmonares (el izquierdo normalmente algo más alto que el derecho). El tronco pulmonar es el segundo arco del borde cardíaco izquierdo.",
+   "tc": "Angio-TC de arterias pulmonares: adquisición cuando el contraste opacifica el tronco pulmonar (seguimiento del bolo), con apnea sin maniobra de Valsalva. El émbolo se ve como defecto de relleno. Un tronco pulmonar de más de 3 cm aproximadamente sugiere hipertensión pulmonar.",
+   "rm": "Angio-RM en casos seleccionados.",
+   "patho": [
+    "Tromboembolismo pulmonar",
+    "Hipertensión pulmonar",
+    "Agrandamiento hiliar vascular vs. adenopatías"
+   ]
+  },
+  {
+   "match": [
+    "pulmonary vein"
+   ],
+   "title": "Venas pulmonares",
+   "what": "Habitualmente cuatro (dos superiores y dos inferiores) que llevan sangre oxigenada de los pulmones a la aurícula izquierda. Las variantes en número y desembocadura son frecuentes.",
+   "rx": "En la insuficiencia cardíaca izquierda se observa redistribución del flujo hacia los vértices, líneas B de Kerley y edema.",
+   "tc": "La angio-TC cardíaca sirve de mapa anatómico antes de la ablación de la fibrilación auricular.",
+   "rm": "Angio-RM como alternativa para el mapeo de venas pulmonares.",
+   "patho": [
+    "Congestión venosa pulmonar",
+    "Retorno venoso pulmonar anómalo",
+    "Estenosis de venas pulmonares posablación"
+   ]
+  },
+  {
+   "match": [
+    "common carotid artery"
+   ],
+   "title": "Arterias carótidas comunes",
+   "what": "La derecha nace del tronco braquiocefálico y la izquierda directamente del arco aórtico. Ascienden por el cuello junto a la vena yugular interna y el nervio vago y se bifurcan en carótida interna y externa aproximadamente a la altura de C4 (borde superior del cartílago tiroides).",
+   "rx": "Pueden verse calcificaciones de la bifurcación en el perfil cervical o en la radiografía panorámica.",
+   "tc": "Angio-TC de vasos de cuello en fase arterial, desde el arco aórtico hasta el polígono de Willis: grado de estenosis, placas y disección.",
+   "rm": "Angio-RM (TOF o con gadolinio); secuencias T1 con supresión grasa para el hematoma mural de la disección. La ecografía Doppler es el estudio inicial.",
+   "patho": [
+    "Estenosis ateromatosa de la bifurcación",
+    "Disección carotídea",
+    "Oclusión",
+    "Tumor del cuerpo carotídeo"
+   ]
+  },
+  {
+   "match": [
+    "subclavian artery",
+    "brachiocephalic artery"
+   ],
+   "title": "Tronco braquiocefálico y arterias subclavias",
+   "what": "El tronco braquiocefálico es la primera rama del arco aórtico y se divide en carótida común y subclavia derechas; la subclavia izquierda nace directamente del arco. Cada subclavia da la arteria vertebral y la torácica interna y continúa como arteria axilar al cruzar la primera costilla.",
+   "rx": null,
+   "tc": "Angio-TC en fase arterial. Inyectar el contraste por el brazo contrario al lado de interés reduce los artefactos por contraste denso en las venas.",
+   "rm": "Angio-RM con gadolinio.",
+   "patho": [
+    "Estenosis con robo de la subclavia",
+    "Arteria subclavia derecha aberrante (lusoria)",
+    "Síndrome del opérculo torácico",
+    "Lesión traumática"
+   ]
+  },
+  {
+   "match": [
+    "brachiocephalic vein",
+    "internal jugular vein",
+    "subclavian vein"
+   ],
+   "title": "Venas yugulares internas, subclavias y braquiocefálicas",
+   "what": "La yugular interna drena el encéfalo y desciende por fuera de la carótida; se une a la subclavia detrás de la articulación esternoclavicular para formar la vena braquiocefálica. La braquiocefálica izquierda, más larga, cruza por delante de las ramas del arco aórtico; ambas forman la vena cava superior.",
+   "rx": "Son las vías habituales de acceso venoso central: tras la colocación se hace un tórax frente para controlar la posición del catéter y descartar neumotórax.",
+   "tc": "Se opacifican en fase venosa; durante la inyección, el contraste denso en la vena del lado inyectado produce artefactos en estrella.",
+   "rm": null,
+   "patho": [
+    "Trombosis asociada a catéter",
+    "Estenosis venosa central",
+    "Malposición de catéter"
+   ]
+  },
+  {
+   "match": [
+    "=diaphragm"
+   ],
+   "title": "Diafragma",
+   "what": "Músculo en cúpula que separa el tórax del abdomen y es el principal músculo inspiratorio. Tiene tres orificios principales: vena cava (T8), esófago (T10) y aorta (T12). Sus pilares se insertan en las vértebras lumbares.",
+   "rx": "En el tórax frente, la cúpula derecha suele estar 1-2 cm más alta que la izquierda. Los senos costofrénicos deben ser agudos. El aire libre bajo las cúpulas (neumoperitoneo) se busca en el tórax de pie; no confundir con la cámara gástrica a la izquierda.",
+   "tc": "Las reconstrucciones coronales y sagitales muestran hernias y roturas.",
+   "rm": "RM dinámica en casos seleccionados para estudiar la motilidad.",
+   "patho": [
+    "Hernia hiatal",
+    "Rotura traumática (más frecuente a la izquierda)",
+    "Parálisis o elevación de un hemidiafragma",
+    "Neumoperitoneo subdiafragmático"
+   ]
+  },
+  {
+   "match": [
+    "esophagus"
+   ],
+   "title": "Esófago",
+   "what": "Tubo muscular de unos 25 cm que va de la faringe (C6) al estómago; atraviesa el diafragma a la altura de T10. Presenta estrechamientos fisiológicos a nivel del cricoides, del arco aórtico y bronquio izquierdo, y del hiato.",
+   "rx": "Esofagograma (tránsito esofágico) con bario bajo radioscopía. Si se sospecha perforación se usa contraste yodado hidrosoluble.",
+   "tc": "TC con contraste para estadificar el cáncer y ante sospecha de perforación (neumomediastino).",
+   "rm": null,
+   "patho": [
+    "Hernia hiatal y reflujo",
+    "Cáncer de esófago",
+    "Acalasia",
+    "Perforación / cuerpo extraño"
+   ]
+  },
+  {
+   "match": [
+    "stomach"
+   ],
+   "title": "Estómago",
+   "what": "Víscera hueca del hipocondrio izquierdo y el epigastrio, con cardias, fundus, cuerpo, antro y píloro. El píloro se proyecta aproximadamente a la altura de L1.",
+   "rx": "La cámara gástrica (aire en el fundus) se ve bajo el hemidiafragma izquierdo en bipedestación. Seriada esofagogastroduodenal con bario bajo radioscopía.",
+   "tc": "TC con contraste endovenoso y distensión con agua como contraste oral negativo: muestra el engrosamiento parietal y estadifica tumores.",
+   "rm": null,
+   "patho": [
+    "Úlcera gástrica y perforación",
+    "Cáncer gástrico",
+    "Hernia hiatal",
+    "Dilatación gástrica / vólvulo"
+   ]
+  },
+  {
+   "match": [
+    "duodenum"
+   ],
+   "title": "Duodeno",
+   "what": "Primera porción del intestino delgado, en forma de C alrededor de la cabeza del páncreas. Tiene cuatro porciones; en la segunda desembocan el colédoco y el conducto pancreático (papila mayor). Salvo su primera porción es retroperitoneal y termina en el ángulo duodenoyeyunal (de Treitz).",
+   "rx": "Seriada esofagogastroduodenal: el bulbo duodenal es triangular. En el recién nacido, el signo de la doble burbuja indica obstrucción duodenal.",
+   "tc": "TC con contraste: úlceras perforadas (gas retroperitoneal), hematomas y tumores periampulares. La tercera porción pasa entre la aorta y la arteria mesentérica superior.",
+   "rm": "La colangiopancreatografía por RM muestra la región ampular.",
+   "patho": [
+    "Úlcera duodenal",
+    "Perforación (retroneumoperitoneo)",
+    "Hematoma duodenal traumático",
+    "Atresia duodenal en el neonato"
+   ]
+  },
+  {
+   "match": [
+    "jejunum",
+    "ileum"
+   ],
+   "title": "Yeyuno e íleon",
+   "what": "Intestino delgado móvil, de varios metros, sujeto por el mesenterio. El yeyuno ocupa sobre todo el cuadrante superior izquierdo y tiene pliegues (válvulas conniventes) numerosos; el íleon ocupa el cuadrante inferior derecho y la pelvis, con menos pliegues, y termina en la válvula ileocecal.",
+   "rx": "Abdomen de pie y en decúbito. En la obstrucción, las asas dilatadas (más de 3 cm) son centrales, con pliegues que cruzan todo el diámetro, y muestran niveles hidroaéreos en la placa de pie.",
+   "tc": "TC con contraste endovenoso: identifica la zona de transición y los signos de sufrimiento de asa. Entero-TC con contraste oral neutro para enfermedad de Crohn.",
+   "rm": "Entero-RM: sin radiación, de elección para el seguimiento de la enfermedad de Crohn en pacientes jóvenes.",
+   "patho": [
+    "Obstrucción de intestino delgado (bridas, hernias)",
+    "Enfermedad de Crohn (íleon terminal)",
+    "Isquemia mesentérica",
+    "Invaginación intestinal"
+   ]
+  },
+  {
+   "match": [
+    "colon, nsn"
+   ],
+   "title": "Colon",
+   "what": "Intestino grueso: ciego, colon ascendente, ángulo hepático, transverso, ángulo esplénico, descendente y sigmoides. El ascendente y el descendente son retroperitoneales; el transverso y el sigmoides, móviles. Se reconoce por las haustras y las tenias.",
+   "rx": "En la radiografía de abdomen se ubica en la periferia, con haustras que no cruzan todo el diámetro y contenido fecal moteado. Colon por enema con bario o doble contraste; contraste hidrosoluble si se sospecha perforación.",
+   "tc": "TC con contraste: diverticulitis, tumores, colitis y obstrucción. La colonoscopía virtual (colono-TC) requiere preparación e insuflación con aire o CO2.",
+   "rm": null,
+   "patho": [
+    "Diverticulosis y diverticulitis",
+    "Cáncer colorrectal",
+    "Vólvulo de sigmoides o de ciego",
+    "Colitis / megacolon tóxico"
+   ]
+  },
+  {
+   "match": [
+    "appendix"
+   ],
+   "title": "Apéndice vermiforme",
+   "what": "Divertículo tubular que nace del ciego, por debajo de la válvula ileocecal, en la fosa ilíaca derecha. Su posición es variable; la retrocecal es la más frecuente.",
+   "rx": "Poco rendimiento: a veces se ve un apendicolito calcificado en la fosa ilíaca derecha.",
+   "tc": "TC con contraste endovenoso: apéndice de más de 6 mm de diámetro, con pared engrosada que realza y alteración de la grasa vecina; puede haber apendicolito, absceso o gas extraluminal.",
+   "rm": "Alternativa sin radiación en embarazadas y niños cuando la ecografía no es concluyente.",
+   "patho": [
+    "Apendicitis aguda",
+    "Apendicitis perforada con absceso o plastrón",
+    "Mucocele apendicular"
+   ]
+  },
+  {
+   "match": [
+    "=rectum"
+   ],
+   "title": "Recto",
+   "what": "Último segmento del intestino grueso, de unos 12-15 cm, situado en la concavidad del sacro; continúa al sigmoides (a la altura de S3) y termina en el conducto anal. Está rodeado por la grasa del mesorrecto y su fascia.",
+   "rx": "Última porción opacificada en el colon por enema; la defecografía estudia la dinámica de la evacuación.",
+   "tc": "TC de tórax, abdomen y pelvis para la estadificación a distancia del cáncer de recto.",
+   "rm": "Método de elección para la estadificación local del cáncer de recto: T2 de alta resolución sin supresión grasa, en planos perpendicular y paralelo al eje del tumor, más difusión. También para fístulas perianales.",
+   "patho": [
+    "Cáncer de recto",
+    "Fístula y absceso perianal",
+    "Prolapso / rectocele",
+    "Proctitis"
+   ]
+  },
+  {
+   "match": [
+    "liver"
+   ],
+   "title": "Hígado",
+   "what": "Mayor órgano sólido del abdomen, en el hipocondrio derecho bajo el diafragma. Se divide en ocho segmentos (de Couinaud) según las venas hepáticas y las ramas portales. Tiene doble irrigación: vena porta (alrededor del 75 %) y arteria hepática.",
+   "rx": "Solo se aprecia su silueta; pueden verse calcificaciones o aire en la vía biliar o en la porta.",
+   "tc": "Densidad normal de unos 50-65 UH sin contraste, algo mayor que la del bazo; en la esteatosis es menor. Estudio trifásico: arterial tardía (aprox. 35 s), portal (aprox. 70 s) y tardía (3-5 min). El hepatocarcinoma realza en fase arterial y lava en las siguientes.",
+   "rm": "T1 en fase y fuera de fase (grasa), T2, difusión y dinámico con gadolinio; los contrastes hepatoespecíficos agregan una fase hepatobiliar.",
+   "patho": [
+    "Esteatosis y cirrosis",
+    "Metástasis hepáticas",
+    "Hepatocarcinoma",
+    "Hemangioma y quistes"
+   ]
+  },
+  {
+   "match": [
+    "gallbladder"
+   ],
+   "title": "Vesícula biliar",
+   "what": "Saco piriforme en la cara inferior del hígado que almacena y concentra la bilis. Consta de fondo, cuerpo y cuello, que continúa con el conducto cístico hasta unirse al conducto hepático común y formar el colédoco.",
+   "rx": "Solo una minoría de los cálculos biliares son radiopacos. La ecografía es el método de primera línea.",
+   "tc": "Muestra complicaciones (colecistitis enfisematosa, perforación, absceso) y masas; muchos cálculos tienen la misma densidad que la bilis y no se ven.",
+   "rm": "Colangiopancreatografía por RM (secuencias muy ponderadas en T2, sin contraste): el líquido biliar es brillante y los cálculos aparecen como defectos de señal. Requiere ayuno.",
+   "patho": [
+    "Litiasis vesicular",
+    "Colecistitis aguda",
+    "Coledocolitiasis",
+    "Pólipos y cáncer de vesícula"
+   ]
+  },
+  {
+   "match": [
+    "pancreas, nsn",
+    "pancreatic duct"
+   ],
+   "title": "Páncreas",
+   "what": "Glándula retroperitoneal dispuesta transversalmente a la altura de L1-L2: la cabeza queda en el marco duodenal, el cuerpo cruza por delante de la aorta y la cola llega al hilio del bazo. La vena esplénica corre por su cara posterior. El conducto pancreático principal (de Wirsung) desemboca con el colédoco en la papila mayor.",
+   "rx": "Solo se ven calcificaciones en la pancreatitis crónica, proyectadas a la altura de L1-L2.",
+   "tc": "Protocolo pancreático: fase pancreática o arterial tardía (aprox. 40-45 s), en la que el adenocarcinoma se ve hipodenso respecto del parénquima, y fase portal. En la pancreatitis aguda, la TC con contraste muestra necrosis y colecciones; rinde más pasadas las primeras 48-72 h.",
+   "rm": "La colangiopancreatografía por RM muestra los conductos; T1 con supresión grasa (el páncreas normal es hiperintenso) y dinámico con gadolinio.",
+   "patho": [
+    "Pancreatitis aguda (necrosis, colecciones)",
+    "Pancreatitis crónica con calcificaciones",
+    "Adenocarcinoma de páncreas",
+    "Lesiones quísticas"
+   ]
+  },
+  {
+   "match": [
+    "spleen"
+   ],
+   "title": "Bazo",
+   "what": "Órgano linfoide del hipocondrio izquierdo, protegido por las costillas 9 a 11. Mide hasta unos 12-13 cm de longitud en el adulto. Los bazos accesorios son una variante frecuente.",
+   "rx": "Una esplenomegalia puede desplazar la cámara gástrica y el ángulo esplénico del colon.",
+   "tc": "En fase arterial realza de forma heterogénea («atigrado»), aspecto normal que no debe confundirse con una lesión; se homogeneiza en fase portal, que es la indicada para evaluar el trauma.",
+   "rm": "Caracteriza lesiones focales y sobrecarga de hierro.",
+   "patho": [
+    "Laceración y hematoma traumático",
+    "Esplenomegalia",
+    "Infarto esplénico",
+    "Bazo accesorio (variante)"
+   ]
+  },
+  {
+   "match": [
+    "kidney"
+   ],
+   "title": "Riñones",
+   "what": "Órganos retroperitoneales situados a ambos lados de la columna, entre T12 y L3; el derecho queda algo más bajo por el hígado. Miden unos 10-12 cm. El seno renal contiene la pelvis, los cálices, los vasos y grasa.",
+   "rx": "En la radiografía simple de abdomen se ven las siluetas renales, delineadas por la grasa perirrenal, y los cálculos radiopacos. El urograma excretor fue reemplazado en gran medida por la uro-TC.",
+   "tc": "TC sin contraste: de elección en el cólico renal. Con contraste: fase corticomedular (aprox. 30-40 s), nefrográfica (aprox. 90-100 s, la mejor para detectar masas) y excretora (a partir de 5 min) para la vía urinaria. Evaluar la función renal antes de administrar contraste yodado.",
+   "rm": "Caracteriza masas y quistes complejos; uro-RM cuando la TC está contraindicada.",
+   "patho": [
+    "Litiasis renal e hidronefrosis",
+    "Quistes renales (clasificación de Bosniak)",
+    "Carcinoma de células renales",
+    "Pielonefritis / traumatismo renal"
+   ]
+  },
+  {
+   "match": [
+    "ureter"
+   ],
+   "title": "Uréteres",
+   "what": "Conductos retroperitoneales de unos 25 cm que llevan la orina de la pelvis renal a la vejiga. Descienden sobre el psoas, cruzan los vasos ilíacos y entran en la pelvis. Tienen tres estrechamientos donde suelen detenerse los cálculos: unión pieloureteral, cruce con los vasos ilíacos y unión ureterovesical.",
+   "rx": "En la radiografía simple, su trayecto se proyecta sobre las puntas de las apófisis transversas lumbares. Los flebolitos pelvianos (redondos, con centro radiolúcido) pueden simular cálculos.",
+   "tc": "TC sin contraste, con dosis baja, para el cólico renal: detecta casi todos los cálculos y los signos de obstrucción. La fase excretora de la uro-TC opacifica la luz y muestra tumores uroteliales.",
+   "rm": "Uro-RM con secuencias muy ponderadas en T2 (embarazo, niños).",
+   "patho": [
+    "Litiasis ureteral",
+    "Hidroureteronefrosis",
+    "Tumor urotelial",
+    "Lesión iatrogénica"
+   ]
+  },
+  {
+   "match": [
+    "urinary bladder"
+   ],
+   "title": "Vejiga",
+   "what": "Reservorio muscular situado en la pelvis, detrás de la sínfisis del pubis; al llenarse asciende hacia el abdomen. Los uréteres desembocan en los ángulos posteriores del trígono y la uretra nace en su vértice inferior.",
+   "rx": "Cistografía y cistouretrografía miccional con contraste yodado bajo radioscopía (reflujo vesicoureteral, rotura vesical).",
+   "tc": "Cisto-TC con llenado retrógrado en el trauma pelviano: distingue la rotura intraperitoneal de la extraperitoneal. La fase excretora muestra defectos de relleno.",
+   "rm": "Estadifica localmente el cáncer de vejiga (invasión del músculo).",
+   "patho": [
+    "Cáncer de vejiga",
+    "Litiasis vesical",
+    "Rotura vesical traumática",
+    "Vejiga de lucha / divertículos"
+   ]
+  },
+  {
+   "match": [
+    "prostate"
+   ],
+   "title": "Próstata",
+   "what": "Glándula situada debajo de la vejiga, que rodea la uretra prostática, por delante del recto. Se distinguen la zona periférica (donde asienta la mayoría de los cánceres), la zona de transición (donde se desarrolla la hiperplasia benigna) y la zona central.",
+   "rx": null,
+   "tc": "Valora el tamaño y la extensión ganglionar u ósea, pero no la arquitectura interna.",
+   "rm": "RM multiparamétrica: T2 de alta resolución, difusión con mapa de ADC y dinámico con gadolinio; informe con el sistema PI-RADS. La zona periférica normal es hiperintensa en T2 y el cáncer aparece hipointenso con restricción de la difusión.",
+   "patho": [
+    "Hiperplasia prostática benigna",
+    "Cáncer de próstata",
+    "Prostatitis / absceso",
+    "Metástasis óseas blásticas del cáncer de próstata"
+   ]
+  },
+  {
+   "match": [
+    "adrenal gland"
+   ],
+   "title": "Glándulas suprarrenales",
+   "what": "Glándulas endocrinas retroperitoneales situadas sobre el polo superior de cada riñón. La derecha es piramidal y queda detrás de la vena cava inferior; la izquierda tiene forma de semiluna. Constan de corteza y médula.",
+   "rx": null,
+   "tc": "Se ven como una Y o una V invertida. Un nódulo de menos de 10 UH sin contraste corresponde a un adenoma rico en lípidos; si no, se calcula el lavado del contraste con una fase tardía a los 15 min.",
+   "rm": "Las secuencias en fase y fuera de fase (desplazamiento químico) detectan la grasa intracelular del adenoma por la caída de señal fuera de fase.",
+   "patho": [
+    "Adenoma (incidentaloma)",
+    "Metástasis suprarrenal",
+    "Feocromocitoma",
+    "Hemorragia suprarrenal"
+   ]
+  },
+  {
+   "match": [
+    "celiac artery",
+    "common hepatic artery",
+    "splenic artery",
+    "gastric artery",
+    "mesenteric artery"
+   ],
+   "title": "Tronco celíaco y arterias mesentéricas",
+   "what": "Ramas anteriores de la aorta abdominal. El tronco celíaco (T12) da la gástrica izquierda, la hepática común y la esplénica; la mesentérica superior (L1) irriga el intestino delgado y el colon derecho; la mesentérica inferior (L3), el colon izquierdo y el recto superior.",
+   "rx": "La angiografía por catéter bajo radioscopía se reserva hoy para el tratamiento (embolización, angioplastia).",
+   "tc": "Angio-TC en fase arterial con reconstrucciones sagitales (origen de los vasos) y MIP; se agrega fase portal para valorar la pared intestinal y las venas.",
+   "rm": "Angio-RM con gadolinio.",
+   "patho": [
+    "Isquemia mesentérica aguda (embolia o trombosis)",
+    "Estenosis ateromatosa (angina intestinal)",
+    "Aneurisma de la arteria esplénica",
+    "Variantes anatómicas de la arteria hepática"
+   ]
+  },
+  {
+   "match": [
+    "renal artery"
+   ],
+   "title": "Arterias renales",
+   "what": "Nacen de las caras laterales de la aorta a la altura de L1-L2, por debajo de la mesentérica superior. La derecha es más larga y pasa por detrás de la vena cava inferior. Las arterias renales accesorias son frecuentes.",
+   "rx": null,
+   "tc": "Angio-TC en fase arterial: estenosis, arterias accesorias (mapa previo a la donación o la cirugía renal) y aneurismas.",
+   "rm": "Angio-RM con o sin gadolinio.",
+   "patho": [
+    "Estenosis de la arteria renal (hipertensión renovascular)",
+    "Displasia fibromuscular",
+    "Aneurisma de la arteria renal",
+    "Infarto renal"
+   ]
+  },
+  {
+   "match": [
+    "renal vein",
+    "splenic vein",
+    "mesenteric vein"
+   ],
+   "title": "Venas renales, esplénica y mesentérica superior",
+   "what": "Las venas renales drenan en la cava inferior; la izquierda, más larga, pasa entre la aorta y la arteria mesentérica superior y recibe las venas gonadal y suprarrenal izquierdas. La vena esplénica y la mesentérica superior se unen detrás del cuello del páncreas para formar la vena porta.",
+   "rx": null,
+   "tc": "Se opacifican en fase portal (aprox. 70 s). La trombosis se ve como un defecto de relleno.",
+   "rm": "Angio-RM venosa con gadolinio.",
+   "patho": [
+    "Trombosis venosa mesentérica o esplénica",
+    "Trombo tumoral en la vena renal (carcinoma renal)",
+    "Hipertensión portal con colaterales",
+    "Compresión de la vena renal izquierda (cascanueces)"
+   ]
+  },
+  {
+   "match": [
+    "iliac artery"
+   ],
+   "title": "Arterias ilíacas",
+   "what": "La aorta se bifurca a la altura de L4 en las dos ilíacas comunes; cada una se divide frente a la articulación sacroilíaca en ilíaca interna (hipogástrica, para la pelvis) e ilíaca externa, que pasa bajo el ligamento inguinal y continúa como arteria femoral común.",
+   "rx": "Las calcificaciones parietales se ven a menudo en la radiografía de pelvis.",
+   "tc": "Angio-TC de aorta y miembros inferiores en fase arterial; en el trauma pelviano, la extravasación de contraste indica sangrado activo.",
+   "rm": "Angio-RM de miembros inferiores.",
+   "patho": [
+    "Enfermedad arterial periférica (estenosis u oclusión)",
+    "Aneurisma ilíaco",
+    "Sangrado activo en la fractura de pelvis"
+   ]
+  },
+  {
+   "match": [
+    "iliac vein"
+   ],
+   "title": "Venas ilíacas",
+   "what": "Las venas ilíacas externa e interna se unen en la ilíaca común; ambas ilíacas comunes forman la vena cava inferior a la altura de L5. La ilíaca común izquierda pasa por detrás de la arteria ilíaca común derecha.",
+   "rx": null,
+   "tc": "Venografía por TC en fase venosa tardía; puede obtenerse a continuación de una angio-TC de tórax.",
+   "rm": "Venografía por RM.",
+   "patho": [
+    "Trombosis venosa profunda iliofemoral",
+    "Síndrome de May-Thurner (compresión de la ilíaca común izquierda)"
+   ]
+  },
+  {
+   "match": [
+    "testis",
+    "epididymis"
+   ],
+   "title": "Testículos y epidídimos",
+   "what": "Las gónadas masculinas se alojan en el escroto; el epidídimo se aplica sobre el borde posterior del testículo y continúa con el conducto deferente. El drenaje linfático va a los ganglios retroperitoneales paraaórticos, no a los inguinales.",
+   "rx": null,
+   "tc": "Sin papel en el estudio local (la ecografía Doppler es el método de elección); la TC estadifica los tumores testiculares buscando adenopatías retroperitoneales.",
+   "rm": "Complemento de la ecografía en casos dudosos y para localizar un testículo no descendido.",
+   "patho": [
+    "Torsión testicular",
+    "Orquiepididimitis",
+    "Tumor testicular",
+    "Criptorquidia"
+   ]
+  },
+  {
+   "match": [
+    "lobe of thymus"
+   ],
+   "title": "Timo",
+   "what": "Órgano linfoide bilobulado del mediastino anterior, por delante de los grandes vasos. Es grande en el niño y se reemplaza por grasa de forma progresiva después de la pubertad.",
+   "rx": "En el lactante ensancha el mediastino superior de forma normal (signo de la vela, borde ondulado): no confundir con una masa o una neumonía.",
+   "tc": "En el adulto se ve como tejido graso triangular en el mediastino anterior; una masa de partes blandas sugiere timoma.",
+   "rm": "Las secuencias en fase y fuera de fase ayudan a diferenciar la hiperplasia tímica del tumor.",
+   "patho": [
+    "Timo normal del lactante (variante que simula patología)",
+    "Timoma",
+    "Hiperplasia tímica",
+    "Linfoma mediastinal"
+   ]
+  },
+  {
+   "match": [
+    "frontal gyrus",
+    "orbital gyri"
+   ],
+   "title": "Lóbulo frontal",
+   "what": "Ocupa la parte anterior del hemisferio, por delante del surco central y por encima del surco lateral (de Silvio). Comprende los giros frontales superior, medio e inferior, el giro precentral y los giros orbitarios. Funciones ejecutivas, conducta y, en el hemisferio dominante, expresión del lenguaje (área de Broca, giro frontal inferior).",
+   "rx": null,
+   "tc": "En la TC sin contraste se busca la diferenciación entre sustancia gris y blanca, el efecto de masa y la sangre. Las contusiones traumáticas asientan típicamente en la base de los lóbulos frontales y en los polos temporales.",
+   "rm": "Protocolo básico de encéfalo: T1, T2, FLAIR, difusión y una secuencia de susceptibilidad (T2* o SWI); gadolinio ante tumor o infección.",
+   "patho": [
+    "ACV en territorio de las arterias cerebral anterior o media",
+    "Contusión hemorrágica",
+    "Gliomas y meningiomas",
+    "Atrofia frontotemporal"
+   ]
+  },
+  {
+   "match": [
+    "precentral gyrus"
+   ],
+   "title": "Giro precentral (corteza motora primaria)",
+   "what": "Giro situado inmediatamente por delante del surco central. Contiene la corteza motora primaria, con representación somatotópica: miembro inferior en la cara medial, mano en la convexidad y cara en la parte inferolateral.",
+   "rx": null,
+   "tc": "En cortes axiales altos, la región motora de la mano se reconoce por una protrusión del giro en forma de omega invertida.",
+   "rm": "Su localización es clave al planificar la cirugía de tumores vecinos; la RM funcional y la tractografía muestran la corteza motora y la vía corticoespinal.",
+   "patho": [
+    "Infarto con déficit motor contralateral",
+    "Tumores en área elocuente",
+    "Atrofia en enfermedad de motoneurona"
+   ]
+  },
+  {
+   "match": [
+    "postcentral gyrus"
+   ],
+   "title": "Giro poscentral (corteza somatosensitiva primaria)",
+   "what": "Giro del lóbulo parietal situado inmediatamente por detrás del surco central. Recibe la sensibilidad del hemicuerpo contralateral con la misma organización somatotópica que la corteza motora.",
+   "rx": null,
+   "tc": "Territorio de la arteria cerebral media.",
+   "rm": "Se identifica junto con el giro precentral a partir del surco central.",
+   "patho": [
+    "Infarto de la arteria cerebral media con déficit sensitivo",
+    "Tumores y metástasis corticales"
+   ]
+  },
+  {
+   "match": [
+    "supramarginal gyrus",
+    "angular gyrus",
+    "superior parietal lobule"
+   ],
+   "title": "Lóbulo parietal",
+   "what": "Situado entre el surco central y el lóbulo occipital. Además del giro poscentral incluye el lobulillo parietal superior y el inferior (giros supramarginal y angular); la precuña ocupa su cara medial. Integra la información sensitiva y espacial.",
+   "rx": null,
+   "tc": "Zona frecuente de infartos limítrofes entre los territorios de las arterias cerebrales media y posterior.",
+   "rm": "La atrofia parietal y de la precuña se valora en T1 volumétrico (enfermedad de Alzheimer).",
+   "patho": [
+    "Infarto de la arteria cerebral media (negligencia, afasia)",
+    "Infartos de territorio limítrofe",
+    "Atrofia en la enfermedad de Alzheimer",
+    "Metástasis"
+   ]
+  },
+  {
+   "match": [
+    "temporal gyrus",
+    "fusiform gyrus"
+   ],
+   "title": "Lóbulo temporal",
+   "what": "Situado por debajo del surco lateral, en la fosa craneal media. Comprende los giros temporales superior (corteza auditiva y, en el hemisferio dominante, área de Wernicke), medio e inferior, y en su cara inferior el giro fusiforme. Su parte medial aloja el hipocampo y la amígdala.",
+   "rx": null,
+   "tc": "Los polos temporales se evalúan mal en TC por los artefactos de endurecimiento del haz de la base del cráneo.",
+   "rm": "Protocolo de epilepsia: cortes coronales finos T2 y FLAIR perpendiculares al eje del hipocampo. En la encefalitis herpética hay hiperintensidad en T2/FLAIR y restricción de la difusión temporal medial, a menudo asimétrica.",
+   "patho": [
+    "Encefalitis herpética",
+    "Contusión del polo temporal",
+    "Esclerosis temporal mesial",
+    "Gliomas"
+   ]
+  },
+  {
+   "match": [
+    "occipital lobe"
+   ],
+   "title": "Lóbulo occipital",
+   "what": "Polo posterior del hemisferio, apoyado sobre la tienda del cerebelo. Contiene la corteza visual primaria alrededor del surco calcarino, en la cara medial. Está irrigado por la arteria cerebral posterior.",
+   "rx": null,
+   "tc": "El infarto de la arteria cerebral posterior produce una hipodensidad occipital medial, con hemianopsia homónima contralateral.",
+   "rm": "En el síndrome de encefalopatía posterior reversible (PRES) hay edema vasogénico parietooccipital bilateral en FLAIR.",
+   "patho": [
+    "Infarto de la arteria cerebral posterior",
+    "PRES",
+    "Metástasis"
+   ]
+  },
+  {
+   "match": [
+    "insula",
+    "accessory short gyrus"
+   ],
+   "title": "Ínsula",
+   "what": "Porción de corteza oculta en el fondo del surco lateral, cubierta por los opérculos frontal, parietal y temporal. Está irrigada por ramas de la arteria cerebral media.",
+   "rx": null,
+   "tc": "La pérdida de la cinta insular (borramiento de la diferenciación entre la corteza insular y la sustancia blanca) es un signo precoz del infarto de la arteria cerebral media en la TC sin contraste.",
+   "rm": "La difusión muestra el infarto agudo como restricción (hiperintenso en DWI, hipointenso en el mapa de ADC).",
+   "patho": [
+    "Infarto agudo de la arteria cerebral media",
+    "Gliomas insulares",
+    "Encefalitis herpética (compromiso insular)"
+   ]
+  },
+  {
+   "match": [
+    "cingulate gyrus"
+   ],
+   "title": "Giro del cíngulo",
+   "what": "Giro de la cara medial del hemisferio que rodea al cuerpo calloso. Forma parte del sistema límbico.",
+   "rx": null,
+   "tc": "En la herniación subfalcina, el giro del cíngulo se desplaza por debajo de la hoz del cerebro, con desviación de la línea media.",
+   "rm": "Se ve mejor en los planos sagital y coronal.",
+   "patho": [
+    "Herniación subfalcina por efecto de masa",
+    "Infarto de la arteria cerebral anterior",
+    "Gliomas"
+   ]
+  },
+  {
+   "match": [
+    "hippocampus",
+    "parahippocampal gyrus"
+   ],
+   "title": "Hipocampo y giro parahipocampal",
+   "what": "El hipocampo es una estructura cortical enrollada en la parte medial del lóbulo temporal, en el piso del asta temporal del ventrículo lateral; el giro parahipocampal se ubica por debajo. Son esenciales para la memoria.",
+   "rx": null,
+   "tc": "Mal evaluado por TC.",
+   "rm": "Cortes coronales finos, perpendiculares al eje mayor del hipocampo, en T2, FLAIR y T1 volumétrico. La esclerosis temporal mesial se manifiesta por atrofia e hiperintensidad en T2/FLAIR del hipocampo.",
+   "patho": [
+    "Esclerosis temporal mesial (epilepsia temporal)",
+    "Atrofia en la enfermedad de Alzheimer",
+    "Encefalitis límbica o herpética",
+    "Amnesia global transitoria (focos puntiformes en difusión)"
+   ]
+  },
+  {
+   "match": [
+    "amygdala"
+   ],
+   "title": "Amígdala cerebral",
+   "what": "Núcleo en forma de almendra situado en la parte anteromedial del lóbulo temporal, por delante del hipocampo. Pertenece al sistema límbico.",
+   "rx": null,
+   "tc": null,
+   "rm": "Se estudia con el mismo protocolo coronal que el hipocampo.",
+   "patho": [
+    "Encefalitis límbica",
+    "Esclerosis temporal mesial",
+    "Tumores temporales mediales"
+   ]
+  },
+  {
+   "match": [
+    "=left thalamus",
+    "=right thalamus"
+   ],
+   "title": "Tálamo",
+   "what": "Masa ovoide de sustancia gris a cada lado del tercer ventrículo; es la principal estación de relevo de las vías sensitivas hacia la corteza. Lateralmente limita con el brazo posterior de la cápsula interna. Está irrigado por ramas perforantes de la circulación posterior.",
+   "rx": null,
+   "tc": "Junto con los núcleos basales es una localización típica de la hemorragia hipertensiva, que puede abrirse al sistema ventricular.",
+   "rm": "La difusión detecta los infartos lacunares agudos. La afectación bilateral de ambos tálamos sugiere causas particulares (trombosis venosa profunda, infarto de la arteria de Percheron).",
+   "patho": [
+    "Hemorragia hipertensiva",
+    "Infarto lacunar",
+    "Infarto talámico bilateral",
+    "Gliomas talámicos"
+   ]
+  },
+  {
+   "match": [
+    "caudate nucleus",
+    "putamen",
+    "globus pallidus"
+   ],
+   "title": "Núcleos basales (caudado, putamen y globo pálido)",
+   "what": "Núcleos grises profundos del hemisferio. La cabeza del caudado protruye en el asta frontal del ventrículo lateral; el putamen y el globo pálido forman el núcleo lenticular, separado del caudado y del tálamo por la cápsula interna. Intervienen en el control del movimiento.",
+   "rx": null,
+   "tc": "El putamen es la localización más frecuente de la hemorragia hipertensiva. El borramiento del núcleo lenticular es un signo precoz de infarto de la arteria cerebral media. Las calcificaciones del globo pálido son un hallazgo frecuente y habitualmente sin significado en el adulto mayor.",
+   "rm": "El globo pálido es normalmente algo hipointenso en T2 por su contenido de hierro. Las secuencias de susceptibilidad muestran hierro, calcio y microhemorragias.",
+   "patho": [
+    "Hemorragia hipertensiva putaminal",
+    "Infartos lacunares",
+    "Encefalopatía hipóxico-isquémica / intoxicación por monóxido de carbono (globo pálido)",
+    "Atrofia del caudado en la enfermedad de Huntington"
+   ]
+  },
+  {
+   "match": [
+    "internal capsule"
+   ],
+   "title": "Cápsula interna",
+   "what": "Lámina de sustancia blanca en forma de V en el corte axial: el brazo anterior queda entre la cabeza del caudado y el núcleo lenticular; la rodilla y el brazo posterior (no representados aparte en el modelo), entre el lenticular y el tálamo. Por el brazo posterior desciende la vía corticoespinal.",
+   "rx": null,
+   "tc": "Se ve como una banda hipodensa entre los núcleos grises.",
+   "rm": "Sitio frecuente de infartos lacunares, visibles en difusión en la fase aguda.",
+   "patho": [
+    "Infarto lacunar (síndrome motor puro)",
+    "Extensión de una hemorragia de los núcleos basales",
+    "Lesiones desmielinizantes"
+   ]
+  },
+  {
+   "match": [
+    "corpus callosum"
+   ],
+   "title": "Cuerpo calloso",
+   "what": "Mayor comisura de sustancia blanca; une ambos hemisferios. De adelante hacia atrás se distinguen el pico, la rodilla, el cuerpo y el esplenio.",
+   "rx": null,
+   "tc": null,
+   "rm": "Se ve completo en el plano sagital medio en T1. Las lesiones desmielinizantes de la esclerosis múltiple afectan su cara inferior y se disponen perpendiculares a los ventrículos (FLAIR sagital).",
+   "patho": [
+    "Agenesia o disgenesia",
+    "Esclerosis múltiple",
+    "Lesión axonal difusa traumática",
+    "Glioblastoma «en alas de mariposa» / linfoma"
+   ]
+  },
+  {
+   "match": [
+    "white matter structure"
+   ],
+   "title": "Sustancia blanca de los hemisferios cerebrales",
+   "what": "Conjunto de fibras mielinizadas situado bajo la corteza y alrededor de los ventrículos (centro semioval, corona radiada). Comprende fibras de asociación, comisurales y de proyección.",
+   "rx": null,
+   "tc": "Es algo más hipodensa que la sustancia gris. La hipodensidad periventricular difusa en el adulto mayor (leucoaraiosis) refleja enfermedad de pequeños vasos.",
+   "rm": "En T1 es más brillante que la sustancia gris; en T2 y FLAIR, más oscura. El FLAIR es la secuencia clave para detectar lesiones; la tractografía por tensor de difusión muestra los haces.",
+   "patho": [
+    "Leucoaraiosis (enfermedad de pequeños vasos)",
+    "Esclerosis múltiple",
+    "Edema vasogénico peritumoral",
+    "Lesión axonal difusa"
+   ]
+  },
+  {
+   "match": [
+    "lateral ventricle",
+    "third ventricle",
+    "fourth ventricle",
+    "cerebral aqueduct",
+    "interventricular foramen"
+   ],
+   "title": "Sistema ventricular",
+   "what": "Cavidades del encéfalo que contienen líquido cefalorraquídeo. Cada ventrículo lateral (astas frontal, occipital y temporal, cuerpo y atrio) se comunica por el foramen interventricular (de Monro) con el tercer ventrículo, situado entre los tálamos; el acueducto del mesencéfalo (de Silvio) lo une al cuarto ventrículo, ubicado entre el tronco y el cerebelo.",
+   "rx": null,
+   "tc": "El LCR es hipodenso (0-15 UH). Se valoran el tamaño y la simetría, la desviación de la línea media y la presencia de sangre, que sedimenta en las astas occipitales. El control de una derivación ventricular incluye la posición del catéter.",
+   "rm": "El LCR es hipointenso en T1 y FLAIR e hiperintenso en T2. El sagital T2 de alta resolución muestra el acueducto.",
+   "patho": [
+    "Hidrocefalia obstructiva o comunicante",
+    "Hemorragia intraventricular",
+    "Dilatación por atrofia (ex vacuo)",
+    "Quiste coloide del tercer ventrículo"
+   ]
+  },
+  {
+   "match": [
+    "choroid plexus"
+   ],
+   "title": "Plexos coroideos",
+   "what": "Estructuras vasculares de los ventrículos que producen el líquido cefalorraquídeo. Los más voluminosos están en los atrios de los ventrículos laterales (glomus).",
+   "rx": null,
+   "tc": "Sus calcificaciones, bilaterales y simétricas en los atrios, son normales en el adulto; no confundir con sangre intraventricular. Realzan con el contraste.",
+   "rm": "Realzan con gadolinio; los quistes del plexo coroideo son un hallazgo frecuente.",
+   "patho": [
+    "Calcificación fisiológica",
+    "Quistes del plexo coroideo",
+    "Papiloma del plexo coroideo (niños)"
+   ]
+  },
+  {
+   "match": [
+    "pineal body"
+   ],
+   "title": "Glándula pineal",
+   "what": "Pequeña glándula de la línea media, situada detrás del tercer ventrículo y por encima de los colículos superiores. Secreta melatonina.",
+   "rx": "Cuando está calcificada puede verse en la radiografía de cráneo; antes de la TC, su desplazamiento servía como signo de efecto de masa.",
+   "tc": "Su calcificación es habitual en el adulto y marca la línea media.",
+   "rm": "Los quistes pineales simples son un hallazgo incidental frecuente.",
+   "patho": [
+    "Calcificación fisiológica",
+    "Quiste pineal",
+    "Tumores de la región pineal (germinoma)"
+   ]
+  },
+  {
+   "match": [
+    "pituitary gland"
+   ],
+   "title": "Hipófisis",
+   "what": "Glándula endocrina alojada en la silla turca del esfenoides, unida al hipotálamo por el tallo hipofisario. Por encima está el quiasma óptico y a los lados, los senos cavernosos con las carótidas internas.",
+   "rx": "El perfil de cráneo muestra la silla turca: su agrandamiento o erosión sugiere una lesión expansiva.",
+   "tc": "Alternativa cuando la RM está contraindicada y para valorar el hueso antes de la cirugía transesfenoidal.",
+   "rm": "Método de elección: cortes finos sagitales y coronales T1 y T2 centrados en la silla y dinámico con gadolinio; el microadenoma realza menos y más tarde que la glándula normal. La neurohipófisis es espontáneamente hiperintensa en T1.",
+   "patho": [
+    "Microadenoma y macroadenoma",
+    "Silla turca vacía",
+    "Apoplejía hipofisaria",
+    "Craneofaringioma"
+   ]
+  },
+  {
+   "match": [
+    "optic chiasm",
+    "optic nerve",
+    "optic tract"
+   ],
+   "title": "Vía óptica (nervios, quiasma y tractos ópticos)",
+   "what": "Los nervios ópticos salen de la órbita por el canal óptico y se unen en el quiasma, donde se cruzan las fibras nasales de cada retina; de él parten los tractos ópticos hacia los cuerpos geniculados laterales. El quiasma se ubica por encima de la hipófisis.",
+   "rx": null,
+   "tc": "La TC de órbitas valora el nervio en el trauma y las fracturas del canal óptico.",
+   "rm": "RM de órbitas con cortes finos coronales T2 con supresión grasa (o STIR) y T1 con gadolinio y supresión grasa. La compresión del quiasma por un macroadenoma se ve en el plano coronal.",
+   "patho": [
+    "Neuritis óptica (esclerosis múltiple)",
+    "Compresión del quiasma por macroadenoma (hemianopsia bitemporal)",
+    "Glioma de la vía óptica",
+    "Meningioma de la vaina del nervio óptico"
+   ]
+  },
+  {
+   "match": [
+    "hypothalamus",
+    "mammillary body",
+    "tuber cinereum"
+   ],
+   "title": "Hipotálamo",
+   "what": "Región situada por debajo del tálamo que forma el piso y la parte inferior de las paredes del tercer ventrículo. Incluye el tuber cinereum, del que nace el tallo hipofisario, y los cuerpos mamilares. Regula funciones endocrinas y autonómicas.",
+   "rx": null,
+   "tc": null,
+   "rm": "Se estudia en los planos sagital y coronal con cortes finos. En la encefalopatía de Wernicke hay alteración de señal de los cuerpos mamilares, la región periacueductal y los tálamos mediales.",
+   "patho": [
+    "Encefalopatía de Wernicke",
+    "Hamartoma del tuber cinereum",
+    "Craneofaringioma / glioma hipotalámico"
+   ]
+  },
+  {
+   "match": [
+    "midbrain, nsn",
+    "peduncle of midbrain",
+    "colliculus",
+    "interpeduncular fossa"
+   ],
+   "title": "Mesencéfalo",
+   "what": "Porción superior del tronco cerebral, entre el diencéfalo y el puente. Hacia adelante presenta los pedúnculos cerebrales, separados por la fosa interpeduncular (de donde emerge el III par); hacia atrás, la lámina cuadrigémina con los colículos superiores e inferiores. Lo atraviesa el acueducto.",
+   "rx": null,
+   "tc": "Las cisternas que lo rodean (interpeduncular, ambiens, cuadrigémina) deben verse libres; su borramiento indica herniación transtentorial y la sangre en ellas, hemorragia subaracnoidea.",
+   "rm": "En el corte axial tiene forma de «Mickey Mouse». En el plano sagital medio, su atrofia da el signo del colibrí (parálisis supranuclear progresiva).",
+   "patho": [
+    "Herniación transtentorial (uncal)",
+    "Hemorragia de Duret",
+    "Infarto mesencefálico",
+    "Atrofia en la parálisis supranuclear progresiva"
+   ]
+  },
+  {
+   "match": [
+    "=pons"
+   ],
+   "title": "Puente (protuberancia)",
+   "what": "Porción media y más voluminosa del tronco cerebral, por delante del cuarto ventrículo. Se une al cerebelo por los pedúnculos cerebelosos medios. La arteria basilar recorre su cara anterior; de él emergen los pares craneales V a VIII.",
+   "rx": null,
+   "tc": "La fosa posterior se evalúa con dificultad por los artefactos de endurecimiento del haz entre los peñascos. Una arteria basilar hiperdensa sugiere trombosis.",
+   "rm": "Método de elección para el tronco cerebral: difusión para el infarto agudo, T2 y FLAIR para lesiones desmielinizantes y tumores.",
+   "patho": [
+    "Infarto pontino (ramas perforantes de la basilar)",
+    "Hemorragia pontina hipertensiva",
+    "Mielinólisis central pontina (desmielinización osmótica)",
+    "Glioma difuso del tronco en niños"
+   ]
+  },
+  {
+   "match": [
+    "medulla oblongata"
+   ],
+   "title": "Bulbo raquídeo (médula oblongada)",
+   "what": "Porción inferior del tronco cerebral; se continúa con la médula espinal a la altura del foramen magno. Contiene los centros respiratorio y cardiovascular y los núcleos de los pares IX a XII. En su cara anterior se encuentran las pirámides.",
+   "rx": null,
+   "tc": "Muy limitada por los artefactos de la base del cráneo.",
+   "rm": "El plano sagital muestra la unión bulbomedular y el foramen magno. El infarto bulbar lateral (síndrome de Wallenberg) se detecta por difusión.",
+   "patho": [
+    "Infarto bulbar lateral (síndrome de Wallenberg)",
+    "Compresión en la malformación de Chiari",
+    "Lesiones desmielinizantes",
+    "Siringobulbia"
+   ]
+  },
+  {
+   "match": [
+    "cerebellum"
+   ],
+   "title": "Cerebelo",
+   "what": "Ocupa la fosa posterior, por debajo de la tienda del cerebelo y por detrás del tronco. Consta de dos hemisferios y el vermis en la línea media; las amígdalas cerebelosas son su parte más inferior. Coordina el movimiento y el equilibrio. Lo irrigan las arterias cerebelosas superior, anteroinferior y posteroinferior (PICA).",
+   "rx": null,
+   "tc": "Un infarto o un hematoma cerebeloso con efecto de masa puede comprimir el cuarto ventrículo y causar hidrocefalia aguda: es una urgencia.",
+   "rm": "Muy superior a la TC para la fosa posterior. En el plano sagital, las amígdalas no deben descender más de unos 5 mm por debajo del foramen magno.",
+   "patho": [
+    "Infarto cerebeloso (territorio de la PICA)",
+    "Hematoma cerebeloso",
+    "Malformación de Chiari tipo I",
+    "Metástasis (adulto) / meduloblastoma (niño)"
+   ]
+  },
+  {
+   "match": [
+    "psoas major",
+    "iliacus"
+   ],
+   "title": "Psoas ilíaco",
+   "what": "El psoas mayor nace de los cuerpos y las apófisis transversas de T12 a L5, desciende junto a la columna y se une al músculo ilíaco, que tapiza la fosa ilíaca; ambos se insertan en el trocánter menor. Es el principal flexor de la cadera.",
+   "rx": "En la radiografía de abdomen, el borde lateral del psoas se ve como una línea oblicua gracias a la grasa retroperitoneal. Su borramiento es un signo inespecífico de patología retroperitoneal y puede faltar en personas normales.",
+   "tc": "Muestra con claridad hematomas (hiperdensos en fase aguda, frecuentes en pacientes anticoagulados) y abscesos (colección con pared que realza, a veces con gas).",
+   "rm": "El área del psoas a nivel de L3 se usa como indicador de sarcopenia. La RM diferencia absceso, hematoma y tumor y muestra la espondilodiscitis asociada.",
+   "patho": [
+    "Absceso del psoas (espondilodiscitis, enfermedad de Crohn)",
+    "Hematoma espontáneo en el paciente anticoagulado",
+    "Infiltración tumoral",
+    "Bursitis del iliopsoas"
+   ]
+  },
+  {
+   "match": [
+    "supraspinatus"
+   ],
+   "title": "Supraespinoso (manguito rotador)",
+   "what": "Nace en la fosa supraespinosa de la escápula, pasa por debajo del acromion y se inserta en la faceta superior del troquíter. Inicia la abducción del brazo. Es el tendón del manguito rotador que se lesiona con más frecuencia.",
+   "rx": "Hombro frente verdadero (Grashey) con rotaciones y perfil de escápula en Y (outlet), que muestra la forma del acromion. Un espacio subacromial menor de unos 7 mm sugiere rotura crónica extensa. La tendinopatía calcificante se ve como una calcificación junto al troquíter.",
+   "tc": "La artro-TC es una alternativa cuando la RM está contraindicada.",
+   "rm": "Coronal oblicuo paralelo al tendón, en T2 o densidad protónica con supresión grasa: la rotura completa se ve como una brecha con señal de líquido. El sagital oblicuo T1 valora la retracción, la atrofia y la infiltración grasa del músculo. La ecografía es una buena alternativa.",
+   "patho": [
+    "Tendinopatía",
+    "Rotura parcial o completa",
+    "Tendinopatía calcificante",
+    "Síndrome de pinzamiento subacromial"
+   ]
+  },
+  {
+   "match": [
+    "infraspinatus"
+   ],
+   "title": "Infraespinoso (manguito rotador)",
+   "what": "Nace en la fosa infraespinosa de la escápula y se inserta en la faceta media del troquíter. Es el principal rotador externo del hombro.",
+   "rx": null,
+   "tc": null,
+   "rm": "Se ve en los planos axial y coronal oblicuo posterior. El sagital oblicuo T1 muestra la atrofia grasa del vientre muscular.",
+   "patho": [
+    "Rotura posterosuperior del manguito (extensión de una rotura del supraespinoso)",
+    "Atrofia por compresión del nervio supraescapular (quiste paralabral)",
+    "Tendinopatía"
+   ]
+  },
+  {
+   "match": [
+    "subscapularis"
+   ],
+   "title": "Subescapular (manguito rotador)",
+   "what": "Nace en la cara anterior de la escápula (fosa subescapular) y se inserta en el troquín. Es el rotador interno del hombro y el único componente anterior del manguito.",
+   "rx": "La incidencia axilar muestra el troquín y sus avulsiones.",
+   "tc": null,
+   "rm": "Se evalúa en el plano axial. Su rotura se asocia a luxación medial del tendón de la cabeza larga del bíceps, fuera de la corredera bicipital.",
+   "patho": [
+    "Rotura del tendón subescapular",
+    "Luxación de la cabeza larga del bíceps asociada",
+    "Avulsión del troquín"
+   ]
+  },
+  {
+   "match": [
+    "teres minor"
+   ],
+   "title": "Redondo menor (manguito rotador)",
+   "what": "Nace del borde lateral de la escápula y se inserta en la faceta inferior del troquíter. Rotador externo, junto con el infraespinoso. Está inervado por el nervio axilar.",
+   "rx": null,
+   "tc": null,
+   "rm": "El sagital oblicuo T1 muestra su trofismo. La atrofia aislada sugiere compromiso del nervio axilar en el espacio cuadrilátero.",
+   "patho": [
+    "Atrofia aislada (síndrome del espacio cuadrilátero)",
+    "Rotura (poco frecuente)"
+   ]
+  },
+  {
+   "match": [
+    "deltoid"
+   ],
+   "title": "Deltoides",
+   "what": "Músculo superficial que da su contorno redondeado al hombro. Tiene tres porciones (clavicular, acromial y espinal) que convergen en la tuberosidad deltoidea del húmero. Es el principal abductor del brazo; lo inerva el nervio axilar.",
+   "rx": "La pérdida del contorno redondeado del hombro (hombro en charretera) acompaña a la luxación glenohumeral anterior.",
+   "tc": null,
+   "rm": "La atrofia del deltoides se ve en la lesión del nervio axilar. Es el sitio habitual de inyección intramuscular en el brazo.",
+   "patho": [
+    "Atrofia por lesión del nervio axilar (luxación, fractura del cuello quirúrgico)",
+    "Desgarro o contusión",
+    "Entesopatía en la inserción humeral"
+   ]
+  },
+  {
+   "match": [
+    "biceps brachii"
+   ],
+   "title": "Bíceps braquial",
+   "what": "Tiene dos cabezas: la larga nace del tubérculo supraglenoideo y del labrum superior y recorre la articulación y la corredera bicipital; la corta nace de la apófisis coracoides. Ambas se insertan en la tuberosidad del radio. Flexiona el codo y supina el antebrazo.",
+   "rx": null,
+   "tc": null,
+   "rm": "En el plano axial del hombro, el tendón de la cabeza larga debe verse dentro de la corredera bicipital: una corredera vacía indica rotura o luxación. Para el tendón distal se usa la posición FABS (codo flexionado, hombro en abducción, antebrazo supinado).",
+   "patho": [
+    "Tendinopatía y rotura de la cabeza larga (signo de Popeye)",
+    "Luxación del tendón (con rotura del subescapular)",
+    "Rotura del tendón distal",
+    "Lesión SLAP del labrum superior"
+   ]
+  },
+  {
+   "match": [
+    "rectus femoris",
+    "vastus"
+   ],
+   "title": "Cuádriceps femoral",
+   "what": "Formado por el recto femoral (biarticular, nace en la espina ilíaca anteroinferior) y los vastos lateral, medial e intermedio, que nacen del fémur. Convergen en el tendón del cuádriceps, que engloba la rótula y continúa como tendón rotuliano hasta la tuberosidad anterior de la tibia. Extiende la rodilla.",
+   "rx": "En el perfil de rodilla, una rótula baja sugiere rotura del tendón del cuádriceps y una rótula alta, rotura del tendón rotuliano. En el adolescente puede verse la avulsión de la espina ilíaca anteroinferior.",
+   "tc": "La miositis osificante muestra calcificación periférica («en cáscara»), que la diferencia de un tumor.",
+   "rm": "Las secuencias sensibles al líquido (STIR, T2 con supresión grasa) muestran el edema del desgarro, típicamente en la unión miotendinosa; el recto femoral es el más afectado.",
+   "patho": [
+    "Desgarro del recto femoral",
+    "Rotura del tendón del cuádriceps",
+    "Contusión y miositis osificante",
+    "Avulsión de la espina ilíaca anteroinferior"
+   ]
+  },
+  {
+   "match": [
+    "biceps femoris",
+    "semitendinosus",
+    "semimembranosus"
+   ],
+   "title": "Isquiotibiales",
+   "what": "Grupo posterior del muslo: semitendinoso, semimembranoso y cabeza larga del bíceps femoral nacen de la tuberosidad isquiática; la cabeza corta del bíceps nace del fémur. El bíceps se inserta en la cabeza del peroné; los otros dos, en la cara medial de la tibia. Extienden la cadera y flexionan la rodilla.",
+   "rx": "En el adolescente, la pelvis frente puede mostrar la avulsión de la apófisis de la tuberosidad isquiática.",
+   "tc": null,
+   "rm": "Método de elección para graduar los desgarros: edema en «pluma» en la unión miotendinosa en STIR o T2 con supresión grasa. La cabeza larga del bíceps femoral es la más afectada. Incluir el origen isquiático para descartar avulsión tendinosa.",
+   "patho": [
+    "Desgarro miotendinoso",
+    "Avulsión del tendón proximal o de la tuberosidad isquiática",
+    "Tendinopatía proximal"
+   ]
+  },
+  {
+   "match": [
+    "gluteus"
+   ],
+   "title": "Glúteos (mayor, medio y menor)",
+   "what": "El glúteo mayor, superficial, extiende la cadera y se inserta en el tracto iliotibial y el fémur. El medio y el menor, profundos, se insertan en el trocánter mayor y son los abductores que estabilizan la pelvis durante la marcha.",
+   "rx": "Pueden verse calcificaciones junto al trocánter mayor (tendinopatía calcificante) o en el espesor de los glúteos (secuelas de inyecciones).",
+   "tc": "Muestra hematomas, abscesos y colecciones posinyección.",
+   "rm": "El coronal y el axial con supresión grasa muestran la tendinopatía y las roturas de los tendones glúteos medio y menor y la bursitis trocantérea; el T1 valora la atrofia grasa.",
+   "patho": [
+    "Tendinopatía y rotura de los glúteos medio y menor (síndrome doloroso del trocánter mayor)",
+    "Bursitis trocantérea",
+    "Absceso o hematoma glúteo",
+    "Atrofia grasa"
+   ]
+  },
+  {
+   "match": [
+    "piriformis"
+   ],
+   "title": "Piriforme",
+   "what": "Nace de la cara anterior del sacro, sale de la pelvis por el foramen ciático mayor y se inserta en el trocánter mayor. El nervio ciático emerge habitualmente por debajo de él.",
+   "rx": null,
+   "tc": null,
+   "rm": "RM de pelvis con planos axial y coronal: asimetría del músculo y relación con el nervio ciático.",
+   "patho": [
+    "Síndrome del piriforme",
+    "Variantes del trayecto del nervio ciático"
+   ]
+  },
+  {
+   "match": [
+    "gastrocnemius",
+    "soleus"
+   ],
+   "title": "Tríceps sural (gastrocnemios y sóleo)",
+   "what": "Las cabezas medial y lateral del gastrocnemio («gemelos») nacen de los cóndilos femorales; el sóleo, más profundo, nace de la tibia y el peroné. Los tres convergen en el tendón calcáneo (de Aquiles). Realizan la flexión plantar del tobillo.",
+   "rx": "La fabela es un sesamoideo inconstante en la cabeza lateral del gastrocnemio, visible por detrás del cóndilo lateral en el perfil de rodilla: no confundir con un cuerpo libre.",
+   "tc": null,
+   "rm": "El desgarro típico («pierna de tenista») afecta la unión miotendinosa distal de la cabeza medial del gastrocnemio, con líquido entre este y el sóleo. La ecografía también lo muestra y permite descartar una trombosis venosa.",
+   "patho": [
+    "Desgarro del gastrocnemio medial (pierna de tenista)",
+    "Desgarro del sóleo",
+    "Quiste de Baker roto (diagnóstico diferencial)"
+   ]
+  },
+  {
+   "match": [
+    "calcaneal tendon"
+   ],
+   "title": "Tendón calcáneo (de Aquiles)",
+   "what": "Tendón más grueso y resistente del cuerpo. Reúne el gastrocnemio y el sóleo y se inserta en la tuberosidad posterior del calcáneo. Carece de vaina sinovial; por delante tiene el triángulo graso de Kager. La zona menos vascularizada está 2-6 cm por encima de la inserción.",
+   "rx": "En el perfil de tobillo con técnica de partes blandas, el borramiento del triángulo de Kager y el engrosamiento del tendón sugieren rotura. Pueden verse entesofitos y la deformidad de Haglund.",
+   "tc": null,
+   "rm": "Sagital T1 y STIR o T2 con supresión grasa, más axial. El tendón normal es hipointenso en todas las secuencias y tiene cara anterior plana o cóncava en el plano axial; la rotura se ve como una brecha con líquido. La ecografía es una alternativa dinámica.",
+   "patho": [
+    "Rotura completa",
+    "Tendinopatía no insercional",
+    "Tendinopatía insercional y deformidad de Haglund",
+    "Bursitis retrocalcánea"
+   ]
+  },
+  {
+   "match": [
+    "rectus abdominis",
+    "external oblique",
+    "internal oblique",
+    "transversus abdominis"
+   ],
+   "title": "Músculos de la pared abdominal",
+   "what": "Los rectos del abdomen son verticales, a ambos lados de la línea alba, dentro de su vaina. Lateralmente hay tres capas: oblicuo externo, oblicuo interno y transverso del abdomen. La arteria epigástrica inferior corre por detrás del recto.",
+   "rx": null,
+   "tc": "Método de elección para hernias de la pared (a veces con maniobra de Valsalva) y para el hematoma de la vaina del recto, hiperdenso en fase aguda. La extravasación de contraste indica sangrado activo.",
+   "rm": "Útil en lesiones deportivas y en la endometriosis de la pared.",
+   "patho": [
+    "Hernia ventral, incisional o de Spiegel",
+    "Hematoma de la vaina del recto (anticoagulados)",
+    "Diástasis de los rectos",
+    "Desgarro muscular"
+   ]
+  },
+  {
+   "match": [
+    "sternocleidomastoid"
+   ],
+   "title": "Esternocleidomastoideo",
+   "what": "Va del manubrio del esternón y la clavícula a la apófisis mastoides. Divide el cuello en los triángulos anterior y posterior y cubre el paquete vascular (carótida y yugular interna).",
+   "rx": null,
+   "tc": "Reparo para describir los niveles ganglionares cervicales en la TC de cuello con contraste.",
+   "rm": null,
+   "patho": [
+    "Tortícolis muscular congénita (fibromatosis colli, se estudia con ecografía)",
+    "Adenopatías adyacentes",
+    "Hematoma o desgarro"
+   ]
+  },
+  {
+   "match": [
+    "masseter",
+    "pterygoid",
+    "=left temporalis",
+    "=right temporalis"
+   ],
+   "title": "Músculos masticadores",
+   "what": "Masetero, temporal y pterigoideos medial y lateral; todos se insertan en la mandíbula y están inervados por el nervio mandibular (V3). El pterigoideo lateral se inserta en el cuello del cóndilo y en el disco de la ATM.",
+   "rx": null,
+   "tc": "Delimitan el espacio masticador en la TC de cuello con contraste; los abscesos de origen dentario se extienden a él y producen trismo.",
+   "rm": "La RM de ATM muestra el pterigoideo lateral y el disco. La atrofia unilateral de los masticadores sugiere lesión del V3.",
+   "patho": [
+    "Absceso odontogénico del espacio masticador",
+    "Hipertrofia benigna del masetero",
+    "Atrofia por denervación"
+   ]
+  }
+ ]
+}

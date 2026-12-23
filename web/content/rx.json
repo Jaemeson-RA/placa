@@ -1,0 +1,4269 @@
+{
+ "regions": [
+  {
+   "id": "torax",
+   "name": "Tórax"
+  },
+  {
+   "id": "abdomen",
+   "name": "Abdomen"
+  },
+  {
+   "id": "msup",
+   "name": "Miembro superior"
+  },
+  {
+   "id": "minf",
+   "name": "Miembro inferior"
+  },
+  {
+   "id": "pelvis",
+   "name": "Pelvis y cadera"
+  },
+  {
+   "id": "columna",
+   "name": "Columna vertebral"
+  },
+  {
+   "id": "cabeza",
+   "name": "Cráneo y macizo facial"
+  }
+ ],
+ "projections": [
+  {
+   "id": "torax-pa",
+   "region": "torax",
+   "name": "Tórax PA",
+   "aka": "Posteroanterior de tórax, telerradiografía de tórax frente",
+   "indications": [
+    "Estudio inicial de patología pleuropulmonar y mediastínica",
+    "Valoración de la silueta cardíaca",
+    "Prequirúrgico y control evolutivo"
+   ],
+   "receptor": "35 × 43 cm vertical (horizontal en pacientes anchos), en estativo con parrilla",
+   "dfp": "180 cm",
+   "kv": "110–125",
+   "mas": "2–4 (o CAE, cámaras laterales)",
+   "position": [
+    "Bipedestación, de frente al estativo, mentón elevado y apoyado",
+    "Plano mediosagital centrado y perpendicular al receptor, peso repartido en ambos pies",
+    "Dorso de las manos sobre las caderas, hombros descendidos y rotados hacia adelante para sacar las escápulas",
+    "Borde superior del receptor ≈ 4–5 cm por encima de los hombros"
+   ],
+   "centralRay": "Perpendicular al receptor, a nivel de T7 (≈ 18–20 cm por debajo de la vértebra prominente; ángulo inferior de la escápula)",
+   "collimation": "A los cuatro lados: arriba la vértebra prominente (C7), a los lados los bordes cutáneos del tórax, abajo los senos costofrénicos",
+   "respiration": "Inspiración profunda sostenida (segunda inspiración)",
+   "criteria": [
+    "Vértices pulmonares y ambos senos costofrénicos incluidos",
+    "Al menos 10 arcos costales posteriores por encima del diafragma",
+    "Sin rotación: extremos mediales de las clavículas equidistantes de las apófisis espinosas",
+    "Escápulas fuera de los campos pulmonares",
+    "Se adivinan los cuerpos vertebrales dorsales y la trama vascular a través de la silueta cardíaca"
+   ],
+   "errors": [
+    {
+     "issue": "Escápulas superpuestas a los campos pulmonares",
+     "fix": "Rotar más los hombros hacia adelante, con el dorso de las manos apoyado en las caderas"
+    },
+    {
+     "issue": "Menos de 10 arcos posteriores visibles (inspiración insuficiente)",
+     "fix": "Explicar la maniobra y disparar al final de la segunda inspiración profunda"
+    },
+    {
+     "issue": "Articulaciones esternoclaviculares asimétricas (rotación)",
+     "fix": "Alinear hombros y caderas paralelos al receptor antes de disparar"
+    }
+   ],
+   "tips": [
+    "En mujeres con mamas voluminosas, pedir que las separe hacia arriba y afuera antes de apoyarse",
+    "Hipersténicos: receptor horizontal para no cortar los senos costofrénicos",
+    "El alto kV reduce el contraste costal y deja ver a través del mediastino; no bajar de 100 kV con parrilla"
+   ],
+   "view3d": {
+    "beam": "PA",
+    "tilt": 0,
+    "focus": "torax"
+   },
+   "image": "rx-torax-pa-normal"
+  },
+  {
+   "id": "torax-lat",
+   "region": "torax",
+   "name": "Tórax lateral",
+   "aka": "Perfil de tórax (lateral izquierdo de rutina)",
+   "indications": [
+    "Complemento de la PA para localizar lesiones en profundidad",
+    "Valoración del espacio retroesternal y retrocardíaco",
+    "Pequeños derrames en el seno costofrénico posterior"
+   ],
+   "receptor": "35 × 43 cm vertical, en estativo con parrilla",
+   "dfp": "180 cm",
+   "kv": "110–125",
+   "mas": "6–12 (o CAE, cámara central)",
+   "position": [
+    "Bipedestación, lado izquierdo contra el estativo (salvo que la lesión esté a la derecha)",
+    "Brazos elevados por encima de la cabeza, tomando los codos o una barra",
+    "Plano mediosagital paralelo al receptor y plano coronal medio centrado; sin inclinarse hacia el estativo",
+    "Mentón elevado; receptor ≈ 2–3 cm más bajo que en la PA"
+   ],
+   "centralRay": "Perpendicular, a nivel de T7, sobre el plano coronal medio",
+   "collimation": "Arriba la vértebra prominente, adelante el esternón, atrás los arcos costales posteriores, abajo los senos costofrénicos",
+   "respiration": "Inspiración profunda sostenida (segunda inspiración)",
+   "criteria": [
+    "Arcos costales posteriores superpuestos (separación ≤ 1 cm, por la divergencia del haz)",
+    "Esternón de perfil",
+    "Vértices y senos costofrénicos posteriores incluidos",
+    "Brazos y partes blandas fuera de los vértices",
+    "Espacios intervertebrales dorsales y hilios bien definidos"
+   ],
+   "errors": [
+    {
+     "issue": "Doble contorno costal posterior mayor de 1 cm (rotación)",
+     "fix": "Corregir el paralelismo de hombros y caderas; las costillas más alejadas del receptor se ven más grandes y permiten saber hacia dónde rotó"
+    },
+    {
+     "issue": "Brazos superpuestos a los vértices",
+     "fix": "Elevar más los brazos, por encima de la cabeza"
+    }
+   ],
+   "tips": [
+    "El lateral izquierdo acerca el corazón al receptor y reduce su magnificación",
+    "Si el paciente no se sostiene, hacerlo sentado en banqueta giratoria con los brazos sobre un soporte"
+   ],
+   "view3d": {
+    "beam": "LAT_L",
+    "tilt": 0,
+    "focus": "torax"
+   },
+   "image": "rx-torax-lat-normal"
+  },
+  {
+   "id": "torax-ap-portatil",
+   "region": "torax",
+   "name": "Tórax AP en decúbito o semisentado (portátil)",
+   "aka": "Tórax frente en cama, tórax con equipo rodante",
+   "indications": [
+    "Paciente internado, en UTI o quirófano que no puede ponerse de pie",
+    "Control de tubos, catéteres, drenajes y marcapasos",
+    "Politraumatizado"
+   ],
+   "receptor": "35 × 43 cm (horizontal en la mayoría de los adultos), detrás del dorso; con o sin parrilla según el equipo",
+   "dfp": "Mínimo 100–120 cm; la mayor distancia posible (hasta 180 cm en semisentado)",
+   "kv": "80–95 sin parrilla; 100–110 con parrilla",
+   "mas": "2–5",
+   "position": [
+    "Decúbito supino o, si se puede, semisentado/sentado (anotar la posición en la placa)",
+    "Receptor detrás del dorso, borde superior ≈ 4–5 cm por encima de los hombros, sin rotación del tronco",
+    "Hombros rotados hacia adelante y brazos separados del tórax si el paciente lo tolera",
+    "Retirar del campo cables, electrodos y tubuladuras que se puedan correr"
+   ],
+   "centralRay": "Perpendicular al eje largo del esternón (suele requerir ≈ 3–5° caudal), a nivel de T7 (≈ 8–10 cm por debajo de la escotadura yugular)",
+   "collimation": "A los bordes del tórax, incluyendo vértices y senos costofrénicos",
+   "respiration": "Inspiración profunda; en paciente ventilado, disparar al final de la inspiración del respirador",
+   "criteria": [
+    "Vértices y senos costofrénicos incluidos",
+    "Clavículas horizontales, sin proyectarse por encima de los vértices",
+    "Sin rotación (clavículas simétricas respecto de las apófisis espinosas)",
+    "Dispositivos (tubo endotraqueal, vías centrales, sondas) identificables en todo su trayecto",
+    "Marcador de lado y anotación de posición, hora y distancia"
+   ],
+   "errors": [
+    {
+     "issue": "Aspecto lordótico: clavículas proyectadas sobre los vértices",
+     "fix": "Angular el rayo unos grados hacia caudal hasta dejarlo perpendicular al esternón"
+    },
+    {
+     "issue": "Parrilla descentrada o inclinada (corte de parrilla, densidad asimétrica)",
+     "fix": "Alinear el rayo central perpendicular al centro de la parrilla, o trabajar sin parrilla con kV más bajo"
+    }
+   ],
+   "tips": [
+    "La silueta cardíaca se magnifica en AP y a corta distancia: no comparar tamaños con una PA a 180 cm",
+    "Radioprotección: avisar antes del disparo, alejarse al menos 2 m, usar delantal plomado y no dirigir el haz hacia otras camas",
+    "En supino el derrame se distribuye hacia atrás y el neumotórax hacia adelante: siempre que se pueda, semisentar"
+   ],
+   "view3d": {
+    "beam": "AP",
+    "tilt": -5,
+    "focus": "torax"
+   },
+   "image": null
+  },
+  {
+   "id": "torax-lordotica",
+   "region": "torax",
+   "name": "Tórax AP lordótica (apical)",
+   "aka": "Proyección de vértices, lordótica de Lindblom, apicograma",
+   "indications": [
+    "Lesiones de los vértices pulmonares ocultas por clavículas y primeras costillas (p. ej. TBC)",
+    "Patología del lóbulo medio y de la língula"
+   ],
+   "receptor": "35 × 43 cm vertical, en estativo con parrilla",
+   "dfp": "180 cm",
+   "kv": "110–125",
+   "mas": "3–6 (o CAE)",
+   "position": [
+    "De pie, de espaldas al estativo, a unos 30 cm por delante",
+    "Inclinarse hacia atrás hasta apoyar hombros, cuello y nuca contra el estativo (el plano coronal queda a ≈ 15–20° de la vertical)",
+    "Dorso de las manos en las caderas y hombros rotados hacia adelante",
+    "Borde superior del receptor ≈ 7–8 cm por encima de los hombros"
+   ],
+   "centralRay": "Perpendicular al receptor, al centro del esternón (≈ 9 cm por debajo de la escotadura yugular)",
+   "collimation": "A los campos pulmonares, incluyendo con margen los vértices",
+   "respiration": "Inspiración profunda sostenida",
+   "criteria": [
+    "Clavículas proyectadas por encima de los vértices",
+    "Clavículas horizontales y simétricas",
+    "Arcos costales anteriores y posteriores casi superpuestos, de aspecto horizontal",
+    "Vértices completos y sin rotación"
+   ],
+   "errors": [
+    {
+     "issue": "Clavículas todavía superpuestas a los vértices",
+     "fix": "Aumentar la inclinación hacia atrás o agregar angulación cefálica al rayo"
+    },
+    {
+     "issue": "Rotación con vértices asimétricos",
+     "fix": "Apoyar ambos hombros por igual contra el estativo"
+    }
+   ],
+   "tips": [
+    "Si el paciente no puede inclinarse (débil, en cama): AP semiaxial con 15–20° de angulación cefálica, centrado en el esternón"
+   ],
+   "view3d": {
+    "beam": "AP",
+    "tilt": 0,
+    "focus": "torax"
+   },
+   "image": null
+  },
+  {
+   "id": "torax-decubito-lateral",
+   "region": "torax",
+   "name": "Tórax en decúbito lateral con rayo horizontal",
+   "aka": "Laurell, decúbito lateral con rayo horizontal",
+   "indications": [
+    "Confirmar pequeños derrames pleurales libres (lado afectado abajo)",
+    "Pequeños neumotórax en paciente que no puede ponerse de pie (lado afectado arriba)",
+    "Diferenciar derrame libre de tabicado"
+   ],
+   "receptor": "35 × 43 cm horizontal respecto del paciente (a lo largo del tórax), vertical contra el dorso o el pecho, con parrilla",
+   "dfp": "180 cm",
+   "kv": "110–125",
+   "mas": "3–6",
+   "position": [
+    "Decúbito lateral sobre un suplemento radiotransparente de 5–8 cm, para no cortar el lado dependiente",
+    "Brazos elevados por encima de la cabeza, rodillas levemente flexionadas",
+    "Tórax sin rotación: hombros y caderas en el mismo plano vertical",
+    "Mantener la posición al menos 5 minutos antes de disparar para que el líquido o el aire se desplacen"
+   ],
+   "centralRay": "Horizontal, perpendicular al receptor, a nivel de T7",
+   "collimation": "A los campos pulmonares; incluir completo el borde costal del lado de interés",
+   "respiration": "Inspiración profunda sostenida",
+   "criteria": [
+    "Lado de interés completo: el dependiente para derrame, el superior para neumotórax",
+    "Sin rotación (esternoclaviculares simétricas)",
+    "Brazos fuera de los campos superiores",
+    "Marcador que indique el lado que queda arriba y «rayo horizontal»"
+   ],
+   "errors": [
+    {
+     "issue": "Hemitórax dependiente cortado o superpuesto a la camilla",
+     "fix": "Elevar al paciente sobre un suplemento firme y radiotransparente"
+    },
+    {
+     "issue": "No se ve el nivel pese a la sospecha clínica",
+     "fix": "Verificar que el rayo sea estrictamente horizontal y respetar el tiempo de espera"
+    }
+   ],
+   "tips": [
+    "Regla práctica: líquido → lado enfermo abajo; aire → lado enfermo arriba",
+    "Para neumotórax puede sumarse una toma en espiración"
+   ],
+   "view3d": {
+    "beam": "AP",
+    "tilt": 0,
+    "focus": "torax"
+   },
+   "image": null
+  },
+  {
+   "id": "parrilla-costal-ap-pa",
+   "region": "torax",
+   "name": "Parrilla costal AP / PA",
+   "aka": "Costillas frente",
+   "indications": [
+    "Traumatismo torácico con sospecha de fractura costal",
+    "Lesiones óseas costales (líticas o blásticas)",
+    "Dolor costal localizado"
+   ],
+   "receptor": "35 × 43 cm (vertical para un hemitórax, horizontal para bilateral), con parrilla",
+   "dfp": "100 cm (180 cm si se hace de pie para costillas altas)",
+   "kv": "65–75 por encima del diafragma; 75–85 por debajo",
+   "mas": "15–25 supradiafragmáticas; 25–40 infradiafragmáticas",
+   "position": [
+    "De pie (preferible si lo tolera) o en decúbito",
+    "AP para arcos posteriores (dorso contra el receptor); PA para arcos anteriores (pecho contra el receptor)",
+    "Sin rotación; hombros rotados hacia adelante para alejar las escápulas",
+    "Supradiafragmáticas: borde superior del receptor ≈ 4 cm por encima de los hombros. Infradiafragmáticas: borde inferior a nivel de las crestas ilíacas"
+   ],
+   "centralRay": "Perpendicular. Por encima del diafragma: a T7 (≈ 8–10 cm por debajo de la escotadura yugular). Por debajo: a mitad de camino entre el apéndice xifoides y el reborde costal inferior",
+   "collimation": "Al hemitórax o tórax de interés, incluyendo de la 1.ª a la 12.ª costilla entre las dos tomas",
+   "respiration": "Supradiafragmáticas: inspiración profunda (desciende el diafragma). Infradiafragmáticas: espiración (asciende el diafragma)",
+   "criteria": [
+    "Costillas 1.ª a 9.ª/10.ª por encima del diafragma en la toma alta",
+    "Costillas 8.ª/9.ª a 12.ª a través del abdomen en la toma baja",
+    "Sin rotación ni movimiento",
+    "Contraste óseo suficiente para ver la cortical y la trabécula costal"
+   ],
+   "errors": [
+    {
+     "issue": "Técnica de tórax (alto kV): costillas sin contraste",
+     "fix": "Bajar a 65–75 kV y aumentar el mAs para las costillas altas"
+    },
+    {
+     "issue": "Diafragma superpuesto a la zona dolorosa",
+     "fix": "Elegir la fase respiratoria según la costilla: inspiración para las altas, espiración para las bajas"
+    }
+   ],
+   "tips": [
+    "Colocar un marcador metálico pequeño sobre el punto doloroso",
+    "Regla: la zona lesionada va lo más cerca posible del receptor",
+    "Agregar siempre un tórax PA en inspiración para descartar neumotórax o hemotórax"
+   ],
+   "view3d": {
+    "beam": "AP",
+    "tilt": 0,
+    "focus": "torax"
+   },
+   "image": null
+  },
+  {
+   "id": "parrilla-costal-oblicua",
+   "region": "torax",
+   "name": "Parrilla costal oblicua",
+   "aka": "Oblicuas costales (OPD/OPI u OAD/OAI)",
+   "indications": [
+    "Fracturas de la porción axilar de las costillas",
+    "Complemento de la AP/PA en trauma costal"
+   ],
+   "receptor": "35 × 43 cm vertical, con parrilla",
+   "dfp": "100 cm (180 cm de pie para costillas altas)",
+   "kv": "65–75 por encima del diafragma; 75–85 por debajo",
+   "mas": "20–30 supradiafragmáticas; 30–45 infradiafragmáticas",
+   "position": [
+    "De pie o en decúbito, tronco rotado 45°",
+    "Lesión posterior o axilar: oblicua posterior con el lado afectado apoyado en el receptor (OPD para costillas derechas)",
+    "Lesión anterior: oblicua anterior con el lado afectado alejado del receptor (OAI para costillas derechas)",
+    "Brazo del lado de interés elevado, el otro en la cadera y alejado del tórax"
+   ],
+   "centralRay": "Perpendicular, a mitad de camino entre la columna y el borde lateral del hemitórax de interés; a nivel de T7 (altas) o entre el xifoides y el reborde costal (bajas)",
+   "collimation": "Al hemitórax de interés",
+   "respiration": "Inspiración para costillas supradiafragmáticas; espiración para infradiafragmáticas",
+   "criteria": [
+    "Porción axilar de las costillas de interés desplegada, sin autosuperposición",
+    "Columna desplazada hacia el lado contrario al de interés",
+    "Costillas correspondientes incluidas por encima o por debajo del diafragma según la toma",
+    "Sin movimiento"
+   ],
+   "errors": [
+    {
+     "issue": "Porción axilar acortada (se rotó hacia el lado equivocado)",
+     "fix": "Regla: rotar la columna alejándola de la zona lesionada"
+    },
+    {
+     "issue": "Rotación insuficiente",
+     "fix": "Verificar los 45° con ambos hombros y caderas"
+    }
+   ],
+   "tips": [
+    "En trauma costal bajo izquierdo o derecho, pensar en bazo o hígado: avisar al médico si el paciente está inestable"
+   ],
+   "view3d": {
+    "beam": "OBL_RPO",
+    "tilt": 0,
+    "focus": "torax"
+   },
+   "image": null
+  },
+  {
+   "id": "esternon-oad",
+   "region": "torax",
+   "name": "Esternón oblicua anterior derecha (OAD)",
+   "aka": "Esternón oblicuo",
+   "indications": [
+    "Traumatismo esternal",
+    "Control posesternotomía",
+    "Lesiones óseas o infecciosas del esternón"
+   ],
+   "receptor": "24 × 30 cm vertical, con parrilla",
+   "dfp": "100 cm",
+   "kv": "70–80",
+   "mas": "20–30 (bajo mA y tiempo largo si se usa técnica respiratoria)",
+   "position": [
+    "De pie o en decúbito prono, lado derecho hacia el receptor",
+    "Rotar el tronco 15–20° en OAD: 20° en tórax delgado, 15° en tórax grueso",
+    "Eje largo del esternón alineado con la línea media del receptor",
+    "Borde superior del receptor ≈ 4 cm por encima de la escotadura yugular"
+   ],
+   "centralRay": "Perpendicular, al centro del esternón (punto medio entre escotadura yugular y xifoides), ≈ 2,5 cm a la izquierda de la línea media",
+   "collimation": "Estrecha al esternón, desde la escotadura yugular hasta el apéndice xifoides",
+   "respiration": "Técnica respiratoria (respiración suave, 2–3 s de exposición) o apnea en espiración",
+   "criteria": [
+    "Esternón completo proyectado sobre la silueta cardíaca",
+    "Esternón libre de superposición con la columna dorsal",
+    "Trama pulmonar y costillas borroneadas si se usó técnica respiratoria",
+    "Corticales esternales nítidas"
+   ],
+   "errors": [
+    {
+     "issue": "Esternón superpuesto a la columna",
+     "fix": "Aumentar la oblicuidad; los tórax delgados necesitan más rotación"
+    },
+    {
+     "issue": "Esternón muy alejado de la columna y deformado, sobre el pulmón",
+     "fix": "Reducir la rotación: se busca que quede sobre la silueta cardíaca"
+    }
+   ],
+   "tips": [
+    "Se elige la OAD para que la densidad homogénea del corazón sirva de fondo al esternón",
+    "En trauma, si no puede ponerse en prono: OPI en supino con 15–20°, misma geometría"
+   ],
+   "view3d": {
+    "beam": "OBL_RAO",
+    "tilt": 0,
+    "focus": "torax"
+   },
+   "image": null
+  },
+  {
+   "id": "esternon-lat",
+   "region": "torax",
+   "name": "Esternón lateral",
+   "aka": "Perfil de esternón",
+   "indications": [
+    "Fracturas esternales y su desplazamiento anteroposterior",
+    "Control posquirúrgico",
+    "Deformidades (pectus excavatum / carinatum)"
+   ],
+   "receptor": "24 × 30 cm o 30 × 40 cm vertical, con parrilla",
+   "dfp": "150–180 cm (reduce la magnificación del esternón)",
+   "kv": "75–85",
+   "mas": "30–50",
+   "position": [
+    "De pie o sentado, de perfil al estativo",
+    "Manos tomadas detrás de la espalda, hombros llevados bien hacia atrás y pecho hacia adelante",
+    "Plano mediosagital paralelo al receptor, sin rotación",
+    "Borde superior del receptor ≈ 4 cm por encima de la escotadura yugular"
+   ],
+   "centralRay": "Perpendicular (horizontal), al centro del esternón",
+   "collimation": "Estrecha al esternón, con margen anterior de partes blandas",
+   "respiration": "Inspiración profunda sostenida (separa el esternón de las costillas)",
+   "criteria": [
+    "Esternón completo y de perfil estricto, del manubrio al xifoides",
+    "Sin superposición de costillas ni de partes blandas de hombros y brazos",
+    "Articulación manubrioesternal visible",
+    "Sin movimiento"
+   ],
+   "errors": [
+    {
+     "issue": "Costillas anteriores superpuestas al esternón",
+     "fix": "Corregir la rotación: plano mediosagital paralelo al receptor"
+    },
+    {
+     "issue": "Hombros superpuestos al manubrio",
+     "fix": "Llevar más los hombros hacia atrás"
+    }
+   ],
+   "tips": [
+    "Trauma en supino: lateral con rayo horizontal, receptor vertical al costado y brazos por encima de la cabeza",
+    "En mamas voluminosas, sostenerlas con una faja para que no se superpongan al tercio inferior"
+   ],
+   "view3d": {
+    "beam": "LAT_L",
+    "tilt": 0,
+    "focus": "torax"
+   },
+   "image": null
+  },
+  {
+   "id": "abdomen-ap-supino",
+   "region": "abdomen",
+   "name": "Abdomen AP en decúbito supino",
+   "aka": "Abdomen simple, directa de abdomen, radiografía renovesical simple",
+   "indications": [
+    "Dolor abdominal, distribución del gas intestinal",
+    "Litiasis urinaria, calcificaciones",
+    "Control de sondas, catéteres y cuerpos extraños"
+   ],
+   "receptor": "35 × 43 cm vertical, en Potter-Bucky",
+   "dfp": "100 cm",
+   "kv": "70–80",
+   "mas": "20–40 (o CAE, cámaras laterales o las tres)",
+   "position": [
+    "Decúbito supino, plano mediosagital centrado en la línea media de la mesa",
+    "Brazos separados del cuerpo, rodillas levemente flexionadas sobre un apoyo",
+    "Hombros y espinas ilíacas anterosuperiores equidistantes de la mesa (sin rotación)",
+    "Centro del receptor a nivel de las crestas ilíacas; el borde inferior debe incluir la sínfisis del pubis"
+   ],
+   "centralRay": "Perpendicular, en la línea media a nivel de las crestas ilíacas",
+   "collimation": "A los bordes laterales del abdomen; arriba el polo superior renal, abajo la sínfisis del pubis",
+   "respiration": "Espiración sostenida",
+   "criteria": [
+    "Sínfisis del pubis incluida; polos renales superiores o cúpulas según el tamaño del paciente",
+    "Sin rotación: alas ilíacas simétricas, apófisis espinosas centradas",
+    "Bordes de los psoas, siluetas renales y borde hepático inferior visibles",
+    "Apófisis transversas lumbares definidas",
+    "Sin movimiento (gas intestinal de bordes nítidos)"
+   ],
+   "errors": [
+    {
+     "issue": "Sínfisis del pubis cortada",
+     "fix": "Centrar en las crestas ilíacas y verificar el borde inferior; en pacientes altos, hacer una segunda placa"
+    },
+    {
+     "issue": "Borrosidad por movimiento respiratorio o peristáltico",
+     "fix": "Apnea en espiración y el menor tiempo de exposición posible"
+    }
+   ],
+   "tips": [
+    "Pacientes muy altos o anchos: dos placas (una alta con cúpulas, una baja con sínfisis) o dos horizontales",
+    "Mujer en edad fértil: preguntar siempre por embarazo antes de irradiar el abdomen",
+    "Retirar botones, cierres, broches y cables del campo"
+   ],
+   "view3d": {
+    "beam": "AP",
+    "tilt": 0,
+    "focus": "abdomen"
+   },
+   "image": "rx-abdomen-normal"
+  },
+  {
+   "id": "abdomen-ap-bipedestacion",
+   "region": "abdomen",
+   "name": "Abdomen AP en bipedestación",
+   "aka": "Abdomen de pie",
+   "indications": [
+    "Niveles hidroaéreos (oclusión intestinal, íleo)",
+    "Neumoperitoneo (aire subdiafragmático)",
+    "Parte de la serie de abdomen agudo"
+   ],
+   "receptor": "35 × 43 cm vertical, en estativo con parrilla",
+   "dfp": "100 cm",
+   "kv": "70–80",
+   "mas": "25–45 (o CAE)",
+   "position": [
+    "De pie, dorso contra el estativo, piernas apenas separadas y peso repartido",
+    "Brazos separados del cuerpo, sin rotación",
+    "Mantener al paciente de pie (o sentado) al menos 5 minutos antes del disparo; ideal 10–20 minutos",
+    "Centro del receptor ≈ 5 cm por encima de las crestas ilíacas para incluir el diafragma"
+   ],
+   "centralRay": "Horizontal, en la línea media ≈ 5 cm por encima de las crestas ilíacas",
+   "collimation": "A los bordes laterales del abdomen; incluir obligatoriamente ambas cúpulas diafragmáticas",
+   "respiration": "Espiración sostenida",
+   "criteria": [
+    "Ambas cúpulas diafragmáticas incluidas",
+    "Sin rotación (columna centrada, alas ilíacas simétricas)",
+    "Niveles hidroaéreos nítidos, sin movimiento",
+    "Marcador «de pie» o flecha de posición visible"
+   ],
+   "errors": [
+    {
+     "issue": "Diafragma cortado: no se puede descartar neumoperitoneo",
+     "fix": "Subir el centrado a 5 cm por encima de las crestas; priorizar las cúpulas sobre la sínfisis"
+    },
+    {
+     "issue": "Disparo inmediato tras incorporar al paciente",
+     "fix": "Respetar el tiempo de espera para que el aire libre ascienda"
+    }
+   ],
+   "tips": [
+    "Si no puede ponerse de pie: decúbito lateral izquierdo con rayo horizontal",
+    "Paciente con riesgo de lipotimia: no dejarlo solo en el estativo; alternativa, sentado"
+   ],
+   "view3d": {
+    "beam": "AP",
+    "tilt": 0,
+    "focus": "abdomen"
+   },
+   "image": null
+  },
+  {
+   "id": "abdomen-decubito-lateral-izq",
+   "region": "abdomen",
+   "name": "Abdomen en decúbito lateral izquierdo con rayo horizontal",
+   "aka": "Abdomen en decúbito lateral con rayo horizontal",
+   "indications": [
+    "Neumoperitoneo en paciente que no puede ponerse de pie",
+    "Niveles hidroaéreos",
+    "Alternativa a la bipedestación en la serie de abdomen agudo"
+   ],
+   "receptor": "35 × 43 cm a lo largo del paciente, vertical contra el dorso o el abdomen, con parrilla",
+   "dfp": "100 cm",
+   "kv": "70–80",
+   "mas": "25–45",
+   "position": [
+    "Decúbito lateral izquierdo (lado izquierdo abajo) sobre una superficie firme o un suplemento radiotransparente",
+    "Brazos hacia arriba, rodillas levemente flexionadas, sin rotación de hombros ni pelvis",
+    "Mantener la posición al menos 5 minutos antes de disparar; ideal 10–20 minutos",
+    "Centro del receptor ≈ 5 cm por encima de las crestas ilíacas"
+   ],
+   "centralRay": "Horizontal, en la línea media ≈ 5 cm por encima de las crestas ilíacas",
+   "collimation": "Al abdomen; incluir completos el flanco derecho (el de arriba) y el diafragma",
+   "respiration": "Espiración sostenida",
+   "criteria": [
+    "Flanco derecho y hemidiafragma derecho incluidos sin corte",
+    "Sin rotación",
+    "Aire libre, si existe, visible entre el hígado y la pared abdominal",
+    "Marcador del lado que queda arriba y «rayo horizontal»"
+   ],
+   "errors": [
+    {
+     "issue": "Se hizo en decúbito lateral derecho",
+     "fix": "Repetir sobre el lado izquierdo: así el aire libre sube junto al hígado y no se confunde con la cámara gástrica"
+    },
+    {
+     "issue": "Flanco superior cortado",
+     "fix": "Subir el receptor o el centrado para asegurar la pared abdominal del lado elevado"
+    }
+   ],
+   "tips": [
+    "En camilla blanda, colocar una tabla debajo del paciente para que no se hunda",
+    "No usar técnica alta: el aire libre se pierde con sobreexposición del flanco"
+   ],
+   "view3d": {
+    "beam": "AP",
+    "tilt": 0,
+    "focus": "abdomen"
+   },
+   "image": null
+  },
+  {
+   "id": "abdomen-agudo-serie",
+   "region": "abdomen",
+   "name": "Serie de abdomen agudo (síntesis)",
+   "aka": "Serie abdominal aguda, tres posiciones",
+   "indications": [
+    "Abdomen agudo: sospecha de perforación de víscera hueca",
+    "Oclusión intestinal o íleo",
+    "Dolor abdominal agudo sin diagnóstico"
+   ],
+   "receptor": "35 × 43 cm con parrilla para cada toma",
+   "dfp": "100 cm para el abdomen; 180 cm para el tórax",
+   "kv": "70–80 para el abdomen; 110–125 para el tórax",
+   "mas": "Según cada proyección (ver fichas individuales)",
+   "position": [
+    "1) Tórax PA de pie: es la toma más sensible para el aire subdiafragmático",
+    "2) Abdomen AP de pie, centrado alto para incluir las cúpulas",
+    "3) Abdomen AP en decúbito supino, incluyendo la sínfisis del pubis",
+    "Si el paciente no puede ponerse de pie: reemplazar las tomas de pie por decúbito lateral izquierdo con rayo horizontal (y tórax AP semisentado si es posible)",
+    "Hacer primero las tomas con rayo horizontal, tras 5–20 minutos en esa posición"
+   ],
+   "centralRay": "El propio de cada proyección: T7 (tórax), 5 cm por encima de las crestas (abdomen de pie), crestas ilíacas (supino)",
+   "collimation": "Entre las tres tomas debe quedar cubierto desde las cúpulas diafragmáticas hasta la sínfisis del pubis",
+   "respiration": "Tórax en inspiración; abdomen en espiración",
+   "criteria": [
+    "Cúpulas diafragmáticas visibles en al menos una toma con rayo horizontal",
+    "Sínfisis del pubis incluida en el supino",
+    "Niveles hidroaéreos nítidos",
+    "Cada toma con marcador de lado y de posición"
+   ],
+   "errors": [
+    {
+     "issue": "Tomas de pie hechas sin tiempo de espera",
+     "fix": "Mantener la posición erguida o el decúbito lateral 5–20 minutos antes de disparar"
+    },
+    {
+     "issue": "Serie incompleta porque el paciente no tolera estar de pie",
+     "fix": "Pasar directamente al decúbito lateral izquierdo con rayo horizontal"
+    }
+   ],
+   "tips": [
+    "Coordinar con el médico: si el paciente llega sentado o semisentado desde la guardia, aprovechar y empezar por las tomas con rayo horizontal",
+    "Paciente descompensado: priorizar rapidez y seguridad, con acompañamiento"
+   ],
+   "view3d": {
+    "beam": "AP",
+    "tilt": 0,
+    "focus": "abdomen"
+   },
+   "image": null
+  },
+  {
+   "id": "mano-pa",
+   "region": "msup",
+   "name": "Mano PA",
+   "aka": "Mano frente (dorsopalmar)",
+   "indications": [
+    "Traumatismo de mano: fracturas y luxaciones de metacarpianos y falanges",
+    "Artropatías (artritis reumatoidea, artrosis)",
+    "Cuerpo extraño radiopaco"
+   ],
+   "receptor": "24 × 30 cm vertical (o media placa), directo sobre la mesa, sin parrilla",
+   "dfp": "100 cm",
+   "kv": "50–60",
+   "mas": "2–3",
+   "position": [
+    "Paciente sentado al extremo de la mesa, codo flexionado 90°, antebrazo apoyado",
+    "Mano en pronación, palma bien apoyada, dedos extendidos y apenas separados",
+    "Eje largo de la mano y el antebrazo alineado con el eje del receptor"
+   ],
+   "centralRay": "Perpendicular, a la tercera articulación metacarpofalángica",
+   "collimation": "A los bordes cutáneos de la mano, incluyendo ≈ 2,5 cm del antebrazo distal",
+   "respiration": "No aplica (inmovilidad)",
+   "criteria": [
+    "Toda la mano, el carpo y el extremo distal de radio y cúbito incluidos",
+    "Espacios metacarpofalángicos e interfalángicos abiertos",
+    "Sin rotación: concavidades simétricas en las diáfisis de metacarpianos y falanges",
+    "Dedos separados, sin superposición de partes blandas",
+    "El pulgar aparece en oblicua (es lo esperado)"
+   ],
+   "errors": [
+    {
+     "issue": "Interlíneas articulares cerradas",
+     "fix": "Extender por completo los dedos y apoyar bien la palma; rayo perpendicular"
+    },
+    {
+     "issue": "Rotación (diáfisis asimétricas, metacarpianos superpuestos)",
+     "fix": "Apoyar la palma plana, con hombro, codo y muñeca a la misma altura"
+    }
+   ],
+   "tips": [
+    "Para artritis reumatoidea suelen pedirse ambas manos en la misma placa, para comparar",
+    "Si no puede extender los dedos, priorizar la zona de interés paralela al receptor",
+    "Delantal plomado sobre el regazo: el paciente queda sentado junto al haz"
+   ],
+   "view3d": {
+    "beam": "PA",
+    "tilt": 0,
+    "focus": "mano"
+   },
+   "image": "rx-mano-pa-normal"
+  },
+  {
+   "id": "mano-oblicua",
+   "region": "msup",
+   "name": "Mano PA oblicua",
+   "aka": "Mano oblicua (tres cuartos)",
+   "indications": [
+    "Complemento de la PA en trauma",
+    "Fracturas de metacarpianos y su desplazamiento",
+    "Artropatías"
+   ],
+   "receptor": "24 × 30 cm vertical (o media placa), sin parrilla",
+   "dfp": "100 cm",
+   "kv": "50–60",
+   "mas": "2–3",
+   "position": [
+    "Desde la pronación, rotar la mano y la muñeca 45° hacia lateral (borde radial elevado)",
+    "Apoyar los dedos sobre una cuña escalonada de 45° para mantenerlos extendidos y paralelos al receptor",
+    "Dedos separados; eje de la mano alineado con el receptor"
+   ],
+   "centralRay": "Perpendicular, a la tercera articulación metacarpofalángica",
+   "collimation": "A los bordes de la mano, incluyendo la muñeca",
+   "respiration": "No aplica",
+   "criteria": [
+    "Toda la mano y el carpo incluidos",
+    "Oblicuidad de 45°: diáfisis del 3.º al 5.º metacarpiano sin superposición, o mínima en cabezas y bases",
+    "Articulaciones metacarpofalángicas e interfalángicas abiertas (dedos paralelos al receptor)",
+    "Partes blandas de los dedos sin superponerse"
+   ],
+   "errors": [
+    {
+     "issue": "Interfalángicas cerradas y falanges acortadas",
+     "fix": "Usar la cuña: no dejar caer la punta de los dedos sobre el receptor"
+    },
+    {
+     "issue": "Metacarpianos muy superpuestos (exceso de rotación)",
+     "fix": "Reducir la oblicuidad a 45°"
+    }
+   ],
+   "tips": [
+    "Si solo interesan los metacarpianos puede aceptarse la oblicua «con los dedos apoyados», pero para falanges usar siempre la cuña"
+   ],
+   "view3d": {
+    "beam": "OBL_LAO",
+    "tilt": 0,
+    "focus": "mano"
+   },
+   "image": null
+  },
+  {
+   "id": "mano-lat",
+   "region": "msup",
+   "name": "Mano lateral",
+   "aka": "Perfil de mano (en abanico o en extensión)",
+   "indications": [
+    "Cuerpo extraño: localización en profundidad",
+    "Desplazamiento anterior o posterior de fracturas de metacarpianos",
+    "Luxaciones"
+   ],
+   "receptor": "24 × 30 cm vertical, sin parrilla",
+   "dfp": "100 cm",
+   "kv": "55–65",
+   "mas": "3–4",
+   "position": [
+    "Mano y muñeca de perfil estricto, borde cubital apoyado, pulgar hacia arriba",
+    "Lateral en abanico (para falanges): dedos separados en escalera sobre una cuña, pulgar paralelo al receptor",
+    "Lateral en extensión (para cuerpo extraño y metacarpianos): dedos extendidos y superpuestos, pulgar al frente"
+   ],
+   "centralRay": "Perpendicular, a la segunda articulación metacarpofalángica",
+   "collimation": "A los bordes de la mano, incluyendo la muñeca",
+   "respiration": "No aplica",
+   "criteria": [
+    "Perfil estricto: radio y cúbito distales superpuestos, metacarpianos 2.º a 5.º superpuestos",
+    "En abanico: falanges individualizadas, interfalángicas abiertas",
+    "Pulgar libre de superposición",
+    "Toda la mano y la muñeca incluidas"
+   ],
+   "errors": [
+    {
+     "issue": "Metacarpianos no superpuestos (rotación)",
+     "fix": "Colocar la mano en perfil verdadero, con las articulaciones metacarpofalángicas alineadas en vertical"
+    },
+    {
+     "issue": "Falanges superpuestas en un estudio por fractura de dedo",
+     "fix": "Usar la variante en abanico con cuña"
+    }
+   ],
+   "tips": [
+    "Cuerpo extraño: marcar el punto de entrada y evitar la sobreexposición de partes blandas"
+   ],
+   "view3d": {
+    "beam": "LAT_L",
+    "tilt": 0,
+    "focus": "mano"
+   },
+   "image": null
+  },
+  {
+   "id": "dedos-pa-lat",
+   "region": "msup",
+   "name": "Dedos (2.º a 5.º) PA, oblicua y lateral",
+   "aka": "Dedo frente, oblicuo y perfil",
+   "indications": [
+    "Fracturas y luxaciones de falanges",
+    "Lesiones por aplastamiento, avulsiones",
+    "Cuerpo extraño, osteomielitis"
+   ],
+   "receptor": "18 × 24 cm, dividido para las tres tomas, sin parrilla",
+   "dfp": "100 cm",
+   "kv": "50–55",
+   "mas": "1,5–2,5",
+   "position": [
+    "PA: mano en pronación, dedo de interés extendido y separado de los demás",
+    "Oblicua: rotar la mano 45° hacia lateral, dedo apoyado en una cuña y paralelo al receptor (el 2.º dedo puede oblicuarse hacia medial para acercarlo)",
+    "Lateral: 2.º dedo con el borde radial apoyado (rotación interna); 3.º, 4.º y 5.º con el borde cubital apoyado; flexionar los demás dedos para despejarlo",
+    "Dedo siempre paralelo al receptor"
+   ],
+   "centralRay": "Perpendicular, a la articulación interfalángica proximal del dedo de interés",
+   "collimation": "Estrecha al dedo, incluyendo la articulación metacarpofalángica y la cabeza del metacarpiano",
+   "respiration": "No aplica",
+   "criteria": [
+    "Dedo completo desde la punta hasta el extremo distal del metacarpiano",
+    "Interfalángicas abiertas en las tres tomas",
+    "PA sin rotación (concavidades simétricas en las diáfisis)",
+    "Lateral estricta: concavidad anterior de las falanges, sin superposición de los otros dedos"
+   ],
+   "errors": [
+    {
+     "issue": "Interlíneas cerradas",
+     "fix": "Dedo paralelo al receptor, con cuña o apoyo radiotransparente"
+    },
+    {
+     "issue": "Otros dedos superpuestos en la lateral",
+     "fix": "Flexionarlos y sostenerlos con el pulgar o con cinta"
+    }
+   ],
+   "tips": [
+    "Marcar en la placa el dedo estudiado",
+    "Niños: comparar con el lado sano solo si el médico lo pide"
+   ],
+   "view3d": {
+    "beam": "PA",
+    "tilt": 0,
+    "focus": "mano"
+   },
+   "image": null
+  },
+  {
+   "id": "pulgar-ap",
+   "region": "msup",
+   "name": "Pulgar AP",
+   "aka": "Primer dedo frente",
+   "indications": [
+    "Fracturas de falanges y del primer metacarpiano (Bennett, Rolando)",
+    "Lesiones de la articulación trapeciometacarpiana",
+    "Artrosis (rizartrosis)"
+   ],
+   "receptor": "18 × 24 cm, sin parrilla",
+   "dfp": "100 cm",
+   "kv": "50–55",
+   "mas": "1,5–2,5",
+   "position": [
+    "Rotar la mano hacia adentro (rotación interna del antebrazo) hasta apoyar la cara dorsal del pulgar sobre el receptor",
+    "Con la otra mano, apartar los dedos para que no se superpongan a la base del pulgar",
+    "Pulgar alineado con el eje del receptor"
+   ],
+   "centralRay": "Perpendicular, a la primera articulación metacarpofalángica",
+   "collimation": "Estrecha al pulgar, incluyendo todo el primer metacarpiano y el trapecio",
+   "respiration": "No aplica",
+   "criteria": [
+    "Desde la punta del pulgar hasta el trapecio",
+    "Sin rotación: concavidades simétricas en las diáfisis",
+    "Interfalángica y metacarpofalángica abiertas",
+    "Base del primer metacarpiano libre de superposición de la eminencia tenar y de los otros dedos"
+   ],
+   "errors": [
+    {
+     "issue": "Base del primer metacarpiano tapada por la palma",
+     "fix": "Aumentar la rotación interna y separar la eminencia hipotenar"
+    },
+    {
+     "issue": "Pulgar rotado (aspecto oblicuo)",
+     "fix": "Verificar que la uña quede bien apoyada y paralela al receptor"
+    }
+   ],
+   "tips": [
+    "Si no tolera la rotación (trauma): PA con el pulgar elevado sobre un suplemento, aceptando algo de magnificación",
+    "La serie se completa con oblicua (mano en pronación) y lateral"
+   ],
+   "view3d": {
+    "beam": "AP",
+    "tilt": 0,
+    "focus": "mano"
+   },
+   "image": null
+  },
+  {
+   "id": "muneca-pa",
+   "region": "msup",
+   "name": "Muñeca PA",
+   "aka": "Muñeca frente",
+   "indications": [
+    "Fracturas del radio distal (Colles, Smith) y del carpo",
+    "Luxaciones carpianas",
+    "Artropatías"
+   ],
+   "receptor": "18 × 24 cm (o 24 × 30 dividido), sin parrilla",
+   "dfp": "100 cm",
+   "kv": "55–65",
+   "mas": "2–4",
+   "position": [
+    "Sentado, codo a 90°, antebrazo apoyado; hombro, codo y muñeca a la misma altura",
+    "Mano en pronación; flexionar levemente los dedos (puño flojo) para que el carpo apoye en el receptor",
+    "Eje de la mano y el antebrazo alineado, sin desviación radial ni cubital"
+   ],
+   "centralRay": "Perpendicular, al centro del carpo (punto medio entre las apófisis estiloides)",
+   "collimation": "A la muñeca: tercio distal de radio y cúbito, carpo y mitad proximal de los metacarpianos",
+   "respiration": "No aplica",
+   "criteria": [
+    "Radio y cúbito distales, carpo y metacarpianos proximales incluidos",
+    "Articulación radiocubital distal abierta o con mínima superposición",
+    "Sin rotación: concavidades simétricas en las bases de los metacarpianos",
+    "Trabécula ósea nítida y almohadillas grasas visibles"
+   ],
+   "errors": [
+    {
+     "issue": "Carpo separado del receptor (interlíneas borrosas)",
+     "fix": "Flexionar los dedos en puño flojo para apoyar la muñeca"
+    },
+    {
+     "issue": "Radio y cúbito superpuestos (rotación)",
+     "fix": "Alinear hombro, codo y muñeca en el mismo plano horizontal"
+    }
+   ],
+   "tips": [
+    "Con yeso, subir el kV de forma orientativa: yeso chico o mediano +5–7 kV; yeso grande o húmedo +8–10 kV; fibra de vidrio +3–4 kV",
+    "Si se quiere ver el cúbito sin cruce con el radio, hacer AP (mano en supinación)"
+   ],
+   "view3d": {
+    "beam": "PA",
+    "tilt": 0,
+    "focus": "muneca"
+   },
+   "image": "rx-muneca-pa-normal"
+  },
+  {
+   "id": "muneca-lat",
+   "region": "msup",
+   "name": "Muñeca lateral",
+   "aka": "Perfil de muñeca",
+   "indications": [
+    "Desplazamiento anterior o posterior de fracturas del radio distal",
+    "Luxación del semilunar o perilunar",
+    "Control de reducción"
+   ],
+   "receptor": "18 × 24 cm, sin parrilla",
+   "dfp": "100 cm",
+   "kv": "60–70",
+   "mas": "3–5",
+   "position": [
+    "Codo flexionado 90°, brazo y antebrazo apoyados en la mesa a la misma altura",
+    "Muñeca y mano de perfil estricto, borde cubital apoyado, pulgar hacia arriba",
+    "Dedos extendidos, sin flexión ni extensión de la muñeca"
+   ],
+   "centralRay": "Perpendicular, al centro del carpo (sobre la estiloides radial)",
+   "collimation": "Radio y cúbito distales, carpo y metacarpianos proximales",
+   "respiration": "No aplica",
+   "criteria": [
+    "Radio y cúbito distales superpuestos (la cabeza del cúbito sobre el radio)",
+    "Metacarpianos 2.º a 5.º superpuestos y alineados",
+    "Eje radio–semilunar–hueso grande alineado",
+    "Almohadilla grasa del pronador cuadrado visible"
+   ],
+   "errors": [
+    {
+     "issue": "Cúbito proyectado por detrás o por delante del radio (rotación)",
+     "fix": "Verificar el perfil estricto y que el codo esté a 90° a la altura de la mesa"
+    },
+    {
+     "issue": "Muñeca flexionada o extendida",
+     "fix": "Alinear el eje del tercer metacarpiano con el del radio"
+    }
+   ],
+   "tips": [
+    "Con yeso o valva, no forzar: tomar dos proyecciones a 90° entre sí moviendo el tubo y el receptor"
+   ],
+   "view3d": {
+    "beam": "LAT_L",
+    "tilt": 0,
+    "focus": "muneca"
+   },
+   "image": "rx-muneca-lat-normal"
+  },
+  {
+   "id": "muneca-escafoides",
+   "region": "msup",
+   "name": "Escafoides PA con desviación cubital",
+   "aka": "Proyección de escafoides, PA axial en desviación cubital",
+   "indications": [
+    "Sospecha de fractura de escafoides (dolor en la tabaquera anatómica)",
+    "Control evolutivo de fractura de escafoides"
+   ],
+   "receptor": "18 × 24 cm, sin parrilla",
+   "dfp": "100 cm",
+   "kv": "55–65",
+   "mas": "2–4",
+   "position": [
+    "Desde la posición de muñeca PA, mano en pronación con la palma apoyada",
+    "Sin mover el antebrazo, desviar la mano hacia el lado cubital todo lo que tolere el paciente",
+    "Mantener el antebrazo alineado con el eje del receptor"
+   ],
+   "centralRay": "Angulado 10–15° hacia proximal (hacia el codo), dirigido al escafoides (tabaquera anatómica)",
+   "collimation": "Estrecha al carpo",
+   "respiration": "No aplica",
+   "criteria": [
+    "Escafoides elongado, sin acortamiento ni autosuperposición",
+    "Interlíneas alrededor del escafoides abiertas",
+    "Desviación cubital evidente (eje de los metacarpianos angulado respecto del radio)",
+    "Sin rotación de la muñeca; trabécula nítida"
+   ],
+   "errors": [
+    {
+     "issue": "Escafoides acortado",
+     "fix": "Aumentar la desviación cubital y verificar la angulación de 10–15° hacia proximal"
+    },
+    {
+     "issue": "Escafoides superpuesto a los huesos vecinos",
+     "fix": "Corregir la rotación: palma apoyada, sin elevar el borde radial"
+    }
+   ],
+   "tips": [
+    "Alternativa equivalente: rayo perpendicular con la mano elevada 20° sobre una cuña (Stecher modificado)",
+    "Una serie inicial normal no descarta la fractura: suele repetirse a los 10–14 días o completarse con TC o RM",
+    "En trauma agudo no forzar la desviación cubital"
+   ],
+   "view3d": {
+    "beam": "PA",
+    "tilt": 15,
+    "focus": "muneca"
+   },
+   "image": null
+  },
+  {
+   "id": "antebrazo-ap",
+   "region": "msup",
+   "name": "Antebrazo AP",
+   "aka": "Antebrazo frente",
+   "indications": [
+    "Fracturas de radio y cúbito",
+    "Fracturas-luxaciones (Monteggia, Galeazzi)",
+    "Osteomielitis, tumores óseos"
+   ],
+   "receptor": "30 × 40 cm o 35 × 43 cm vertical (puede dividirse), sin parrilla",
+   "dfp": "100 cm",
+   "kv": "60–70",
+   "mas": "3–5",
+   "position": [
+    "Sentado, miembro superior extendido sobre la mesa, hombro a la altura de la mesa",
+    "Mano en supinación (dorso apoyado): la pronación cruza el radio sobre el cúbito",
+    "Epicóndilos equidistantes del receptor",
+    "Incluir muñeca y codo; si no entra, usar la diagonal del receptor"
+   ],
+   "centralRay": "Perpendicular, al punto medio del antebrazo",
+   "collimation": "A los bordes cutáneos, con las dos articulaciones incluidas",
+   "respiration": "No aplica",
+   "criteria": [
+    "Radio y cúbito completos, con muñeca y codo incluidos",
+    "Radio y cúbito sin cruzarse; leve superposición de la cabeza y la tuberosidad del radio sobre el cúbito proximal",
+    "Epicóndilos de perfil",
+    "Densidad homogénea de la muñeca al codo"
+   ],
+   "errors": [
+    {
+     "issue": "Radio cruzado sobre el cúbito",
+     "fix": "Colocar la mano en supinación completa"
+    },
+    {
+     "issue": "Una articulación cortada",
+     "fix": "Usar el receptor en diagonal o hacer una segunda placa con la articulación más cercana a la lesión"
+    }
+   ],
+   "tips": [
+    "Trauma: si no puede supinar, no forzar; tomar dos proyecciones perpendiculares entre sí con rayo horizontal",
+    "En huesos largos se incluyen siempre las dos articulaciones"
+   ],
+   "view3d": {
+    "beam": "AP",
+    "tilt": 0,
+    "focus": "antebrazo"
+   },
+   "image": null
+  },
+  {
+   "id": "antebrazo-lat",
+   "region": "msup",
+   "name": "Antebrazo lateral",
+   "aka": "Perfil de antebrazo",
+   "indications": [
+    "Desplazamiento de fracturas de radio y cúbito",
+    "Fracturas-luxaciones (Monteggia, Galeazzi)",
+    "Control de reducción"
+   ],
+   "receptor": "30 × 40 cm o 35 × 43 cm vertical (puede dividirse), sin parrilla",
+   "dfp": "100 cm",
+   "kv": "60–70",
+   "mas": "3–6",
+   "position": [
+    "Codo flexionado 90°, hombro, codo y muñeca en el mismo plano horizontal",
+    "Antebrazo, muñeca y mano de perfil: borde cubital apoyado, pulgar hacia arriba",
+    "Incluir muñeca y codo"
+   ],
+   "centralRay": "Perpendicular, al punto medio del antebrazo",
+   "collimation": "A los bordes cutáneos, con las dos articulaciones incluidas",
+   "respiration": "No aplica",
+   "criteria": [
+    "Radio y cúbito distales superpuestos",
+    "Cabeza del radio superpuesta a la apófisis coronoides",
+    "Epicóndilos humerales superpuestos; codo a 90°",
+    "Ambas articulaciones incluidas"
+   ],
+   "errors": [
+    {
+     "issue": "Radio y cúbito distales separados",
+     "fix": "Llevar la muñeca a perfil estricto, con el pulgar arriba"
+    },
+    {
+     "issue": "Epicóndilos sin superponerse",
+     "fix": "Bajar el hombro hasta la altura de la mesa para que el húmero quede horizontal"
+    }
+   ],
+   "tips": [
+    "Con yeso: aumentar la técnica según el material y no forzar la posición"
+   ],
+   "view3d": {
+    "beam": "LAT_L",
+    "tilt": 0,
+    "focus": "antebrazo"
+   },
+   "image": null
+  },
+  {
+   "id": "codo-ap",
+   "region": "msup",
+   "name": "Codo AP",
+   "aka": "Codo frente",
+   "indications": [
+    "Fracturas y luxaciones del codo",
+    "Artropatías, cuerpos libres",
+    "Fractura supracondílea en niños"
+   ],
+   "receptor": "24 × 30 cm (puede dividirse), sin parrilla",
+   "dfp": "100 cm",
+   "kv": "60–70",
+   "mas": "3–5",
+   "position": [
+    "Sentado, codo completamente extendido, hombro a la altura de la mesa",
+    "Mano en supinación",
+    "Epicóndilos paralelos al receptor (inclinar el tronco hacia lateral si hace falta)"
+   ],
+   "centralRay": "Perpendicular, al centro de la articulación (≈ 2 cm distal al punto medio de la línea que une los epicóndilos)",
+   "collimation": "Tercio distal del húmero y tercio proximal del antebrazo, a los bordes cutáneos",
+   "respiration": "No aplica",
+   "criteria": [
+    "Interlínea articular abierta y centrada",
+    "Epicóndilos de perfil, sin rotación",
+    "Cabeza, cuello y tuberosidad del radio con leve superposición sobre el cúbito",
+    "Olécranon dentro de la fosa olecraneana",
+    "Trabécula nítida"
+   ],
+   "errors": [
+    {
+     "issue": "Radio y cúbito proximales completamente separados o muy superpuestos (rotación)",
+     "fix": "Supinar la mano y dejar los epicóndilos paralelos al receptor"
+    },
+    {
+     "issue": "Interlínea cerrada por codo flexionado",
+     "fix": "Si no extiende: dos AP con codo en flexión parcial, una con el húmero paralelo al receptor y otra con el antebrazo paralelo"
+    }
+   ],
+   "tips": [
+    "En trauma nunca forzar la extensión",
+    "Las oblicuas (externa para cabeza radial, interna para coronoides) completan el estudio cuando se piden"
+   ],
+   "view3d": {
+    "beam": "AP",
+    "tilt": 0,
+    "focus": "codo"
+   },
+   "image": "rx-codo-ap-normal"
+  },
+  {
+   "id": "codo-lat",
+   "region": "msup",
+   "name": "Codo lateral",
+   "aka": "Perfil de codo",
+   "indications": [
+    "Fracturas y luxaciones; derrame articular (signo de las almohadillas grasas)",
+    "Fracturas de olécranon y de cabeza radial",
+    "Fractura supracondílea en niños"
+   ],
+   "receptor": "24 × 30 cm (puede dividirse), sin parrilla",
+   "dfp": "100 cm",
+   "kv": "60–70",
+   "mas": "3–5",
+   "position": [
+    "Codo flexionado 90°, borde cubital del antebrazo apoyado",
+    "Hombro descendido a la altura de la mesa: húmero y antebrazo en el mismo plano horizontal",
+    "Muñeca y mano de perfil estricto, pulgar hacia arriba"
+   ],
+   "centralRay": "Perpendicular, al centro del codo (sobre el epicóndilo lateral)",
+   "collimation": "Tercio distal del húmero y tercio proximal del antebrazo",
+   "respiration": "No aplica",
+   "criteria": [
+    "Epicóndilos superpuestos; arcos concéntricos de la tróclea y el capítulo",
+    "Olécranon de perfil, flexión de 90°",
+    "Cabeza del radio parcialmente superpuesta a la apófisis coronoides",
+    "Almohadillas grasas visibles (partes blandas no sobreexpuestas)"
+   ],
+   "errors": [
+    {
+     "issue": "Epicóndilos no superpuestos",
+     "fix": "Bajar el hombro hasta la altura de la mesa y elevar o descender la muñeca hasta dejar el antebrazo horizontal"
+    },
+    {
+     "issue": "Flexión distinta de 90°: almohadillas grasas no valorables",
+     "fix": "Llevar a 90° si el paciente lo tolera"
+    }
+   ],
+   "tips": [
+    "Trauma con el brazo inmovilizado: lateral con rayo horizontal sin mover el miembro",
+    "Niños: en caso de duda con los núcleos de osificación, el médico puede pedir el codo contralateral comparativo"
+   ],
+   "view3d": {
+    "beam": "LAT_L",
+    "tilt": 0,
+    "focus": "codo"
+   },
+   "image": "rx-codo-lat-normal"
+  },
+  {
+   "id": "humero-ap",
+   "region": "msup",
+   "name": "Húmero AP",
+   "aka": "Brazo frente",
+   "indications": [
+    "Fracturas diafisarias del húmero",
+    "Lesiones óseas (tumores, osteomielitis)",
+    "Control de osteosíntesis"
+   ],
+   "receptor": "35 × 43 cm vertical; con parrilla si el espesor supera ≈ 10 cm",
+   "dfp": "100 cm",
+   "kv": "65–75",
+   "mas": "5–8 sin parrilla; 10–16 con parrilla",
+   "position": [
+    "De pie o en decúbito supino, brazo levemente separado del cuerpo",
+    "Mano en supinación, codo extendido",
+    "Epicóndilos paralelos al receptor",
+    "Incluir hombro y codo; rotar levemente el tronco hacia el lado afectado para apoyar el brazo"
+   ],
+   "centralRay": "Perpendicular, al punto medio del húmero",
+   "collimation": "A los bordes cutáneos del brazo, con ambas articulaciones",
+   "respiration": "Apnea",
+   "criteria": [
+    "Húmero completo, con articulaciones glenohumeral y del codo",
+    "Tubérculo mayor de perfil hacia lateral",
+    "Epicóndilos de perfil",
+    "Cabeza humeral y cavidad glenoidea visibles"
+   ],
+   "errors": [
+    {
+     "issue": "Articulación cortada",
+     "fix": "Receptor en diagonal o alejar el borde superior ≈ 2,5 cm por encima de la cabeza humeral"
+    },
+    {
+     "issue": "Húmero en rotación intermedia",
+     "fix": "Verificar los epicóndilos paralelos al receptor"
+    }
+   ],
+   "tips": [
+    "Trauma: no rotar el brazo. Hacer AP en posición neutra y la segunda incidencia con lateral transtorácica o con rayo horizontal",
+    "Efecto anódico: colocar el hombro (parte más gruesa) del lado del cátodo"
+   ],
+   "view3d": {
+    "beam": "AP",
+    "tilt": 0,
+    "focus": "brazo"
+   },
+   "image": null
+  },
+  {
+   "id": "humero-lat",
+   "region": "msup",
+   "name": "Húmero lateral",
+   "aka": "Perfil de brazo",
+   "indications": [
+    "Desplazamiento anteroposterior de fracturas del húmero",
+    "Lesiones óseas",
+    "Control de osteosíntesis"
+   ],
+   "receptor": "35 × 43 cm vertical; con parrilla si el espesor supera ≈ 10 cm",
+   "dfp": "100 cm",
+   "kv": "65–75",
+   "mas": "5–8 sin parrilla; 10–16 con parrilla",
+   "position": [
+    "De pie (de frente o de espaldas al estativo) o en decúbito supino",
+    "Rotar el brazo hacia adentro, codo flexionado 90°, mano sobre el abdomen o la cadera",
+    "Epicóndilos perpendiculares al receptor",
+    "Incluir hombro y codo"
+   ],
+   "centralRay": "Perpendicular, al punto medio del húmero",
+   "collimation": "A los bordes cutáneos del brazo, con ambas articulaciones",
+   "respiration": "Apnea",
+   "criteria": [
+    "Húmero completo con ambas articulaciones",
+    "Epicóndilos superpuestos",
+    "Tubérculo menor de perfil hacia medial",
+    "Tubérculo mayor superpuesto a la cabeza humeral"
+   ],
+   "errors": [
+    {
+     "issue": "Epicóndilos no superpuestos",
+     "fix": "Aumentar la rotación interna hasta dejarlos perpendiculares al receptor"
+    },
+    {
+     "issue": "Tercio proximal oculto por el tórax",
+     "fix": "Separar levemente el brazo del cuerpo"
+    }
+   ],
+   "tips": [
+    "Sospecha de fractura o luxación: no rotar. Usar lateral con rayo horizontal para los dos tercios distales y transtorácica para el tercio proximal"
+   ],
+   "view3d": {
+    "beam": "LAT_L",
+    "tilt": 0,
+    "focus": "brazo"
+   },
+   "image": null
+  },
+  {
+   "id": "hombro-ap-rot-ext",
+   "region": "msup",
+   "name": "Hombro AP en rotación externa",
+   "aka": "Hombro frente en rotación externa",
+   "indications": [
+    "Dolor de hombro no traumático: calcificaciones tendinosas, artrosis",
+    "Lesiones del húmero proximal",
+    "Solo si no hay sospecha de fractura o luxación"
+   ],
+   "receptor": "24 × 30 cm horizontal, con parrilla",
+   "dfp": "100 cm",
+   "kv": "70–80",
+   "mas": "10–20 (o CAE, cámara central)",
+   "position": [
+    "De pie o en decúbito supino, dorso contra el receptor; rotar levemente el tronco hacia el lado afectado para apoyar el hombro",
+    "Brazo levemente separado del cuerpo y rotado hacia afuera: mano en supinación",
+    "Epicóndilos paralelos al receptor"
+   ],
+   "centralRay": "Perpendicular, ≈ 2,5 cm por debajo de la apófisis coracoides",
+   "collimation": "Al hombro: arriba las partes blandas, incluyendo la mitad lateral de la clavícula, el húmero proximal y la escápula superior",
+   "respiration": "Apnea",
+   "criteria": [
+    "Tubérculo mayor (troquíter) de perfil en el borde lateral",
+    "Tubérculo menor superpuesto a la cabeza humeral",
+    "Húmero proximal, dos tercios laterales de la clavícula y escápula superior incluidos",
+    "Cabeza humeral parcialmente superpuesta a la glenoides (es lo esperado en la AP)",
+    "Trabécula y partes blandas visibles (para calcificaciones)"
+   ],
+   "errors": [
+    {
+     "issue": "Tubérculo mayor no perfilado",
+     "fix": "Completar la rotación externa: palma hacia adelante, epicóndilos paralelos al receptor"
+    },
+    {
+     "issue": "Centrado bajo, con corte de la articulación acromioclavicular",
+     "fix": "Ubicar la coracoides por palpación y centrar 2,5 cm por debajo"
+    }
+   ],
+   "tips": [
+    "Trauma: AP en posición neutra (palma contra el muslo) sin rotar el brazo, más perfil escapular en Y o axial",
+    "En equipos DR con CAE, cuidar que la cámara quede cubierta por el hombro y no por el pulmón"
+   ],
+   "view3d": {
+    "beam": "AP",
+    "tilt": 0,
+    "focus": "hombro"
+   },
+   "image": "rx-hombro-ap-normal"
+  },
+  {
+   "id": "hombro-ap-rot-int",
+   "region": "msup",
+   "name": "Hombro AP en rotación interna",
+   "aka": "Hombro frente en rotación interna",
+   "indications": [
+    "Calcificaciones del manguito y bursa en otra orientación",
+    "Lesiones del húmero proximal (defecto de Hill-Sachs)",
+    "Solo si no hay sospecha de fractura o luxación"
+   ],
+   "receptor": "24 × 30 cm horizontal, con parrilla",
+   "dfp": "100 cm",
+   "kv": "70–80",
+   "mas": "10–20 (o CAE)",
+   "position": [
+    "Misma posición que la AP en rotación externa",
+    "Rotar el brazo hacia adentro hasta apoyar el dorso de la mano sobre la cadera",
+    "Epicóndilos perpendiculares al receptor"
+   ],
+   "centralRay": "Perpendicular, ≈ 2,5 cm por debajo de la apófisis coracoides",
+   "collimation": "Al hombro, igual que en rotación externa",
+   "respiration": "Apnea",
+   "criteria": [
+    "Tubérculo menor (troquín) de perfil en el borde medial de la cabeza",
+    "Tubérculo mayor superpuesto a la cabeza humeral",
+    "El húmero proximal se ve de perfil",
+    "Clavícula lateral, acromion y escápula superior incluidos"
+   ],
+   "errors": [
+    {
+     "issue": "Rotación interna incompleta (aspecto neutro)",
+     "fix": "Llevar el dorso de la mano contra la cadera, con el codo algo flexionado"
+    },
+    {
+     "issue": "Tronco rotado para compensar",
+     "fix": "Mantener el dorso apoyado; la rotación debe ser del brazo, no del tórax"
+    }
+   ],
+   "tips": [
+    "Marcar en la placa «RE» o «RI» para que el informe no dependa de la interpretación de los tubérculos"
+   ],
+   "view3d": {
+    "beam": "AP",
+    "tilt": 0,
+    "focus": "hombro"
+   },
+   "image": null
+  },
+  {
+   "id": "hombro-grashey",
+   "region": "msup",
+   "name": "Hombro AP verdadera (Grashey)",
+   "aka": "AP oblicua de la cavidad glenoidea, AP verdadera de la escápula",
+   "indications": [
+    "Interlínea glenohumeral: artrosis, pinzamiento",
+    "Fracturas de la glenoides (Bankart óseo)",
+    "Luxación posterior, control de centrado de la cabeza"
+   ],
+   "receptor": "24 × 30 cm horizontal, con parrilla",
+   "dfp": "100 cm",
+   "kv": "70–80",
+   "mas": "10–20 (o CAE)",
+   "position": [
+    "De pie (preferible) o en decúbito supino",
+    "Rotar el cuerpo 35–45° hacia el lado afectado, hasta que la escápula quede paralela al receptor (oblicua posterior del lado de interés)",
+    "Brazo en posición neutra, levemente separado, codo flexionado y mano sobre el abdomen"
+   ],
+   "centralRay": "Perpendicular, a la articulación escapulohumeral: ≈ 5 cm por dentro y 5 cm por debajo del borde superolateral del hombro",
+   "collimation": "Estrecha a la articulación glenohumeral",
+   "respiration": "Apnea",
+   "criteria": [
+    "Cavidad glenoidea de perfil: bordes anterior y posterior superpuestos",
+    "Espacio articular glenohumeral abierto",
+    "Cabeza humeral sin superposición con la glenoides",
+    "Acromion y espacio subacromial visibles"
+   ],
+   "errors": [
+    {
+     "issue": "Interlínea cerrada, bordes glenoideos desdoblados",
+     "fix": "Ajustar la oblicuidad: más rotación en hombros redondeados o cifóticos, menos en decúbito"
+    },
+    {
+     "issue": "Centrado lateral, con el pulmón sobre la cámara del CAE",
+     "fix": "Centrar sobre la articulación, no sobre la cabeza humeral"
+    }
+   ],
+   "tips": [
+    "En decúbito suele requerirse menos rotación (≈ 35°) porque la escápula ya se apoya en la mesa",
+    "Palpar el borde de la escápula ayuda a estimar la rotación necesaria"
+   ],
+   "view3d": {
+    "beam": "OBL_RPO",
+    "tilt": 0,
+    "focus": "hombro"
+   },
+   "image": null
+  },
+  {
+   "id": "hombro-axial",
+   "region": "msup",
+   "name": "Hombro axial inferosuperior",
+   "aka": "Axilar de hombro (Lawrence)",
+   "indications": [
+    "Luxación glenohumeral anterior o posterior",
+    "Fracturas de la glenoides y de la cabeza humeral (Hill-Sachs)",
+    "Segunda incidencia ortogonal a la AP"
+   ],
+   "receptor": "18 × 24 cm horizontal, colocado en vertical sobre el hombro; sin parrilla (parrilla opcional en hombros gruesos)",
+   "dfp": "100 cm",
+   "kv": "65–75",
+   "mas": "8–12",
+   "position": [
+    "Decúbito supino, hombro elevado ≈ 5 cm sobre un apoyo para centrarlo en el receptor",
+    "Brazo en abducción de 90° (o la que tolere), en rotación externa, palma hacia arriba",
+    "Cabeza girada hacia el lado contrario",
+    "Receptor vertical apoyado sobre la parte superior del hombro, lo más cerca posible del cuello"
+   ],
+   "centralRay": "Horizontal, dirigido hacia medial 25–30° a través de la axila hacia la cabeza humeral (menos angulación si la abducción es menor de 90°)",
+   "collimation": "Estrecha al hombro",
+   "respiration": "Apnea",
+   "criteria": [
+    "Relación entre cabeza humeral y cavidad glenoidea claramente visible",
+    "Tubérculo menor de perfil hacia anterior",
+    "Apófisis coracoides proyectada hacia anterior",
+    "Acromion y extremo lateral de la clavícula proyectados a través de la cabeza humeral"
+   ],
+   "errors": [
+    {
+     "issue": "Glenoides cortada por el borde del receptor",
+     "fix": "Elevar el hombro sobre el apoyo y hundir el receptor contra el cuello"
+    },
+    {
+     "issue": "Cabeza y glenoides superpuestas",
+     "fix": "Aumentar la abducción si es posible, o ajustar la angulación medial"
+    }
+   ],
+   "tips": [
+    "Trauma con sospecha de luxación: no forzar la abducción; usar perfil escapular en Y o una axial con abducción mínima",
+    "Alternativa en paciente sentado: axial superoinferior con el receptor sobre la mesa bajo la axila"
+   ],
+   "view3d": {
+    "beam": "AXIAL_IS",
+    "tilt": 0,
+    "focus": "hombro"
+   },
+   "image": null
+  },
+  {
+   "id": "hombro-y-escapular",
+   "region": "msup",
+   "name": "Hombro: perfil escapular en Y",
+   "aka": "Y escapular, lateral de escápula, proyección transescapular",
+   "indications": [
+    "Luxación glenohumeral: sentido anterior o posterior",
+    "Fracturas de escápula y del húmero proximal",
+    "Trauma de hombro sin movilizar el brazo"
+   ],
+   "receptor": "24 × 30 cm vertical, con parrilla",
+   "dfp": "100 cm",
+   "kv": "75–85",
+   "mas": "15–25 (o CAE)",
+   "position": [
+    "De pie o sentado, de frente al estativo",
+    "Rotar el cuerpo 45–60° en oblicua anterior, con el hombro afectado contra el receptor",
+    "Palpar los bordes de la escápula y ajustar hasta que su cuerpo quede perpendicular al receptor",
+    "Brazo afectado colgando sin moverlo (en trauma)"
+   ],
+   "centralRay": "Perpendicular, a la articulación escapulohumeral (≈ 5–6 cm por debajo del borde superior del hombro), a través del borde medial de la escápula",
+   "collimation": "A la escápula y el húmero proximal",
+   "respiration": "Apnea",
+   "criteria": [
+    "Cuerpo de la escápula de perfil, sin superposición de costillas",
+    "Acromion y coracoides formando los brazos superiores de la «Y»",
+    "Cabeza humeral superpuesta al centro de la Y (glenoides) si no hay luxación",
+    "Húmero proximal incluido"
+   ],
+   "errors": [
+    {
+     "issue": "Escápula superpuesta a la parrilla costal",
+     "fix": "Ajustar la oblicuidad palpando los bordes medial y lateral de la escápula hasta superponerlos"
+    },
+    {
+     "issue": "Brazos de la Y asimétricos o cuerpo ensanchado",
+     "fix": "Corregir la rotación: suele faltar o sobrar entre 5 y 10°"
+    }
+   ],
+   "tips": [
+    "Luxación anterior: la cabeza queda por debajo de la coracoides; luxación posterior: por debajo del acromion",
+    "En decúbito (politrauma): oblicua posterior con el lado afectado elevado 45–60°, misma geometría"
+   ],
+   "view3d": {
+    "beam": "OBL_RAO",
+    "tilt": 0,
+    "focus": "hombro"
+   },
+   "image": null
+  },
+  {
+   "id": "hombro-transtoracica",
+   "region": "msup",
+   "name": "Húmero proximal: lateral transtorácica",
+   "aka": "Transtorácica de Lawrence",
+   "indications": [
+    "Fracturas del cuello quirúrgico y del tercio proximal del húmero",
+    "Trauma en el que no se puede rotar ni abducir el brazo"
+   ],
+   "receptor": "24 × 30 cm o 30 × 40 cm vertical, con parrilla",
+   "dfp": "100 cm",
+   "kv": "80–90",
+   "mas": "30–60",
+   "position": [
+    "De pie o en decúbito supino, lado afectado contra el receptor, brazo en posición neutra",
+    "Elevar el brazo sano por encima de la cabeza",
+    "Tórax en lateral verdadero, o con el hombro sano apenas adelantado para separar el húmero de la columna",
+    "Descender el hombro afectado si es posible"
+   ],
+   "centralRay": "Perpendicular, a través del tórax hacia el cuello quirúrgico del húmero afectado. Si no puede elevar el brazo sano o descender el hombro: 10–15° cefálico",
+   "collimation": "A la mitad proximal del húmero afectado",
+   "respiration": "Técnica respiratoria (respiración suave, 2–3 s, bajo mA) o inspiración profunda sostenida",
+   "criteria": [
+    "Mitad proximal del húmero de perfil, visible a través del tórax",
+    "Húmero proyectado entre la columna dorsal y el esternón",
+    "Hombro sano proyectado por encima, sin superponerse",
+    "Contornos de la cabeza humeral y la glenoides reconocibles"
+   ],
+   "errors": [
+    {
+     "issue": "Hombros superpuestos",
+     "fix": "Elevar más el brazo sano o angular 10–15° hacia cefálico"
+    },
+    {
+     "issue": "Húmero superpuesto a la columna",
+     "fix": "Rotar levemente el tórax, adelantando el hombro sano"
+    }
+   ],
+   "tips": [
+    "La inspiración profunda aumenta el contraste entre el pulmón y el húmero",
+    "Siempre que sea posible, preferir el perfil en Y o la axial: aportan más con menos dosis"
+   ],
+   "view3d": {
+    "beam": "LAT_R",
+    "tilt": 0,
+    "focus": "hombro"
+   },
+   "image": null
+  },
+  {
+   "id": "clavicula-ap",
+   "region": "msup",
+   "name": "Clavícula AP",
+   "aka": "Clavícula frente (o PA)",
+   "indications": [
+    "Fracturas de clavícula",
+    "Luxaciones acromioclaviculares y esternoclaviculares",
+    "Control de consolidación u osteosíntesis"
+   ],
+   "receptor": "24 × 30 cm horizontal, con parrilla",
+   "dfp": "100 cm",
+   "kv": "70–80",
+   "mas": "8–15 (o CAE)",
+   "position": [
+    "De pie o en decúbito supino, dorso contra el receptor, brazos a los costados",
+    "Sin rotación del tronco, mentón elevado y mirada al frente",
+    "Clavícula centrada en el receptor"
+   ],
+   "centralRay": "Perpendicular, al punto medio de la clavícula",
+   "collimation": "A la clavícula, incluyendo las articulaciones acromioclavicular y esternoclavicular",
+   "respiration": "Apnea al final de la inspiración (eleva las clavículas)",
+   "criteria": [
+    "Clavícula completa, con ambas articulaciones",
+    "Tercio medio superpuesto a la escápula y las primeras costillas (es lo esperado)",
+    "Sin rotación",
+    "Extremo acromial no sobreexpuesto"
+   ],
+   "errors": [
+    {
+     "issue": "Extremo acromial «quemado»",
+     "fix": "Ajustar la técnica o el procesado; en CAE, verificar la cámara seleccionada"
+    },
+    {
+     "issue": "Extremo esternal cortado",
+     "fix": "Centrar en el punto medio de la clavícula, no en el hombro"
+    }
+   ],
+   "tips": [
+    "La PA acerca la clavícula al receptor y mejora el detalle, si el paciente puede apoyar el pecho",
+    "En trauma se hace de pie o sentado siempre que se pueda: resulta menos doloroso que el decúbito"
+   ],
+   "view3d": {
+    "beam": "AP",
+    "tilt": 0,
+    "focus": "hombro"
+   },
+   "image": null
+  },
+  {
+   "id": "clavicula-axial",
+   "region": "msup",
+   "name": "Clavícula AP axial",
+   "aka": "Clavícula con angulación cefálica",
+   "indications": [
+    "Fracturas de clavícula: desplazamiento y cabalgamiento",
+    "Segunda incidencia obligada junto con la AP"
+   ],
+   "receptor": "24 × 30 cm horizontal, con parrilla",
+   "dfp": "100 cm",
+   "kv": "70–80",
+   "mas": "8–15 (o CAE)",
+   "position": [
+    "Misma posición que la AP: dorso contra el receptor, sin rotación",
+    "Mentón elevado para que no se superponga",
+    "Subir el receptor para compensar el desplazamiento de la imagen por la angulación"
+   ],
+   "centralRay": "Angulado 15–30° hacia cefálico, al punto medio de la clavícula (más angulación en pacientes delgados, menos en pacientes gruesos)",
+   "collimation": "A la clavícula, con ambas articulaciones",
+   "respiration": "Apnea al final de la inspiración",
+   "criteria": [
+    "Clavícula proyectada por encima de la escápula y de las costillas",
+    "Solo el extremo medial superpuesto a la primera y segunda costillas",
+    "Clavícula completa, de aspecto más horizontal",
+    "Sin rotación"
+   ],
+   "errors": [
+    {
+     "issue": "Clavícula todavía superpuesta a la escápula y las costillas",
+     "fix": "Aumentar la angulación cefálica"
+    },
+    {
+     "issue": "Clavícula fuera del receptor",
+     "fix": "Elevar el receptor al angular el tubo"
+    }
+   ],
+   "tips": [
+    "En PA la angulación se invierte: 15–30° caudal"
+   ],
+   "view3d": {
+    "beam": "AP",
+    "tilt": 20,
+    "focus": "hombro"
+   },
+   "image": null
+  },
+  {
+   "id": "escapula-ap",
+   "region": "msup",
+   "name": "Escápula AP",
+   "aka": "Omóplato frente",
+   "indications": [
+    "Fracturas del cuerpo, cuello y apófisis de la escápula",
+    "Lesiones óseas escapulares"
+   ],
+   "receptor": "24 × 30 cm vertical, con parrilla",
+   "dfp": "100 cm",
+   "kv": "70–80",
+   "mas": "10–20 (o CAE)",
+   "position": [
+    "De pie o en decúbito supino, dorso contra el receptor, sin rotar el tronco",
+    "Brazo en abducción de 90° con la mano en supinación (o la mano detrás de la nuca), si el paciente lo tolera",
+    "Escápula centrada en el receptor"
+   ],
+   "centralRay": "Perpendicular, al centro de la escápula: ≈ 5 cm por debajo de la apófisis coracoides y ≈ 5 cm por dentro del borde lateral del paciente",
+   "collimation": "A los cuatro bordes de la escápula",
+   "respiration": "Técnica respiratoria (respiración suave, 2–3 s) o apnea",
+   "criteria": [
+    "Escápula completa, del acromion al ángulo inferior",
+    "Borde lateral libre de superposición costal",
+    "Mitad medial vista a través de las costillas y el pulmón",
+    "Costillas y trama pulmonar borroneadas si se usó técnica respiratoria"
+   ],
+   "errors": [
+    {
+     "issue": "Borde lateral superpuesto a las costillas",
+     "fix": "Aumentar la abducción del brazo, que desplaza la escápula hacia afuera"
+    },
+    {
+     "issue": "Ángulo inferior cortado",
+     "fix": "Receptor vertical y centrado 5 cm por debajo de la coracoides"
+    }
+   ],
+   "tips": [
+    "La segunda incidencia es el perfil de escápula (misma geometría que la Y escapular)",
+    "Trauma: no forzar la abducción; hacer la AP con el brazo en la posición que tolere"
+   ],
+   "view3d": {
+    "beam": "AP",
+    "tilt": 0,
+    "focus": "hombro"
+   },
+   "image": null
+  },
+  {
+   "id": "acromioclavicular",
+   "region": "msup",
+   "name": "Articulaciones acromioclaviculares AP bilateral",
+   "aka": "Acromioclaviculares comparativas, con y sin carga",
+   "indications": [
+    "Luxación o subluxación acromioclavicular",
+    "Comparación de la distancia coracoclavicular entre ambos lados"
+   ],
+   "receptor": "35 × 43 cm horizontal (o dos receptores de 18 × 24 cm en pacientes de hombros anchos); con parrilla si el espesor supera ≈ 10–12 cm",
+   "dfp": "180 cm",
+   "kv": "65–75",
+   "mas": "8–15",
+   "position": [
+    "De pie, dorso contra el estativo, brazos colgando, peso repartido en ambos pies",
+    "Sin rotación, mirada al frente",
+    "Primera toma sin carga; segunda toma con peso de 2–5 kg colgado de cada muñeca con correas (no sostenido con la mano)",
+    "Borde superior del receptor ≈ 5 cm por encima de los hombros"
+   ],
+   "centralRay": "Perpendicular (horizontal), en la línea media ≈ 2,5 cm por encima de la escotadura yugular",
+   "collimation": "Horizontal y estrecha, incluyendo ambas articulaciones acromioclaviculares",
+   "respiration": "Apnea",
+   "criteria": [
+    "Ambas articulaciones acromioclaviculares en la misma imagen (o en dos tomas idénticas)",
+    "Sin rotación: esternoclaviculares simétricas",
+    "Articulaciones no sobreexpuestas",
+    "Marcadores de lado y de «con carga» / «sin carga»"
+   ],
+   "errors": [
+    {
+     "issue": "El paciente sostiene las pesas con las manos",
+     "fix": "Colgarlas de las muñecas: al sujetarlas, la contracción muscular puede enmascarar la separación"
+    },
+    {
+     "issue": "Articulaciones sobreexpuestas",
+     "fix": "Bajar la técnica respecto de la del hombro: es una zona de poco espesor"
+    }
+   ],
+   "tips": [
+    "Descartar primero fractura con la toma sin carga; con fractura de clavícula no se hace la toma con peso",
+    "La distancia de 180 cm permite incluir ambos hombros con menor divergencia del haz"
+   ],
+   "view3d": {
+    "beam": "AP",
+    "tilt": 0,
+    "focus": "hombro"
+   },
+   "image": null
+  },
+  {
+   "id": "pie-ap",
+   "region": "minf",
+   "name": "Pie AP (dorsoplantar)",
+   "aka": "Pie frente",
+   "indications": [
+    "Fracturas de metatarsianos y falanges",
+    "Lesión de Lisfranc (tarsometatarsiana)",
+    "Cuerpo extraño, artropatías, deformidades"
+   ],
+   "receptor": "24 × 30 cm vertical, sin parrilla",
+   "dfp": "100 cm",
+   "kv": "55–65",
+   "mas": "2–4",
+   "position": [
+    "Decúbito supino o sentado sobre la mesa, rodilla flexionada",
+    "Planta del pie apoyada de lleno sobre el receptor",
+    "Eje largo del pie alineado con el eje del receptor, sin rotación"
+   ],
+   "centralRay": "Angulado 10° hacia el talón (perpendicular a los metatarsianos), a la base del tercer metatarsiano",
+   "collimation": "A los bordes cutáneos del pie, de los dedos al tarso",
+   "respiration": "No aplica",
+   "criteria": [
+    "Desde las falanges hasta el tarso (escafoides, cuñas y cuboides)",
+    "Sin rotación: separación similar entre el 2.º y el 5.º metatarsiano, con las bases superpuestas entre sí",
+    "Interlínea entre la primera y la segunda cuña abierta",
+    "Articulaciones metatarsofalángicas abiertas",
+    "Densidad homogénea de los dedos al tarso"
+   ],
+   "errors": [
+    {
+     "issue": "Tarso subexpuesto y dedos sobreexpuestos",
+     "fix": "Usar filtro en cuña o colocar los dedos del lado del ánodo; ajustar el procesado"
+    },
+    {
+     "issue": "Articulaciones tarsometatarsianas cerradas",
+     "fix": "Aplicar los 10° hacia el talón; en pie cavo, hasta 15°"
+    }
+   ],
+   "tips": [
+    "Pie en carga (de pie, bilateral): para valorar arcos y alineación, rayo 15° hacia el talón centrado entre ambos pies",
+    "Cuerpo extraño: bajar el kV y marcar el punto de entrada"
+   ],
+   "view3d": {
+    "beam": "AXIAL_SI",
+    "tilt": 0,
+    "focus": "pie"
+   },
+   "image": "rx-pie-normal"
+  },
+  {
+   "id": "pie-oblicuo",
+   "region": "minf",
+   "name": "Pie oblicuo (rotación medial)",
+   "aka": "Pie oblicuo interno, tres cuartos de pie",
+   "indications": [
+    "Fracturas de metatarsianos (base del 5.º)",
+    "Articulaciones del tarso lateral, cuboides",
+    "Complemento de rutina del pie AP"
+   ],
+   "receptor": "24 × 30 cm vertical, sin parrilla",
+   "dfp": "100 cm",
+   "kv": "55–65",
+   "mas": "2–4",
+   "position": [
+    "Supino o sentado, rodilla flexionada, planta apoyada",
+    "Rotar el pie y la pierna hacia medial hasta que la planta forme 30–40° con el receptor (borde lateral elevado)",
+    "Sostener con una cuña radiotransparente"
+   ],
+   "centralRay": "Perpendicular, a la base del tercer metatarsiano",
+   "collimation": "A los bordes cutáneos del pie",
+   "respiration": "No aplica",
+   "criteria": [
+    "Metatarsianos 3.º a 5.º libres de superposición; 1.º y 2.º superpuestos en sus bases",
+    "Tuberosidad de la base del 5.º metatarsiano de perfil",
+    "Cuboides de perfil, con las interlíneas que lo rodean abiertas",
+    "Seno del tarso visible",
+    "Todo el pie incluido"
+   ],
+   "errors": [
+    {
+     "issue": "Metatarsianos laterales superpuestos (poca rotación)",
+     "fix": "Aumentar la oblicuidad hasta 30–40°"
+    },
+    {
+     "issue": "Exceso de rotación (aspecto de lateral)",
+     "fix": "Reducir: 30° en pie de arco alto, 40° en pie plano"
+    }
+   ],
+   "tips": [
+    "La oblicua lateral (rotación externa de 30°) se reserva para el 1.º y 2.º metatarsianos y las cuñas mediales"
+   ],
+   "view3d": {
+    "beam": "AXIAL_SI",
+    "tilt": 0,
+    "focus": "pie"
+   },
+   "image": null
+  },
+  {
+   "id": "pie-lat",
+   "region": "minf",
+   "name": "Pie lateral",
+   "aka": "Perfil de pie (mediolateral)",
+   "indications": [
+    "Fracturas y luxaciones del tarso y metatarso",
+    "Cuerpo extraño: localización",
+    "Valoración del arco longitudinal (en carga)"
+   ],
+   "receptor": "24 × 30 cm horizontal (según el largo del pie), sin parrilla",
+   "dfp": "100 cm",
+   "kv": "55–65",
+   "mas": "3–5",
+   "position": [
+    "Decúbito lateral sobre el lado afectado, borde lateral del pie apoyado; rodilla flexionada ≈ 45°",
+    "Pierna sana por detrás, para no rotar la pelvis",
+    "Pie en dorsiflexión de 90°; planta perpendicular al receptor",
+    "Elevar la rodilla con un apoyo si hace falta para que el pie quede en perfil verdadero"
+   ],
+   "centralRay": "Perpendicular, a la cuña medial (a nivel de la base del tercer metatarsiano)",
+   "collimation": "Todo el pie y ≈ 2,5 cm por encima de los maléolos",
+   "respiration": "No aplica",
+   "criteria": [
+    "Todo el pie y el extremo distal de tibia y peroné incluidos",
+    "Articulación tibioastragalina abierta; cúpulas del astrágalo superpuestas",
+    "Peroné distal superpuesto a la mitad posterior de la tibia",
+    "Metatarsianos casi superpuestos"
+   ],
+   "errors": [
+    {
+     "issue": "Cúpulas astragalinas desdobladas",
+     "fix": "Corregir la rotación del pie y el paralelismo de la planta, elevando o descendiendo la rodilla"
+    },
+    {
+     "issue": "Pie en equino",
+     "fix": "Dorsiflexión hasta 90° si el paciente lo tolera"
+    }
+   ],
+   "tips": [
+    "Pie lateral en carga: de pie sobre un banco, receptor vertical entre ambos pies, rayo horizontal a la base del 3.er metatarsiano",
+    "Trauma: lateromedial con rayo horizontal, sin girar al paciente"
+   ],
+   "view3d": {
+    "beam": "LAT_R",
+    "tilt": 0,
+    "focus": "pie"
+   },
+   "image": null
+  },
+  {
+   "id": "calcaneo-axial",
+   "region": "minf",
+   "name": "Calcáneo axial (plantodorsal)",
+   "aka": "Axial de calcáneo, tangencial de talón",
+   "indications": [
+    "Fracturas del calcáneo (caída de altura)",
+    "Compromiso de la articulación subastragalina y del sustentaculum tali"
+   ],
+   "receptor": "18 × 24 cm vertical, sin parrilla",
+   "dfp": "100 cm",
+   "kv": "65–75",
+   "mas": "4–6",
+   "position": [
+    "Decúbito supino o sentado, pierna extendida, talón apoyado sobre el receptor",
+    "Dorsiflexión del pie hasta que la planta quede perpendicular al receptor; el paciente tracciona con una venda pasada por el antepié",
+    "Sin rotación de la pierna"
+   ],
+   "centralRay": "Angulado 40° hacia cefálico respecto del eje largo del pie, entrando por la base del tercer metatarsiano y saliendo inmediatamente distal al maléolo lateral",
+   "collimation": "Estrecha al calcáneo",
+   "respiration": "No aplica",
+   "criteria": [
+    "Calcáneo completo, desde la tuberosidad hasta la articulación astragalocalcánea",
+    "Sustentaculum tali de perfil hacia medial",
+    "Sin rotación: no se ven el 1.º ni el 5.º metatarsiano a los lados",
+    "Calcáneo sin acortamiento ni elongación excesiva",
+    "Penetración suficiente para ver la articulación subastragalina"
+   ],
+   "errors": [
+    {
+     "issue": "Calcáneo acortado",
+     "fix": "Falta dorsiflexión o angulación: llevar la planta a la vertical o aumentar el ángulo"
+    },
+    {
+     "issue": "Articulación subastragalina subexpuesta",
+     "fix": "Subir el kV: el espesor es mucho mayor que en el resto del pie"
+    }
+   ],
+   "tips": [
+    "Trauma por caída de altura: suele ser bilateral y asociarse a fractura dorsolumbar; avisar si el paciente refiere dolor de espalda",
+    "Si no tolera la dorsiflexión, compensar aumentando la angulación del rayo"
+   ],
+   "view3d": {
+    "beam": "AP",
+    "tilt": 40,
+    "focus": "pie"
+   },
+   "image": null
+  },
+  {
+   "id": "calcaneo-lat",
+   "region": "minf",
+   "name": "Calcáneo lateral",
+   "aka": "Perfil de calcáneo",
+   "indications": [
+    "Fracturas del calcáneo (ángulo de Böhler)",
+    "Espolón calcáneo, entesopatías",
+    "Lesiones óseas"
+   ],
+   "receptor": "18 × 24 cm, sin parrilla",
+   "dfp": "100 cm",
+   "kv": "60–70",
+   "mas": "3–5",
+   "position": [
+    "Decúbito lateral sobre el lado afectado, borde lateral del pie apoyado",
+    "Pie en dorsiflexión de 90°, planta perpendicular al receptor",
+    "Apoyo bajo la rodilla para lograr el perfil verdadero"
+   ],
+   "centralRay": "Perpendicular, ≈ 2,5 cm por debajo del maléolo medial",
+   "collimation": "Calcáneo, astrágalo y articulación del tobillo; hacia adelante hasta la base del 5.º metatarsiano",
+   "respiration": "No aplica",
+   "criteria": [
+    "Calcáneo completo de perfil, con astrágalo y tibia y peroné distales",
+    "Articulación subastragalina y seno del tarso visibles",
+    "Cúpulas astragalinas superpuestas; peroné sobre la mitad posterior de la tibia",
+    "Trabécula del calcáneo nítida"
+   ],
+   "errors": [
+    {
+     "issue": "Rotación con seno del tarso cerrado",
+     "fix": "Ajustar el perfil con el apoyo de la rodilla"
+    },
+    {
+     "issue": "Centrado en el tobillo, con el calcáneo cortado por detrás",
+     "fix": "Centrar 2,5 cm por debajo del maléolo medial"
+    }
+   ],
+   "tips": [
+    "Con frecuencia se piden ambos calcáneos comparativos"
+   ],
+   "view3d": {
+    "beam": "LAT_R",
+    "tilt": 0,
+    "focus": "pie"
+   },
+   "image": null
+  },
+  {
+   "id": "tobillo-ap",
+   "region": "minf",
+   "name": "Tobillo AP",
+   "aka": "Tobillo frente",
+   "indications": [
+    "Fracturas maleolares y de la tibia distal",
+    "Esguinces con sospecha de lesión ósea",
+    "Artropatías"
+   ],
+   "receptor": "24 × 30 cm vertical (puede dividirse), sin parrilla",
+   "dfp": "100 cm",
+   "kv": "55–65",
+   "mas": "3–5",
+   "position": [
+    "Decúbito supino o sentado, pierna extendida, talón apoyado",
+    "Pie en dorsiflexión de 90°",
+    "Pie vertical, sin rotación de la pierna: no forzar que la línea intermaleolar quede paralela al receptor"
+   ],
+   "centralRay": "Perpendicular, al punto medio entre ambos maléolos",
+   "collimation": "Tercio distal de tibia y peroné, hasta la mitad proximal de los metatarsianos",
+   "respiration": "No aplica",
+   "criteria": [
+    "Tibia y peroné distales, astrágalo y maléolos incluidos",
+    "Interlínea medial de la mortaja abierta; la lateral cerrada, por la superposición del peroné con el astrágalo",
+    "Superposición normal del peroné distal sobre la tibia",
+    "Cúpula astragalina nítida"
+   ],
+   "errors": [
+    {
+     "issue": "Rotación interna involuntaria: imagen intermedia entre AP y mortaja",
+     "fix": "Mantener el pie vertical, con el eje del pie perpendicular al receptor"
+    },
+    {
+     "issue": "Pie en equino con el calcáneo sobre el maléolo lateral",
+     "fix": "Dorsiflexión hasta 90° con venda o apoyo"
+    }
+   ],
+   "tips": [
+    "En esguinces dolorosos, incluir la base del 5.º metatarsiano en la lateral o la oblicua: es un sitio frecuente de fractura asociada",
+    "Con férula o yeso, ajustar la técnica y aceptar la posición"
+   ],
+   "view3d": {
+    "beam": "AP",
+    "tilt": 0,
+    "focus": "tobillo"
+   },
+   "image": "rx-tobillo-ap-normal"
+  },
+  {
+   "id": "tobillo-mortaja",
+   "region": "minf",
+   "name": "Tobillo AP de la mortaja",
+   "aka": "Mortaja, AP con rotación interna de 15–20°",
+   "indications": [
+    "Valoración de la mortaja tibioperoneoastragalina",
+    "Fracturas maleolares, lesión de la sindesmosis",
+    "Lesiones osteocondrales de la cúpula astragalina"
+   ],
+   "receptor": "24 × 30 cm vertical (puede dividirse), sin parrilla",
+   "dfp": "100 cm",
+   "kv": "55–65",
+   "mas": "3–5",
+   "position": [
+    "Supino o sentado, pierna extendida, pie en dorsiflexión de 90°",
+    "Rotar toda la pierna y el pie 15–20° hacia medial, hasta que la línea intermaleolar quede paralela al receptor",
+    "La rotación sale de la cadera: no girar solo el pie"
+   ],
+   "centralRay": "Perpendicular, al punto medio entre ambos maléolos",
+   "collimation": "Tercio distal de tibia y peroné, hasta la mitad proximal de los metatarsianos",
+   "respiration": "No aplica",
+   "criteria": [
+    "Los tres lados de la mortaja abiertos y de espesor uniforme",
+    "Maléolos de perfil",
+    "Mínima superposición tibioperonea distal",
+    "Cúpula astragalina sin superposiciones"
+   ],
+   "errors": [
+    {
+     "issue": "Interlínea lateral cerrada",
+     "fix": "Falta rotación interna: llegar a 15–20°"
+    },
+    {
+     "issue": "Interlínea medial cerrada y peroné superpuesto por detrás",
+     "fix": "Exceso de rotación (se acerca a la oblicua de 45°): reducir"
+    }
+   ],
+   "tips": [
+    "La oblicua de 45° de rotación interna es otra proyección: muestra la articulación tibioperonea distal y el maléolo lateral"
+   ],
+   "view3d": {
+    "beam": "AP",
+    "tilt": 0,
+    "focus": "tobillo"
+   },
+   "image": null
+  },
+  {
+   "id": "tobillo-lat",
+   "region": "minf",
+   "name": "Tobillo lateral",
+   "aka": "Perfil de tobillo (mediolateral)",
+   "indications": [
+    "Fracturas maleolares y del maléolo posterior",
+    "Derrame articular, luxaciones",
+    "Complemento obligado de la AP"
+   ],
+   "receptor": "24 × 30 cm vertical (puede dividirse), sin parrilla",
+   "dfp": "100 cm",
+   "kv": "55–65",
+   "mas": "3–5",
+   "position": [
+    "Decúbito lateral sobre el lado afectado, maléolo lateral apoyado",
+    "Pie en dorsiflexión de 90°, planta perpendicular al receptor",
+    "Apoyo bajo la rodilla para que la pierna quede paralela a la mesa"
+   ],
+   "centralRay": "Perpendicular, al maléolo medial",
+   "collimation": "Tercio distal de tibia y peroné, calcáneo y base del 5.º metatarsiano",
+   "respiration": "No aplica",
+   "criteria": [
+    "Peroné distal superpuesto a la mitad posterior de la tibia",
+    "Cúpulas astragalinas superpuestas; articulación tibioastragalina abierta",
+    "Calcáneo, astrágalo y base del 5.º metatarsiano incluidos",
+    "Partes blandas visibles (almohadillas grasas)"
+   ],
+   "errors": [
+    {
+     "issue": "Peroné proyectado por detrás de la tibia o muy por delante (rotación)",
+     "fix": "Ajustar la rotación de la pierna: talón y antepié a la misma altura respecto de la mesa"
+    },
+    {
+     "issue": "Cúpulas del astrágalo desdobladas",
+     "fix": "Elevar la rodilla o el antepié hasta que el eje de la pierna quede paralelo al receptor"
+    }
+   ],
+   "tips": [
+    "Trauma: lateromedial con rayo horizontal, sin girar al paciente"
+   ],
+   "view3d": {
+    "beam": "LAT_R",
+    "tilt": 0,
+    "focus": "tobillo"
+   },
+   "image": "rx-tobillo-lat-normal"
+  },
+  {
+   "id": "pierna-ap",
+   "region": "minf",
+   "name": "Pierna AP",
+   "aka": "Tibia y peroné frente",
+   "indications": [
+    "Fracturas de tibia y peroné",
+    "Lesiones óseas, osteomielitis",
+    "Control de osteosíntesis"
+   ],
+   "receptor": "35 × 43 cm vertical (en diagonal si hace falta), sin parrilla",
+   "dfp": "100 cm (hasta 110–120 cm para incluir ambas articulaciones)",
+   "kv": "60–70",
+   "mas": "3–6",
+   "position": [
+    "Decúbito supino, pierna extendida",
+    "Rotar levemente la pierna hacia medial hasta que los cóndilos femorales queden paralelos al receptor; pie en dorsiflexión",
+    "Incluir rodilla y tobillo, con 3–5 cm de margen en cada extremo"
+   ],
+   "centralRay": "Perpendicular, al punto medio de la pierna",
+   "collimation": "A los bordes cutáneos, con ambas articulaciones",
+   "respiration": "No aplica",
+   "criteria": [
+    "Tibia y peroné completos, con rodilla y tobillo",
+    "Sin rotación: cóndilos simétricos, leve superposición tibioperonea proximal y distal",
+    "Densidad homogénea en toda la pierna",
+    "Trabécula y corticales nítidas"
+   ],
+   "errors": [
+    {
+     "issue": "Articulación cortada por la divergencia del haz",
+     "fix": "Usar la diagonal del receptor, aumentar la distancia o hacer una segunda placa de la articulación más cercana a la lesión"
+    },
+    {
+     "issue": "Rodilla subexpuesta y tobillo sobreexpuesto",
+     "fix": "Efecto anódico: rodilla del lado del cátodo"
+    }
+   ],
+   "tips": [
+    "Una fractura del tercio distal de la tibia puede asociarse a fractura del peroné proximal: incluir siempre las dos articulaciones"
+   ],
+   "view3d": {
+    "beam": "AP",
+    "tilt": 0,
+    "focus": "pierna"
+   },
+   "image": null
+  },
+  {
+   "id": "pierna-lat",
+   "region": "minf",
+   "name": "Pierna lateral",
+   "aka": "Tibia y peroné perfil (mediolateral)",
+   "indications": [
+    "Desplazamiento anteroposterior de fracturas de tibia y peroné",
+    "Lesiones óseas",
+    "Control de osteosíntesis"
+   ],
+   "receptor": "35 × 43 cm vertical (en diagonal si hace falta), sin parrilla",
+   "dfp": "100 cm (hasta 110–120 cm para incluir ambas articulaciones)",
+   "kv": "60–70",
+   "mas": "3–6",
+   "position": [
+    "Decúbito lateral sobre el lado afectado, rodilla flexionada ≈ 45°",
+    "Pierna sana por detrás de la afectada",
+    "Rótula perpendicular al receptor: perfil verdadero de la pierna",
+    "Incluir rodilla y tobillo"
+   ],
+   "centralRay": "Perpendicular, al punto medio de la pierna",
+   "collimation": "A los bordes cutáneos, con ambas articulaciones",
+   "respiration": "No aplica",
+   "criteria": [
+    "Tibia y peroné completos, con ambas articulaciones",
+    "Tuberosidad tibial de perfil",
+    "Peroné distal superpuesto a la mitad posterior de la tibia; cabeza del peroné parcialmente superpuesta a la tibia",
+    "Cóndilos femorales superpuestos"
+   ],
+   "errors": [
+    {
+     "issue": "Peroné completamente separado o completamente oculto por la tibia",
+     "fix": "Corregir la rotación: rótula perpendicular al receptor"
+    },
+    {
+     "issue": "Una articulación fuera del campo",
+     "fix": "Receptor en diagonal o segunda placa"
+    }
+   ],
+   "tips": [
+    "Trauma: lateral con rayo horizontal, receptor vertical entre ambas piernas, sin mover el miembro"
+   ],
+   "view3d": {
+    "beam": "LAT_R",
+    "tilt": 0,
+    "focus": "pierna"
+   },
+   "image": null
+  },
+  {
+   "id": "rodilla-ap",
+   "region": "minf",
+   "name": "Rodilla AP",
+   "aka": "Rodilla frente",
+   "indications": [
+    "Fracturas de platillos tibiales, cóndilos y rótula",
+    "Gonartrosis",
+    "Lesiones óseas, cuerpos libres"
+   ],
+   "receptor": "24 × 30 cm vertical; sin parrilla hasta ≈ 10 cm de espesor, con parrilla por encima",
+   "dfp": "100 cm",
+   "kv": "65–75",
+   "mas": "5–8 sin parrilla; 8–12 con parrilla",
+   "position": [
+    "Decúbito supino, pierna extendida, sin rotación de la pelvis",
+    "Rotar la pierna 3–5° hacia medial hasta que la línea interepicondílea quede paralela al receptor",
+    "Rótula centrada entre los cóndilos"
+   ],
+   "centralRay": "Dirigido ≈ 1,25 cm por debajo del vértice de la rótula. Angulación según el espesor entre la EIAS y la mesa: menos de 19 cm, 3–5° caudal; 19–24 cm, perpendicular; más de 24 cm, 3–5° cefálico",
+   "collimation": "Tercio distal del fémur y tercio proximal de tibia y peroné, a los bordes cutáneos",
+   "respiration": "No aplica",
+   "criteria": [
+    "Interlínea femorotibial abierta y simétrica",
+    "Sin rotación: cóndilos femorales y tibiales simétricos, rótula centrada",
+    "Cabeza del peroné con leve superposición sobre la tibia",
+    "Espinas tibiales centradas en la escotadura intercondílea",
+    "Trabécula nítida; rótula visible a través del fémur"
+   ],
+   "errors": [
+    {
+     "issue": "Interlínea articular cerrada",
+     "fix": "Ajustar la angulación del rayo según el espesor del paciente"
+    },
+    {
+     "issue": "Cabeza del peroné totalmente oculta o totalmente libre (rotación)",
+     "fix": "Rotación externa oculta el peroné; rotación interna excesiva lo libera: corregir a 3–5° de rotación medial"
+    }
+   ],
+   "tips": [
+    "Gonartrosis: rodillas AP en carga (de pie, bilateral, rayo horizontal) para valorar el pinzamiento real",
+    "Trauma: no forzar la extensión; AP en la posición que tolere, con rayo perpendicular a la tibia"
+   ],
+   "view3d": {
+    "beam": "AP",
+    "tilt": 0,
+    "focus": "rodilla"
+   },
+   "image": "rx-rodilla-ap-normal"
+  },
+  {
+   "id": "rodilla-lat",
+   "region": "minf",
+   "name": "Rodilla lateral",
+   "aka": "Perfil de rodilla (mediolateral)",
+   "indications": [
+    "Fracturas de rótula, derrame articular",
+    "Luxaciones, lesiones de la tuberosidad tibial (Osgood-Schlatter)",
+    "Complemento obligado de la AP"
+   ],
+   "receptor": "24 × 30 cm vertical; parrilla según el espesor",
+   "dfp": "100 cm",
+   "kv": "65–75",
+   "mas": "5–8 sin parrilla; 8–12 con parrilla",
+   "position": [
+    "Decúbito lateral sobre el lado afectado; pierna sana por delante o por detrás, sin rotar la pelvis",
+    "Rodilla flexionada 20–30°",
+    "Rótula perpendicular al receptor; apoyo bajo el tobillo si la pelvis es ancha"
+   ],
+   "centralRay": "Angulado 5–7° hacia cefálico, ≈ 2,5 cm distal al epicóndilo medial",
+   "collimation": "Tercio distal del fémur y tercio proximal de la pierna, con la rótula y las partes blandas anteriores",
+   "respiration": "No aplica",
+   "criteria": [
+    "Cóndilos femorales superpuestos",
+    "Articulación femororrotuliana abierta, rótula de perfil",
+    "Interlínea femorotibial abierta",
+    "Cabeza del peroné levemente superpuesta a la tibia",
+    "Partes blandas suprarrotulianas visibles (derrame)"
+   ],
+   "errors": [
+    {
+     "issue": "Cóndilos desdoblados en sentido anteroposterior (rotación)",
+     "fix": "Si el cóndilo medial (el del tubérculo aductor) queda atrás, rotar la rótula hacia la mesa; si queda adelante, alejarla"
+    },
+    {
+     "issue": "Cóndilos desdoblados en sentido vertical",
+     "fix": "Ajustar la angulación cefálica (5–7°; algo más en pelvis ancha y fémur corto)"
+    },
+    {
+     "issue": "Flexión excesiva, con la rótula hundida en el surco",
+     "fix": "Limitar la flexión a 20–30°"
+    }
+   ],
+   "tips": [
+    "Trauma con sospecha de fractura: lateral con rayo horizontal y rodilla extendida; permite ver el nivel grasa-líquido (lipohemartrosis)",
+    "Con sospecha de fractura de rótula no flexionar más de 10°"
+   ],
+   "view3d": {
+    "beam": "LAT_R",
+    "tilt": 5,
+    "focus": "rodilla"
+   },
+   "image": "rx-rodilla-lat-normal"
+  },
+  {
+   "id": "rotula-axial",
+   "region": "minf",
+   "name": "Rótula axial (Merchant / «sunrise»)",
+   "aka": "Axial de rótula, tangencial femororrotuliana, proyección del amanecer (Settegast)",
+   "indications": [
+    "Subluxación o inestabilidad rotuliana",
+    "Artrosis femororrotuliana, condromalacia",
+    "Fracturas verticales de rótula"
+   ],
+   "receptor": "24 × 30 cm horizontal (bilateral) o 18 × 24 cm (unilateral), sin parrilla",
+   "dfp": "120–180 cm en Merchant; 100 cm en Settegast",
+   "kv": "65–75",
+   "mas": "4–8",
+   "position": [
+    "Merchant (bilateral): decúbito supino, rodillas flexionadas 40° sobre el extremo de la mesa, apoyadas en un soporte, cuádriceps relajado",
+    "Piernas juntas, pies sujetos, rótulas mirando al techo",
+    "Receptor apoyado de canto sobre las piernas, ≈ 30 cm por debajo de las rodillas, perpendicular al rayo",
+    "Settegast («sunrise»): decúbito prono, rodilla flexionada 90° o más, sostenida con una venda; receptor bajo la rodilla"
+   ],
+   "centralRay": "Merchant: 30° caudal respecto de la horizontal (30° con el eje de los fémures), al punto medio entre ambas rótulas. Settegast: 15–20° cefálico respecto del eje de la pierna, tangencial a la articulación femororrotuliana",
+   "collimation": "Estrecha a las rótulas y la tróclea femoral",
+   "respiration": "No aplica",
+   "criteria": [
+    "Espacio femororrotuliano abierto",
+    "Rótula de perfil axial, con sus facetas medial y lateral",
+    "Surco intercondíleo (tróclea) visible, cóndilos anteriores definidos",
+    "En Merchant: ambas rodillas simétricas, sin rotación"
+   ],
+   "errors": [
+    {
+     "issue": "Rótula superpuesta al fémur",
+     "fix": "Ajustar el ángulo del rayo hasta dejarlo tangencial a la articulación"
+    },
+    {
+     "issue": "Rótula subluxada «falsa» por contracción del cuádriceps o rotación de las piernas",
+     "fix": "Relajar el cuádriceps y sujetar las piernas juntas, en posición neutra"
+    }
+   ],
+   "tips": [
+    "Con sospecha de fractura transversa de rótula está contraindicada la flexión forzada (Settegast): hacer primero la lateral",
+    "Merchant reproduce mejor la subluxación porque la flexión es baja y el cuádriceps está relajado"
+   ],
+   "view3d": {
+    "beam": "AXIAL_SI",
+    "tilt": 0,
+    "focus": "rodilla"
+   },
+   "image": null
+  },
+  {
+   "id": "rodilla-tunel",
+   "region": "minf",
+   "name": "Rodilla: túnel intercondíleo (PA axial)",
+   "aka": "Proyección de túnel, escotadura intercondílea (Camp-Coventry; Holmblad)",
+   "indications": [
+    "Cuerpos libres intraarticulares",
+    "Osteocondritis disecante",
+    "Fracturas de las espinas tibiales, estrechamiento de la escotadura"
+   ],
+   "receptor": "18 × 24 cm o 24 × 30 cm vertical; parrilla según el espesor",
+   "dfp": "100 cm",
+   "kv": "65–75",
+   "mas": "6–10",
+   "position": [
+    "Camp-Coventry: decúbito prono, rodilla flexionada 40–50°, pie apoyado sobre un soporte",
+    "Fémur apoyado en la mesa, sin rotación",
+    "Receptor bajo la rodilla, centrado en la interlínea"
+   ],
+   "centralRay": "Perpendicular al eje largo de la pierna (40–50° caudal, igual al grado de flexión), dirigido al hueco poplíteo",
+   "collimation": "A la rodilla, centrada en la escotadura intercondílea",
+   "respiration": "No aplica",
+   "criteria": [
+    "Escotadura intercondílea abierta y de perfil",
+    "Espinas tibiales y platillos visibles, interlínea abierta",
+    "Sin rotación: cóndilos simétricos",
+    "Rótula fuera de la escotadura"
+   ],
+   "errors": [
+    {
+     "issue": "Escotadura acortada o cerrada",
+     "fix": "El rayo no quedó perpendicular a la pierna: igualar la angulación al grado de flexión"
+    },
+    {
+     "issue": "Cóndilos asimétricos",
+     "fix": "Corregir la rotación de la pierna"
+    }
+   ],
+   "tips": [
+    "Holmblad: paciente arrodillado, inclinado 20–30° hacia adelante (rodilla flexionada 60–70°), rayo perpendicular a la pierna; no usar si no puede apoyar el peso",
+    "Alternativa AP axial (Béclère): supino, rodilla flexionada 40–45°, rayo perpendicular a la pierna desde adelante (magnifica más)"
+   ],
+   "view3d": {
+    "beam": "PA",
+    "tilt": -40,
+    "focus": "rodilla"
+   },
+   "image": null
+  },
+  {
+   "id": "femur-ap",
+   "region": "minf",
+   "name": "Fémur AP",
+   "aka": "Muslo frente",
+   "indications": [
+    "Fracturas diafisarias del fémur",
+    "Lesiones óseas (tumores, metástasis, osteomielitis)",
+    "Control de osteosíntesis y prótesis"
+   ],
+   "receptor": "35 × 43 cm vertical, en Potter-Bucky",
+   "dfp": "100 cm",
+   "kv": "70–80",
+   "mas": "12–25 (o CAE)",
+   "position": [
+    "Decúbito supino, fémur centrado en la línea media de la mesa",
+    "Mitad distal: rotar la pierna ≈ 5° hacia medial. Mitad proximal con cadera: rotación interna de 15–20° (si no hay sospecha de fractura)",
+    "En el adulto, incluir la articulación más cercana a la lesión; ambas articulaciones con dos placas"
+   ],
+   "centralRay": "Perpendicular, al punto medio del fémur (o del receptor, según la mitad estudiada)",
+   "collimation": "A los bordes cutáneos del muslo",
+   "respiration": "Apnea",
+   "criteria": [
+    "Fémur con al menos una articulación incluida (rodilla ≈ 5 cm por dentro del borde del receptor; o cadera completa)",
+    "Mitad distal sin rotación: cóndilos simétricos",
+    "Mitad proximal: cuello femoral desplegado, trocánter menor poco visible",
+    "Densidad homogénea; trabécula visible"
+   ],
+   "errors": [
+    {
+     "issue": "Ninguna articulación completa",
+     "fix": "Dos placas superpuestas: proximal con cadera y distal con rodilla"
+    },
+    {
+     "issue": "Densidad muy distinta entre los extremos",
+     "fix": "Efecto anódico: cadera del lado del cátodo"
+    }
+   ],
+   "tips": [
+    "Trauma: no rotar la pierna; tomar la AP como está",
+    "Proteger las gónadas con la colimación; el uso de protectores depende del protocolo del servicio, sin tapar la zona de interés"
+   ],
+   "view3d": {
+    "beam": "AP",
+    "tilt": 0,
+    "focus": "muslo"
+   },
+   "image": null
+  },
+  {
+   "id": "femur-lat",
+   "region": "minf",
+   "name": "Fémur lateral",
+   "aka": "Muslo perfil (mediolateral)",
+   "indications": [
+    "Desplazamiento anteroposterior de fracturas del fémur",
+    "Lesiones óseas",
+    "Control de osteosíntesis"
+   ],
+   "receptor": "35 × 43 cm vertical, en Potter-Bucky",
+   "dfp": "100 cm",
+   "kv": "70–80",
+   "mas": "12–25 (o CAE)",
+   "position": [
+    "Decúbito lateral sobre el lado afectado, rodilla flexionada ≈ 45°",
+    "Mitad distal: pierna sana por detrás, rótula perpendicular a la mesa",
+    "Mitad proximal: pierna sana por detrás y pelvis rotada 10–15° hacia posterior, para separar ambos muslos",
+    "Fémur alineado con la línea media de la mesa"
+   ],
+   "centralRay": "Perpendicular, al punto medio del fémur (o del receptor)",
+   "collimation": "A los bordes cutáneos del muslo",
+   "respiration": "Apnea",
+   "criteria": [
+    "Fémur con al menos una articulación incluida",
+    "Mitad distal: cóndilos femorales superpuestos, articulación femororrotuliana abierta",
+    "Mitad proximal: trocánter mayor superpuesto al cuello, trocánter menor de perfil medial; sin superposición del otro muslo",
+    "Trabécula visible"
+   ],
+   "errors": [
+    {
+     "issue": "Muslo sano superpuesto al tercio proximal",
+     "fix": "Llevar la pierna sana bien hacia atrás y rotar la pelvis hacia posterior"
+    },
+    {
+     "issue": "Cóndilos sin superponerse",
+     "fix": "Verificar el perfil verdadero de la rodilla"
+    }
+   ],
+   "tips": [
+    "Trauma o sospecha de fractura: lateral con rayo horizontal, sin mover al paciente (receptor vertical entre ambas piernas para la mitad distal; axiolateral de cadera para la proximal)"
+   ],
+   "view3d": {
+    "beam": "LAT_R",
+    "tilt": 0,
+    "focus": "muslo"
+   },
+   "image": null
+  },
+  {
+   "id": "pelvis-ap",
+   "region": "pelvis",
+   "name": "Pelvis AP",
+   "aka": "Pelvis frente, panorámica de pelvis",
+   "indications": [
+    "Traumatismo de pelvis, fractura de cadera",
+    "Coxartrosis, lesiones óseas",
+    "Control de prótesis, displasia"
+   ],
+   "receptor": "35 × 43 cm horizontal, en Potter-Bucky",
+   "dfp": "100 cm",
+   "kv": "75–85",
+   "mas": "20–40 (o CAE, cámaras laterales)",
+   "position": [
+    "Decúbito supino, plano mediosagital centrado, brazos sobre el tórax",
+    "Ambas EIAS equidistantes de la mesa (sin rotación)",
+    "Rotación interna de ambos miembros inferiores 15–20°, talones separados y dedos gordos en contacto; no rotar si hay sospecha de fractura o luxación",
+    "Borde superior del receptor ≈ 2,5 cm por encima de las crestas ilíacas"
+   ],
+   "centralRay": "Perpendicular, en la línea media, a mitad de camino entre el nivel de las EIAS y la sínfisis del pubis (≈ 5 cm por debajo del nivel de las EIAS)",
+   "collimation": "A los bordes laterales de la pelvis; de las crestas ilíacas a los trocánteres menores",
+   "respiration": "Apnea en espiración",
+   "criteria": [
+    "Pelvis completa, L5, sacro, cóccix y fémures proximales incluidos",
+    "Sin rotación: alas ilíacas y agujeros obturadores simétricos; cóccix alineado con la sínfisis",
+    "Cuellos femorales desplegados; trocánteres menores apenas visibles o no visibles",
+    "Trocánteres mayores de perfil",
+    "Trabécula visible en fémures y hueso ilíaco"
+   ],
+   "errors": [
+    {
+     "issue": "Trocánteres menores prominentes y cuellos acortados",
+     "fix": "Faltó la rotación interna de 15–20° (si la clínica lo permite)"
+    },
+    {
+     "issue": "Agujeros obturadores asimétricos",
+     "fix": "Nivelar las EIAS: el lado elevado muestra el ala ilíaca más angosta y el agujero obturador más amplio"
+    }
+   ],
+   "tips": [
+    "Trauma: no movilizar ni rotar; AP tal como llega el paciente. Un pie en rotación externa con acortamiento del miembro sugiere fractura de cadera",
+    "Mujer en edad fértil: preguntar por embarazo. Los protectores gonadales no deben tapar estructuras de interés; seguir el protocolo del servicio"
+   ],
+   "view3d": {
+    "beam": "AP",
+    "tilt": 0,
+    "focus": "pelvis"
+   },
+   "image": "rx-pelvis-ap-normal"
+  },
+  {
+   "id": "cadera-ap",
+   "region": "pelvis",
+   "name": "Cadera AP unilateral",
+   "aka": "Cadera frente",
+   "indications": [
+    "Control de prótesis u osteosíntesis de cadera",
+    "Coxartrosis, necrosis avascular",
+    "Seguimiento de una cadera tras una pelvis AP inicial"
+   ],
+   "receptor": "24 × 30 cm vertical (30 × 40 o 35 × 43 cm si hay prótesis), en Potter-Bucky",
+   "dfp": "100 cm",
+   "kv": "75–85",
+   "mas": "20–40 (o CAE, cámara central)",
+   "position": [
+    "Decúbito supino, sin rotación de la pelvis",
+    "Rotación interna del miembro afectado 15–20° (no si hay sospecha de fractura)",
+    "Cuello femoral centrado en la línea media de la mesa"
+   ],
+   "centralRay": "Perpendicular, al cuello femoral: ≈ 3–5 cm por dentro y 8–10 cm por debajo de la EIAS. Con prótesis, centrar 2,5–5 cm más distal para incluirla completa",
+   "collimation": "A la cadera: acetábulo, cabeza, cuello, trocánteres y tercio proximal del fémur",
+   "respiration": "Apnea",
+   "criteria": [
+    "Acetábulo, cabeza y cuello femoral y trocánteres incluidos",
+    "Cuello femoral desplegado; trocánter mayor de perfil",
+    "Trocánter menor apenas visible o no visible",
+    "Prótesis u osteosíntesis completa, con el extremo distal del vástago y el cemento",
+    "Trabécula visible"
+   ],
+   "errors": [
+    {
+     "issue": "Vástago protésico cortado",
+     "fix": "Usar un receptor más largo y centrar más distal"
+    },
+    {
+     "issue": "Cuello acortado, trocánter menor prominente",
+     "fix": "Faltó la rotación interna de la pierna"
+    }
+   ],
+   "tips": [
+    "En el primer estudio por trauma se prefiere la pelvis AP completa: permite comparar y descartar fracturas de ramas",
+    "La segunda incidencia es la axiolateral (trauma) o la posición de rana (sin trauma)"
+   ],
+   "view3d": {
+    "beam": "AP",
+    "tilt": 0,
+    "focus": "cadera"
+   },
+   "image": "rx-cadera-normal"
+  },
+  {
+   "id": "cadera-axiolateral",
+   "region": "pelvis",
+   "name": "Cadera axiolateral con rayo horizontal",
+   "aka": "Axiolateral inferosuperior (Danelius-Miller), perfil quirúrgico de cadera",
+   "indications": [
+    "Sospecha de fractura de cadera: segunda incidencia sin movilizar el miembro",
+    "Control posoperatorio de osteosíntesis o prótesis",
+    "Luxación de cadera"
+   ],
+   "receptor": "24 × 30 cm horizontal, vertical al costado de la cadera, con parrilla (láminas horizontales)",
+   "dfp": "100 cm",
+   "kv": "80–90",
+   "mas": "40–80",
+   "position": [
+    "Decúbito supino; elevar la pelvis 3–5 cm con un apoyo si la mesa lo permite",
+    "Flexionar y elevar la pierna sana (muslo casi vertical) apoyándola sobre un soporte, fuera del haz",
+    "Receptor vertical contra el flanco del lado afectado, por encima de la cresta ilíaca, con su eje paralelo al cuello femoral",
+    "Miembro afectado sin tocar (rotación interna de 15–20° solo si no hay sospecha de fractura)"
+   ],
+   "centralRay": "Horizontal, perpendicular al cuello femoral y al receptor, entrando por la cara medial del muslo afectado",
+   "collimation": "Estrecha a la cadera: acetábulo, cabeza, cuello y trocánteres",
+   "respiration": "Apnea",
+   "criteria": [
+    "Cabeza y cuello femoral y acetábulo visibles de perfil",
+    "Cuello sin acortamiento; trocánter mayor superpuesto solo en parte",
+    "Partes blandas de la pierna sana fuera del campo",
+    "Sin líneas ni corte de parrilla"
+   ],
+   "errors": [
+    {
+     "issue": "Corte de parrilla (imagen clara y sin contraste)",
+     "fix": "El rayo debe ser perpendicular a la parrilla y estar centrado en ella; láminas horizontales"
+    },
+    {
+     "issue": "Muslo sano superpuesto",
+     "fix": "Flexionar y elevar más la pierna sana"
+    },
+    {
+     "issue": "Cuello acortado",
+     "fix": "Alinear el receptor paralelo al cuello femoral y el rayo perpendicular a ambos"
+    }
+   ],
+   "tips": [
+    "No apoyar el pie sano sobre el colimador ni el tubo: riesgo de quemadura y de caída",
+    "Si no puede mover ninguna de las dos piernas (trauma bilateral): Clements-Nakayama, rayo horizontal con 15–20° de angulación posterior y receptor inclinado",
+    "Colimar bien y, si se puede, usar filtro o compensar: la diferencia de espesor entre el cuello y la diáfisis es grande"
+   ],
+   "view3d": {
+    "beam": "LAT_R",
+    "tilt": 0,
+    "focus": "cadera"
+   },
+   "image": null
+  },
+  {
+   "id": "cadera-rana",
+   "region": "pelvis",
+   "name": "Cadera en posición de rana (Lauenstein / Löwenstein)",
+   "aka": "Cleaves modificada (bilateral), Lauenstein-Hickey (unilateral), perfil de cadera en abducción",
+   "indications": [
+    "Patología no traumática de cadera: necrosis avascular, Perthes, epifisiolisis",
+    "Displasia de cadera, choque femoroacetabular",
+    "Segunda incidencia cuando no hay sospecha de fractura"
+   ],
+   "receptor": "35 × 43 cm horizontal (bilateral) o 24 × 30 cm (unilateral), en Potter-Bucky",
+   "dfp": "100 cm",
+   "kv": "75–85",
+   "mas": "20–40 (o CAE)",
+   "position": [
+    "Decúbito supino, pelvis sin rotación",
+    "Flexionar caderas y rodillas, y juntar las plantas de los pies",
+    "Abducir ambos muslos 40–45° desde la vertical, de forma simétrica, con apoyos bajo las rodillas",
+    "Unilateral (Lauenstein): flexionar y abducir solo el lado afectado, girando levemente la pelvis hacia ese lado hasta apoyar el muslo"
+   ],
+   "centralRay": "Bilateral: perpendicular, en la línea media ≈ 7,5 cm por debajo del nivel de las EIAS (≈ 2,5 cm por encima de la sínfisis). Unilateral: perpendicular, al cuello femoral",
+   "collimation": "Bilateral: a la pelvis, incluyendo ambas caderas. Unilateral: a la cadera de interés",
+   "respiration": "Apnea",
+   "criteria": [
+    "Cabezas y cuellos femorales y acetábulos incluidos",
+    "Trocánteres menores de perfil en el borde medial",
+    "Trocánteres mayores superpuestos a los cuellos",
+    "Bilateral: abducción simétrica, pelvis sin rotación"
+   ],
+   "errors": [
+    {
+     "issue": "Abducción asimétrica",
+     "fix": "Igualar con apoyos; si un lado está limitado, reducir el otro al mismo ángulo"
+    },
+    {
+     "issue": "Pelvis rotada (agujeros obturadores asimétricos)",
+     "fix": "Nivelar las EIAS antes de abducir y sostener ambos muslos con apoyos iguales"
+    }
+   ],
+   "tips": [
+    "Contraindicada en trauma con sospecha de fractura o luxación: usar la axiolateral con rayo horizontal",
+    "Pediatría: inmovilización suave y colimación estricta; la protección gonadal, según el protocolo del servicio y sin tapar las caderas"
+   ],
+   "view3d": {
+    "beam": "AP",
+    "tilt": 0,
+    "focus": "cadera"
+   },
+   "image": null
+  },
+  {
+   "id": "sacroiliacas-ap-axial",
+   "region": "pelvis",
+   "name": "Sacroilíacas AP axial",
+   "aka": "Ferguson, sacroilíacas frente con angulación cefálica",
+   "indications": [
+    "Sacroileítis (espondiloartropatías)",
+    "Fracturas o diastasis sacroilíaca",
+    "Dolor lumbosacro bajo"
+   ],
+   "receptor": "24 × 30 cm vertical, en Potter-Bucky",
+   "dfp": "100 cm",
+   "kv": "75–85",
+   "mas": "25–40 (o CAE)",
+   "position": [
+    "Decúbito supino, plano mediosagital centrado",
+    "Sin rotación de la pelvis (EIAS equidistantes de la mesa)",
+    "Piernas extendidas, con un apoyo bajo las rodillas para mayor comodidad"
+   ],
+   "centralRay": "Angulado 30° (varones) a 35° (mujeres) hacia cefálico, en la línea media ≈ 5 cm por debajo del nivel de las EIAS",
+   "collimation": "A las articulaciones sacroilíacas y la unión L5–S1",
+   "respiration": "Apnea",
+   "criteria": [
+    "Ambas articulaciones sacroilíacas incluidas y simétricas",
+    "Espacios sacroilíacos y unión L5–S1 abiertos",
+    "Sacro sin acortamiento; agujeros sacros visibles",
+    "Sin rotación"
+   ],
+   "errors": [
+    {
+     "issue": "Articulaciones acortadas, sacro en escorzo",
+     "fix": "Aumentar la angulación cefálica (mayor en mujeres, por la lordosis)"
+    },
+    {
+     "issue": "Gas o materia fecal superpuestos",
+     "fix": "Si es programado, indicar preparación intestinal según el protocolo del servicio"
+    }
+   ],
+   "tips": [
+    "En PA (prono) la angulación se invierte: 30–35° caudal; la divergencia del haz sigue mejor la oblicuidad de las articulaciones"
+   ],
+   "view3d": {
+    "beam": "AP",
+    "tilt": 30,
+    "focus": "pelvis"
+   },
+   "image": null
+  },
+  {
+   "id": "sacroiliacas-oblicuas",
+   "region": "pelvis",
+   "name": "Sacroilíacas oblicuas posteriores",
+   "aka": "Oblicuas de sacroilíacas (OPD / OPI)",
+   "indications": [
+    "Sacroileítis: valoración de cada articulación por separado",
+    "Diastasis o subluxación sacroilíaca"
+   ],
+   "receptor": "24 × 30 cm vertical, en Potter-Bucky",
+   "dfp": "100 cm",
+   "kv": "75–85",
+   "mas": "25–40 (o CAE)",
+   "position": [
+    "Desde el decúbito supino, elevar el lado de interés 25–30° con una cuña (oblicua posterior)",
+    "OPI para la articulación sacroilíaca derecha; OPD para la izquierda: se estudia el lado elevado",
+    "Centrar el lado elevado en la línea media de la mesa",
+    "Hacer siempre las dos oblicuas para comparar"
+   ],
+   "centralRay": "Perpendicular, ≈ 2,5 cm por dentro de la EIAS del lado elevado",
+   "collimation": "Estrecha a la articulación sacroilíaca de interés",
+   "respiration": "Apnea",
+   "criteria": [
+    "Espacio articular sacroilíaco del lado elevado abierto, sin superposición del ala ilíaca sobre el sacro",
+    "Articulación completa, de su extremo superior al inferior",
+    "Marcador del lado elevado",
+    "Trabécula nítida"
+   ],
+   "errors": [
+    {
+     "issue": "Articulación cerrada por superposición del ilíaco y el sacro",
+     "fix": "Ajustar la oblicuidad entre 25 y 30°; rara vez hace falta más"
+    },
+    {
+     "issue": "Marcador del lado equivocado",
+     "fix": "En las oblicuas posteriores se estudia y se marca el lado elevado (el más alejado de la mesa)"
+    }
+   ],
+   "tips": [
+    "Para ver mejor la parte distal de la articulación puede agregarse una angulación cefálica de 15–20°",
+    "En oblicuas anteriores (prono) se estudia el lado apoyado"
+   ],
+   "view3d": {
+    "beam": "OBL_LPO",
+    "tilt": 0,
+    "focus": "pelvis"
+   },
+   "image": null
+  },
+  {
+   "id": "cervical-ap",
+   "region": "columna",
+   "name": "Columna cervical AP axial",
+   "aka": "Cervical frente (C3–C7)",
+   "indications": [
+    "Cervicalgia, cervicoartrosis (uncoartrosis)",
+    "Traumatismo cervical, una vez descartada la lesión inestable",
+    "Costilla cervical, lesiones óseas"
+   ],
+   "receptor": "18 × 24 cm o 24 × 30 cm vertical, con parrilla",
+   "dfp": "100 cm",
+   "kv": "70–80",
+   "mas": "8–15 (o CAE, cámara central)",
+   "position": [
+    "De pie, sentado o en decúbito supino, plano mediosagital centrado y perpendicular al receptor",
+    "Elevar levemente el mentón de modo que, con la angulación del rayo, el mentón se proyecte sobre la base del occipital y no tape C3",
+    "Sin rotación de la cabeza ni del tronco",
+    "Centro del receptor a la altura por donde sale el rayo"
+   ],
+   "centralRay": "Angulado 15–20° hacia cefálico, entrando a nivel de C4 (borde inferior del cartílago tiroides)",
+   "collimation": "De C3 a T2, incluyendo las partes blandas laterales del cuello",
+   "respiration": "Apnea; pedir que no trague",
+   "criteria": [
+    "C3 a T2 visibles; espacios intervertebrales abiertos",
+    "Apófisis espinosas en la línea media, equidistantes de los pedículos",
+    "Mandíbula y occipital superpuestos sobre C1–C2",
+    "Articulaciones uncovertebrales visibles"
+   ],
+   "errors": [
+    {
+     "issue": "Mandíbula superpuesta sobre C3–C4",
+     "fix": "Elevar más el mentón o revisar la angulación cefálica"
+    },
+    {
+     "issue": "Espacios discales cerrados",
+     "fix": "Angular 15° en decúbito o con poca lordosis, y 20° de pie o con lordosis marcada"
+    }
+   ],
+   "tips": [
+    "Trauma: no retirar el collar ni movilizar al paciente hasta que el médico haya visto la lateral con rayo horizontal",
+    "Retirar aros, cadenas, prótesis dentales removibles y hebillas"
+   ],
+   "view3d": {
+    "beam": "AP",
+    "tilt": 15,
+    "focus": "columna-cervical"
+   },
+   "image": null
+  },
+  {
+   "id": "cervical-lat",
+   "region": "columna",
+   "name": "Columna cervical lateral",
+   "aka": "Cervical perfil",
+   "indications": [
+    "Traumatismo cervical: primera placa, con rayo horizontal",
+    "Cervicoartrosis, rectificación de la lordosis",
+    "Partes blandas prevertebrales; estudios dinámicos en flexión y extensión"
+   ],
+   "receptor": "24 × 30 cm vertical, con o sin parrilla (la separación objeto-receptor actúa como técnica de «gap» de aire)",
+   "dfp": "150–180 cm",
+   "kv": "70–80",
+   "mas": "10–20",
+   "position": [
+    "De pie o sentado, de perfil al estativo, hombro apoyado",
+    "Plano mediosagital paralelo al receptor; mentón levemente elevado, mirada al frente",
+    "Hombros relajados y descendidos al máximo (pesas en ambas manos si hace falta)",
+    "Borde superior del receptor ≈ 3–5 cm por encima del conducto auditivo externo"
+   ],
+   "centralRay": "Horizontal, perpendicular al receptor, a nivel de C4 (borde superior del cartílago tiroides)",
+   "collimation": "De la base del cráneo a T1, incluyendo las partes blandas prevertebrales y las apófisis espinosas",
+   "respiration": "Espiración completa sostenida (desciende los hombros)",
+   "criteria": [
+    "C1 a C7 y la unión C7–T1 visibles",
+    "Articulaciones cigapofisarias y bordes posteriores de los cuerpos superpuestos (sin rotación)",
+    "Ramas mandibulares casi superpuestas y sin tapar C1–C2",
+    "Espacios discales abiertos; apófisis espinosas de perfil",
+    "Partes blandas prevertebrales visibles"
+   ],
+   "errors": [
+    {
+     "issue": "No se ve C7–T1 por la superposición de los hombros",
+     "fix": "Descender los hombros (pesas, espiración) o completar con la lateral del nadador"
+    },
+    {
+     "issue": "Doble contorno de los bordes vertebrales posteriores y las facetas",
+     "fix": "Corregir la rotación o la inclinación: plano mediosagital paralelo al receptor"
+    }
+   ],
+   "tips": [
+    "Trauma: lateral con rayo horizontal en la camilla, con el collar puesto y sin mover la cabeza. No traccionar los brazos sin indicación médica",
+    "La distancia larga compensa la separación entre el cuello y el receptor y reduce la magnificación",
+    "Flexión y extensión: solo con indicación médica, y el movimiento lo hace el paciente por sí mismo"
+   ],
+   "view3d": {
+    "beam": "LAT_L",
+    "tilt": 0,
+    "focus": "columna-cervical"
+   },
+   "image": "rx-cervical-lat-normal"
+  },
+  {
+   "id": "cervical-transoral",
+   "region": "columna",
+   "name": "Columna cervical AP transoral (odontoides)",
+   "aka": "Boca abierta, C1–C2 frente",
+   "indications": [
+    "Fracturas de la odontoides y de las masas laterales de C1 (Jefferson)",
+    "Inestabilidad atlantoaxoidea",
+    "Trauma cervical alto"
+   ],
+   "receptor": "18 × 24 cm, con parrilla",
+   "dfp": "100 cm",
+   "kv": "70–80",
+   "mas": "10–15",
+   "position": [
+    "Decúbito supino o de pie, plano mediosagital centrado y sin rotación",
+    "Ajustar la cabeza para que, con la boca abierta, la línea entre el borde inferior de los incisivos superiores y la base del cráneo (punta de la mastoides) quede perpendicular al receptor",
+    "Como último paso, pedir que abra la boca al máximo sin mover la cabeza"
+   ],
+   "centralRay": "Perpendicular, al centro de la boca abierta",
+   "collimation": "Estrecha a C1–C2",
+   "respiration": "Apnea; durante el disparo puede decir «aaah» en voz baja para bajar la lengua",
+   "criteria": [
+    "Apófisis odontoides completa, visible a través de la boca abierta",
+    "Masas laterales de C1 y articulaciones C1–C2 simétricas",
+    "Incisivos superiores y base del occipital superpuestos entre sí",
+    "Sin rotación: ramas mandibulares equidistantes de la odontoides"
+   ],
+   "errors": [
+    {
+     "issue": "Incisivos superiores superpuestos a la odontoides",
+     "fix": "Hay demasiada flexión: elevar levemente el mentón (extender)"
+    },
+    {
+     "issue": "Base del occipital superpuesta a la odontoides",
+     "fix": "Hay demasiada extensión: descender levemente el mentón (flexionar)"
+    }
+   ],
+   "tips": [
+    "Trauma con collar: no mover la cabeza; se compensa angulando el rayo paralelo a la línea incisivos–base del cráneo, con autorización médica",
+    "Si la punta de la odontoides no se despeja, alternativa: AP a través del agujero occipital (Fuchs), solo si no hay sospecha de fractura",
+    "Retirar las prótesis dentales removibles"
+   ],
+   "view3d": {
+    "beam": "AP",
+    "tilt": 0,
+    "focus": "columna-cervical"
+   },
+   "image": null
+  },
+  {
+   "id": "cervical-oblicuas",
+   "region": "columna",
+   "name": "Columna cervical oblicuas",
+   "aka": "Oblicuas cervicales, proyección de los agujeros de conjunción",
+   "indications": [
+    "Estenosis de los agujeros de conjunción (cervicobraquialgia)",
+    "Uncoartrosis, artrosis facetaria"
+   ],
+   "receptor": "24 × 30 cm vertical, con parrilla (opcional a distancia larga)",
+   "dfp": "150–180 cm (mínimo 100 cm)",
+   "kv": "70–80",
+   "mas": "10–20",
+   "position": [
+    "De pie o sentado (preferible), cuerpo y cabeza rotados en bloque 45°",
+    "Oblicuas posteriores (OPD / OPI): dorso hacia el receptor; oblicuas anteriores (OAD / OAI): pecho hacia el receptor",
+    "Mentón levemente elevado y adelantado para que la mandíbula no tape las vértebras",
+    "Hacer siempre ambos lados"
+   ],
+   "centralRay": "A nivel de C4. Oblicuas posteriores: 15–20° cefálico. Oblicuas anteriores: 15–20° caudal",
+   "collimation": "De C1 a T1, incluyendo las partes blandas",
+   "respiration": "Apnea",
+   "criteria": [
+    "Agujeros de conjunción abiertos y de tamaño uniforme de C2–C3 a C7–T1",
+    "Pedículos de perfil; espacios discales abiertos",
+    "Mandíbula y occipital sin superponerse a C1–C2",
+    "Marcador correcto del lado"
+   ],
+   "errors": [
+    {
+     "issue": "Agujeros de conjunción estrechos o cerrados",
+     "fix": "Verificar la rotación de 45° de todo el cuerpo y la angulación de 15–20°"
+    },
+    {
+     "issue": "Mandíbula superpuesta a las vértebras altas",
+     "fix": "Elevar y adelantar el mentón; puede girarse algo más la cabeza hacia el perfil"
+    }
+   ],
+   "tips": [
+    "Regla: las oblicuas posteriores muestran los agujeros del lado alejado del receptor (OPI → agujeros derechos); las anteriores, los del lado apoyado (OAD → agujeros derechos)",
+    "Las oblicuas anteriores reducen la dosis en la tiroides",
+    "Trauma en supino: no rotar al paciente; tubo angulado 45° hacia medial con 15° cefálico, sin parrilla"
+   ],
+   "view3d": {
+    "beam": "OBL_LPO",
+    "tilt": 15,
+    "focus": "columna-cervical"
+   },
+   "image": null
+  },
+  {
+   "id": "cervical-nadador",
+   "region": "columna",
+   "name": "Lateral cervicotorácica del nadador",
+   "aka": "Proyección del nadador (Twining), unión cervicodorsal lateral",
+   "indications": [
+    "Unión C7–T1 no visible en la lateral cervical",
+    "Trauma cervical bajo o dorsal alto",
+    "Pacientes de hombros anchos o cuello corto"
+   ],
+   "receptor": "24 × 30 cm vertical, con parrilla",
+   "dfp": "100 cm (hasta 150–180 cm si el equipo lo permite)",
+   "kv": "80–90",
+   "mas": "40–80",
+   "position": [
+    "De pie, sentado o en decúbito lateral, en perfil estricto",
+    "Elevar por encima de la cabeza el brazo más cercano al receptor, con el codo flexionado y la mano sobre la cabeza",
+    "Descender el hombro contrario, con el brazo colgando",
+    "Rotar apenas los hombros: el elevado levemente hacia adelante y el descendido hacia atrás, para separar las cabezas humerales"
+   ],
+   "centralRay": "Perpendicular, a nivel de C7–T1 (≈ 2,5 cm por encima de la escotadura yugular). Si no puede descender el hombro alejado: 3–5° caudal",
+   "collimation": "Estrecha, de C5 a T4",
+   "respiration": "Espiración sostenida (o técnica respiratoria si el paciente colabora)",
+   "criteria": [
+    "Cuerpos vertebrales de C5 a T3–T4 visibles de perfil",
+    "Cabezas humerales separadas, una por delante y otra por detrás de la columna",
+    "Rotación mínima de las vértebras",
+    "Penetración suficiente de la unión cervicodorsal"
+   ],
+   "errors": [
+    {
+     "issue": "Cabezas humerales superpuestas a la unión C7–T1",
+     "fix": "Aumentar la separación: más elevación de un brazo y más descenso del otro, o 3–5° caudal"
+    },
+    {
+     "issue": "Imagen subexpuesta o con mucho ruido",
+     "fix": "Subir el kV y el mAs, y colimar estrecho para reducir la radiación dispersa"
+    }
+   ],
+   "tips": [
+    "Trauma: en supino con rayo horizontal; el brazo solo se eleva con autorización médica",
+    "Si pese a todo no se ve C7–T1, corresponde TC: informarlo"
+   ],
+   "view3d": {
+    "beam": "LAT_L",
+    "tilt": 0,
+    "focus": "columna-cervical"
+   },
+   "image": null
+  },
+  {
+   "id": "dorsal-ap",
+   "region": "columna",
+   "name": "Columna dorsal AP",
+   "aka": "Columna torácica frente",
+   "indications": [
+    "Fracturas y aplastamientos vertebrales",
+    "Dorsalgia, escoliosis, cifosis",
+    "Lesiones óseas (metástasis, espondilodiscitis)"
+   ],
+   "receptor": "35 × 43 cm vertical, en Potter-Bucky",
+   "dfp": "100 cm",
+   "kv": "75–85",
+   "mas": "15–30 (o CAE, cámara central)",
+   "position": [
+    "Decúbito supino (o de pie), plano mediosagital centrado",
+    "Rodillas y caderas flexionadas, con los pies apoyados, para reducir la cifosis",
+    "Brazos a los costados, sin rotación de hombros ni pelvis",
+    "Borde superior del receptor ≈ 3–5 cm por encima de los hombros"
+   ],
+   "centralRay": "Perpendicular, a nivel de T7 (≈ 8–10 cm por debajo de la escotadura yugular)",
+   "collimation": "Lateral estrecha a la columna (≈ 15–18 cm de ancho); de C7 a L1",
+   "respiration": "Espiración sostenida (densidad más uniforme)",
+   "criteria": [
+    "De C7 a L1 incluidas",
+    "Apófisis espinosas en la línea media; articulaciones esternoclaviculares simétricas",
+    "Pedículos y espacios discales visibles",
+    "Densidad aceptable tanto en las vértebras altas como en las bajas"
+   ],
+   "errors": [
+    {
+     "issue": "Vértebras altas sobreexpuestas y bajas subexpuestas",
+     "fix": "Efecto anódico: ánodo hacia la cabeza; o usar filtro en cuña"
+    },
+    {
+     "issue": "Campo demasiado ancho, con dispersa y dosis innecesaria en mamas y pulmones",
+     "fix": "Colimar a los bordes de las apófisis transversas"
+    }
+   ],
+   "tips": [
+    "En mujeres jóvenes y en controles de escoliosis, preferir la PA para reducir la dosis en la mama",
+    "Trauma: no flexionar las piernas ni movilizar; AP tal como está"
+   ],
+   "view3d": {
+    "beam": "AP",
+    "tilt": 0,
+    "focus": "columna-dorsal"
+   },
+   "image": null
+  },
+  {
+   "id": "dorsal-lat",
+   "region": "columna",
+   "name": "Columna dorsal lateral",
+   "aka": "Columna torácica perfil",
+   "indications": [
+    "Fracturas por compresión, acuñamientos",
+    "Cifosis, enfermedad de Scheuermann",
+    "Lesiones óseas vertebrales"
+   ],
+   "receptor": "35 × 43 cm vertical, en Potter-Bucky",
+   "dfp": "100 cm",
+   "kv": "80–90",
+   "mas": "30–60 (bajo mA y tiempo largo si se usa técnica respiratoria)",
+   "position": [
+    "Decúbito lateral (o de pie, de perfil), rodillas flexionadas",
+    "Brazos hacia adelante, en ángulo recto con el tronco",
+    "Apoyo bajo la cintura para dejar la columna paralela a la mesa",
+    "Plano coronal medio centrado; sin rotación de hombros ni pelvis"
+   ],
+   "centralRay": "Perpendicular al eje de la columna, a nivel de T7. Sin apoyo en la cintura, puede requerir una leve angulación cefálica para quedar perpendicular a la columna",
+   "collimation": "Estrecha a la columna; cubrir con plomo la mesa por detrás del paciente para reducir la dispersa",
+   "respiration": "Técnica respiratoria (respiración suave, 2–4 s) para borronear costillas y trama pulmonar; alternativa: espiración sostenida",
+   "criteria": [
+    "Cuerpos de T3–T4 a L1 de perfil; las primeras dorsales quedan ocultas por los hombros",
+    "Espacios intervertebrales abiertos",
+    "Bordes posteriores de los cuerpos superpuestos; costillas posteriores casi superpuestas",
+    "Costillas y trama pulmonar borroneadas si se usó técnica respiratoria"
+   ],
+   "errors": [
+    {
+     "issue": "Espacios discales cerrados",
+     "fix": "Columna no paralela a la mesa: colocar el apoyo en la cintura o angular el rayo"
+    },
+    {
+     "issue": "Imagen gris, de bajo contraste",
+     "fix": "Colimar estrecho y colocar goma plomada detrás del dorso"
+    }
+   ],
+   "tips": [
+    "Para T1–T3 hay que agregar la lateral del nadador",
+    "Trauma: lateral con rayo horizontal, sin girar al paciente"
+   ],
+   "view3d": {
+    "beam": "LAT_L",
+    "tilt": 0,
+    "focus": "columna-dorsal"
+   },
+   "image": null
+  },
+  {
+   "id": "lumbar-ap",
+   "region": "columna",
+   "name": "Columna lumbar AP",
+   "aka": "Columna lumbosacra frente",
+   "indications": [
+    "Lumbalgia, lumbociatalgia",
+    "Fracturas vertebrales, espondiloartrosis",
+    "Escoliosis, anomalías de transición lumbosacra"
+   ],
+   "receptor": "35 × 43 cm vertical (o 30 × 40 cm), en Potter-Bucky",
+   "dfp": "100 cm",
+   "kv": "75–85",
+   "mas": "20–40 (o CAE, cámara central)",
+   "position": [
+    "Decúbito supino, plano mediosagital centrado",
+    "Rodillas y caderas flexionadas, con los pies apoyados: reduce la lordosis y abre los espacios discales",
+    "Brazos sobre el tórax o a los costados; hombros y EIAS nivelados"
+   ],
+   "centralRay": "Perpendicular. Con receptor de 35 × 43 cm: a nivel de las crestas ilíacas (L4–L5). Con 30 × 40 cm: a nivel de L3 (reborde costal inferior, ≈ 4 cm por encima de las crestas)",
+   "collimation": "Lateral a los bordes de los psoas y las articulaciones sacroilíacas; de T12 al sacro",
+   "respiration": "Espiración sostenida",
+   "criteria": [
+    "De T12 a S1 incluidas, con las articulaciones sacroilíacas",
+    "Apófisis espinosas en la línea media; apófisis transversas y sacroilíacas simétricas",
+    "Espacios discales abiertos en el centro del campo",
+    "Pedículos, apófisis transversas y bordes de los psoas visibles"
+   ],
+   "errors": [
+    {
+     "issue": "Espacios discales cerrados por lordosis",
+     "fix": "Flexionar más las rodillas y las caderas"
+    },
+    {
+     "issue": "Rotación con sacroilíacas asimétricas",
+     "fix": "Nivelar las EIAS y los hombros"
+    }
+   ],
+   "tips": [
+    "La PA abre mejor los espacios discales por la divergencia del haz y reduce la dosis gonadal; es útil de pie",
+    "En bipedestación (estudio en carga), marcar «de pie» en la placa",
+    "Mujer en edad fértil: preguntar por embarazo"
+   ],
+   "view3d": {
+    "beam": "AP",
+    "tilt": 0,
+    "focus": "columna-lumbar"
+   },
+   "image": "rx-lumbar-ap-normal"
+  },
+  {
+   "id": "lumbar-lat",
+   "region": "columna",
+   "name": "Columna lumbar lateral",
+   "aka": "Columna lumbosacra perfil",
+   "indications": [
+    "Fracturas por compresión, espondilolistesis",
+    "Discopatías, pinzamientos",
+    "Complemento obligado de la AP"
+   ],
+   "receptor": "35 × 43 cm vertical (o 30 × 40 cm), en Potter-Bucky",
+   "dfp": "100 cm",
+   "kv": "85–95",
+   "mas": "40–80 (o CAE, cámara central)",
+   "position": [
+    "Decúbito lateral (o de pie, de perfil), rodillas y caderas flexionadas, almohada bajo la cabeza",
+    "Apoyo radiotransparente bajo la cintura para dejar la columna paralela a la mesa",
+    "Apoyo entre las rodillas y los tobillos; hombros y pelvis en perfil verdadero",
+    "Plano coronal medio centrado en la línea media de la mesa"
+   ],
+   "centralRay": "Perpendicular al eje de la columna. Con 35 × 43 cm: a nivel de las crestas ilíacas (L4). Con 30 × 40 cm: a nivel de L3. Sin apoyo en la cintura y con pelvis ancha: 5–8° caudal",
+   "collimation": "Estrecha a la columna, de T12 al sacro; plomo sobre la mesa por detrás del paciente",
+   "respiration": "Espiración sostenida",
+   "criteria": [
+    "De T12 a S1 visibles",
+    "Espacios discales y agujeros de conjunción L1–L4 abiertos",
+    "Bordes posteriores de los cuerpos superpuestos; escotaduras ciáticas mayores superpuestas",
+    "Apófisis espinosas visibles; sin velo por dispersa"
+   ],
+   "errors": [
+    {
+     "issue": "Espacios discales cerrados y platillos en doble contorno",
+     "fix": "Colocar el apoyo en la cintura o angular 5–8° caudal en pacientes de caderas anchas"
+    },
+    {
+     "issue": "L5–S1 subexpuesta",
+     "fix": "Completar con la lateral localizada de L5–S1"
+    },
+    {
+     "issue": "Rotación: doble contorno de los bordes posteriores",
+     "fix": "Alinear hombros y caderas en vertical, con apoyo entre las rodillas"
+    }
+   ],
+   "tips": [
+    "El plomo detrás del paciente mejora mucho el contraste y es clave para el buen funcionamiento del CAE",
+    "En escoliosis, la convexidad va hacia la mesa para que el haz divergente siga los espacios discales"
+   ],
+   "view3d": {
+    "beam": "LAT_L",
+    "tilt": 0,
+    "focus": "columna-lumbar"
+   },
+   "image": "rx-lumbar-lat-normal"
+  },
+  {
+   "id": "lumbar-oblicuas",
+   "region": "columna",
+   "name": "Columna lumbar oblicuas",
+   "aka": "Oblicuas lumbares, «perrito escocés» (o de Lachapelle)",
+   "indications": [
+    "Espondilolisis (defecto de la pars interarticularis)",
+    "Artrosis de las articulaciones cigapofisarias"
+   ],
+   "receptor": "30 × 40 cm o 35 × 43 cm vertical, en Potter-Bucky",
+   "dfp": "100 cm",
+   "kv": "75–85",
+   "mas": "30–50 (o CAE, cámara central)",
+   "position": [
+    "Desde el decúbito supino, rotar al paciente en bloque 45° (oblicuas posteriores OPD y OPI), con una cuña detrás del dorso y la pelvis",
+    "Brazo del lado elevado cruzado sobre el tórax; rodilla del lado elevado flexionada",
+    "Columna centrada: la línea media de la mesa pasa ≈ 5 cm por dentro de la EIAS del lado elevado",
+    "Hacer ambas oblicuas"
+   ],
+   "centralRay": "Perpendicular, a nivel de L3 (reborde costal inferior, ≈ 4 cm por encima de las crestas), ≈ 5 cm por dentro de la EIAS del lado elevado",
+   "collimation": "A la columna lumbar, de T12 al sacro",
+   "respiration": "Espiración sostenida",
+   "criteria": [
+    "«Perrito escocés» visible en cada vértebra: oreja (apófisis articular superior), ojo (pedículo), hocico (apófisis transversa), cuello (pars interarticularis), pata delantera (apófisis articular inferior)",
+    "Articulaciones cigapofisarias abiertas",
+    "Pedículo («ojo») cerca del centro del cuerpo vertebral: indica 45° correctos",
+    "L1 a L5 incluidas"
+   ],
+   "errors": [
+    {
+     "issue": "Pedículo proyectado muy hacia posterior en el cuerpo vertebral",
+     "fix": "Rotación excesiva: reducir la oblicuidad"
+    },
+    {
+     "issue": "Pedículo proyectado muy hacia anterior",
+     "fix": "Rotación insuficiente: aumentar la oblicuidad"
+    }
+   ],
+   "tips": [
+    "Regla: las oblicuas posteriores muestran las cigapofisarias del lado apoyado (OPD → derechas); las anteriores, las del lado elevado",
+    "Las articulaciones L1–L2 se abren mejor con ≈ 50° y L5–S1 con ≈ 30°"
+   ],
+   "view3d": {
+    "beam": "OBL_RPO",
+    "tilt": 0,
+    "focus": "columna-lumbar"
+   },
+   "image": null
+  },
+  {
+   "id": "lumbar-l5s1-lat",
+   "region": "columna",
+   "name": "L5–S1 lateral localizada",
+   "aka": "Charnela lumbosacra perfil, lateral localizada de L5–S1",
+   "indications": [
+    "Espondilolistesis L5–S1",
+    "Discopatía lumbosacra",
+    "L5–S1 mal definida en la lateral lumbar"
+   ],
+   "receptor": "18 × 24 cm o 24 × 30 cm vertical, en Potter-Bucky",
+   "dfp": "100 cm",
+   "kv": "90–100",
+   "mas": "60–100 (o CAE, cámara central)",
+   "position": [
+    "Decúbito lateral, rodillas y caderas flexionadas",
+    "Apoyo bajo la cintura y entre las rodillas; columna paralela a la mesa",
+    "Perfil verdadero: hombros y caderas alineados en vertical"
+   ],
+   "centralRay": "Perpendicular, ≈ 4 cm por debajo de la cresta ilíaca y 5 cm por detrás de la EIAS. Sin apoyo en la cintura: 5–8° caudal (paralelo a la línea que une ambas crestas ilíacas)",
+   "collimation": "Muy estrecha (≈ 10 × 12 cm) al espacio L5–S1; plomo detrás del paciente",
+   "respiration": "Espiración sostenida",
+   "criteria": [
+    "Espacio L5–S1 abierto y centrado",
+    "L4–L5 hasta el primer segmento sacro incluidos",
+    "Sin rotación: escotaduras ciáticas y bordes posteriores superpuestos",
+    "Penetración suficiente a través de las alas ilíacas"
+   ],
+   "errors": [
+    {
+     "issue": "Espacio L5–S1 cerrado",
+     "fix": "Poner la columna paralela a la mesa o angular 5–8° caudal, siguiendo la línea intercrestas"
+    },
+    {
+     "issue": "Imagen gris por dispersa",
+     "fix": "Cerrar la colimación y usar plomo posterior; no abrir el campo «para asegurar»"
+    }
+   ],
+   "tips": [
+    "Es la zona de mayor espesor de la columna: colimar estrecho es la mejor herramienta de calidad y de radioprotección"
+   ],
+   "view3d": {
+    "beam": "LAT_L",
+    "tilt": 0,
+    "focus": "columna-lumbar"
+   },
+   "image": null
+  },
+  {
+   "id": "sacro-ap-axial",
+   "region": "columna",
+   "name": "Sacro AP axial",
+   "aka": "Sacro frente con angulación cefálica",
+   "indications": [
+    "Fracturas del sacro",
+    "Lesiones óseas sacras, sacroileítis",
+    "Dolor sacro postraumático"
+   ],
+   "receptor": "24 × 30 cm vertical, en Potter-Bucky",
+   "dfp": "100 cm",
+   "kv": "75–85",
+   "mas": "25–40 (o CAE)",
+   "position": [
+    "Decúbito supino, plano mediosagital centrado",
+    "Piernas extendidas con un apoyo bajo las rodillas",
+    "Pelvis sin rotación (EIAS equidistantes de la mesa)"
+   ],
+   "centralRay": "Angulado 15° hacia cefálico, en la línea media, ≈ 5 cm por encima de la sínfisis del pubis (a mitad de camino entre la sínfisis y el nivel de las EIAS)",
+   "collimation": "Al sacro, incluyendo ambas articulaciones sacroilíacas y L5–S1",
+   "respiration": "Apnea",
+   "criteria": [
+    "Sacro sin acortamiento, con los agujeros sacros visibles",
+    "Sacro centrado y simétrico, alineado con la sínfisis (sin rotación)",
+    "Articulaciones sacroilíacas y unión L5–S1 incluidas",
+    "Sin superposición del pubis sobre el sacro"
+   ],
+   "errors": [
+    {
+     "issue": "Sacro acortado, agujeros no visibles",
+     "fix": "Aumentar la angulación cefálica (hasta ≈ 20° en mujeres o con lordosis marcada)"
+    },
+    {
+     "issue": "Gas, materia fecal o vejiga llena superpuestos",
+     "fix": "Pedir que orine antes; preparación intestinal si es programado y el protocolo lo indica"
+    }
+   ],
+   "tips": [
+    "En prono (PA) la angulación se invierte: 15° caudal"
+   ],
+   "view3d": {
+    "beam": "AP",
+    "tilt": 15,
+    "focus": "pelvis"
+   },
+   "image": null
+  },
+  {
+   "id": "coccix-ap-axial",
+   "region": "columna",
+   "name": "Cóccix AP axial",
+   "aka": "Cóccix frente con angulación caudal",
+   "indications": [
+    "Traumatismo coccígeo (caída sentado)",
+    "Coccigodinia"
+   ],
+   "receptor": "18 × 24 cm vertical, en Potter-Bucky",
+   "dfp": "100 cm",
+   "kv": "70–80",
+   "mas": "20–30 (o CAE)",
+   "position": [
+    "Decúbito supino, plano mediosagital centrado",
+    "Piernas extendidas con un apoyo bajo las rodillas",
+    "Pelvis sin rotación"
+   ],
+   "centralRay": "Angulado 10° hacia caudal, en la línea media, ≈ 5 cm por encima de la sínfisis del pubis",
+   "collimation": "Estrecha al cóccix y al extremo distal del sacro",
+   "respiration": "Apnea",
+   "criteria": [
+    "Cóccix libre de superposición con la sínfisis del pubis",
+    "Segmentos coccígeos no superpuestos entre sí",
+    "Cóccix en la línea media, equidistante de las paredes pélvicas",
+    "Sin vejiga ni contenido rectal superpuestos"
+   ],
+   "errors": [
+    {
+     "issue": "Cóccix superpuesto a la sínfisis del pubis",
+     "fix": "Aumentar la angulación caudal (hasta ≈ 15° si el cóccix es muy curvo)"
+    },
+    {
+     "issue": "Sobreexposición: el cóccix se «quema»",
+     "fix": "Es una estructura fina: bajar la técnica respecto de la del sacro"
+    }
+   ],
+   "tips": [
+    "Pedir que vacíe la vejiga antes del estudio",
+    "En prono la angulación se invierte: 10° cefálico"
+   ],
+   "view3d": {
+    "beam": "AP",
+    "tilt": -10,
+    "focus": "pelvis"
+   },
+   "image": null
+  },
+  {
+   "id": "sacro-coccix-lat",
+   "region": "columna",
+   "name": "Sacro y cóccix lateral",
+   "aka": "Sacrocóccix perfil",
+   "indications": [
+    "Fracturas transversas del sacro; angulación o luxación del cóccix",
+    "Lesiones óseas sacras",
+    "Complemento de las AP axiales"
+   ],
+   "receptor": "24 × 30 cm vertical, en Potter-Bucky",
+   "dfp": "100 cm",
+   "kv": "85–95 para el sacro; 75–85 si se localiza solo el cóccix",
+   "mas": "50–90 para el sacro; 30–50 para el cóccix",
+   "position": [
+    "Decúbito lateral, rodillas y caderas flexionadas",
+    "Apoyo bajo la cintura y entre las rodillas; eje del sacro paralelo a la mesa",
+    "Perfil verdadero de la pelvis, sin rotación"
+   ],
+   "centralRay": "Perpendicular. Sacro: ≈ 8–10 cm por detrás de la EIAS. Cóccix localizado: ≈ 8–10 cm por detrás y 5 cm por debajo de la EIAS",
+   "collimation": "Estrecha al sacro y al cóccix; plomo sobre la mesa por detrás del paciente",
+   "respiration": "Apnea",
+   "criteria": [
+    "Sacro y cóccix completos de perfil, con la unión L5–S1 (en la toma del sacro)",
+    "Sin rotación: escotaduras ciáticas mayores y cabezas femorales superpuestas",
+    "Cóccix visible sin sobreexposición",
+    "Buen contraste, sin velo por dispersa"
+   ],
+   "errors": [
+    {
+     "issue": "Cóccix sobreexpuesto en la misma toma del sacro",
+     "fix": "Hacer una toma localizada del cóccix con menor técnica, o ajustar el procesado"
+    },
+    {
+     "issue": "Rotación de la pelvis",
+     "fix": "Alinear las caderas en vertical, con apoyo entre las rodillas"
+    }
+   ],
+   "tips": [
+    "La colimación estrecha y el plomo posterior son indispensables: es una zona de mucha radiación dispersa"
+   ],
+   "view3d": {
+    "beam": "LAT_L",
+    "tilt": 0,
+    "focus": "pelvis"
+   },
+   "image": null
+  },
+  {
+   "id": "espinograma",
+   "region": "columna",
+   "name": "Espinograma (columna completa de pie)",
+   "aka": "Telerradiografía de columna, columna total frente y perfil, estudio de escoliosis",
+   "indications": [
+    "Escoliosis: diagnóstico y control (ángulo de Cobb)",
+    "Balance sagital y coronal de la columna",
+    "Control con corsé o posquirúrgico"
+   ],
+   "receptor": "Receptor largo de 35 × 90 cm o más (chasis largo), o adquisición DR por tramos con unión automática («stitching»), con parrilla",
+   "dfp": "180 cm o más, según el equipo",
+   "kv": "80–90 el frente; 85–95 el perfil",
+   "mas": "20–40 el frente; 40–80 el perfil (o CAE)",
+   "position": [
+    "De pie, descalzo, pies apenas separados, rodillas extendidas y peso repartido",
+    "Frente en PA (pecho contra el receptor), brazos a los costados, sin corregir la postura",
+    "Perfil: brazos flexionados con las manos apoyadas sobre las clavículas o en un soporte al frente, sin alterar la postura",
+    "Si hay dismetría conocida, compensarla con un realce solo cuando el médico lo indique"
+   ],
+   "centralRay": "Horizontal, perpendicular, centrado en la línea media a mitad del receptor (aproximadamente en la unión dorsolumbar); en adquisición por tramos, según el protocolo del equipo",
+   "collimation": "Desde el conducto auditivo externo (o al menos C7) hasta incluir las crestas ilíacas completas y, de ser posible, las cabezas femorales; lateral a los bordes del tronco",
+   "respiration": "Apnea en espiración suave o inspiración moderada, siempre igual en los controles",
+   "criteria": [
+    "Columna completa, con las crestas ilíacas (signo de Risser) y, de ser posible, las cabezas femorales",
+    "Frente sin rotación de la pelvis; alas ilíacas valorables",
+    "Platillos vertebrales definidos para medir el ángulo de Cobb",
+    "Densidad homogénea de la columna cervical a la lumbar (filtro compensador o procesado)",
+    "Marcador de lado y anotación «de pie», «con corsé» o «con realce», según corresponda"
+   ],
+   "errors": [
+    {
+     "issue": "Crestas ilíacas cortadas (no se puede valorar Risser)",
+     "fix": "Bajar el receptor o agregar un tramo; priorizar las crestas y C7"
+    },
+    {
+     "issue": "Escalón o desfase en la unión de tramos",
+     "fix": "El paciente no debe moverse entre disparos: usar el soporte de estabilización y repetir si se movió"
+    },
+    {
+     "issue": "Paciente «corregido» por el técnico",
+     "fix": "No enderezarlo: debe registrarse la postura espontánea"
+    }
+   ],
+   "tips": [
+    "La PA reduce de forma importante la dosis en mamas y tiroides respecto de la AP: es la proyección de elección en niñas y adolescentes en seguimiento",
+    "En los controles, repetir exactamente las mismas condiciones (calzado, corsé, distancia)",
+    "Usar la dosis más baja compatible con la medición de ángulos: no hace falta el detalle fino de una lumbar"
+   ],
+   "view3d": {
+    "beam": "PA",
+    "tilt": 0,
+    "focus": "columna-dorsal"
+   },
+   "image": null
+  },
+  {
+   "id": "craneo-pa-caldwell",
+   "region": "cabeza",
+   "name": "Cráneo PA axial (Caldwell)",
+   "aka": "Cráneo frente, frontonasoplaca con 15° caudal",
+   "indications": [
+    "Traumatismo de cráneo (cuando no hay TC disponible o se pide como complemento)",
+    "Lesiones óseas de la calota (mieloma, metástasis, Paget)",
+    "Control de válvulas, craneotomías y cuerpos extraños"
+   ],
+   "receptor": "24 × 30 cm vertical, con parrilla",
+   "dfp": "100 cm",
+   "kv": "70–80",
+   "mas": "15–25 (o CAE, cámara central)",
+   "position": [
+    "Sentado o en decúbito prono, frente y nariz apoyadas en el receptor",
+    "Flexionar el cuello hasta que la línea orbitomeatal (LOM) quede perpendicular al receptor",
+    "Plano mediosagital perpendicular y centrado, sin rotación ni inclinación"
+   ],
+   "centralRay": "Angulado 15° hacia caudal, saliendo por el nasión",
+   "collimation": "A los bordes externos del cráneo",
+   "respiration": "Apnea",
+   "criteria": [
+    "Bordes superiores de los peñascos proyectados en el tercio inferior de las órbitas",
+    "Sin rotación: igual distancia entre el borde lateral de cada órbita y la tabla externa del cráneo",
+    "Crista galli y tabique nasal en la línea media",
+    "Hueso frontal, alas del esfenoides y hendiduras esfenoidales visibles",
+    "Calota completa"
+   ],
+   "errors": [
+    {
+     "issue": "Peñascos demasiado altos, ocupando las órbitas",
+     "fix": "Falta flexión o angulación: llevar la LOM a la perpendicular y verificar los 15° caudales"
+    },
+    {
+     "issue": "Distancias órbita–tabla externa asimétricas",
+     "fix": "Corregir la rotación de la cabeza"
+    }
+   ],
+   "tips": [
+    "PA sin angulación (0°): los peñascos llenan las órbitas; es útil para el hueso frontal",
+    "Trauma en supino: AP con 15° cefálico y la LOM perpendicular; las órbitas se magnifican y el cristalino recibe más dosis",
+    "Retirar hebillas, aros, prótesis dentales y audífonos"
+   ],
+   "view3d": {
+    "beam": "PA",
+    "tilt": -15,
+    "focus": "cabeza"
+   },
+   "image": null
+  },
+  {
+   "id": "craneo-lat",
+   "region": "cabeza",
+   "name": "Cráneo lateral",
+   "aka": "Cráneo perfil",
+   "indications": [
+    "Traumatismo de cráneo, fracturas de la calota",
+    "Silla turca, lesiones óseas",
+    "Niveles hidroaéreos en el seno esfenoidal (con rayo horizontal)"
+   ],
+   "receptor": "24 × 30 cm horizontal, con parrilla",
+   "dfp": "100 cm",
+   "kv": "65–75",
+   "mas": "8–15 (o CAE)",
+   "position": [
+    "Sentado o en semiprono, lado de interés contra el receptor",
+    "Plano mediosagital paralelo al receptor; línea interpupilar perpendicular",
+    "Línea infraorbitomeatal perpendicular al borde anterior del receptor (sin flexión ni extensión)",
+    "Apoyo bajo el mentón, si hace falta, para evitar la inclinación"
+   ],
+   "centralRay": "Perpendicular, ≈ 5 cm por encima del conducto auditivo externo",
+   "collimation": "A los bordes externos del cráneo",
+   "respiration": "Apnea",
+   "criteria": [
+    "Silla turca de perfil, sin doble contorno; apófisis clinoides anteriores y posteriores superpuestas",
+    "Techos orbitarios superpuestos",
+    "Ramas mandibulares, alas mayores del esfenoides y conductos auditivos externos superpuestos",
+    "Calota completa, con las tablas interna y externa definidas"
+   ],
+   "errors": [
+    {
+     "issue": "Techos orbitarios desdoblados (inclinación)",
+     "fix": "Dejar la línea interpupilar perpendicular al receptor"
+    },
+    {
+     "issue": "Ramas mandibulares y alas del esfenoides separadas en sentido anteroposterior (rotación)",
+     "fix": "Dejar el plano mediosagital paralelo al receptor"
+    }
+   ],
+   "tips": [
+    "Trauma: lateral con rayo horizontal, en supino y sin mover la cabeza; un nivel hidroaéreo en el seno esfenoidal sugiere fractura de la base",
+    "El lado apoyado es el que se ve con mayor nitidez: marcarlo"
+   ],
+   "view3d": {
+    "beam": "LAT_L",
+    "tilt": 0,
+    "focus": "cabeza"
+   },
+   "image": "rx-craneo-lat-normal"
+  },
+  {
+   "id": "craneo-towne",
+   "region": "cabeza",
+   "name": "Cráneo AP axial (Towne)",
+   "aka": "Towne, semiaxial de cráneo, occipital",
+   "indications": [
+    "Fracturas del hueso occipital",
+    "Peñascos, agujero occipital, dorso selar",
+    "Traumatismo de cráneo posterior"
+   ],
+   "receptor": "24 × 30 cm vertical, con parrilla",
+   "dfp": "100 cm",
+   "kv": "75–85",
+   "mas": "20–30 (o CAE)",
+   "position": [
+    "Decúbito supino o sentado, occipital apoyado en el receptor",
+    "Descender el mentón hasta que la línea orbitomeatal (LOM) quede perpendicular al receptor",
+    "Plano mediosagital perpendicular y centrado, sin rotación ni inclinación",
+    "Subir el borde del receptor hasta el vértex para compensar la proyección"
+   ],
+   "centralRay": "Angulado 30° hacia caudal respecto de la LOM (37° si lo que queda perpendicular es la línea infraorbitomeatal), entrando ≈ 6 cm por encima de la glabela, en dirección al agujero occipital",
+   "collimation": "A los bordes externos del cráneo",
+   "respiration": "Apnea",
+   "criteria": [
+    "Dorso selar y apófisis clinoides posteriores proyectados dentro del agujero occipital",
+    "Bordes de los peñascos simétricos, por encima de las mastoides",
+    "Sin rotación: igual distancia del agujero occipital a cada borde lateral del cráneo",
+    "Hueso occipital completo"
+   ],
+   "errors": [
+    {
+     "issue": "Dorso selar proyectado por encima del agujero occipital",
+     "fix": "Angulación o flexión insuficientes: aumentar el ángulo caudal o descender el mentón"
+    },
+    {
+     "issue": "Dorso selar acortado, con el arco de C1 proyectado dentro del agujero occipital",
+     "fix": "Exceso de angulación o de flexión: reducir"
+    },
+    {
+     "issue": "Peñascos asimétricos",
+     "fix": "Corregir la rotación de la cabeza"
+    }
+   ],
+   "tips": [
+    "Si el paciente no puede flexionar el cuello (collar, cifosis): dejar perpendicular la línea infraorbitomeatal y angular 37° caudal",
+    "La angulación total de referencia es de 30° con la LOM, se logre con la cabeza, con el tubo o con ambos"
+   ],
+   "view3d": {
+    "beam": "AP",
+    "tilt": -30,
+    "focus": "cabeza"
+   },
+   "image": null
+  },
+  {
+   "id": "senos-waters",
+   "region": "cabeza",
+   "name": "Senos paranasales: Waters",
+   "aka": "Mentonasoplaca, parietoacantial, Blondeau",
+   "indications": [
+    "Sinusitis maxilar: niveles hidroaéreos, engrosamiento mucoso",
+    "Fracturas del malar, del piso de la órbita y del maxilar",
+    "Pólipos, quistes de retención"
+   ],
+   "receptor": "18 × 24 cm o 24 × 30 cm vertical, con parrilla, en estativo",
+   "dfp": "100 cm",
+   "kv": "70–80",
+   "mas": "15–25 (o CAE, cámara central)",
+   "position": [
+    "De pie o sentado, de frente al estativo: la posición erguida es necesaria para ver los niveles",
+    "Apoyar el mentón y extender el cuello hasta que la línea mentomeatal quede perpendicular al receptor (la LOM forma 37° con el receptor); la nariz queda a ≈ 1–2 cm del receptor",
+    "Plano mediosagital perpendicular y centrado, sin rotación"
+   ],
+   "centralRay": "Horizontal, perpendicular al receptor, saliendo por el acantión",
+   "collimation": "A los senos frontales, etmoidales y maxilares, y a las órbitas",
+   "respiration": "Apnea",
+   "criteria": [
+    "Bordes superiores de los peñascos proyectados inmediatamente por debajo del piso de los senos maxilares",
+    "Senos maxilares sin superposición de los peñascos ni de los procesos alveolares",
+    "Sin rotación: igual distancia del borde lateral de la órbita a la tabla externa en ambos lados",
+    "Senos frontales y rebordes orbitarios inferiores visibles",
+    "Niveles hidroaéreos nítidos, si existen"
+   ],
+   "errors": [
+    {
+     "issue": "Peñascos superpuestos a la mitad inferior de los senos maxilares",
+     "fix": "Extensión insuficiente: elevar más el mentón"
+    },
+    {
+     "issue": "Senos maxilares acortados, con los peñascos muy por debajo y los dientes superpuestos",
+     "fix": "Extensión excesiva: descender levemente el mentón"
+    }
+   ],
+   "tips": [
+    "Waters con boca abierta: agrega el seno esfenoidal, visible a través de la boca",
+    "Nunca angular el tubo para compensar: el rayo debe ser horizontal para mostrar los niveles",
+    "En niños pequeños los senos frontales y esfenoidales aún no están neumatizados: consultar qué proyecciones aportan"
+   ],
+   "view3d": {
+    "beam": "PA",
+    "tilt": 0,
+    "focus": "cabeza"
+   },
+   "image": "rx-senos-waters"
+  },
+  {
+   "id": "senos-caldwell",
+   "region": "cabeza",
+   "name": "Senos paranasales: Caldwell",
+   "aka": "Frontonasoplaca de senos, PA axial de senos",
+   "indications": [
+    "Sinusitis frontal y etmoidal anterior",
+    "Complemento de la proyección de Waters"
+   ],
+   "receptor": "18 × 24 cm o 24 × 30 cm vertical, con parrilla, en estativo",
+   "dfp": "100 cm",
+   "kv": "70–80",
+   "mas": "15–25 (o CAE, cámara central)",
+   "position": [
+    "De pie o sentado, de frente al estativo",
+    "Si el estativo se inclina 15°: frente y nariz apoyadas, con la LOM perpendicular al receptor",
+    "Si el estativo no se inclina: apoyar la punta de la nariz y extender el cuello hasta que la LOM forme 15° con la horizontal (usar una cuña radiotransparente entre la frente y el receptor)",
+    "Plano mediosagital perpendicular y centrado, sin rotación"
+   ],
+   "centralRay": "Horizontal, saliendo por el nasión (queda a 15° caudal respecto de la LOM)",
+   "collimation": "A los senos frontales y etmoidales y a las órbitas",
+   "respiration": "Apnea",
+   "criteria": [
+    "Bordes superiores de los peñascos en el tercio inferior de las órbitas",
+    "Senos frontales por encima de la sutura frontonasal y celdas etmoidales anteriores visibles",
+    "Sin rotación: órbitas simétricas respecto de la tabla externa",
+    "Niveles hidroaéreos nítidos, si existen"
+   ],
+   "errors": [
+    {
+     "issue": "Peñascos llenando las órbitas y tapando el etmoides",
+     "fix": "Falta la relación de 15° entre el rayo y la LOM: extender un poco más el cuello"
+    },
+    {
+     "issue": "Rayo angulado hacia caudal con el paciente erguido",
+     "fix": "Mantener el rayo horizontal y lograr los 15° con la posición de la cabeza o inclinando el estativo"
+    }
+   ],
+   "tips": [
+    "La serie habitual de senos es Waters, Caldwell y lateral, todas con el paciente erguido y rayo horizontal"
+   ],
+   "view3d": {
+    "beam": "PA",
+    "tilt": 0,
+    "focus": "cabeza"
+   },
+   "image": null
+  },
+  {
+   "id": "nasales-lat",
+   "region": "cabeza",
+   "name": "Huesos propios de la nariz: lateral",
+   "aka": "Perfil de huesos nasales",
+   "indications": [
+    "Fractura de los huesos propios de la nariz",
+    "Desplazamiento anteroposterior de los fragmentos"
+   ],
+   "receptor": "18 × 24 cm (puede dividirse para ambos perfiles), sin parrilla",
+   "dfp": "100 cm",
+   "kv": "50–60",
+   "mas": "2–4",
+   "position": [
+    "Sentado o en semiprono, cabeza de perfil estricto con el lado de interés contra el receptor",
+    "Plano mediosagital paralelo al receptor; línea interpupilar perpendicular",
+    "Línea infraorbitomeatal perpendicular al borde anterior del receptor",
+    "Hacer ambos perfiles (derecho e izquierdo) para comparar"
+   ],
+   "centralRay": "Perpendicular, ≈ 1,25 cm por debajo del nasión",
+   "collimation": "Muy estrecha a la nariz: del nasión a la espina nasal anterior, incluyendo las partes blandas",
+   "respiration": "Apnea",
+   "criteria": [
+    "Huesos nasales de perfil, sin rotación",
+    "Partes blandas de la nariz visibles",
+    "Sutura frontonasal y espina nasal anterior incluidas",
+    "Detalle óseo fino, sin sobreexposición"
+   ],
+   "errors": [
+    {
+     "issue": "Huesos nasales «quemados»",
+     "fix": "Usar técnica de partes blandas: kV bajo, mAs mínimo y foco fino"
+    },
+    {
+     "issue": "Rotación con doble contorno",
+     "fix": "Dejar el plano mediosagital paralelo y la línea interpupilar perpendicular"
+    }
+   ],
+   "tips": [
+    "Suele completarse con una proyección de Waters para ver el tabique y la desviación lateral",
+    "El cristalino queda cerca del campo: la colimación estricta es la principal protección"
+   ],
+   "view3d": {
+    "beam": "LAT_L",
+    "tilt": 0,
+    "focus": "cabeza"
+   },
+   "image": null
+  },
+  {
+   "id": "orbitas-rhese",
+   "region": "cabeza",
+   "name": "Órbitas: oblicua parietoorbitaria (Rhese)",
+   "aka": "Proyección del agujero óptico",
+   "indications": [
+    "Valoración del conducto y del agujero óptico",
+    "Lesiones del vértice orbitario",
+    "Estudio comparativo de ambas órbitas"
+   ],
+   "receptor": "18 × 24 cm, con parrilla",
+   "dfp": "100 cm",
+   "kv": "70–80",
+   "mas": "15–25",
+   "position": [
+    "Sentado o en decúbito prono, de frente al receptor",
+    "Apoyar el mentón, el pómulo y la nariz del lado de interés (tres puntos de apoyo)",
+    "Rotar la cabeza hasta que el plano mediosagital forme 53° con el receptor",
+    "Línea acantiomeatal perpendicular al receptor",
+    "Hacer ambos lados para comparar"
+   ],
+   "centralRay": "Perpendicular, al centro de la órbita apoyada",
+   "collimation": "Estrecha a la órbita de interés (≈ 8 × 8 cm)",
+   "respiration": "Apnea",
+   "criteria": [
+    "Agujero óptico proyectado en el cuadrante inferoexterno de la órbita",
+    "Agujero óptico redondeado, sin distorsión",
+    "Reborde orbitario completo",
+    "Órbita centrada en el campo"
+   ],
+   "errors": [
+    {
+     "issue": "Agujero óptico desplazado en sentido lateral o medial dentro de la órbita",
+     "fix": "Rotación incorrecta: verificar los 53° del plano mediosagital"
+    },
+    {
+     "issue": "Agujero óptico desplazado hacia arriba o hacia abajo, superpuesto al reborde orbitario",
+     "fix": "Posición incorrecta de la línea acantiomeatal: ajustar la flexión o la extensión"
+    }
+   ],
+   "tips": [
+    "Hoy la TC reemplaza en gran medida a esta proyección: se usa cuando no hay tomógrafo o por pedido específico",
+    "Colimar estrecho: el cristalino está dentro del campo"
+   ],
+   "view3d": {
+    "beam": "OBL_RAO",
+    "tilt": 0,
+    "focus": "cabeza"
+   },
+   "image": null
+  },
+  {
+   "id": "orbitas-waters-mod",
+   "region": "cabeza",
+   "name": "Órbitas: Waters modificada",
+   "aka": "Parietoacantial modificada, mentonasoplaca modificada",
+   "indications": [
+    "Fractura del piso de la órbita (blow-out)",
+    "Cuerpo extraño intraorbitario (también como control previo a una RM)",
+    "Fracturas del reborde orbitario y del malar"
+   ],
+   "receptor": "18 × 24 cm o 24 × 30 cm, con parrilla",
+   "dfp": "100 cm",
+   "kv": "70–80",
+   "mas": "15–25 (o CAE)",
+   "position": [
+    "De pie, sentado o en decúbito prono, mentón y nariz apoyados en el receptor",
+    "Ajustar la cabeza hasta que la LOM forme 55° con el receptor (línea labiomeatal perpendicular al receptor)",
+    "Plano mediosagital perpendicular y centrado, sin rotación"
+   ],
+   "centralRay": "Perpendicular al receptor, saliendo por el acantión",
+   "collimation": "A ambas órbitas y a los senos maxilares",
+   "respiration": "Apnea",
+   "criteria": [
+    "Bordes de los peñascos proyectados en la mitad inferior de los senos maxilares, por debajo de los rebordes orbitarios inferiores",
+    "Pisos orbitarios visibles, con menor distorsión que en la Waters estándar",
+    "Sin rotación: órbitas simétricas",
+    "Rebordes orbitarios completos"
+   ],
+   "errors": [
+    {
+     "issue": "Peñascos superpuestos a los rebordes orbitarios inferiores",
+     "fix": "Aumentar levemente la extensión del cuello"
+    },
+    {
+     "issue": "Órbitas asimétricas",
+     "fix": "Corregir la rotación de la cabeza"
+    }
+   ],
+   "tips": [
+    "Cuerpo extraño metálico intraocular: pueden pedirse dos tomas con la mirada hacia arriba y hacia abajo, para ver si el cuerpo se desplaza con el globo",
+    "Si la búsqueda es previa a una RM, informar cualquier imagen dudosa antes de que el paciente pase al resonador"
+   ],
+   "view3d": {
+    "beam": "PA",
+    "tilt": 0,
+    "focus": "cabeza"
+   },
+   "image": null
+  },
+  {
+   "id": "mandibula-axiolateral",
+   "region": "cabeza",
+   "name": "Mandíbula axiolateral oblicua",
+   "aka": "Oblicua de mandíbula, maxilar inferior desenfilado",
+   "indications": [
+    "Fracturas de la rama, el ángulo o el cuerpo mandibular",
+    "Lesiones óseas (quistes, tumores, osteomielitis)",
+    "Alternativa cuando no hay ortopantomógrafo"
+   ],
+   "receptor": "18 × 24 cm horizontal, con o sin parrilla",
+   "dfp": "100 cm",
+   "kv": "65–75",
+   "mas": "8–15",
+   "position": [
+    "Sentado, en semiprono o en supino; cabeza de perfil con el lado de interés contra el receptor",
+    "Extender el cuello y adelantar el mentón para que la rama no se superponga a la columna cervical; boca cerrada, dientes en oclusión",
+    "Rotar la cabeza hacia el receptor según la zona: 0° (perfil verdadero) para la rama; 30° para el cuerpo; 45° para el mentón; 10–15° para una vista general",
+    "Hacer ambos lados si se sospecha fractura: con frecuencia son dobles"
+   ],
+   "centralRay": "Angulado 25° hacia cefálico, entrando por debajo del ángulo mandibular del lado alejado y saliendo por la zona de interés de la hemimandíbula apoyada",
+   "collimation": "A la hemimandíbula de interés, del cóndilo al mentón",
+   "respiration": "Apnea",
+   "criteria": [
+    "Rama, ángulo y cuerpo de la hemimandíbula apoyada sin superposición de la contralateral",
+    "Rama libre de superposición con la columna cervical",
+    "Zona de interés sin acortamiento",
+    "Cóndilo y apófisis coronoides visibles"
+   ],
+   "errors": [
+    {
+     "issue": "Hemimandíbula contralateral superpuesta",
+     "fix": "Aumentar la angulación cefálica (25° en total entre la inclinación de la cabeza y el tubo)"
+    },
+    {
+     "issue": "Columna cervical superpuesta a la rama",
+     "fix": "Extender más el cuello y adelantar el mentón"
+    }
+   ],
+   "tips": [
+    "Trauma en supino: rayo horizontal con 25° cefálico y 5–10° hacia posterior, receptor vertical contra la cara; no girar la cabeza si no se descartó lesión cervical",
+    "La angulación de 25° puede repartirse: por ejemplo, 15° de inclinación de la cabeza y 10° del tubo"
+   ],
+   "view3d": {
+    "beam": "LAT_R",
+    "tilt": 25,
+    "focus": "cabeza"
+   },
+   "image": null
+  },
+  {
+   "id": "mandibula-pa",
+   "region": "cabeza",
+   "name": "Mandíbula PA",
+   "aka": "Mandíbula frente (y PA axial para cóndilos)",
+   "indications": [
+    "Fracturas de ramas y cuerpo: desplazamiento medial o lateral",
+    "Fracturas de los cóndilos (variante PA axial)",
+    "Asimetrías mandibulares"
+   ],
+   "receptor": "18 × 24 cm o 24 × 30 cm vertical, con parrilla",
+   "dfp": "100 cm",
+   "kv": "70–80",
+   "mas": "12–20 (o CAE)",
+   "position": [
+    "Sentado o en decúbito prono, frente y nariz apoyadas en el receptor",
+    "LOM perpendicular al receptor",
+    "Plano mediosagital perpendicular y centrado, sin rotación; boca cerrada"
+   ],
+   "centralRay": "Perpendicular, saliendo por la unión de los labios. Variante PA axial para cóndilos: 20–25° cefálico, saliendo por el acantión",
+   "collimation": "A la mandíbula, de las articulaciones temporomandibulares al mentón",
+   "respiration": "Apnea",
+   "criteria": [
+    "Ramas mandibulares simétricas, a ambos lados de la columna cervical",
+    "Cuerpo y ramas completos; la región del mentón queda superpuesta a la columna",
+    "Sin rotación ni inclinación",
+    "En la PA axial: cóndilos y cuellos condíleos visibles por debajo de las mastoides"
+   ],
+   "errors": [
+    {
+     "issue": "Ramas asimétricas",
+     "fix": "Corregir la rotación de la cabeza"
+    },
+    {
+     "issue": "Cóndilos ocultos por las mastoides y la base del cráneo",
+     "fix": "Agregar la variante PA axial con 20–25° cefálico"
+    }
+   ],
+   "tips": [
+    "La fractura de mandíbula suele ser doble (golpe y contragolpe): frente más ambas oblicuas como mínimo",
+    "La sínfisis queda superpuesta a la columna en la PA: se estudia con la axiolateral oblicua a 45° o con TC"
+   ],
+   "view3d": {
+    "beam": "PA",
+    "tilt": 0,
+    "focus": "cabeza"
+   },
+   "image": null
+  },
+  {
+   "id": "atm-schuller",
+   "region": "cabeza",
+   "name": "Articulación temporomandibular: Schüller (boca cerrada y abierta)",
+   "aka": "ATM axiolateral, Schüller comparativo",
+   "indications": [
+    "Disfunción de la ATM: rango de movimiento del cóndilo",
+    "Luxación o subluxación",
+    "Fracturas del cóndilo, artrosis"
+   ],
+   "receptor": "18 × 24 cm (puede dividirse), con parrilla",
+   "dfp": "100 cm",
+   "kv": "70–80",
+   "mas": "10–20",
+   "position": [
+    "Sentado o en semiprono, cabeza de perfil estricto con el lado de interés contra el receptor",
+    "Plano mediosagital paralelo al receptor; línea interpupilar perpendicular",
+    "Línea infraorbitomeatal perpendicular al borde anterior del receptor",
+    "Dos tomas por lado, sin mover la cabeza: boca cerrada (dientes en oclusión) y boca abierta al máximo; repetir del otro lado"
+   ],
+   "centralRay": "Angulado 25–30° hacia caudal, entrando ≈ 5 cm por encima y 1,3 cm por delante del conducto auditivo externo del lado alejado, para salir por la ATM apoyada",
+   "collimation": "Muy estrecha a la ATM de interés (≈ 8 × 8 cm)",
+   "respiration": "Apnea",
+   "criteria": [
+    "ATM del lado apoyado visible, por delante del conducto auditivo externo",
+    "Boca cerrada: cóndilo dentro de la fosa mandibular",
+    "Boca abierta: cóndilo desplazado hacia adelante, hasta el borde inferior de la eminencia articular (en movilidad normal)",
+    "ATM contralateral proyectada hacia abajo, sin superponerse",
+    "Cuatro tomas correctamente rotuladas: lado, y boca abierta o cerrada"
+   ],
+   "errors": [
+    {
+     "issue": "ATM contralateral superpuesta a la de interés",
+     "fix": "Verificar la angulación caudal de 25–30° y el perfil estricto"
+    },
+    {
+     "issue": "Tomas sin rótulo de boca abierta o cerrada",
+     "fix": "Colocar marcadores en cada exposición: sin ellos el estudio no se puede interpretar"
+    }
+   ],
+   "tips": [
+    "Variante de Law modificada: cabeza rotada 15° hacia el receptor y 15° caudal; despeja mejor la ATM en algunos pacientes",
+    "No pedir boca abierta si hay sospecha de fractura",
+    "Un abrebocas o un corcho entre los incisivos ayuda a mantener la apertura sin movimiento"
+   ],
+   "view3d": {
+    "beam": "LAT_R",
+    "tilt": -25,
+    "focus": "cabeza"
+   },
+   "image": null
+  }
+ ]
+}

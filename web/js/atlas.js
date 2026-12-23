@@ -1,0 +1,435 @@
+// Atlas 3D por capas — modelo BodyParts3D (CC BY-SA 2.1 JP)
+import * as THREE from 'three';
+import { OrbitControls } from '../vendor/OrbitControls.js';
+
+export const LAYERS = [
+  { id: 'piel', name: 'Piel', order: 6 },
+  { id: 'musculos', name: 'Músculos', order: 5 },
+  { id: 'esqueleto', name: 'Esqueleto', order: 1 },
+  { id: 'organos', name: 'Órganos', order: 2 },
+  { id: 'vasos', name: 'Corazón y vasos', order: 3 },
+  { id: 'nervioso', name: 'Encéfalo', order: 4 },
+];
+
+export const SYS = {
+  piel: { name: 'Piel', color: 0xd9ac92 },
+  musculo: { name: 'Músculo', color: 0xa8453d },
+  hueso: { name: 'Hueso', color: 0xe8e0cc },
+  cartilago: { name: 'Cartílago', color: 0xbfd6dd },
+  disco: { name: 'Disco intervertebral', color: 0x8fb6cb },
+  ligamento: { name: 'Ligamento', color: 0xd6d2c4 },
+  diente: { name: 'Diente', color: 0xf6f3ea },
+  respiratorio: { name: 'Aparato respiratorio', color: 0xd99a9c },
+  digestivo: { name: 'Aparato digestivo', color: 0xc58a5c },
+  urinario: { name: 'Aparato urinario', color: 0xa8563c },
+  genital: { name: 'Aparato genital', color: 0xc9a08f },
+  endocrino: { name: 'Sistema endocrino', color: 0xd7b04c },
+  linfatico: { name: 'Sistema linfático', color: 0x86608f },
+  sentidos: { name: 'Órganos de los sentidos', color: 0xe9e9ee },
+  otro: { name: 'Otro', color: 0xb9b9b9 },
+  arteria: { name: 'Arteria', color: 0xcf3c36 },
+  vena: { name: 'Vena', color: 0x4170c2 },
+  corazon: { name: 'Corazón', color: 0xb23b3b },
+  encefalo: { name: 'Sistema nervioso central', color: 0xdfbdb2 },
+};
+
+// colores particulares por nombre (inglés) para que los órganos se distingan
+const TINT = [
+  [/liver/, 0x8c4a3a], [/gallbladder/, 0x5d8a4e], [/stomach/, 0xd9a08a], [/kidney/, 0x8f4a3c],
+  [/spleen/, 0x6d3f55], [/pancrea/, 0xdcc07a], [/colon|rectum|appendix|taenia/, 0xc79a78],
+  [/jejunum|ileum|duodenum/, 0xd8a890], [/bladder/, 0xd9c27e], [/trachea|bronchus/, 0xcfd9de],
+  [/cerebellum/, 0xcf9f93], [/white matter/, 0xf0e4dc], [/pons|medulla|midbrain/, 0xd3b089],
+  [/thalamus|caudate|putamen|pallidus|amygdala|hippocampus/, 0xb98f8a], [/diaphragm/, 0xb9655a],
+];
+
+const XRAY_GAIN = { piel: 0.16, musculos: 0.05, esqueleto: 1.0, organos: 0.3, vasos: 0.5, nervioso: 0.32 };
+
+const XRAY_VS = `
+#include <clipping_planes_pars_vertex>
+varying vec3 vN; varying vec3 vV;
+void main(){
+  vec4 mvPosition = modelViewMatrix * vec4(position, 1.0);
+  vN = normalize(normalMatrix * normal);
+  vV = normalize(-mvPosition.xyz);
+  gl_Position = projectionMatrix * mvPosition;
+  #include <clipping_planes_vertex>
+}`;
+const XRAY_FS = `
+#include <clipping_planes_pars_fragment>
+uniform vec3 uColor; uniform float uGain; uniform float uPow;
+varying vec3 vN; varying vec3 vV;
+void main(){
+  #include <clipping_planes_fragment>
+  float f = 1.0 - abs(dot(normalize(vN), normalize(vV)));
+  float a = (0.06 + pow(f, uPow)) * uGain;
+  gl_FragColor = vec4(uColor * a, a);
+}`;
+
+const BEAMS = {
+  AP: [0, 0, 1], PA: [0, 0, -1], LAT_L: [-1, 0, 0], LAT_R: [1, 0, 0],
+  OBL_RAO: [1, 0, -1], OBL_LAO: [-1, 0, -1], OBL_RPO: [1, 0, 1], OBL_LPO: [-1, 0, 1],
+  AXIAL_SI: [0, 1, 0.001], AXIAL_IS: [0, -1, 0.001],
+};
+
+// regiones de enfoque: expresión sobre el nombre inglés de los huesos (+ margen en metros)
+const FOCUS = {
+  cabeza: [/frontal bone|occipital bone|mandible|parietal bone/, 0.03],
+  cuello: [/cervical vertebra|^atlas$|^axis$|hyoid/, 0.07],
+  'columna-cervical': [/cervical vertebra|^atlas$|^axis$/, 0.05],
+  torax: [/rib$|sternum|thoracic vertebra|manubrium/, 0.03],
+  'columna-dorsal': [/thoracic vertebra/, 0.05],
+  abdomen: [/lumbar vertebra|twelfth rib|hip bone/, 0.02],
+  'columna-lumbar': [/lumbar vertebra|sacrum/, 0.06],
+  pelvis: [/hip bone|sacrum|coccy/, 0.03],
+  hombro: [/right scapula|right clavicle/, 0.04],
+  brazo: [/right humerus/, 0.04],
+  antebrazo: [/right radius|right ulna/, 0.04],
+  mano: [/right.*(metacarpal|phalanx of.*(finger|thumb|hand))/, 0.03],
+  muslo: [/right femur/, 0.05],
+  pierna: [/right tibia|right fibula/, 0.05],
+  pie: [/right.*(metatarsal|calcaneus|talus|phalanx of.*toe|cuboid|cuneiform)/, 0.03],
+  // articulaciones: extremo de un hueso
+  codo: [/right humerus/, 0.09, 'bottom'],
+  muneca: [/right radius/, 0.07, 'bottom'],
+  cadera: [/right femur/, 0.11, 'top'],
+  rodilla: [/right patella/, 0.09],
+  tobillo: [/right talus/, 0.07],
+};
+
+export class Atlas {
+  constructor(el, opts = {}) {
+    this.el = el;
+    this.onSelect = opts.onSelect || (() => {});
+    this.onProgress = opts.onProgress || (() => {});
+    this.onLandmark = opts.onLandmark || (() => {});
+    this.lm = []; this.lmOn = false; this.lmSel = null;
+    this.layers = {};      // id -> {group, meshes, loaded, visible, opacity}
+    this.parts = new Map(); // id -> part
+    this.index = null;
+    this.selected = null;
+    this.xray = false;
+    this.mats = new Map();
+    this.clip = new THREE.Plane(new THREE.Vector3(0, -1, 0), 10);
+    this.clipOn = false;
+
+    const r = this.renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance' });
+    r.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+    r.localClippingEnabled = true;
+    el.appendChild(r.domElement);
+    r.domElement.style.touchAction = 'none';
+
+    this.scene = new THREE.Scene();
+    this.camera = new THREE.PerspectiveCamera(32, 1, 0.02, 30);
+    this.camera.position.set(0, 0.95, 4.6);
+    this.scene.add(new THREE.HemisphereLight(0xffffff, 0x38424f, 1.15));
+    this.key = new THREE.DirectionalLight(0xffffff, 1.9);
+    this.camera.add(this.key); this.key.position.set(0.6, 0.9, 1.2);
+    this.scene.add(this.camera);
+
+    const c = this.controls = new OrbitControls(this.camera, r.domElement);
+    c.target.set(0, 0.85, 0); c.enableDamping = true; c.dampingFactor = 0.12;
+    c.minDistance = 0.12; c.maxDistance = 9; c.zoomSpeed = 0.9; c.rotateSpeed = 0.75;
+    c.addEventListener('change', () => this.render());
+
+    this._needs = true; this._raf = 0; this._alive = true;
+    this._ro = new ResizeObserver(() => this.resize()); this._ro.observe(el);
+    this.resize();
+    this._bindPick();
+    const loop = () => {
+      if (!this._alive) return;
+      this._raf = requestAnimationFrame(loop);
+      if (!this.el.isConnected) return;
+      if (this._tween) this._stepTween();
+      this.controls.update();
+      if (this._needs) {
+        this._needs = false;
+        // los reparos mantienen un tamaño constante en pantalla
+        if (this.lmOn) for (const l of this.lm) l.mesh.scale.setScalar(this.camera.position.distanceTo(l.mesh.position) * (l === this.lmSel ? 0.0085 : 0.0052));
+        this.renderer.render(this.scene, this.camera);
+      }
+    };
+    loop();
+  }
+
+  dispose() {
+    this._alive = false; cancelAnimationFrame(this._raf); this._ro.disconnect();
+    this.controls.dispose();
+    this.scene.traverse(o => { if (o.geometry) o.geometry.dispose(); });
+    this.mats.forEach(m => m.dispose());
+    this.renderer.dispose(); this.renderer.domElement.remove();
+  }
+
+  render() { this._needs = true; }
+
+  resize() {
+    const w = this.el.clientWidth || 1, h = this.el.clientHeight || 1;
+    this.renderer.setSize(w, h, false);
+    this.renderer.domElement.style.width = '100%';
+    this.renderer.domElement.style.height = '100%';
+    this.camera.aspect = w / h; this.camera.updateProjectionMatrix();
+    this.render();
+  }
+
+  async init(names) {
+    this.names = names || {};
+    this.index = await (await fetch('model/index.json')).json();
+    this.height = this.index.height;
+    for (const L of LAYERS) {
+      const group = new THREE.Group(); group.visible = false; this.scene.add(group);
+      this.layers[L.id] = { id: L.id, name: L.name, group, meshes: [], loaded: false, loading: null, visible: false, opacity: 1, order: L.order };
+      for (const e of this.index.layers[L.id]) {
+        this.parts.set(e.id, { ...e, layer: L.id, name: this.names[e.id] || e.en, mesh: null, hidden: false });
+      }
+    }
+    return this;
+  }
+
+  list() { return [...this.parts.values()]; }
+
+  // ---------- reparos óseos de posicionamiento
+  async loadLandmarks() {
+    if (this._lmLoaded) return this.lm;
+    this._lmLoaded = true;
+    try { this.lm = (await (await fetch('model/landmarks.json')).json()).landmarks || []; } catch (e) { this.lm = []; }
+    const g = new THREE.SphereGeometry(1, 16, 12);
+    this.lmMat = new THREE.MeshBasicMaterial({ color: 0xffb224 });
+    this.lmHi = new THREE.MeshBasicMaterial({ color: 0xffffff });
+    this.lmGroup = new THREE.Group(); this.lmGroup.visible = false; this.scene.add(this.lmGroup);
+    for (const l of this.lm) {
+      const m = new THREE.Mesh(g, this.lmMat); m.position.set(l.p[0], l.p[1], l.p[2]); m.renderOrder = 40;
+      l.mesh = m; this.lmGroup.add(m);
+    }
+    return this.lm;
+  }
+  async setLandmarks(on) {
+    await this.loadLandmarks();
+    this.lmOn = !!on && this.lm.length > 0; this.lmGroup.visible = this.lmOn;
+    if (!this.lmOn) this.selectLandmark(null, true);
+    this.render();
+  }
+  selectLandmark(l, silent) {
+    if (this.lmSel) this.lmSel.mesh.material = this.lmMat;
+    this.lmSel = l || null;
+    if (l) l.mesh.material = this.lmHi;
+    this.render();
+    if (!silent) this.onLandmark(this.lmSel);
+  }
+  focusLandmark(l) { const p = new THREE.Vector3(...l.p); this.fit(new THREE.Box3(p.clone().addScalar(-0.11), p.clone().addScalar(0.11))); }
+  _pickLandmark(px, py, rect) {
+    let best = null, bd = 24;
+    const v = new THREE.Vector3(), cam = new THREE.Vector3();
+    for (const l of this.lm) {
+      v.copy(l.mesh.position); cam.copy(v).applyMatrix4(this.camera.matrixWorldInverse);
+      if (cam.z > 0) continue;
+      v.project(this.camera);
+      const d = Math.hypot((v.x * 0.5 + 0.5) * rect.width - px, (-v.y * 0.5 + 0.5) * rect.height - py);
+      if (d < bd) { bd = d; best = l; }
+    }
+    return best;
+  }
+
+  // ---------- materiales
+  _color(part) {
+    for (const [re, c] of TINT) if (re.test(part.en)) return c;
+    return (SYS[part.s] || SYS.otro).color;
+  }
+  _mat(part) {
+    const L = this.layers[part.layer];
+    const key = (this.xray ? 'x' : 'n') + part.layer + this._color(part);
+    let m = this.mats.get(key);
+    if (!m) {
+      if (this.xray) {
+        m = new THREE.ShaderMaterial({
+          vertexShader: XRAY_VS, fragmentShader: XRAY_FS, clipping: true,
+          uniforms: { uColor: { value: new THREE.Color(0xcfe6ff) }, uGain: { value: XRAY_GAIN[part.layer] }, uPow: { value: 1.6 } },
+          transparent: true, depthWrite: false, depthTest: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide,
+        });
+      } else {
+        m = new THREE.MeshPhongMaterial({ color: this._color(part), shininess: part.layer === 'esqueleto' ? 22 : 12, specular: 0x222222, side: THREE.DoubleSide });
+      }
+      m.userData.layer = part.layer;
+      this.mats.set(key, m);
+      this._applyOpacity(m, L);
+    }
+    return m;
+  }
+  _applyOpacity(m, L) {
+    m.clippingPlanes = this.clipOn ? [this.clip] : [];
+    if (m.isShaderMaterial) { m.uniforms.uGain.value = XRAY_GAIN[L.id] * (0.25 + 0.75 * L.opacity); m.needsUpdate = true; return; }
+    const tr = L.opacity < 0.995;
+    m.transparent = tr; m.opacity = L.opacity; m.depthWrite = !tr; m.needsUpdate = true;
+  }
+  _refreshMaterials() {
+    for (const p of this.parts.values()) if (p.mesh) p.mesh.material = (p === this.selected) ? this._hiMat(p) : this._mat(p);
+    this.mats.forEach(m => this._applyOpacity(m, this.layers[m.userData.layer]));
+    this.render();
+  }
+  _hiMat(part) {
+    if (this.xray) {
+      return new THREE.ShaderMaterial({
+        vertexShader: XRAY_VS, fragmentShader: XRAY_FS, clipping: true, clippingPlanes: this.clipOn ? [this.clip] : [],
+        uniforms: { uColor: { value: new THREE.Color(0xffc46b) }, uGain: { value: 1.5 }, uPow: { value: 1.2 } },
+        transparent: true, depthWrite: false, depthTest: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide,
+      });
+    }
+    const c = new THREE.Color(this._color(part)).lerp(new THREE.Color(0x35d0e6), 0.45);
+    return new THREE.MeshPhongMaterial({ color: c, emissive: 0x0e6f80, emissiveIntensity: 0.55, shininess: 30, side: THREE.DoubleSide, clippingPlanes: this.clipOn ? [this.clip] : [] });
+  }
+
+  // ---------- capas
+  async loadLayer(id) {
+    const L = this.layers[id];
+    if (L.loaded) return L;
+    if (L.loading) return L.loading;
+    L.loading = (async () => {
+      this.onProgress(id, true);
+      const buf = await (await fetch(`model/${id}.bin`)).arrayBuffer();
+      for (const e of this.index.layers[id]) {
+        const part = this.parts.get(e.id);
+        const q = new Uint16Array(buf.slice(e.o, e.o + e.nv * 6));
+        const pos = new Float32Array(e.nv * 3);
+        const k = 1 / 65535;
+        for (let i = 0; i < e.nv; i++) {
+          pos[i * 3] = q[i * 3] * k * e.sz[0] + e.mn[0];
+          pos[i * 3 + 1] = q[i * 3 + 1] * k * e.sz[1] + e.mn[1];
+          pos[i * 3 + 2] = q[i * 3 + 2] * k * e.sz[2] + e.mn[2];
+        }
+        const io = e.o + e.nv * 6;
+        const idx = e.w ? new Uint32Array(buf.slice(io, io + e.nt * 12)) : new Uint16Array(buf.slice(io, io + e.nt * 6));
+        const g = new THREE.BufferGeometry();
+        g.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+        g.setIndex(new THREE.BufferAttribute(idx, 1));
+        g.computeVertexNormals(); g.computeBoundingBox(); g.computeBoundingSphere();
+        const mesh = new THREE.Mesh(g, this._mat(part));
+        mesh.renderOrder = L.order; mesh.userData.part = part; mesh.visible = !part.hidden;
+        part.mesh = mesh; L.group.add(mesh); L.meshes.push(mesh);
+      }
+      L.loaded = true; this.onProgress(id, false); this.render();
+      return L;
+    })();
+    return L.loading;
+  }
+  async setLayer(id, visible, opacity) {
+    const L = this.layers[id];
+    if (opacity != null) L.opacity = opacity;
+    if (visible != null) L.visible = visible;
+    if (L.visible) await this.loadLayer(id);
+    L.group.visible = L.visible;
+    this.mats.forEach(m => { if (m.userData.layer === id) this._applyOpacity(m, L); });
+    this.render();
+  }
+  state() { return LAYERS.map(l => ({ id: l.id, name: l.name, visible: this.layers[l.id].visible, opacity: this.layers[l.id].opacity, count: this.index.layers[l.id].length })); }
+
+  setXray(on) { this.xray = on; this._refreshMaterials(); }
+
+  // plano de corte: axis 'axial' | 'coronal' | 'sagital' | null ; t en 0..1
+  setClip(axis, t = 0.5) {
+    this.clipOn = !!axis;
+    if (axis === 'axial') { this.clip.normal.set(0, -1, 0); this.clip.constant = t * this.height; }
+    if (axis === 'coronal') { this.clip.normal.set(0, 0, -1); this.clip.constant = (t - 0.5) * 0.36; }
+    if (axis === 'sagital') { this.clip.normal.set(-1, 0, 0); this.clip.constant = (t - 0.5) * 0.7; }
+    this._refreshMaterials();
+  }
+
+  // ---------- selección
+  _bindPick() {
+    const dom = this.renderer.domElement; let down = null;
+    dom.addEventListener('pointerdown', e => { down = { x: e.clientX, y: e.clientY, t: performance.now() }; });
+    dom.addEventListener('pointerup', e => {
+      if (!down) return;
+      const d = Math.hypot(e.clientX - down.x, e.clientY - down.y), dt = performance.now() - down.t; down = null;
+      if (d > 7 || dt > 450) return;
+      const r = dom.getBoundingClientRect();
+      if (this.lmOn) {
+        const l = this._pickLandmark(e.clientX - r.left, e.clientY - r.top, r);
+        if (l) { this.select(null, true); this.selectLandmark(l); return; }
+        if (this.lmSel) this.selectLandmark(null, true);
+      }
+      this.select(this.pick((e.clientX - r.left) / r.width, (e.clientY - r.top) / r.height));
+    });
+  }
+  pick(nx, ny) {
+    const ray = new THREE.Raycaster();
+    ray.setFromCamera(new THREE.Vector2(nx * 2 - 1, -(ny * 2 - 1)), this.camera);
+    const objs = [];
+    for (const L of Object.values(this.layers)) {
+      if (!L.visible || !L.loaded) continue;
+      if (this.xray ? (L.id === 'piel' || L.id === 'musculos') && this.layers.esqueleto.visible : L.opacity < 0.4) continue;
+      for (const m of L.meshes) if (m.visible) objs.push(m);
+    }
+    const hits = ray.intersectObjects(objs, false);
+    for (const h of hits) {
+      if (this.clipOn && this.clip.distanceToPoint(h.point) < 0) continue;
+      return h.object.userData.part;
+    }
+    return null;
+  }
+  select(part, silent) {
+    if (this.selected && this.selected.mesh) { const o = this.selected; this.selected = null; o.mesh.material = this._mat(o); }
+    this.selected = part || null;
+    if (part && part.mesh) part.mesh.material = this._hiMat(part);
+    this.render();
+    if (!silent) this.onSelect(this.selected);
+  }
+  async reveal(id) {
+    const part = this.parts.get(id); if (!part) return null;
+    if (!this.layers[part.layer].visible) await this.setLayer(part.layer, true);
+    part.hidden = false; part.mesh.visible = true;
+    this.select(part); this.focusPart(part);
+    return part;
+  }
+  hide(part) { part.hidden = true; if (part.mesh) part.mesh.visible = false; if (this.selected === part) this.select(null); this.render(); }
+  isolate(part) {
+    for (const p of this.parts.values()) { p.hidden = p !== part; if (p.mesh) p.mesh.visible = !p.hidden; }
+    this.focusPart(part); this.render();
+  }
+  showAll() { for (const p of this.parts.values()) { p.hidden = false; if (p.mesh) p.mesh.visible = true; } this.render(); }
+  hiddenCount() { let n = 0; for (const p of this.parts.values()) if (p.hidden) n++; return n; }
+
+  // ---------- cámara
+  _box(part) { return new THREE.Box3(new THREE.Vector3(...part.mn), new THREE.Vector3(part.mn[0] + part.sz[0], part.mn[1] + part.sz[1], part.mn[2] + part.sz[2])); }
+  focusBox(name) {
+    const f = FOCUS[name]; if (!f) return null;
+    const box = new THREE.Box3(); let any = false;
+    for (const p of this.parts.values()) if (p.layer === 'esqueleto' && f[0].test(p.en)) { box.union(this._box(p)); any = true; }
+    if (!any) return null;
+    if (f[2]) {
+      const c = box.getCenter(new THREE.Vector3()); c.y = f[2] === 'bottom' ? box.min.y : box.max.y;
+      return new THREE.Box3().setFromCenterAndSize(c, new THREE.Vector3(f[1] * 2, f[1] * 2, f[1] * 2));
+    }
+    return box.expandByScalar(f[1]);
+  }
+  fit(box, dir, ms = 520) {
+    const c = box.getCenter(new THREE.Vector3());
+    const rad = box.getSize(new THREE.Vector3()).length() / 2;
+    const vf = THREE.MathUtils.degToRad(this.camera.fov) / 2;
+    const hf = Math.atan(Math.tan(vf) * this.camera.aspect);
+    const dist = rad / Math.sin(Math.min(vf, hf)) * 1.02;
+    const d = (dir ? dir.clone() : this.camera.position.clone().sub(this.controls.target)).normalize();
+    this._tween = { t0: performance.now(), ms, p0: this.camera.position.clone(), p1: c.clone().addScaledVector(d, dist), c0: this.controls.target.clone(), c1: c };
+  }
+  _stepTween() {
+    const w = this._tween; let k = Math.min(1, (performance.now() - w.t0) / w.ms); k = 1 - Math.pow(1 - k, 3);
+    this.camera.position.lerpVectors(w.p0, w.p1, k); this.controls.target.lerpVectors(w.c0, w.c1, k);
+    if (k >= 1) this._tween = null; this.render();
+  }
+  focusPart(part) { this.fit(this._box(part).expandByScalar(0.03)); }
+  bodyBox() { return new THREE.Box3(new THREE.Vector3(-0.33, 0, -0.14), new THREE.Vector3(0.33, this.height, 0.14)); }
+  view(name) {
+    const dirs = { anterior: [0, 0, 1], posterior: [0, 0, -1], derecha: [-1, 0, 0], izquierda: [1, 0, 0], superior: [0, 1, 0.001] };
+    this.fit(this.bodyBox(), new THREE.Vector3(...dirs[name]));
+  }
+  focusRegion(name, dir) { const b = this.focusBox(name) || this.bodyBox(); this.fit(b, dir); }
+  // punto de vista del tubo de rayos X para una incidencia
+  beamView(v) {
+    const b = BEAMS[v.beam] || BEAMS.AP;
+    const dir = new THREE.Vector3(...b).normalize();
+    if (v.tilt) {
+      // angulación cefálica (+): el tubo baja hacia los pies; caudal (−): sube
+      const a = THREE.MathUtils.degToRad(v.tilt);
+      const h = new THREE.Vector3(dir.x, 0, dir.z).normalize();
+      dir.copy(h.multiplyScalar(Math.cos(a))).add(new THREE.Vector3(0, -Math.sin(a), 0)).normalize();
+    }
+    this.focusRegion(v.focus, dir);
+  }
+}

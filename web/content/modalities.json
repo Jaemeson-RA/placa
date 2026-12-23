@@ -1,0 +1,647 @@
+{
+  "modalities": [
+    {
+      "id": "rx",
+      "name": "Radiología convencional",
+      "short": "Rx",
+      "tagline": "La imagen por proyección: rápida, disponible y de baja dosis; sigue siendo el primer estudio en la mayoría de las consultas.",
+      "energy": "Rayos X (radiación ionizante)",
+      "ionizing": true,
+      "principle": [
+        "En el tubo, el filamento del cátodo se calienta y libera electrones (emisión termoiónica). La diferencia de potencial (kV) los acelera hacia el ánodo de tungsteno, donde se frenan bruscamente: menos del 1 % de su energía se convierte en rayos X (radiación de frenado y radiación característica) y el resto en calor.",
+        "El haz atraviesa al paciente y se atenúa de manera diferente según el espesor, la densidad y el número atómico de cada tejido. En el rango diagnóstico dominan dos interacciones: el efecto fotoeléctrico (absorción total, responsable del contraste entre hueso y partes blandas) y el efecto Compton (dispersión, que agrega velo a la imagen y es la fuente de dosis para el personal).",
+        "La radiación que emerge llega al receptor: una placa de fósforo fotoestimulable dentro del chasis (CR) o un detector plano (DR). La imagen es una proyección bidimensional de un volumen, por eso las estructuras se superponen y casi siempre se necesitan dos incidencias perpendiculares (frente y perfil)."
+      ],
+      "equipment": [
+        {"part": "Tubo de rayos X", "role": "Produce el haz. Contiene el cátodo (filamentos de foco fino y foco grueso) y el ánodo giratorio de tungsteno dentro de una ampolla al vacío, rodeada de aceite y de una coraza plomada."},
+        {"part": "Generador y consola", "role": "Suministra la alta tensión y permite seleccionar kV, mA, tiempo (o mAs), foco y la técnica programada por región anatómica."},
+        {"part": "Colimador con luz de campo", "role": "Limita el haz al área de interés mediante láminas de plomo; la luz y la cruz indican el campo irradiado y el rayo central."},
+        {"part": "Filtración (inherente + añadida)", "role": "Láminas de aluminio (y a veces cobre) que eliminan los fotones de baja energía, que solo aportarían dosis en piel sin contribuir a la imagen."},
+        {"part": "Parrilla antidifusora (Bucky)", "role": "Láminas de plomo que absorben la radiación dispersa antes de que llegue al receptor; mejora el contraste a costa de más dosis."},
+        {"part": "Receptor de imagen", "role": "Chasis con placa de fósforo (CR), que se lee en un digitalizador, o detector plano (DR) fijo o inalámbrico, que entrega la imagen en segundos."},
+        {"part": "Control automático de exposición (CAE)", "role": "Cámaras de ionización ubicadas detrás del paciente que cortan la exposición cuando el receptor recibió la cantidad de radiación prevista."}
+      ],
+      "parameters": [
+        {"name": "kV (kilovoltaje)", "effect": "Define la energía y la penetración del haz. Más kV: más penetración, menor contraste (escala de grises larga) y más radiación dispersa, pero menos dosis en piel a igual señal en el receptor. Regla del 15 %: subir el kV un 15 % duplica aproximadamente la exposición del receptor."},
+        {"name": "mAs (mA × tiempo)", "effect": "Define la cantidad de fotones. Es proporcional a la dosis del paciente. Poco mAs da una imagen ruidosa (moteado cuántico); en digital el exceso no se ve «quemado», solo aumenta la dosis sin beneficio."},
+        {"name": "Tiempo de exposición", "effect": "Tiempos cortos (con mA alto) reducen la borrosidad cinética: clave en tórax, pediatría y pacientes que no colaboran."},
+        {"name": "Distancia foco-detector (DFD)", "effect": "La intensidad cae con el cuadrado de la distancia. Mayor distancia: menos magnificación y mejor nitidez. Valores habituales: 100–110 cm en mesa y 180 cm en tórax de pie (según protocolo del servicio)."},
+        {"name": "Colimación", "effect": "Reducir el campo disminuye el volumen irradiado, la dosis y la radiación dispersa, y mejora el contraste. Es la medida de protección más simple y efectiva."},
+        {"name": "Parrilla antidifusora", "effect": "Se usa en regiones gruesas (en general más de 10–12 cm) o con kV altos. Obliga a aumentar el mAs. Mal centrada o inclinada produce corte de parrilla (pérdida de señal en los bordes)."},
+        {"name": "Tamaño del foco", "effect": "El foco fino da mejor detalle (extremidades) pero soporta menos carga; el foco grueso permite más mA para regiones gruesas."}
+      ],
+      "density": [
+        {"tissue": "Aire (pulmón, gas intestinal)", "look": "Negro (radiolúcido)"},
+        {"tissue": "Grasa", "look": "Gris oscuro"},
+        {"tissue": "Agua / partes blandas (músculo, vísceras, sangre)", "look": "Gris intermedio"},
+        {"tissue": "Hueso / calcio", "look": "Blanco (radiopaco)"},
+        {"tissue": "Metal / contraste (bario, yodo, prótesis)", "look": "Blanco intenso, muy radiopaco"}
+      ],
+      "strengths": [
+        "Rápida, económica y disponible en casi cualquier centro, incluso al pie de la cama con equipo portátil.",
+        "Excelente resolución espacial para hueso y para el parénquima pulmonar.",
+        "Dosis baja en comparación con TC y con los procedimientos fluoroscópicos.",
+        "Permite estudios en carga (de pie), comparativos y controles seriados."
+      ],
+      "limits": [
+        "Superposición de estructuras: es una proyección 2D de un volumen 3D.",
+        "Baja resolución de contraste entre partes blandas.",
+        "Depende mucho del posicionamiento y de la colaboración del paciente.",
+        "Usa radiación ionizante: requiere justificación, sobre todo en embarazadas y niños."
+      ],
+      "uses": [
+        "Tórax: neumonía, derrame pleural, neumotórax, insuficiencia cardíaca, control de catéteres y tubos.",
+        "Trauma óseo y articular: fracturas, luxaciones, control de reducción y de osteosíntesis.",
+        "Columna y pelvis: alineación, patología degenerativa, mediciones.",
+        "Abdomen: obstrucción intestinal, neumoperitoneo, cuerpos extraños, litiasis radiopaca.",
+        "Estudios portátiles en internación, terapia intensiva y neonatología."
+      ],
+      "techRole": [
+        "Verifica la identidad del paciente, la orden médica y la posibilidad de embarazo antes de irradiar.",
+        "Posiciona, centra el rayo central, colima y coloca el marcador de lateralidad dentro del campo.",
+        "Elige la técnica (kV, mAs, foco, parrilla, distancia) según la región, el espesor y la edad.",
+        "Evalúa la calidad de la imagen (posición, inclusión de la anatomía, movimiento, índice de exposición) y decide si hay que repetir.",
+        "Envía el estudio al PACS con los datos correctos y registra las repeticiones."
+      ],
+      "safety": [
+        "Colimar siempre al área de interés: es más efectivo que cualquier blindaje sobre el paciente.",
+        "Preguntar por embarazo a toda paciente en edad fértil antes de estudios de abdomen, pelvis o columna lumbar.",
+        "Durante el disparo, permanecer detrás del biombo o mampara plomada; nunca sostener al paciente ni el chasis con las manos en el haz.",
+        "Si alguien debe sujetar al paciente, que sea un acompañante (no embarazada) con delantal plomado y fuera del haz primario, no el personal de forma rutinaria.",
+        "Controlar el índice de exposición para evitar la sobreexposición silenciosa de los sistemas digitales."
+      ],
+      "dose": "Tórax PA ≈ 0,02 mSv; tórax frente y perfil ≈ 0,1 mSv; extremidad ≈ 0,001 mSv; pelvis ≈ 0,6 mSv; abdomen ≈ 0,7 mSv; columna lumbar ≈ 1,5 mSv (valores típicos de adulto; varían según equipo y técnica)."
+    },
+    {
+      "id": "tc",
+      "name": "Tomografía computada",
+      "short": "TC",
+      "tagline": "Cortes sin superposición y volúmenes reconstruibles en cualquier plano, en pocos segundos.",
+      "energy": "Rayos X (radiación ionizante)",
+      "ionizing": true,
+      "principle": [
+        "Un tubo de rayos X gira alrededor del paciente dentro del gantry mientras, del lado opuesto, un arco de detectores mide cuánto se atenúa el haz desde cientos de ángulos. Con esas proyecciones la computadora reconstruye la imagen de cada corte, por retroproyección filtrada o por algoritmos iterativos (y, en equipos recientes, de aprendizaje profundo).",
+        "Cada vóxel recibe un número que expresa su atenuación respecto del agua: la unidad Hounsfield (UH). Por definición, el agua vale 0 UH y el aire −1000 UH. Como el ojo no distingue miles de grises, la imagen se muestra con una ventana (nivel y ancho) adaptada al tejido que se quiere ver: pulmón, mediastino, hueso, cerebro.",
+        "En la adquisición helicoidal la mesa avanza de manera continua mientras el tubo gira, y los equipos multidetector adquieren muchas filas por rotación. El resultado es un volumen casi isotrópico que permite reconstrucciones multiplanares (MPR), MIP y 3D, y estudios dinámicos con contraste yodado en fases arterial, portal y tardía."
+      ],
+      "equipment": [
+        {"part": "Gantry", "role": "Aloja el tubo, los detectores y el sistema de anillos deslizantes que permite la rotación continua. Tiene láseres de centrado y, en muchos equipos, angulación."},
+        {"part": "Tubo de rayos X de alta capacidad térmica", "role": "Soporta exposiciones prolongadas con mA altos; trabaja habitualmente entre 80 y 140 kV."},
+        {"part": "Detectores multifila", "role": "Convierten los rayos X en señal eléctrica. El número de filas (16, 64, 128 o más) determina la cobertura por rotación y la velocidad del estudio."},
+        {"part": "Colimadores y filtro de forma (bow-tie)", "role": "Definen el ancho del haz y compensan el menor espesor del paciente en la periferia, lo que reduce la dosis superficial."},
+        {"part": "Mesa", "role": "Desplaza al paciente con precisión milimétrica; tiene un peso máximo que hay que respetar."},
+        {"part": "Consola y estación de trabajo", "role": "Se programan los protocolos, se planifica sobre el topograma (scout) y se reconstruyen las series."},
+        {"part": "Bomba inyectora", "role": "Administra el contraste y el bolo de solución fisiológica con caudal, volumen y límite de presión programados, sincronizada con la adquisición."}
+      ],
+      "parameters": [
+        {"name": "kV", "effect": "Energía del haz. Bajar el kV (80–100) aumenta el realce del yodo y reduce la dosis en pacientes delgados y pediátricos, a costa de más ruido; los pacientes corpulentos requieren 120–140 kV."},
+        {"name": "mA / mAs y modulación automática", "effect": "Determinan el ruido y la dosis de manera directa. La modulación automática ajusta la corriente según el espesor de cada región; depende de que el paciente esté bien centrado en el isocentro."},
+        {"name": "Pitch", "effect": "Avance de la mesa por rotación dividido por el ancho total del haz. Pitch mayor a 1: estudio más rápido y, a igual mA, menos dosis; pitch menor a 1: solapamiento y más dosis."},
+        {"name": "Espesor de corte y colimación", "effect": "Cortes finos: mejor resolución en el eje longitudinal y mejores reconstrucciones, pero más ruido. Cortes gruesos: menos ruido y más efecto de volumen parcial."},
+        {"name": "Filtro de reconstrucción (kernel)", "effect": "Los filtros duros realzan bordes (hueso, pulmón) y aumentan el ruido; los blandos suavizan (partes blandas, cerebro). No modifica la dosis."},
+        {"name": "Campo de visión (FOV)", "effect": "Un FOV de reconstrucción ajustado a la anatomía mejora la resolución espacial en el plano (píxel más chico)."},
+        {"name": "Tiempos de contraste (retardo, bolus tracking)", "effect": "Determinan la fase: arterial, portal o tardía. Un retardo mal elegido puede volver no diagnóstico un estudio aunque la técnica radiológica sea correcta."}
+      ],
+      "density": [
+        {"tissue": "Aire", "look": "−1000 UH (negro)"},
+        {"tissue": "Pulmón", "look": "≈ −700 a −900 UH"},
+        {"tissue": "Grasa", "look": "≈ −50 a −120 UH (gris muy oscuro)"},
+        {"tissue": "Agua / líquido simple", "look": "0 UH (≈ 0 a 20 UH)"},
+        {"tissue": "Partes blandas; sangre aguda", "look": "≈ 20 a 80 UH; el hematoma agudo ≈ 50–80 UH se ve hiperdenso respecto del parénquima cerebral"},
+        {"tissue": "Hueso; metal", "look": "Hueso esponjoso desde ≈ +300 UH, cortical > +1000 UH (blanco); el metal satura la escala y genera artefactos"}
+      ],
+      "strengths": [
+        "Muy rápida: un cuerpo entero en segundos, ideal para trauma y pacientes críticos.",
+        "Sin superposición y con reconstrucciones en cualquier plano y en 3D.",
+        "Excelente para hueso, pulmón, sangrado agudo y estudios vasculares (angio-TC).",
+        "Amplia disponibilidad y menos contraindicaciones que la RM."
+      ],
+      "limits": [
+        "Es la modalidad diagnóstica que más contribuye a la dosis colectiva de la población.",
+        "Menor contraste entre partes blandas que la RM (médula, ligamentos, fosa posterior).",
+        "Con frecuencia requiere contraste yodado, con sus riesgos (reacciones, función renal, extravasación).",
+        "Artefactos por metal, movimiento y endurecimiento del haz."
+      ],
+      "uses": [
+        "Cerebro sin contraste: traumatismo de cráneo, ACV agudo, hemorragia.",
+        "Tórax: tromboembolismo pulmonar (angio-TC), nódulos, patología intersticial, estadificación.",
+        "Abdomen y pelvis: abdomen agudo, litiasis urinaria, oncología, trauma.",
+        "Politraumatismo (TC de cuerpo entero).",
+        "Angio-TC de aorta, coronarias, vasos de cuello y miembros.",
+        "Guía de punciones y biopsias."
+      ],
+      "techRole": [
+        "Revisa la orden, los antecedentes (alergias, función renal, embarazo, metformina según el protocolo del servicio) y el consentimiento cuando se usa contraste.",
+        "Coloca o verifica el acceso venoso y prepara la bomba inyectora (purgado, caudal, volumen, límite de presión).",
+        "Posiciona y centra al paciente en el isocentro, retira objetos metálicos y da las instrucciones de respiración.",
+        "Selecciona y adapta el protocolo (rango de barrido, kV, fases, retardos) a la indicación y al paciente.",
+        "Vigila al paciente durante la inyección, realiza las reconstrucciones, revisa el informe de dosis y envía el estudio al PACS."
+      ],
+      "safety": [
+        "Ajustar el protocolo al tamaño y a la edad del paciente; no usar protocolos de adulto en niños.",
+        "Limitar el rango de barrido y el número de fases a lo que la indicación necesita.",
+        "Centrar bien al paciente: el descentrado empeora la modulación de dosis y la calidad de imagen.",
+        "Registrar CTDIvol y DLP, y compararlos con los niveles de referencia del servicio.",
+        "Con contraste: cuestionario previo, prueba del acceso con solución fisiológica, vigilancia del sitio de punción y carro de emergencias disponible."
+      ],
+      "dose": "Cerebro ≈ 2 mSv; tórax ≈ 6–7 mSv; abdomen-pelvis ≈ 8–10 mSv; tórax de baja dosis ≈ 1–1,5 mSv; angio-TC coronaria ≈ 2–5 mSv con sincronización prospectiva y hasta ≈ 10–16 mSv con técnicas retrospectivas antiguas. Muy dependiente del equipo y del protocolo."
+    },
+    {
+      "id": "rm",
+      "name": "Resonancia magnética",
+      "short": "RM",
+      "tagline": "El mejor contraste entre partes blandas, sin radiación ionizante, a cambio de tiempo y de reglas de seguridad estrictas.",
+      "energy": "Campo magnético estático + ondas de radiofrecuencia (no ionizante)",
+      "ionizing": false,
+      "principle": [
+        "Los núcleos de hidrógeno (protones) del agua y de la grasa se comportan como pequeños imanes. Dentro del campo magnético principal del resonador (B0, habitualmente 1,5 o 3 tesla) se alinean y precesan a una frecuencia proporcional al campo: la frecuencia de Larmor (≈ 63,9 MHz a 1,5 T; ≈ 127,7 MHz a 3 T).",
+        "Un pulso de radiofrecuencia a esa misma frecuencia (resonancia) inclina la magnetización. Al apagarlo, los protones vuelven al equilibrio y emiten una señal que captan las bobinas. Ese retorno tiene dos componentes: la relajación longitudinal (T1) y la transversal (T2), cuyos tiempos son distintos en cada tejido y originan el contraste.",
+        "Los gradientes (campos variables en los tres ejes) codifican la posición de la señal en frecuencia y en fase; los datos llenan el espacio k y una transformada de Fourier los convierte en imagen. Eligiendo TR, TE y otros parámetros, cada secuencia pondera la imagen en T1, T2, densidad protónica, difusión, etc."
+      ],
+      "equipment": [
+        {"part": "Imán superconductor", "role": "Genera el campo principal B0. Está enfriado con helio líquido y permanece SIEMPRE encendido, aunque el equipo no esté adquiriendo."},
+        {"part": "Bobinas de gradiente", "role": "Varían el campo de forma controlada para seleccionar el corte y codificar la posición. Son la causa del ruido intenso."},
+        {"part": "Bobina de RF de cuerpo (transmisora)", "role": "Emite los pulsos de radiofrecuencia que excitan los protones."},
+        {"part": "Bobinas receptoras de superficie", "role": "Se colocan lo más cerca posible de la región (cabeza, rodilla, columna, mama, cuerpo) para mejorar la relación señal-ruido."},
+        {"part": "Jaula de Faraday", "role": "Blindaje de la sala que impide el ingreso de radiofrecuencia externa; la puerta debe estar cerrada durante la adquisición."},
+        {"part": "Consola e inyectora compatible", "role": "Programación de secuencias y administración de gadolinio; todo el equipamiento que entra a la sala debe ser seguro o condicional para RM."}
+      ],
+      "parameters": [
+        {"name": "TR (tiempo de repetición)", "effect": "Intervalo entre pulsos de excitación. TR corto: potencia T1. TR largo: reduce el peso T1 y alarga el estudio."},
+        {"name": "TE (tiempo de eco)", "effect": "Tiempo entre la excitación y la lectura. TE largo: potencia T2. TE corto: T1 o densidad protónica, con más señal."},
+        {"name": "TI (tiempo de inversión)", "effect": "En secuencias de inversión-recuperación anula la señal de un tejido: grasa (STIR, TI corto) o líquido (FLAIR, TI largo)."},
+        {"name": "Ángulo de inclinación (flip angle)", "effect": "Regula el contraste en eco de gradiente y la energía de RF depositada (SAR)."},
+        {"name": "FOV, matriz y espesor de corte", "effect": "Definen el tamaño del vóxel. Vóxel más chico: más resolución espacial pero menos señal (peor relación señal-ruido)."},
+        {"name": "Número de adquisiciones (NEX/NSA)", "effect": "Promediar mejora la relación señal-ruido (en proporción a la raíz cuadrada del NEX) a costa de más tiempo."},
+        {"name": "Supresión grasa y ancho de banda", "effect": "La supresión grasa (espectral, STIR, Dixon) resalta edema y realce; el ancho de banda influye en el ruido, el desplazamiento químico y los artefactos por metal."}
+      ],
+      "density": [
+        {"tissue": "Líquido (LCR, edema, quiste)", "look": "Hipointenso en T1, hiperintenso en T2; se anula en FLAIR si es líquido libre"},
+        {"tissue": "Grasa", "look": "Hiperintensa en T1 y en T2 turbo espín eco; se oscurece con supresión grasa o STIR"},
+        {"tissue": "Sustancia blanca / sustancia gris", "look": "En T1 la sustancia blanca es más clara que la gris; en T2 se invierte"},
+        {"tissue": "Hueso cortical, aire, calcio", "look": "Sin señal (negro) en todas las secuencias"},
+        {"tissue": "Tejido que capta gadolinio", "look": "Hiperintenso en T1 poscontraste"},
+        {"tissue": "Sangre circulante", "look": "Vacío de señal en espín eco; brillante en secuencias angiográficas y en eco de gradiente balanceado"}
+      ],
+      "strengths": [
+        "El mayor contraste entre partes blandas de todas las modalidades.",
+        "Sin radiación ionizante: apta para controles repetidos, jóvenes y embarazadas cuando está indicada.",
+        "Adquisición directa en cualquier plano e información funcional (difusión, perfusión, espectroscopía).",
+        "De elección en sistema nervioso central, médula, articulaciones, pelvis y médula ósea."
+      ],
+      "limits": [
+        "Estudios largos y sensibles al movimiento.",
+        "Contraindicaciones y condiciones por implantes, dispositivos y cuerpos extraños ferromagnéticos.",
+        "Claustrofobia, ruido y limitaciones por el tamaño del túnel.",
+        "Mala visualización del hueso cortical y de las calcificaciones; menor disponibilidad y mayor costo."
+      ],
+      "uses": [
+        "Cerebro: ACV agudo (difusión), tumores, esclerosis múltiple, epilepsia.",
+        "Columna: hernias, compresión medular, infección, tumores.",
+        "Musculoesquelético: meniscos, ligamentos, manguito rotador, edema óseo.",
+        "Abdomen y pelvis: hígado, vía biliar (colangio-RM), próstata, recto, ginecología.",
+        "Corazón y mama, en centros con experiencia.",
+        "Angio-RM con o sin gadolinio."
+      ],
+      "techRole": [
+        "Realiza y verifica personalmente el cuestionario de seguridad con el paciente y con todo acompañante que ingrese a la sala.",
+        "Controla que el paciente esté cambiado y sin objetos metálicos antes de cruzar la puerta.",
+        "Elige y coloca la bobina, posiciona, centra, entrega protección auditiva y el timbre de llamada.",
+        "Planifica los cortes y adapta las secuencias al paciente (movimiento, tiempo, artefactos).",
+        "Administra gadolinio según indicación médica y mantiene la comunicación con el paciente durante todo el estudio."
+      ],
+      "safety": [
+        "El imán siempre está encendido: todo objeto ferromagnético (tubo de oxígeno, camilla, silla de ruedas, tijera) se convierte en proyectil. A la sala solo entra material rotulado como seguro o condicional para RM.",
+        "Marcapasos, desfibriladores, neuroestimuladores, implantes cocleares, clips de aneurisma y cuerpos extraños metálicos intraoculares: no ingresar hasta confirmar por documentación el modelo y sus condiciones de uso. Ante la duda, no se hace el estudio y se consulta.",
+        "Quemaduras por radiofrecuencia: evitar bucles de cables, contacto piel con piel y contacto con la pared del túnel; usar almohadillas aislantes y retirar parches con metal.",
+        "Protección auditiva obligatoria para el paciente y para quien permanezca en la sala.",
+        "Conocer el procedimiento de emergencia: ante un paro, el paciente se saca de la sala para reanimar; el botón de quench se reserva para riesgo de vida de una persona atrapada contra el imán o incendio."
+      ],
+      "dose": "Sin radiación ionizante. Los riesgos son otros: atracción de objetos ferromagnéticos, calentamiento por radiofrecuencia (SAR), ruido y los propios del gadolinio."
+    },
+    {
+      "id": "fluoro",
+      "name": "Fluoroscopía y arco en C (quirófano)",
+      "short": "Fluoro",
+      "tagline": "Rayos X en tiempo real para guiar estudios contrastados y cirugías; la modalidad donde la técnica más influye sobre la dosis de todo el equipo.",
+      "energy": "Rayos X (radiación ionizante)",
+      "ionizing": true,
+      "principle": [
+        "La fluoroscopía usa un haz de rayos X de baja corriente, continuo o pulsado, para obtener imagen dinámica. El receptor es un intensificador de imágenes (convierte los rayos X en luz, luego en electrones que se aceleran y se enfocan sobre una pantalla de salida captada por una cámara) o, en los equipos actuales, un detector plano digital.",
+        "Un control automático de brillo o de tasa de dosis ajusta kV y mA para mantener constante la señal en el receptor: cuanto más grueso es el paciente, más oblicua la proyección o mayor la magnificación, más sube la tasa de dosis sin que el operador lo decida de forma explícita.",
+        "En quirófano se usa el arco en C móvil: tubo y receptor enfrentados en un arco que gira alrededor del paciente. La mayor parte de la dosis del personal proviene de la radiación dispersa que sale del paciente, sobre todo del lado por donde entra el haz; por eso la geometría (dónde está el tubo y dónde se para cada uno) es tan importante como el tiempo de pedal."
+      ],
+      "equipment": [
+        {"part": "Tubo de rayos X", "role": "En la mesa telecomandada puede estar arriba o abajo según el diseño; en el arco en C se trabaja con el tubo por debajo de la mesa siempre que sea posible."},
+        {"part": "Intensificador de imágenes o detector plano", "role": "Recibe el haz y forma la imagen en tiempo real. Debe quedar lo más cerca posible del paciente: mejora la imagen, baja la dosis y actúa como barrera para la radiación dispersa."},
+        {"part": "Arco en C y sus movimientos", "role": "Orbital, angulación craneocaudal, desplazamiento horizontal y vertical, y giro lateral (wig-wag); permite frente, perfil y oblicuas sin mover al paciente."},
+        {"part": "Colimadores y filtros", "role": "Láminas o iris que limitan el campo; algunos equipos tienen filtros semitransparentes para compensar zonas de poca atenuación."},
+        {"part": "Monitores y memoria de imagen", "role": "Muestran la imagen en vivo y la última imagen retenida; permiten guardar, rotar, invertir y comparar sin volver a irradiar."},
+        {"part": "Pedal o disparador manual", "role": "Solo hay radiación mientras se lo presiona. Debe quedar claro quién lo controla en cada momento."},
+        {"part": "Indicadores de dosis", "role": "Tiempo de fluoroscopía con alarma (habitualmente cada 5 minutos), producto dosis-área (PDA) y, en muchos equipos, kerma en aire acumulado."}
+      ],
+      "parameters": [
+        {"name": "Fluoroscopía pulsada (pulsos por segundo)", "effect": "Bajar la frecuencia de pulsos (por ejemplo de 15 a 7,5 o menos) reduce la dosis de forma casi proporcional, con una imagen algo menos fluida. Es el primer ajuste a considerar."},
+        {"name": "Tiempo de fluoroscopía", "effect": "La dosis es proporcional al tiempo. Disparos cortos e intermitentes («toques de pedal») en lugar de fluoroscopía continua."},
+        {"name": "Última imagen retenida", "effect": "Permite analizar, mostrar al cirujano y planificar sin irradiar. También sirve para ajustar la colimación sobre la imagen congelada, si el equipo lo permite."},
+        {"name": "Colimación", "effect": "Menor campo: menos dosis al paciente, menos radiación dispersa para el equipo y mejor contraste."},
+        {"name": "Magnificación", "effect": "La magnificación electrónica del intensificador aumenta la tasa de dosis en piel; usarla solo cuando haga falta el detalle. Preferir el zoom digital de la imagen retenida cuando alcance."},
+        {"name": "Geometría: distancias tubo-paciente y paciente-receptor", "effect": "Tubo lejos del paciente y receptor pegado al paciente: menor dosis en piel, menos dispersa y menos magnificación geométrica."},
+        {"name": "Modo de dosis y adquisición", "effect": "Usar el modo de baja dosis por defecto. Las adquisiciones (radiografía, cine, sustracción digital) entregan mucha más dosis por imagen que la fluoroscopía: reservarlas para documentar."}
+      ],
+      "density": [
+        {"tissue": "Aire / gas", "look": "Igual que en Rx en la presentación habitual (negro); muchos equipos permiten invertir la escala de grises"},
+        {"tissue": "Partes blandas", "look": "Gris intermedio, con poco contraste entre sí"},
+        {"tissue": "Hueso", "look": "Blanco (radiopaco) en la presentación habitual"},
+        {"tissue": "Contraste positivo (bario, yodo)", "look": "Muy radiopaco: delimita la luz del tubo digestivo, la vía biliar, la vía urinaria o los vasos"},
+        {"tissue": "Material quirúrgico (tornillos, placas, clavos, agujas guía)", "look": "Radiopacidad máxima, bordes netos; es lo que el cirujano necesita ver"}
+      ],
+      "strengths": [
+        "Imagen en tiempo real: muestra movimiento, tránsito, flujo y la posición de instrumentos.",
+        "Permite guiar reducciones, osteosíntesis y procedimientos mínimamente invasivos, con incisiones más pequeñas.",
+        "El arco en C es móvil y se adapta a casi cualquier quirófano.",
+        "Con buena técnica, la dosis por procedimiento puede mantenerse baja."
+      ],
+      "limits": [
+        "Puede entregar dosis altas al paciente y al personal si se usa sin control (tiempos largos, magnificación, mala geometría).",
+        "Menor resolución espacial que la radiografía convencional.",
+        "Campo de visión limitado, especialmente con intensificadores pequeños.",
+        "Exige coordinación permanente con el equipo quirúrgico y cuidado del campo estéril."
+      ],
+      "uses": [
+        "Traumatología: reducción de fracturas, osteosíntesis, enclavados endomedulares, columna.",
+        "Cirugía general y vía biliar: colangiografía intraoperatoria, CPRE.",
+        "Urología: pielografías, colocación de catéteres doble J, litotricia endoscópica.",
+        "Colocación de marcapasos, catéteres y accesos vasculares.",
+        "Tratamiento del dolor: bloqueos e infiltraciones guiadas.",
+        "Sala de Rx: seriada esofagogastroduodenal, tránsito, colon por enema, cistouretrografía, histerosalpingografía."
+      ],
+      "techRole": [
+        "Antes de la cirugía: enciende y prueba el arco, carga los datos del paciente, coloca las fundas estériles (o asiste en su colocación), ubica el equipo y los monitores a la vista del cirujano y verifica que todos tengan delantal y protector tiroideo.",
+        "Posiciona el arco con el tubo abajo y el intensificador arriba, lo más cerca posible del paciente; en el perfil, orienta el tubo hacia el lado opuesto al del cirujano cuando la cirugía lo permite.",
+        "Se mueve sin contaminar: no toca el campo estéril, no pasa entre la mesa de instrumental y el paciente, y avisa cada movimiento del arco.",
+        "Se comunica con el cirujano: confirma la proyección pedida («frente», «perfil», «oblicua»), avisa en voz alta antes de disparar («rayos») y espera a que el personal sin protección se aleje.",
+        "Usa fluoroscopía pulsada, colimación y última imagen retenida; guarda las imágenes relevantes y registra el tiempo de fluoroscopía y el PDA al finalizar."
+      ],
+      "safety": [
+        "Tubo abajo, intensificador arriba: la radiación dispersa es mayor del lado del tubo, así se dirige hacia las piernas y el piso y no hacia la cabeza, el cuello y el cristalino del equipo.",
+        "En proyección lateral, pararse del lado del intensificador y no del lado del tubo.",
+        "Distancia: un paso atrás reduce la dosis de manera notable (ley del inverso del cuadrado); quien no sea imprescindible, a 2 m o más o fuera de la sala.",
+        "Delantal plomado y protector tiroideo para todos los que permanecen en la sala; gafas plomadas para quien trabaja cerca del campo con frecuencia. El delantal protege por delante: no dar la espalda al paciente durante el disparo si no es envolvente.",
+        "Nunca poner las manos en el haz primario; si el cirujano debe sostener cerca del campo, colimar para excluir las manos. Los guantes plomados dentro del haz no resuelven el problema: el control automático aumenta la dosis."
+      ],
+      "dose": "Muy variable según el procedimiento y el tiempo de fluoroscopía. Orientativo: tránsito esofágico ≈ 1,5 mSv; seriada esofagogastroduodenal ≈ 6 mSv; colon por enema ≈ 8 mSv. En quirófano, la mayoría de las cirugías traumatológicas de extremidades con arco en C quedan muy por debajo de 1 mSv para el paciente; columna, pelvis y procedimientos largos pueden superarlo."
+    },
+    {
+      "id": "mamo",
+      "name": "Mamografía",
+      "short": "Mamo",
+      "tagline": "Rayos X de baja energía y alta resolución para detectar el cáncer de mama cuando todavía no se palpa.",
+      "energy": "Rayos X de baja energía (radiación ionizante)",
+      "ionizing": true,
+      "principle": [
+        "Los tejidos de la mama (grasa, tejido fibroglandular, tumores) tienen coeficientes de atenuación muy parecidos. Para diferenciarlos se usa un haz de baja energía, de alrededor de 25 a 32 kV, obtenido con ánodos de molibdeno, rodio o tungsteno y filtros específicos (molibdeno, rodio, plata, aluminio según el equipo), donde predomina el efecto fotoeléctrico y el contraste es máximo.",
+        "La compresión es parte de la técnica, no un trámite: reduce el espesor (menos dosis y menos radiación dispersa), separa las estructuras superpuestas, inmoviliza la mama y la acerca al detector, lo que mejora la nitidez.",
+        "Los mamógrafos digitales usan detectores planos de píxel muy pequeño para ver microcalcificaciones del orden de décimas de milímetro. La tomosíntesis adquiere varias proyecciones de baja dosis en un arco y reconstruye cortes finos, lo que reduce el efecto de la superposición de tejido."
+      ],
+      "equipment": [
+        {"part": "Tubo con ánodo de Mo, Rh o W y foco muy fino", "role": "Produce el espectro de baja energía. Foco de ≈ 0,3 mm para las proyecciones habituales y ≈ 0,1 mm para magnificación."},
+        {"part": "Filtros (Mo, Rh, Ag, Al)", "role": "Modelan el espectro según el espesor y la densidad de la mama; el equipo suele elegir la combinación ánodo/filtro automáticamente."},
+        {"part": "Paleta de compresión", "role": "Comprime e inmoviliza. Hay paletas específicas para localizadas (compresión focalizada) y para magnificación."},
+        {"part": "Bucky con parrilla móvil", "role": "Reduce la radiación dispersa; se retira en las proyecciones magnificadas, donde la separación de aire cumple esa función."},
+        {"part": "Detector digital", "role": "Detector plano (o chasis de CR específico para mamografía) con alta resolución espacial."},
+        {"part": "Control automático de exposición", "role": "Ajusta kV, filtro y mAs según el espesor comprimido y la densidad de la mama."}
+      ],
+      "parameters": [
+        {"name": "Compresión", "effect": "Firme y tolerable: menos espesor implica menos dosis, menos dispersa, menos borrosidad por movimiento y mejor separación del tejido. Una compresión insuficiente es causa frecuente de repetición."},
+        {"name": "kV y combinación ánodo/filtro", "effect": "Se aumentan en mamas gruesas o densas para lograr penetración suficiente con una dosis razonable, a costa de algo de contraste."},
+        {"name": "mAs (habitualmente por CAE)", "effect": "Determina el ruido y la dosis glandular. La posición de la celda del CAE debe quedar bajo el tejido glandular más denso."},
+        {"name": "Posicionamiento", "effect": "Es el parámetro que más depende de la técnica: define cuánto tejido queda incluido. Tejido no incluido es tejido no estudiado."},
+        {"name": "Magnificación y compresión localizada", "effect": "La magnificación (≈ 1,5–1,8×, foco fino, sin parrilla) caracteriza microcalcificaciones; la localizada dispersa el tejido superpuesto sobre un área dudosa."},
+        {"name": "Tomosíntesis", "effect": "Suma información en cortes; la dosis depende del equipo y de si se adquiere además la imagen 2D o se usa una 2D sintetizada."}
+      ],
+      "density": [
+        {"tissue": "Grasa", "look": "Gris oscuro a negro (radiolúcida)"},
+        {"tissue": "Tejido fibroglandular", "look": "Blanco (denso); puede ocultar lesiones en mamas densas"},
+        {"tissue": "Masas / nódulos", "look": "Densidad similar o mayor que la del tejido glandular; se describen por forma, margen y densidad"},
+        {"tissue": "Calcificaciones", "look": "Puntos blancos muy densos; importan su forma y su distribución"},
+        {"tissue": "Piel, pezón y músculo pectoral", "look": "Línea fina de piel; el pectoral se ve como una banda densa en la MLO"},
+        {"tissue": "Implantes", "look": "Muy radiopacos; requieren proyecciones con desplazamiento del implante (técnica de Eklund)"}
+      ],
+      "strengths": [
+        "Único método de tamizaje con reducción demostrada de la mortalidad por cáncer de mama.",
+        "Detecta microcalcificaciones que otros métodos no muestran.",
+        "Estudio rápido y de dosis baja.",
+        "Permite guiar marcaciones prequirúrgicas y biopsias por estereotaxia."
+      ],
+      "limits": [
+        "Menor sensibilidad en mamas densas.",
+        "La compresión resulta molesta o dolorosa para algunas pacientes.",
+        "La calidad depende críticamente del posicionamiento.",
+        "Falsos positivos que derivan en estudios complementarios y biopsias."
+      ],
+      "uses": [
+        "Tamizaje en mujeres asintomáticas, según la edad y la periodicidad que definan las guías vigentes y el médico tratante.",
+        "Estudio diagnóstico ante nódulo palpable, secreción por el pezón o cambios en la piel.",
+        "Control de pacientes tratadas por cáncer de mama.",
+        "Marcación prequirúrgica y biopsia guiada por estereotaxia.",
+        "Estudio de mamas con implantes."
+      ],
+      "techRole": [
+        "Realiza la anamnesis breve: antecedentes, cirugías, implantes, síntomas, fecha de última menstruación y estudios previos para comparar.",
+        "Posiciona las cuatro proyecciones básicas: craneocaudal (CC) y mediolateral oblicua (MLO) de cada mama.",
+        "Controla los criterios de calidad: en la MLO, pectoral visible hasta la altura del pezón, pliegue inframamario abierto y pezón de perfil; en la CC, tejido medial y lateral incluidos y, de ser posible, pectoral visible en el borde posterior.",
+        "Explica la compresión y la aplica de forma gradual, cuidando el trato y la intimidad de la paciente.",
+        "Rotula lateralidad y proyección, y realiza las proyecciones adicionales que pida el médico."
+      ],
+      "safety": [
+        "Preguntar por embarazo y lactancia; el estudio no suele estar contraindicado, pero la indicación la define el médico.",
+        "Usar la compresión adecuada y evitar repeticiones por mal posicionamiento.",
+        "Limpiar y desinfectar la paleta y el bucky entre pacientes.",
+        "Cumplir los controles de calidad periódicos del mamógrafo (fantoma, CAE, compresión) que establezca el programa del servicio.",
+        "La técnica opera desde detrás de la mampara plomada del equipo."
+      ],
+      "dose": "Estudio bilateral de dos proyecciones ≈ 0,4 mSv de dosis efectiva; dosis glandular media del orden de 1–2 mGy por proyección según el espesor y el equipo."
+    },
+    {
+      "id": "eco",
+      "name": "Ecografía",
+      "short": "Eco",
+      "tagline": "Ultrasonido en tiempo real, sin radiación y al lado del paciente; muy dependiente de quien explora.",
+      "energy": "Ultrasonido (ondas mecánicas, no ionizante)",
+      "ionizing": false,
+      "principle": [
+        "El transductor contiene cristales piezoeléctricos que convierten pulsos eléctricos en ondas de ultrasonido (habitualmente entre 2 y 15 MHz en diagnóstico) y, a la inversa, los ecos que regresan en señal eléctrica. El mismo transductor emite durante una fracción mínima del tiempo y escucha el resto.",
+        "Los ecos se producen en las interfaces entre tejidos de distinta impedancia acústica. El equipo calcula la profundidad de cada eco a partir del tiempo que tarda en volver, asumiendo una velocidad media de 1540 m/s en partes blandas, y representa su intensidad como brillo (modo B). El aire y el hueso reflejan casi todo el haz y no dejan ver lo que hay detrás.",
+        "El efecto Doppler aprovecha el cambio de frecuencia de los ecos reflejados por la sangre en movimiento para mostrar la presencia, la dirección y la velocidad del flujo (Doppler color, espectral y de potencia)."
+      ],
+      "equipment": [
+        {"part": "Transductor convexo (≈ 2–5 MHz)", "role": "Abdomen, obstetricia y pelvis: buena penetración y campo amplio."},
+        {"part": "Transductor lineal (≈ 7–15 MHz)", "role": "Estructuras superficiales: tiroides, mama, partes blandas, músculo, vasos; alta resolución y poca penetración."},
+        {"part": "Transductor sectorial o phased array", "role": "Corazón y ventanas intercostales o transcraneales, por su superficie de apoyo pequeña."},
+        {"part": "Transductor endocavitario", "role": "Estudios transvaginales y transrectales; requiere funda y desinfección de alto nivel."},
+        {"part": "Consola, monitor y sistema de registro", "role": "Procesa los ecos, permite ajustar los parámetros, medir y enviar imágenes al PACS."},
+        {"part": "Gel de acoplamiento", "role": "Elimina el aire entre el transductor y la piel, que impediría el paso del ultrasonido."}
+      ],
+      "parameters": [
+        {"name": "Frecuencia del transductor", "effect": "Más frecuencia: mejor resolución y menos penetración. Menos frecuencia: más penetración y menos detalle."},
+        {"name": "Ganancia general", "effect": "Amplifica todos los ecos recibidos; no cambia la energía emitida. En exceso «blanquea» la imagen y puede simular ecos dentro de un líquido."},
+        {"name": "Compensación de ganancia en profundidad (TGC)", "effect": "Compensa la atenuación progresiva para que tejidos iguales se vean con el mismo brillo en superficie y en profundidad."},
+        {"name": "Profundidad y foco", "effect": "Ajustar la profundidad a la estructura de interés y ubicar el foco a su altura mejora la resolución lateral."},
+        {"name": "Escala de velocidades / PRF (Doppler)", "effect": "Escala demasiado baja: aliasing. Demasiado alta: no se detectan flujos lentos."},
+        {"name": "Ángulo Doppler", "effect": "Para medir velocidades, el ángulo entre el haz y el vaso debe ser de 60° o menos; a 90° no se registra señal."}
+      ],
+      "density": [
+        {"tissue": "Líquido simple (bilis, orina, quiste, líquido amniótico)", "look": "Anecoico (negro), con refuerzo acústico posterior"},
+        {"tissue": "Parénquimas (hígado, bazo, riñón, tiroides)", "look": "Ecogenicidad intermedia y homogénea; se describen como hipo, iso o hiperecoicos entre sí"},
+        {"tissue": "Grasa y tejido fibroso", "look": "En general hiperecoicos, aunque la grasa subcutánea suele verse hipoecoica"},
+        {"tissue": "Calcio, litiasis, hueso", "look": "Línea muy hiperecoica con sombra acústica posterior limpia"},
+        {"tissue": "Gas", "look": "Interfase muy brillante con reverberaciones y sombra «sucia»; impide ver en profundidad"}
+      ],
+      "strengths": [
+        "Sin radiación ionizante: de elección en embarazo y pediatría.",
+        "Tiempo real, portátil y de bajo costo.",
+        "Doppler para evaluar flujo sin contraste.",
+        "Permite guiar punciones y drenajes."
+      ],
+      "limits": [
+        "Muy dependiente del operador y difícil de reproducir.",
+        "El gas y el hueso bloquean el haz.",
+        "Calidad limitada en pacientes obesos o con mala ventana acústica.",
+        "Campo de visión reducido y documentación parcial del examen."
+      ],
+      "uses": [
+        "Abdomen: vesícula y vía biliar, hígado, riñones, aorta, apendicitis en niños.",
+        "Obstetricia y ginecología.",
+        "Tiroides, mama, testículo y partes blandas.",
+        "Doppler venoso y arterial (trombosis venosa profunda, carótidas).",
+        "Ecografía en la urgencia (FAST en trauma) y guía de procedimientos."
+      ],
+      "techRole": [
+        "En la mayoría de los servicios argentinos la ecografía la realiza e informa un médico; el rol técnico suele ser de asistencia y depende de la institución.",
+        "Prepara la sala, el equipo, el transductor adecuado y carga los datos del paciente.",
+        "Verifica la preparación: ayuno para abdomen, vejiga llena para pelvis por vía abdominal, según el protocolo del servicio.",
+        "Asiste en procedimientos guiados por ecografía manteniendo la técnica estéril.",
+        "Limpia y desinfecta los transductores entre pacientes y gestiona el envío de imágenes."
+      ],
+      "safety": [
+        "Sin efectos nocivos demostrados en uso diagnóstico; igual se aplica el criterio ALARA: el menor tiempo y la menor potencia necesarios, atendiendo a los índices térmico (TI) y mecánico (MI), sobre todo en obstetricia.",
+        "Desinfección del transductor entre pacientes según el fabricante; los endocavitarios requieren funda y desinfección de alto nivel.",
+        "Usar gel estéril de un solo uso en procedimientos invasivos, sobre piel no intacta y en neonatos, según la norma de control de infecciones.",
+        "Cuidar la ergonomía: los trastornos musculoesqueléticos son frecuentes en quienes realizan ecografía."
+      ],
+      "dose": "Sin radiación ionizante."
+    },
+    {
+      "id": "dexa",
+      "name": "Densitometría ósea (DEXA)",
+      "short": "DEXA",
+      "tagline": "Medición cuantitativa de la densidad mineral ósea con una dosis mínima: lo que importa es la precisión y la reproducibilidad.",
+      "energy": "Rayos X de dos energías (radiación ionizante, dosis muy baja)",
+      "ionizing": true,
+      "principle": [
+        "La absorciometría de rayos X de doble energía (DXA o DEXA) mide la atenuación de dos haces de distinta energía al atravesar la misma región. Como el hueso y las partes blandas atenúan de forma diferente cada energía, el sistema puede restar la contribución de las partes blandas y calcular cuánto mineral óseo hay.",
+        "El resultado es una densidad mineral ósea por área (DMO, en g/cm²), no una densidad volumétrica real. Se compara con poblaciones de referencia: el T-score expresa en desvíos estándar la diferencia con adultos jóvenes sanos; el Z-score, la diferencia con personas de la misma edad y sexo.",
+        "No es un estudio de imagen diagnóstica en sentido estricto: la imagen sirve para verificar el posicionamiento y ubicar las regiones de interés. Su valor está en la exactitud del número y en poder compararlo en el tiempo."
+      ],
+      "equipment": [
+        {"part": "Tubo de rayos X bajo la mesa", "role": "Genera el haz de doble energía, por conmutación de kV o mediante un filtro de tierras raras, según el fabricante."},
+        {"part": "Brazo con detectores", "role": "Se desplaza sobre el paciente y registra la atenuación de ambas energías. Haz en lápiz en equipos antiguos; haz en abanico en los actuales."},
+        {"part": "Mesa de exploración", "role": "El paciente se acuesta en decúbito dorsal; tiene un peso máximo admitido que hay que respetar."},
+        {"part": "Posicionadores", "role": "Bloque para elevar las piernas en el estudio de columna y dispositivo para la rotación interna del pie en el de cadera."},
+        {"part": "Fantoma de calibración", "role": "Se mide según el programa de control de calidad (habitualmente a diario) para detectar desvíos del equipo."},
+        {"part": "Software de análisis", "role": "Detecta los bordes óseos, define las regiones de interés y calcula DMO, T-score y Z-score con la base de referencia seleccionada."}
+      ],
+      "parameters": [
+        {"name": "Posicionamiento de columna lumbar", "effect": "Columna recta y centrada, piernas elevadas para reducir la lordosis; deben verse de L1 a L4 con parte de D12 y de L5."},
+        {"name": "Posicionamiento de cadera", "effect": "Fémur recto y paralelo al eje de la mesa, con rotación interna de 15–25°: el trocánter menor debe verse poco o nada."},
+        {"name": "Regiones de interés (ROI)", "effect": "Su ubicación cambia el resultado. En los controles hay que reproducir las mismas ROI del estudio previo."},
+        {"name": "Modo de adquisición", "effect": "Se elige según el espesor del paciente; un modo inadecuado degrada la precisión."},
+        {"name": "Datos demográficos", "effect": "Sexo, fecha de nacimiento, etnia, peso y talla determinan la base de referencia y, por lo tanto, el T-score y el Z-score."},
+        {"name": "Mismo equipo en los controles", "effect": "Los valores de equipos distintos no son directamente comparables; el cambio solo es significativo si supera el mínimo cambio significativo del centro."}
+      ],
+      "density": [
+        {"tissue": "T-score ≥ −1,0", "look": "Normal (criterio OMS, mujeres posmenopáusicas y varones de 50 años o más)"},
+        {"tissue": "T-score entre −1,0 y −2,5", "look": "Osteopenia (baja masa ósea)"},
+        {"tissue": "T-score ≤ −2,5", "look": "Osteoporosis"},
+        {"tissue": "T-score ≤ −2,5 con fractura por fragilidad", "look": "Osteoporosis grave o establecida"},
+        {"tissue": "Z-score ≤ −2,0", "look": "Por debajo de lo esperado para la edad (se usa en premenopáusicas, varones menores de 50 años y niños)"}
+      ],
+      "strengths": [
+        "Método de referencia para el diagnóstico de osteoporosis.",
+        "Dosis extremadamente baja.",
+        "Rápido, no invasivo y sin preparación compleja.",
+        "Permite el seguimiento del tratamiento y estudios de composición corporal."
+      ],
+      "limits": [
+        "Medición por área: el tamaño del hueso influye en el resultado.",
+        "Artrosis, osteofitos, calcificaciones aórticas, fracturas vertebrales y material metálico aumentan falsamente la DMO.",
+        "Muy sensible a errores de posicionamiento y de análisis.",
+        "No evalúa la calidad ni la microarquitectura del hueso."
+      ],
+      "uses": [
+        "Diagnóstico de osteoporosis en mujeres posmenopáusicas y varones mayores.",
+        "Pacientes con fracturas por fragilidad.",
+        "Tratamiento prolongado con corticoides u otras causas de osteoporosis secundaria.",
+        "Control de la respuesta al tratamiento.",
+        "Composición corporal (masa grasa y masa magra)."
+      ],
+      "techRole": [
+        "Pesa y mide al paciente y carga correctamente los datos demográficos.",
+        "Interroga sobre fracturas, cirugías, prótesis y estudios recientes con bario, contraste o radiofármacos, que pueden alterar la medición.",
+        "Retira objetos metálicos de la región y posiciona de forma estandarizada.",
+        "Analiza el estudio: verifica bordes óseos y ROI, y excluye vértebras alteradas según los criterios del servicio.",
+        "Realiza el control de calidad con el fantoma y registra los resultados."
+      ],
+      "safety": [
+        "Preguntar por embarazo: aunque la dosis es mínima, el estudio se posterga salvo indicación médica expresa.",
+        "Postergar el estudio si hubo bario, contraste o un estudio de medicina nuclear reciente, por el tiempo que indique el protocolo del servicio.",
+        "La técnica se ubica en la consola, a la distancia que establezca la instalación (habitualmente 1 m o más del equipo).",
+        "Evitar repeticiones posicionando bien desde el primer barrido."
+      ],
+      "dose": "Columna y cadera ≈ 0,001 mSv (del orden de 1 a 10 µSv según el equipo): menos que un día de radiación natural."
+    },
+    {
+      "id": "mn",
+      "name": "Medicina nuclear y PET-TC",
+      "short": "MN",
+      "tagline": "La imagen de la función: el paciente recibe un radiofármaco y es él quien emite la radiación que se detecta.",
+      "energy": "Radiación gamma emitida por radiofármacos (ionizante); en PET, fotones de aniquilación de 511 keV; se suma la TC en equipos híbridos",
+      "ionizing": true,
+      "principle": [
+        "Se administra un radiofármaco: una molécula que sigue un camino fisiológico determinado (hueso, perfusión miocárdica, tiroides, metabolismo de la glucosa) unida a un radionúclido. La imagen muestra dónde se concentra, es decir, función y metabolismo más que anatomía.",
+        "En la gammagrafía y el SPECT, el radionúclido más usado es el tecnecio-99m (fotones gamma de 140 keV, período de semidesintegración de 6 horas). La cámara gamma los detecta con un colimador de plomo, un cristal de centelleo y fotomultiplicadores (o detectores de estado sólido); al girar alrededor del paciente se obtienen cortes tomográficos (SPECT).",
+        "En el PET se usan emisores de positrones, sobre todo flúor-18 (período de ≈ 110 minutos) unido a la glucosa como 18F-FDG. Cada positrón se aniquila con un electrón y produce dos fotones de 511 keV en direcciones opuestas, que el anillo de detectores registra en coincidencia. La TC del equipo híbrido aporta la localización anatómica y la corrección de atenuación."
+      ],
+      "equipment": [
+        {"part": "Cámara gamma / SPECT (SPECT-TC)", "role": "Uno o dos cabezales con colimador, cristal de centelleo y electrónica de detección; adquiere imágenes planares, de cuerpo entero y tomográficas."},
+        {"part": "Colimadores", "role": "Seleccionan los fotones según su dirección; se eligen según la energía del radionúclido y el compromiso entre sensibilidad y resolución."},
+        {"part": "Tomógrafo PET-TC", "role": "Anillo de detectores de coincidencia acoplado a una TC multicorte en el mismo gantry."},
+        {"part": "Cuarto caliente y activímetro", "role": "Área blindada donde se reciben, fraccionan y miden las dosis; el activímetro (calibrador de dosis) verifica la actividad antes de administrarla."},
+        {"part": "Blindajes específicos", "role": "Protectores de jeringa, contenedores de plomo o tungsteno y mamparas con vidrio plomado; para 511 keV se necesitan espesores mucho mayores que en rayos X."},
+        {"part": "Monitores de radiación y contaminación", "role": "Detectores portátiles para controlar superficies, manos y residuos."}
+      ],
+      "parameters": [
+        {"name": "Actividad administrada (MBq o mCi)", "effect": "Determina la calidad estadística de la imagen y la dosis del paciente; se ajusta al estudio y al peso, y en pediatría según tablas específicas."},
+        {"name": "Tiempo entre inyección y adquisición", "effect": "Cada estudio tiene su ventana: por ejemplo, alrededor de 60 minutos de captación para FDG y 2–4 horas para el centellograma óseo, según protocolo."},
+        {"name": "Preparación del paciente", "effect": "En PET con FDG: ayuno, control de glucemia antes de inyectar, reposo y ambiente templado durante la captación; la glucemia elevada y la actividad muscular alteran la distribución."},
+        {"name": "Colimador y ventana de energía", "effect": "Definen qué fotones se aceptan; una elección incorrecta degrada la resolución o la sensibilidad."},
+        {"name": "Tiempo por imagen o por posición de camilla", "effect": "Más tiempo: más cuentas y menos ruido, con más riesgo de movimiento."},
+        {"name": "Parámetros de la TC", "effect": "TC de baja dosis para localización y corrección de atenuación, o TC diagnóstica con contraste, según la indicación; cambia mucho la dosis total."}
+      ],
+      "density": [
+        {"tissue": "Zona hipercaptante («caliente»)", "look": "Mayor concentración del radiofármaco: más actividad metabólica, recambio óseo o perfusión, según el trazador"},
+        {"tissue": "Zona hipocaptante («fría»)", "look": "Menor concentración o ausencia: necrosis, quiste, defecto de perfusión"},
+        {"tissue": "Captación fisiológica de FDG", "look": "Cerebro, miocardio (variable), hígado, intestino, y riñones y vejiga por eliminación urinaria"},
+        {"tissue": "Vías de eliminación", "look": "Riñones y vejiga en la mayoría de los trazadores; por eso se pide orinar antes de adquirir"},
+        {"tissue": "Cuantificación en PET", "look": "SUV (valor de captación estandarizado): depende del peso, la glucemia, el tiempo de captación y la calibración del equipo"}
+      ],
+      "strengths": [
+        "Detecta alteraciones funcionales antes de que haya cambios anatómicos.",
+        "Estudios de cuerpo entero en una sola adquisición.",
+        "Muy alta sensibilidad en oncología, cardiología y patología ósea.",
+        "Los equipos híbridos combinan función y anatomía."
+      ],
+      "limits": [
+        "Menor resolución espacial que la TC y la RM.",
+        "Estudios largos, con tiempos de espera entre la inyección y la adquisición.",
+        "Disponibilidad limitada de algunos radiofármacos por su período corto.",
+        "El paciente queda emitiendo radiación durante un tiempo y requiere indicaciones al alta."
+      ],
+      "uses": [
+        "Centellograma óseo: metástasis, fracturas ocultas, infección.",
+        "Perfusión miocárdica (SPECT): isquemia y viabilidad.",
+        "Tiroides, paratiroides, riñón (renograma), pulmón (ventilación/perfusión).",
+        "Ganglio centinela en mama y melanoma.",
+        "PET-TC con FDG: estadificación y control de respuesta en oncología, infección e inflamación.",
+        "Terapias con radionúclidos (por ejemplo, yodo-131 en tiroides)."
+      ],
+      "techRole": [
+        "Trabaja en una práctica regulada por la ARN: requiere formación específica y, según la función que desempeñe, permiso individual.",
+        "Verifica la identidad, el estudio y el radiofármaco, mide la actividad en el activímetro y registra la administración.",
+        "Controla la preparación (ayuno, glucemia, hidratación, medicación) y descarta embarazo y lactancia.",
+        "Posiciona, adquiere, procesa las imágenes y realiza los controles de calidad diarios de los equipos.",
+        "Gestiona los residuos radiactivos y controla la contaminación de superficies y manos."
+      ],
+      "safety": [
+        "Después de la inyección el paciente es la fuente: minimizar el tiempo a su lado y aumentar la distancia; dar las instrucciones antes de inyectar.",
+        "Usar protectores de jeringa y contenedores blindados; el delantal plomado convencional sirve poco para 511 keV.",
+        "Guantes siempre; no comer, beber ni maquillarse en áreas controladas; monitorear manos y superficies.",
+        "Dosimetría de cuerpo entero y, para quienes manipulan dosis, dosímetro de anillo.",
+        "Embarazo y lactancia: avisar al médico; algunos estudios requieren suspender la lactancia por un tiempo que depende del radiofármaco. Los residuos se dejan decaer según el procedimiento autorizado."
+      ],
+      "dose": "Centellograma óseo ≈ 3–6 mSv; perfusión miocárdica con Tc-99m ≈ 8–12 mSv; PET-TC con FDG ≈ 7 mSv del radiofármaco más 2 a más de 10 mSv de la TC según el protocolo (total habitual ≈ 10–25 mSv)."
+    },
+    {
+      "id": "angio",
+      "name": "Angiografía / Hemodinamia",
+      "short": "Angio",
+      "tagline": "Diagnóstico y tratamiento endovascular bajo fluoroscopía: los procedimientos con mayor potencial de dosis para el paciente y el equipo.",
+      "energy": "Rayos X (radiación ionizante)",
+      "ionizing": true,
+      "principle": [
+        "A través de un acceso arterial o venoso (radial, femoral u otro) se avanzan guías y catéteres bajo fluoroscopía hasta el vaso de interés y se inyecta contraste yodado para opacificarlo. La adquisición se hace en series de imágenes a varios cuadros por segundo.",
+        "En la angiografía por sustracción digital (ASD o DSA) se adquiere primero una imagen sin contraste (máscara) y se la resta de las siguientes: desaparecen el hueso y las partes blandas y queda solo el árbol vascular. Exige inmovilidad; el movimiento produce artefactos de registro. En coronarias se usa cine sin sustracción, por el movimiento cardíaco.",
+        "El mismo equipo guía los tratamientos: angioplastia, colocación de stents, embolizaciones, trombectomía, implante de endoprótesis y válvulas. Son procedimientos que pueden durar horas, con proyecciones anguladas y magnificación, por eso la gestión de la dosis es parte central del trabajo técnico."
+      ],
+      "equipment": [
+        {"part": "Angiógrafo (arco en C fijo, monoplano o biplano)", "role": "Tubo de alta potencia y detector plano montados en un arco de piso o de techo, con movimientos motorizados y memorias de posición."},
+        {"part": "Mesa flotante radiotransparente", "role": "Se desplaza libremente para seguir el catéter; soporta maniobras de reanimación."},
+        {"part": "Bomba inyectora de contraste", "role": "Inyecta volúmenes y caudales programados con límite de presión, sincronizada con la adquisición."},
+        {"part": "Monitores en sala y sala de control", "role": "Imagen en vivo, referencia, road map y parámetros hemodinámicos."},
+        {"part": "Protecciones de sala", "role": "Mampara plomada suspendida del techo, faldones plomados bajo la mesa y pantallas móviles."},
+        {"part": "Polígrafo, desfibrilador y carro de paro", "role": "Monitoreo de ECG y presiones invasivas, y respuesta ante complicaciones."}
+      ],
+      "parameters": [
+        {"name": "Pulsos por segundo en fluoroscopía", "effect": "Reducirlos baja la dosis de forma casi proporcional; se elige la menor frecuencia compatible con el procedimiento."},
+        {"name": "Cuadros por segundo en adquisición", "effect": "Las series de adquisición entregan mucha más dosis por imagen que la fluoroscopía; usar la menor cadencia útil y series cortas."},
+        {"name": "Colimación y filtros en cuña", "effect": "Reducen el área irradiada y la dispersa, y evitan zonas saturadas en la imagen."},
+        {"name": "Magnificación", "effect": "Campos pequeños aumentan la tasa de dosis en piel; usarlos solo cuando se necesite el detalle."},
+        {"name": "Angulación del arco", "effect": "Las proyecciones muy oblicuas atraviesan más tejido: aumentan la dosis del paciente y la radiación dispersa hacia el operador. Variar la angulación reparte la dosis en piel."},
+        {"name": "Altura de la mesa y distancia del detector", "effect": "Paciente lejos del tubo y detector lo más cerca posible del paciente: menos dosis en piel y menos dispersa."},
+        {"name": "Protocolo de inyección", "effect": "Volumen, caudal, presión máxima y retardo según el vaso y el catéter; registrar el volumen total de contraste administrado."}
+      ],
+      "density": [
+        {"tissue": "Vaso opacificado en ASD", "look": "Negro sobre fondo gris claro en la presentación sustraída habitual (o blanco, según la configuración)"},
+        {"tissue": "Vaso en cine no sustraído (coronarias)", "look": "Oscuro (radiopaco invertido) sobre el fondo anatómico"},
+        {"tissue": "Hueso y partes blandas", "look": "Desaparecen en la sustracción si el paciente no se mueve"},
+        {"tissue": "Stents, coils, guías y marcas de catéteres", "look": "Muy radiopacos; son las referencias del operador"},
+        {"tissue": "Artefacto de movimiento", "look": "Bordes dobles claros y oscuros por mal registro entre la máscara y las imágenes con contraste"}
+      ],
+      "strengths": [
+        "Máxima resolución espacial y temporal para el estudio de los vasos.",
+        "Permite diagnosticar y tratar en el mismo acto.",
+        "Alternativa mínimamente invasiva a la cirugía abierta.",
+        "Información hemodinámica directa (presiones, flujo)."
+      ],
+      "limits": [
+        "Invasiva: riesgo de sangrado, disección, embolia y complicaciones del acceso.",
+        "Dosis potencialmente altas, con posibilidad de lesiones en piel en procedimientos complejos.",
+        "Uso de contraste yodado, a veces en volúmenes importantes.",
+        "Requiere un equipo entrenado y una sala específica."
+      ],
+      "uses": [
+        "Cinecoronariografía y angioplastia coronaria.",
+        "Neurointervencionismo: trombectomía en ACV, embolización de aneurismas y malformaciones.",
+        "Angioplastia y stent en arterias periféricas, renales y carótidas.",
+        "Embolización de sangrados, tumores y miomas.",
+        "Endoprótesis de aorta, implante valvular percutáneo y estudios electrofisiológicos."
+      ],
+      "techRole": [
+        "Prepara la sala, verifica el angiógrafo y la bomba inyectora y carga el contraste con técnica aséptica.",
+        "Opera el equipo durante el procedimiento: angulaciones, colimación, programas de adquisición, road map y posprocesado.",
+        "Vigila en tiempo real los indicadores de dosis y avisa al operador cuando se alcanzan los niveles de alerta definidos por el servicio.",
+        "Registra al finalizar el tiempo de fluoroscopía, el producto kerma-área, el kerma acumulado en el punto de referencia y el volumen de contraste.",
+        "Archiva las series en el PACS y colabora en el cuidado del paciente y del campo estéril."
+      ],
+      "safety": [
+        "Usar siempre la mampara suspendida y los faldones de mesa: reducen de manera importante la dosis en cristalino y en miembros inferiores.",
+        "Delantal (preferentemente envolvente o de dos piezas), protector tiroideo y gafas plomadas; dosimetría según indique el servicio (habitualmente un dosímetro bajo el delantal y otro sobre él a la altura del cuello; anillo si corresponde).",
+        "Pasos atrás durante las adquisiciones y uso de la inyectora en lugar de la inyección manual cuando sea posible.",
+        "Informar al médico cuando la dosis acumulada supera los umbrales de seguimiento del servicio (como referencia frecuente en la literatura: kerma en el punto de referencia ≥ 5 Gy), para registrar el caso y controlar la piel del paciente.",
+        "Evaluar la función renal y los antecedentes de reacción al contraste antes del procedimiento, según protocolo."
+      ],
+      "dose": "Cinecoronariografía diagnóstica ≈ 7 mSv (rango ≈ 2–16); angioplastia coronaria ≈ 15 mSv (rango ≈ 7–57); procedimientos complejos pueden superar esos valores y dar dosis en piel de varios Gy."
+    }
+  ]
+}

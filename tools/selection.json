@@ -1,0 +1,695 @@
+[
+ {
+  "id": "rx-torax-pa-normal",
+  "title": "Normal posteroanterior (PA) chest radiograph (X-ray).jpg",
+  "modality": "rx",
+  "region": "torax",
+  "normal": true,
+  "finding": "Radiografía de tórax posteroanterior (PA) de una mujer de 21 años: tórax normal, sin signos de lesión.",
+  "annotated": false
+ },
+ {
+  "id": "rx-torax-lat-normal",
+  "title": "Normal lateral chest radiograph (X-ray).jpg",
+  "modality": "rx",
+  "region": "torax",
+  "normal": true,
+  "finding": "Radiografía de tórax lateral de una mujer de 21 años: tórax normal.",
+  "annotated": false
+ },
+ {
+  "id": "rx-mano-pa-normal",
+  "title": "X-ray of normal hand by dorsoplantar projection.jpg",
+  "modality": "rx",
+  "region": "msup",
+  "normal": true,
+  "finding": "Radiografía de mano izquierda en proyección dorsopalmar (PA) de un varón de 31 años: anatomía normal, sin lesiones.",
+  "annotated": false
+ },
+ {
+  "id": "rx-muneca-pa-normal",
+  "title": "X-ray of normal wrist by dorsoplantar projection (crop).jpg",
+  "modality": "rx",
+  "region": "msup",
+  "normal": true,
+  "finding": "Radiografía de muñeca izquierda en proyección dorsopalmar (PA) de un varón de 31 años: anatomía normal, sin lesiones.",
+  "annotated": false
+ },
+ {
+  "id": "rx-muneca-lat-normal",
+  "title": "X-ray of normal wrist by lateral projection (crop).jpg",
+  "modality": "rx",
+  "region": "msup",
+  "normal": true,
+  "finding": "Radiografía de muñeca izquierda en proyección lateral de un varón de 31 años: anatomía normal, sin lesiones.",
+  "annotated": false
+ },
+ {
+  "id": "rx-codo-ap-normal",
+  "title": "X-ray of normal elbow by anteroposterior projection.jpg",
+  "modality": "rx",
+  "region": "msup",
+  "normal": true,
+  "finding": "Radiografía de codo izquierdo en proyección anteroposterior de un varón de 31 años: anatomía normal, sin lesiones.",
+  "annotated": false
+ },
+ {
+  "id": "rx-codo-lat-normal",
+  "title": "X-ray of normal elbow by lateral projection.jpg",
+  "modality": "rx",
+  "region": "msup",
+  "normal": true,
+  "finding": "Radiografía de codo izquierdo en proyección lateral de un varón de 31 años: anatomía normal, sin lesiones.",
+  "annotated": false
+ },
+ {
+  "id": "rx-hombro-ap-normal",
+  "title": "Anteroposterior glenoid (Grashey view) X-ray of a normal shoulder.jpg",
+  "modality": "rx",
+  "region": "msup",
+  "normal": true,
+  "finding": "Radiografía de hombro derecho en proyección anteroposterior glenoidea (Grashey) de un varón de 31 años: sin anomalías óseas ni de partes blandas.",
+  "annotated": false
+ },
+ {
+  "id": "rx-rodilla-ap-normal",
+  "title": "X-ray of a normal knee by anteroposterior projection.jpg",
+  "modality": "rx",
+  "region": "minf",
+  "normal": true,
+  "finding": "Radiografía de rodilla derecha en proyección anteroposterior de un varón de 31 años: rodilla normal.",
+  "annotated": false
+ },
+ {
+  "id": "rx-rodilla-lat-normal",
+  "title": "X-ray of a normal knee by lateral projection.jpg",
+  "modality": "rx",
+  "region": "minf",
+  "normal": true,
+  "finding": "Radiografía de rodilla derecha en proyección lateral de un varón de 31 años: rodilla normal.",
+  "annotated": false
+ },
+ {
+  "id": "rx-tobillo-ap-normal",
+  "title": "X-ray of normal ankle - frontal.jpg",
+  "modality": "rx",
+  "region": "minf",
+  "normal": true,
+  "finding": "Radiografía de tobillo en proyección frontal (AP) de un varón de 24 años: tobillo normal.",
+  "annotated": false
+ },
+ {
+  "id": "rx-tobillo-lat-normal",
+  "title": "X-ray of normal ankle - lateral.jpg",
+  "modality": "rx",
+  "region": "minf",
+  "normal": true,
+  "finding": "Radiografía de tobillo en proyección lateral de un varón de 24 años: tobillo normal.",
+  "annotated": false
+ },
+ {
+  "id": "rx-pie-normal",
+  "title": "X-ray of normal right foot by dorsoplantar projection.jpg",
+  "modality": "rx",
+  "region": "minf",
+  "normal": true,
+  "finding": "Radiografía de pie derecho en proyección dorsoplantar: pie normal.",
+  "annotated": false
+ },
+ {
+  "id": "rx-pelvis-ap-normal",
+  "title": "X-ray of the pelvis of an 18 year old male - case 1 - anteroposterior.jpg",
+  "modality": "rx",
+  "region": "pelvis",
+  "normal": true,
+  "finding": "Radiografía de pelvis anteroposterior de un varón de 18 años: pelvis normal.",
+  "annotated": false
+ },
+ {
+  "id": "rx-cervical-lat-normal",
+  "title": "X-ray of the cervical spine of a 20 year old male - lateral.jpg",
+  "modality": "rx",
+  "region": "columna",
+  "normal": true,
+  "finding": "Radiografía de columna cervical en proyección lateral de un varón de 20 años: columna cervical normal.",
+  "annotated": false
+ },
+ {
+  "id": "rx-senos-waters",
+  "title": "Sinusitis maxillaris rechts mit Spiegel 42M - CR om - 001.jpg",
+  "modality": "rx",
+  "region": "cabeza",
+  "normal": false,
+  "finding": "Radiografía de senos paranasales en proyección de Waters (occipitomentoniana): nivel hidroaéreo en el seno maxilar derecho, compatible con sinusitis maxilar derecha.",
+  "annotated": false
+ },
+ {
+  "id": "rx-neumotorax",
+  "title": "10-01-Pneumothorax.png",
+  "modality": "rx",
+  "region": "torax",
+  "normal": false,
+  "finding": "Radiografía de tórax: neumotórax espontáneo del lado izquierdo en un hombre joven.",
+  "annotated": false
+ },
+ {
+  "id": "rx-neumotorax-tension",
+  "title": "Tensionpneumo.png",
+  "modality": "rx",
+  "region": "torax",
+  "normal": false,
+  "finding": "Radiografía de tórax AP portátil (sentado): neumotórax a tensión (flecha).",
+  "annotated": true
+ },
+ {
+  "id": "rx-neumonia-lobar",
+  "title": "Lobaerpneumonie rechter Oberlappen 89W - CR pa - 001.jpg",
+  "modality": "rx",
+  "region": "torax",
+  "normal": false,
+  "finding": "Radiografía de tórax PA: neumonía lobar del lóbulo superior derecho; la condensación queda claramente delimitada hacia abajo por el límite lobar.",
+  "annotated": false
+ },
+ {
+  "id": "rx-derrame-pleural",
+  "title": "14-02-Erguss im Stehen.png",
+  "modality": "rx",
+  "region": "torax",
+  "normal": false,
+  "finding": "Radiografía de tórax en bipedestación: derrame pleural; el líquido se sitúa bajo el pulmón, en la base del tórax.",
+  "annotated": false
+ },
+ {
+  "id": "rx-edema-pulmonar",
+  "title": "Schmetterlingsoedem bei kardialer Dekompensation 64W - CR ap - 001.jpg",
+  "modality": "rx",
+  "region": "torax",
+  "normal": false,
+  "finding": "Radiografía de tórax AP: edema pulmonar en alas de mariposa por descompensación cardíaca, mujer de 64 años.",
+  "annotated": false
+ },
+ {
+  "id": "rx-fx-escafoides",
+  "title": "ScaphoidFrac2.png",
+  "modality": "rx",
+  "region": "msup",
+  "normal": false,
+  "finding": "Radiografía de muñeca: fractura de escafoides.",
+  "annotated": false
+ },
+ {
+  "id": "rx-fx-cadera",
+  "title": "Mediale Schenkelhalsfraktur links 83W - CR ap - 001.jpg",
+  "modality": "rx",
+  "region": "pelvis",
+  "normal": false,
+  "finding": "Radiografía AP: fractura medial (intracapsular) del cuello femoral izquierdo en una mujer de 83 años.",
+  "annotated": false
+ },
+ {
+  "id": "rx-fx-clavicula",
+  "title": "Typische mittlere Klavikulafraktur mit verkippten Kleinfragmenten 39W - CR - 001.jpg",
+  "modality": "rx",
+  "region": "msup",
+  "normal": false,
+  "finding": "Radiografía de clavícula: fractura típica del tercio medio con pequeños fragmentos basculados.",
+  "annotated": false
+ },
+ {
+  "id": "rx-lux-hombro-anterior",
+  "title": "Shoulder dislocation, anteroposterior before reduction.jpg",
+  "modality": "rx",
+  "region": "msup",
+  "normal": false,
+  "finding": "Radiografía AP de hombro izquierdo de un varón de 25 años: luxación del hombro (anterior, confirmada en la proyección en Y), antes de la reducción.",
+  "annotated": false
+ },
+ {
+  "id": "rx-fx-tobillo",
+  "title": "AnkleFractureDislocation2008.jpg",
+  "modality": "rx",
+  "region": "minf",
+  "normal": false,
+  "finding": "Radiografía de tobillo: fractura de peroné con ensanchamiento de la articulación del tobillo.",
+  "annotated": false
+ },
+ {
+  "id": "rx-fx-metacarpiano",
+  "title": "Boxerfraktur.png",
+  "modality": "rx",
+  "region": "msup",
+  "normal": false,
+  "finding": "Radiografía de mano: fractura del boxeador (quinto metacarpiano).",
+  "annotated": false
+ },
+ {
+  "id": "rx-obstruccion-intestinal",
+  "title": "Upright abdominal X-ray demonstrating a bowel obstruction.jpg",
+  "modality": "rx",
+  "region": "abdomen",
+  "normal": false,
+  "finding": "Radiografía de abdomen en bipedestación que muestra una obstrucción intestinal.",
+  "annotated": false
+ },
+ {
+  "id": "rx-neumoperitoneo",
+  "title": "Rigler-Zeichen.jpg",
+  "modality": "rx",
+  "region": "abdomen",
+  "normal": false,
+  "finding": "Neumoperitoneo con semiluna de aire sobre el hígado y signo de Rigler (aire dentro y fuera del intestino, que contrasta la pared intestinal).",
+  "annotated": false
+ },
+ {
+  "id": "rx-cuerpo-extrano",
+  "title": "Verschluckte Muenze 10-jaehrig.png",
+  "modality": "rx",
+  "region": "torax",
+  "normal": false,
+  "finding": "Radiografía de un niño de 10 años: moneda tragada, detenida en el esófago.",
+  "annotated": false
+ },
+ {
+  "id": "rx-escoliosis",
+  "title": "Scoliosis.jpg",
+  "modality": "rx",
+  "region": "columna",
+  "normal": false,
+  "finding": "Radiografía de columna lumbar en bipedestación con escoliosis en S.",
+  "annotated": false
+ },
+ {
+  "id": "rx-artrosis-rodilla",
+  "title": "Osteoarthritis left knee.jpg",
+  "modality": "rx",
+  "region": "minf",
+  "normal": false,
+  "finding": "Radiografía de rodilla izquierda: artrosis con osteofitos, pinzamiento de la interlínea articular (flecha) y esclerosis subcondral (flecha).",
+  "annotated": true
+ },
+ {
+  "id": "rx-marcapasos",
+  "title": "AAI-Schrittmacher 32W - CR pa - 001.jpg",
+  "modality": "rx",
+  "region": "torax",
+  "normal": false,
+  "finding": "Radiografía de tórax PA con marcapasos AAI: la punta del electrodo se proyecta sobre la aurícula derecha.",
+  "annotated": false
+ },
+ {
+  "id": "rx-tubo-endotraqueal",
+  "title": "ETTubeandNGtube.png",
+  "modality": "rx",
+  "region": "torax",
+  "normal": false,
+  "finding": "Radiografía de tórax con tubo endotraqueal y sonda nasogástrica, ambos en buena posición.",
+  "annotated": false
+ },
+ {
+  "id": "rx-fx-costal",
+  "title": "PfracturedribX.png",
+  "modality": "rx",
+  "region": "torax",
+  "normal": false,
+  "finding": "Radiografía de tórax: fractura costal.",
+  "annotated": false
+ },
+ {
+  "id": "tc-cerebro-normal",
+  "title": "CT of a normal brain, axial 19.png",
+  "modality": "tc",
+  "region": "cabeza",
+  "normal": true,
+  "finding": "TC de cráneo sin contraste intravenoso, plano axial (cortes de 4 mm): anatomía normal en un varón de 18 años.",
+  "annotated": false
+ },
+ {
+  "id": "tc-hematoma-epidural",
+  "title": "Grosses epidurales Haematom nach Sturz 87W - CT - 001.jpg",
+  "modality": "tc",
+  "region": "cabeza",
+  "normal": false,
+  "finding": "TC de cráneo: gran hematoma epidural tras una caída, hiperdenso y de límite convexo hacia el parénquima, con efecto de masa e inicio de herniación subfalcina.",
+  "annotated": false
+ },
+ {
+  "id": "tc-hematoma-subdural",
+  "title": "Subduralandherniation.PNG",
+  "modality": "tc",
+  "region": "cabeza",
+  "normal": false,
+  "finding": "TC de cráneo axial: gran hematoma subdural frontoparietal izquierdo con desviación de la línea media.",
+  "annotated": false
+ },
+ {
+  "id": "tc-hsa",
+  "title": "SAB basal bei Aneurysma.jpg",
+  "modality": "tc",
+  "region": "cabeza",
+  "normal": false,
+  "finding": "TC de cráneo: hemorragia subaracnoidea; la sangre se ve hiperdensa en las cisternas basales.",
+  "annotated": false
+ },
+ {
+  "id": "tc-acv-isquemico",
+  "title": "StrokeMCA.png",
+  "modality": "tc",
+  "region": "cabeza",
+  "normal": false,
+  "finding": "TC de cráneo axial: infarto en el territorio de la arteria cerebral media derecha.",
+  "annotated": false
+ },
+ {
+  "id": "tc-tep",
+  "title": "SaddlePE.PNG",
+  "modality": "tc",
+  "region": "torax",
+  "normal": false,
+  "finding": "Angio-TC de tórax: gran embolia pulmonar en la bifurcación de la arteria pulmonar (émbolo en silla de montar).",
+  "annotated": false
+ },
+ {
+  "id": "tc-neumotorax",
+  "title": "PneumoCT.png",
+  "modality": "tc",
+  "region": "torax",
+  "normal": false,
+  "finding": "TC de tórax axial: neumotórax.",
+  "annotated": false
+ },
+ {
+  "id": "tc-abdomen-portal-normal",
+  "title": "CT of a normal abdomen and pelvis, axial plane 34.png",
+  "modality": "tc",
+  "region": "abdomen",
+  "normal": true,
+  "finding": "TC de abdomen y pelvis con contraste, plano axial (cortes de 3 mm): anatomía normal en un varón de 21 años.",
+  "annotated": false
+ },
+ {
+  "id": "tc-apendicitis",
+  "title": "CAT scan demonstrating acute appendicitis.jpg",
+  "modality": "tc",
+  "region": "abdomen",
+  "normal": false,
+  "finding": "TC de abdomen: apendicitis aguda (apéndice de 17,1 mm de diámetro).",
+  "annotated": false
+ },
+ {
+  "id": "tc-litiasis-ureteral",
+  "title": "3mmstone.png",
+  "modality": "tc",
+  "region": "abdomen",
+  "normal": false,
+  "finding": "TC de abdomen: cálculo de 3 mm en el uréter.",
+  "annotated": false
+ },
+ {
+  "id": "tc-diseccion-aortica",
+  "title": "TypeAdissection.png",
+  "modality": "tc",
+  "region": "torax",
+  "normal": false,
+  "finding": "TC de tórax con contraste: disección aórtica tipo A.",
+  "annotated": false
+ },
+ {
+  "id": "tc-aneurisma-aorta",
+  "title": "6.5cmAAAwith3cmlumen.png",
+  "modality": "tc",
+  "region": "abdomen",
+  "normal": false,
+  "finding": "TC de abdomen: aneurisma de aorta abdominal de 6,5 cm con luz de 3 cm.",
+  "annotated": false
+ },
+ {
+  "id": "tc-fx-vertebral",
+  "title": "Fraktur LWK 2 bei Morbus Bechterew - CT sag 001.jpg",
+  "modality": "tc",
+  "region": "columna",
+  "normal": false,
+  "finding": "TC, reconstrucción sagital: fractura de la 2.ª vértebra lumbar en un paciente con espondilitis anquilosante; afecta las tres columnas y es inestable.",
+  "annotated": false
+ },
+ {
+  "id": "tc-artefacto-metal",
+  "title": "Aufhaertungsartefakte in der CT durch HTEP 86W - CT axial - 001.jpg",
+  "modality": "tc",
+  "region": "pelvis",
+  "normal": false,
+  "finding": "TC axial: artefactos de endurecimiento del haz (estrías) producidos por una prótesis de cadera.",
+  "annotated": false
+ },
+ {
+  "id": "tc-artefacto-movimiento",
+  "title": "Bewegungsartefakte im CCT 72W - CT - 001.jpg",
+  "modality": "tc",
+  "region": "cabeza",
+  "normal": false,
+  "finding": "TC de cráneo con artefactos de movimiento; estudio no valorable.",
+  "annotated": false
+ },
+ {
+  "id": "tc-coronal-abdomen",
+  "title": "CT of a normal abdomen and pelvis, coronal plane 100.png",
+  "modality": "tc",
+  "region": "abdomen",
+  "normal": true,
+  "finding": "TC de abdomen y pelvis con contraste, reconstrucción coronal (3 mm): anatomía normal en un varón de 21 años.",
+  "annotated": false
+ },
+ {
+  "id": "rm-cerebro-t1-axial",
+  "title": "MRI Brain T1 Axial (11).jpg",
+  "modality": "rm",
+  "region": "cabeza",
+  "normal": true,
+  "finding": "RM de cerebro, secuencia T1, plano axial.",
+  "annotated": false
+ },
+ {
+  "id": "rm-cerebro-t2-axial",
+  "title": "MRI Brain T2 Axial (11).jpg",
+  "modality": "rm",
+  "region": "cabeza",
+  "normal": true,
+  "finding": "RM de cerebro, secuencia T2, plano axial.",
+  "annotated": false
+ },
+ {
+  "id": "rm-cerebro-flair",
+  "title": "MRI Brain Flair Axial (11).jpg",
+  "modality": "rm",
+  "region": "cabeza",
+  "normal": true,
+  "finding": "RM de cerebro, secuencia FLAIR, plano axial.",
+  "annotated": false
+ },
+ {
+  "id": "rm-cerebro-sagital-t1",
+  "title": "MRI Brain T1 Sag (11).jpg",
+  "modality": "rm",
+  "region": "cabeza",
+  "normal": true,
+  "finding": "RM de cerebro, secuencia T1, plano sagital.",
+  "annotated": false
+ },
+ {
+  "id": "rm-rotura-lca",
+  "title": "MRT VKB-Riss PDW.jpg",
+  "modality": "rm",
+  "region": "minf",
+  "normal": false,
+  "finding": "RM de rodilla, densidad protónica: rotura del ligamento cruzado anterior.",
+  "annotated": false
+ },
+ {
+  "id": "rm-colangio",
+  "title": "MRCP Normalbefund 66M - MR - 001.jpg",
+  "modality": "rm",
+  "region": "abdomen",
+  "normal": true,
+  "finding": "Colangiopancreatografía por RM (MRCP) normal; se visualiza también el conducto accesorio (de Santorini).",
+  "annotated": false
+ },
+ {
+  "id": "rm-artefacto-metal",
+  "title": "Head MRI with metal artifacts.jpg",
+  "modality": "rm",
+  "region": "cabeza",
+  "normal": false,
+  "finding": "RM de cabeza con artefactos por metal.",
+  "annotated": false
+ },
+ {
+  "id": "rm-artefacto-movimiento",
+  "title": "MRI with motion artifacts.jpg",
+  "modality": "rm",
+  "region": "cabeza",
+  "normal": false,
+  "finding": "RM con artefactos de movimiento.",
+  "annotated": false
+ },
+ {
+  "id": "rm-cervical-sagital",
+  "title": "C5-C6-herniation.jpg",
+  "modality": "rm",
+  "region": "columna",
+  "normal": false,
+  "finding": "RM de columna cervical: hernia discal entre la quinta y la sexta vértebra cervical.",
+  "annotated": false
+ },
+ {
+  "id": "rm-rodilla-sagital-normal",
+  "title": "Knee MRI PD TSE FS Sagittal.jpg",
+  "modality": "rm",
+  "region": "minf",
+  "normal": true,
+  "finding": "RM de rodilla, plano sagital, secuencia DP TSE con saturación grasa.",
+  "annotated": false
+ },
+ {
+  "id": "rm-lumbar-sagital-t2",
+  "title": "Lumbar MRI t2-tse-rst-sagittal 03.jpg",
+  "modality": "rm",
+  "region": "columna",
+  "normal": false,
+  "finding": "RM de columna lumbar, plano sagital, secuencia T2 TSE.",
+  "annotated": false
+ },
+ {
+  "id": "mamo-mlo",
+  "title": "40F MLO DMMG.png",
+  "modality": "mamo",
+  "region": "mama",
+  "normal": true,
+  "finding": "Mamografía digital bilateral, proyección oblicua mediolateral (MLO), mujer de 40 años.",
+  "annotated": false
+ },
+ {
+  "id": "mamo-cc",
+  "title": "40F CC DMMG.png",
+  "modality": "mamo",
+  "region": "mama",
+  "normal": true,
+  "finding": "Mamografía digital, proyección craneocaudal (CC), mujer de 40 años.",
+  "annotated": false
+ },
+ {
+  "id": "rm-cerebro-dwi-acv",
+  "title": "Unilateraler Anteriorinfarkt 70M - MR DWI ADC TOF - 001.jpg",
+  "modality": "rm",
+  "region": "cabeza",
+  "normal": false,
+  "finding": "RM de cerebro (montaje de 3 imágenes): infarto de la arteria cerebral anterior izquierda. Izquierda: DWI con hiperintensidad en el lóbulo frontal izquierdo; centro: mapa ADC hipointenso (restricción de la difusión); derecha: angio-RM TOF.",
+  "annotated": false
+ },
+ {
+  "id": "rm-hombro",
+  "title": "MRI. Anterior sublabral recess..jpg",
+  "modality": "rm",
+  "region": "msup",
+  "normal": true,
+  "finding": "RM de hombro: receso sublabral anterior (variante anatómica).",
+  "annotated": false
+ },
+ {
+  "id": "eco-litiasis-vesicular",
+  "title": "Gallstone 0407115810734.jpg",
+  "modality": "eco",
+  "region": "abdomen",
+  "normal": false,
+  "finding": "Ecografía de la vesícula biliar con litiasis (cálculo biliar).",
+  "annotated": false
+ },
+ {
+  "id": "eco-abdomen-higado-normal",
+  "title": "Ultrasonography of a normal liver.jpg",
+  "modality": "eco",
+  "region": "abdomen",
+  "normal": true,
+  "finding": "Ecografía abdominal de un hígado normal en un varón de 31 años, plano sagital en la línea medioclavicular.",
+  "annotated": false
+ },
+ {
+  "id": "dexa-densitometria",
+  "title": "Morbus Fabry DXA 01.jpg",
+  "modality": "dexa",
+  "region": "otro",
+  "normal": false,
+  "finding": "Densitometría ósea (DEXA) del cuello femoral (A) y de la columna lumbar (B): T-scores de -4,2 y -4,3 en un varón de 53 años con enfermedad de Fabry.",
+  "annotated": false
+ },
+ {
+  "id": "pet-tc",
+  "title": "Petct1.jpg",
+  "modality": "pet",
+  "region": "otro",
+  "normal": false,
+  "finding": "Imagen PET/TC: los mapas de color muestran la actividad metabólica superpuesta a la imagen de TC.",
+  "annotated": false
+ },
+ {
+  "id": "angiografia-dsa",
+  "title": "Angiografía selectiva renal.jpg",
+  "modality": "angio",
+  "region": "abdomen",
+  "normal": false,
+  "finding": "Angiografía selectiva renal.",
+  "annotated": false
+ },
+ {
+  "id": "fluoro-transito-baritado",
+  "title": "Radiology 0003 Nevit.jpg",
+  "modality": "fluoro",
+  "region": "abdomen",
+  "normal": false,
+  "finding": "Serie gastrointestinal alta con contraste baritado.",
+  "annotated": false
+ },
+ {
+  "id": "equipo-rx",
+  "title": "Fluoroscopy room with control space.jpg",
+  "modality": "equipo",
+  "region": "otro",
+  "normal": true,
+  "finding": "Sala de radioscopia (fluoroscopia) con puesto de control separado por vidrio plomado.",
+  "annotated": false
+ },
+ {
+  "id": "equipo-tc",
+  "title": "US Navy 030309-N-6077T-012 The ship's Computerized Axial Tomography, (CAT), Scan is capable of locating and imaging internal injuries.jpg",
+  "modality": "equipo",
+  "region": "otro",
+  "normal": true,
+  "finding": "Tomógrafo computarizado (TC) a bordo del buque hospital USNS Comfort.",
+  "annotated": false
+ },
+ {
+  "id": "equipo-rm",
+  "title": "HITACHI, Magnetic Resonance Imaging System, ECHELON OVAL,.jpg",
+  "modality": "equipo",
+  "region": "otro",
+  "normal": true,
+  "finding": "Equipo de resonancia magnética Hitachi ECHELON OVAL.",
+  "annotated": false
+ },
+ {
+  "id": "equipo-arco-c",
+  "title": "Mobile X-ray machine.jpg",
+  "modality": "equipo",
+  "region": "otro",
+  "normal": true,
+  "finding": "Arco en C móvil de fluoroscopia.",
+  "annotated": false
+ },
+ {
+  "id": "equipo-ecografo",
+  "title": "MedicalSonographicScanner.jpg",
+  "modality": "equipo",
+  "region": "otro",
+  "normal": true,
+  "finding": "Ecógrafo Toshiba SSA-270A.",
+  "annotated": false
+ }
+]

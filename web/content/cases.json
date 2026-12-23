@@ -1,0 +1,764 @@
+{
+ "cases": [
+  {
+   "id": "tec-torax-rotado",
+   "title": "Tórax PA que salió rotado",
+   "cat": "tecnica",
+   "level": 1,
+   "modality": "rx",
+   "image": null,
+   "context": "Paciente ambulatorio de 54 años, tórax PA de pie por control. Al revisar la imagen, el extremo medial de la clavícula derecha queda pegado a las apófisis espinosas y el de la izquierda bien separado.",
+   "steps": [
+    {
+     "q": "¿Qué te indica esa asimetría de las clavículas?",
+     "options": [
+      "Que la inspiración fue insuficiente",
+      "Que el paciente quedó rotado",
+      "Que el rayo central quedó muy alto",
+      "Que faltó penetración en el mediastino"
+     ],
+     "answer": 1,
+     "explain": "En un tórax bien posicionado los extremos mediales de las clavículas quedan equidistantes de las apófisis espinosas. Si un lado se aleja y el otro se acerca, hay rotación."
+    },
+    {
+     "q": "¿Por qué importa corregirlo antes de entregar el estudio?",
+     "options": [
+      "Porque la rotación aumenta la dosis del paciente",
+      "Porque la rotación borra los senos costofrénicos",
+      "Porque la rotación deforma la silueta cardíaca y el mediastino",
+      "Porque la rotación impide ver las escápulas"
+     ],
+     "answer": 2,
+     "explain": "La rotación cambia el aspecto del mediastino, de los hilios y de la silueta cardíaca, y hace que un pulmón se vea más claro que el otro. Puede simular patología."
+    },
+    {
+     "q": "¿Cómo lo reposicionás?",
+     "options": [
+      "Hombros rodados hacia adelante y ambos apoyados por igual contra el receptor",
+      "Mentón más alto y brazos cruzados por delante del pecho",
+      "Un paso hacia atrás para aumentar la distancia al receptor",
+      "Pies juntos y el peso del cuerpo sobre una sola pierna"
+     ],
+     "answer": 0,
+     "explain": "Peso repartido en los dos pies, plano coronal paralelo al receptor, hombros hacia adelante y abajo para sacar las escápulas de los campos pulmonares."
+    }
+   ],
+   "takeaway": "Antes de aceptar un tórax, mirá las clavículas: equidistantes de las espinosas significa que no hay rotación.",
+   "links": [{"href": "#/atlas?p=torax-pa", "label": "Ver el tórax PA en el atlas"}]
+  },
+  {
+   "id": "tec-inspiracion",
+   "title": "Tórax con poca inspiración",
+   "cat": "tecnica",
+   "level": 1,
+   "modality": "rx",
+   "image": null,
+   "context": "Paciente de 70 años con disnea. En el tórax PA contás siete arcos costales posteriores por encima del diafragma derecho. Las bases se ven densas y el corazón parece grande.",
+   "steps": [
+    {
+     "q": "¿Cuántos arcos costales posteriores deberían verse por encima del diafragma en una buena inspiración?",
+     "options": [
+      "Entre seis y siete",
+      "Entre siete y ocho",
+      "Entre nueve y diez",
+      "Entre doce y trece"
+     ],
+     "answer": 2,
+     "explain": "El criterio habitual es ver nueve a diez arcos posteriores sobre el hemidiafragma derecho. Con siete, la inspiración fue pobre."
+    },
+    {
+     "q": "¿Qué efecto tiene la mala inspiración sobre la imagen?",
+     "options": [
+      "Agranda falsamente el corazón y condensa las bases",
+      "Oscurece los vértices y adelgaza el mediastino",
+      "Separa las clavículas de las apófisis espinosas",
+      "Aumenta la magnificación de las escápulas"
+     ],
+     "answer": 0,
+     "explain": "Con el diafragma alto, el corazón se horizontaliza y parece más grande, y los vasos de las bases se apiñan: puede confundirse con insuficiencia cardíaca o con una condensación."
+    },
+    {
+     "q": "¿Qué hacés para repetirla bien?",
+     "options": [
+      "Subís el kV para compensar la densidad de las bases",
+      "Disparás al final de la espiración para fijar el diafragma",
+      "Le pedís que contenga el aire sin explicarle nada más",
+      "Ensayás la orden y disparás en la segunda inspiración profunda"
+     ],
+     "answer": 3,
+     "explain": "Explicar y ensayar la respiración antes del disparo mejora mucho el resultado. La segunda inspiración profunda suele ser más amplia que la primera."
+    }
+   ],
+   "takeaway": "Contá las costillas: nueve o diez arcos posteriores por encima del diafragma."
+  },
+  {
+   "id": "tec-rodilla-lateral",
+   "title": "Perfil de rodilla con cóndilos desalineados",
+   "cat": "tecnica",
+   "level": 2,
+   "modality": "rx",
+   "image": null,
+   "context": "Traumatismo de rodilla en un paciente de 32 años. En el perfil, los cóndilos femorales no se superponen y el espacio femoropatelar no queda abierto.",
+   "steps": [
+    {
+     "q": "¿Cuánta flexión conviene para el perfil de rodilla de rutina?",
+     "options": [
+      "Extensión completa, a 0°",
+      "Flexión de 20° a 30°",
+      "Flexión de 60° a 70°",
+      "Flexión de 90° exactos"
+     ],
+     "answer": 1,
+     "explain": "Con 20°–30° de flexión se relajan los músculos y se aprecia mejor el derrame en la bursa suprarrotuliana. Más flexión tensa el aparato extensor y puede separar un fragmento rotuliano."
+    },
+    {
+     "q": "¿Qué angulación del rayo ayuda a superponer los cóndilos?",
+     "options": [
+      "Unos 5° a 7° en sentido cefálico",
+      "Unos 15° a 20° en sentido caudal",
+      "Unos 25° a 30° en sentido cefálico",
+      "Ninguna: siempre perpendicular"
+     ],
+     "answer": 0,
+     "explain": "El cóndilo medial se proyecta más distal por la oblicuidad del fémur. Una angulación cefálica de 5°–7° lo compensa y superpone los cóndilos."
+    },
+    {
+     "q": "Si el paciente tiene sospecha de fractura y no puede girar, ¿qué hacés?",
+     "options": [
+      "Lo girás igual, sosteniendo la pierna entre dos personas",
+      "Suspendés el perfil y entregás solo el frente",
+      "Hacés el perfil con rayo horizontal, sin mover la pierna",
+      "Flexionás la rodilla a 90° para compensar la falta de giro"
+     ],
+     "answer": 2,
+     "explain": "El perfil con rayo horizontal evita movilizar la fractura y además muestra el nivel grasa-líquido de una lipohemartrosis, signo de fractura intraarticular."
+    }
+   ],
+   "takeaway": "Flexión suave, 5°–7° cefálico y, en trauma, rayo horizontal.",
+   "links": [{"href": "#/atlas?p=rodilla-lat", "label": "Ver el perfil de rodilla en el atlas"}]
+  },
+  {
+   "id": "tec-portatil-uti",
+   "title": "Tórax portátil en terapia intensiva",
+   "cat": "tecnica",
+   "level": 2,
+   "modality": "rx",
+   "image": null,
+   "context": "Te piden un tórax con equipo portátil a un paciente intubado en UTI. En la habitación hay otro paciente a dos metros y una enfermera trabajando al lado de la cama.",
+   "steps": [
+    {
+     "q": "Antes de disparar, ¿qué corresponde hacer con las personas presentes?",
+     "options": [
+      "Nada: la dosis dispersa de un portátil es despreciable",
+      "Pedirles que se pongan de espaldas al tubo durante el disparo",
+      "Avisar en voz alta y pedir que se alejen al menos dos metros",
+      "Bajar el mAs a la mitad para que nadie tenga que moverse"
+     ],
+     "answer": 2,
+     "explain": "Se avisa antes de cada disparo y quien no sea imprescindible se aleja: a dos metros la radiación dispersa cae de forma marcada. Quien deba quedarse usa delantal."
+    },
+    {
+     "q": "¿Dónde conviene que te ubiques vos al disparar?",
+     "options": [
+      "Lo más lejos que permita el cable, fuera del haz y con delantal",
+      "Al lado del paciente, sosteniendo el chasis con la mano",
+      "Detrás del tubo, apoyada sobre el cabezal del equipo",
+      "Del lado opuesto al tubo, en la línea del haz primario"
+     ],
+     "answer": 0,
+     "explain": "Distancia y blindaje: máxima distancia que permita el disparador, delantal plomado y nunca en la dirección del haz primario."
+    },
+    {
+     "q": "El paciente está semisentado a 45°. ¿Cómo orientás el rayo?",
+     "options": [
+      "Horizontal, sin importar la inclinación del paciente",
+      "Vertical, sin importar la inclinación del paciente",
+      "Angulado 45° en sentido cefálico respecto del receptor",
+      "Perpendicular al receptor, que acompaña el plano del tórax"
+     ],
+     "answer": 3,
+     "explain": "El rayo central va perpendicular al receptor. Si queda angulado en sentido cefálico, las clavículas suben y la imagen sale lordótica. Anotá siempre la posición y la distancia."
+    }
+   ],
+   "takeaway": "En portátiles: avisar, alejar, delantal y rayo perpendicular al receptor.",
+   "links": [{"href": "#/estudio/proteccion", "label": "Repasar protección radiológica"}]
+  },
+  {
+   "id": "seg-embarazo",
+   "title": "Paciente que podría estar embarazada",
+   "cat": "seguridad",
+   "level": 2,
+   "modality": "tc",
+   "image": null,
+   "context": "Mujer de 27 años derivada para una TC de abdomen y pelvis por dolor abdominal. Al preguntarle, te dice que tiene un atraso de diez días y que no se hizo ningún test.",
+   "steps": [
+    {
+     "q": "¿Qué hacés primero?",
+     "options": [
+      "Hacés el estudio igual, porque la orden médica ya está firmada",
+      "Frenás y avisás al médico radiólogo antes de irradiar",
+      "Hacés el estudio con un delantal plomado sobre el abdomen",
+      "Le decís que vuelva otro día y cancelás el turno"
+     ],
+     "answer": 1,
+     "explain": "Ante una posibilidad de embarazo en un estudio que irradia la pelvis, la técnica no decide sola: detiene, informa y el médico define si se confirma el embarazo, se cambia de método o se sigue."
+    },
+    {
+     "q": "¿Qué alternativas suele considerar el médico en este caso?",
+     "options": [
+      "Radiografía simple de abdomen en tres posiciones",
+      "TC sin contraste con el doble de mAs",
+      "Ecografía o resonancia sin gadolinio",
+      "Fluoroscopía con contraste baritado"
+     ],
+     "answer": 2,
+     "explain": "La ecografía y la RM no usan radiación ionizante. Si la TC es imprescindible por la urgencia, se hace con el protocolo optimizado y dejando constancia de la decisión."
+    },
+    {
+     "q": "¿Dónde queda registrado lo que pasó?",
+     "options": [
+      "En la historia o el registro del servicio, con la decisión médica",
+      "En ningún lado si finalmente no se hizo el estudio",
+      "Solo en la memoria del equipo de tomografía",
+      "En una nota personal de la técnica que hizo el turno"
+     ],
+     "answer": 0,
+     "explain": "Se deja constancia de la pregunta, de la respuesta de la paciente y de la decisión médica. El registro protege a la paciente y al equipo."
+    }
+   ],
+   "takeaway": "Siempre preguntar por embarazo en edad fértil. Ante la duda: frenar, avisar y registrar.",
+   "links": [{"href": "#/estudio/proteccion", "label": "Repasar protección radiológica"}]
+  },
+  {
+   "id": "seg-arco-c",
+   "title": "Arco en C en quirófano de traumatología",
+   "cat": "seguridad",
+   "level": 2,
+   "modality": "fluoro",
+   "image": null,
+   "context": "Osteosíntesis de fémur con arco en C. El cirujano pide escopía continua y quiere el intensificador bien arriba «para tener lugar para trabajar».",
+   "steps": [
+    {
+     "q": "En una proyección vertical, ¿cómo conviene ubicar el arco?",
+     "options": [
+      "Tubo arriba e intensificador abajo de la mesa",
+      "Tubo abajo e intensificador arriba, cerca del paciente",
+      "Tubo e intensificador a la misma distancia del paciente",
+      "Da lo mismo: la dosis depende solo del tiempo"
+     ],
+     "answer": 1,
+     "explain": "Con el tubo debajo de la mesa, la radiación dispersa más intensa (la del lado de entrada del haz) queda hacia el piso y no hacia la cabeza y el torso del equipo."
+    },
+    {
+     "q": "¿Qué pasa si el intensificador queda lejos del paciente?",
+     "options": [
+      "Baja la dosis porque el haz se abre más",
+      "Mejora la nitidez porque disminuye la magnificación",
+      "No cambia nada mientras el kV sea automático",
+      "Sube la dosis en piel y la imagen pierde nitidez"
+     ],
+     "answer": 3,
+     "explain": "Con el receptor lejos, el control automático sube la técnica para compensar, aumenta la dosis de entrada y la magnificación empeora la definición. El receptor va lo más cerca posible."
+    },
+    {
+     "q": "¿Qué medidas reducen la dosis sin perder información útil?",
+     "options": [
+      "Escopía pulsada, colimación y retención de última imagen",
+      "Escopía continua con magnificación electrónica",
+      "Abrir la colimación y subir la frecuencia de pulsos",
+      "Quitar la parrilla y acercar el tubo a la piel"
+     ],
+     "answer": 0,
+     "explain": "Pulsos bajos, colimar al área de interés, usar la última imagen retenida en vez de pisar de nuevo y evitar la magnificación electrónica. Y avisar el tiempo acumulado."
+    },
+    {
+     "q": "En un perfil con rayo horizontal, ¿de qué lado hay más radiación dispersa?",
+     "options": [
+      "Del lado del intensificador",
+      "Es igual de los dos lados",
+      "Del lado del tubo",
+      "Solo detrás del intensificador"
+     ],
+     "answer": 2,
+     "explain": "La retrodispersión es máxima del lado donde el haz entra al paciente, o sea del lado del tubo. El personal conviene que se ubique del lado del intensificador."
+    }
+   ],
+   "takeaway": "Tubo abajo, receptor cerca, pulsado, colimado y el equipo del lado del intensificador.",
+   "links": [{"href": "#/estudio/proteccion", "label": "Repasar protección radiológica"}]
+  },
+  {
+   "id": "seg-rm-marcapasos",
+   "title": "Resonancia y un dispositivo que nadie mencionó",
+   "cat": "seguridad",
+   "level": 2,
+   "modality": "rm",
+   "image": null,
+   "context": "Hombre de 68 años con turno para RM de columna lumbar. En el cuestionario marcó «no» en todo. Mientras se cambia, ves una cicatriz bajo la clavícula izquierda y un bulto pequeño debajo de la piel.",
+   "steps": [
+    {
+     "q": "¿Qué hacés?",
+     "options": [
+      "Lo hacés pasar: el cuestionario firmado es suficiente",
+      "Lo hacés pasar, pero con una secuencia más corta",
+      "Lo dejás fuera de la sala y volvés a preguntarle por la cicatriz",
+      "Le pasás el detector de metales y, si no suena, entra"
+     ],
+     "answer": 2,
+     "explain": "El cuestionario no reemplaza la entrevista. Una cicatriz infraclavicular con un bulto sugiere marcapasos o desfibrilador: el paciente no entra hasta aclarar qué dispositivo es."
+    },
+    {
+     "q": "El paciente recuerda que le pusieron un marcapasos hace tres años. ¿Qué información necesitás?",
+     "options": [
+      "Marca y modelo del generador y de los catéteres, para ver sus condiciones",
+      "Solo la fecha de la cirugía, para contar las seis semanas",
+      "La última radiografía de tórax, para ver si se movió",
+      "El peso del paciente, para calcular el SAR permitido"
+     ],
+     "answer": 0,
+     "explain": "La seguridad depende del sistema completo (generador y catéteres). Con marca y modelo se consultan las condiciones del fabricante: campo, SAR, zona de exclusión, programación previa."
+    },
+    {
+     "q": "Si el sistema es «RM condicional», ¿quién autoriza y cómo se hace?",
+     "options": [
+      "La técnica, si el resonador es de 1,5 T",
+      "El paciente, firmando un nuevo consentimiento",
+      "El fabricante, por teléfono, antes de cada secuencia",
+      "El médico, con cardiología programando el dispositivo y monitoreo"
+     ],
+     "answer": 3,
+     "explain": "Se hace bajo protocolo institucional: indicación médica, programación del dispositivo antes y después, monitoreo durante el estudio y respeto estricto de las condiciones."
+    }
+   ],
+   "takeaway": "El cuestionario se revisa hablando con el paciente y mirando: cicatrices, parches, audífonos.",
+   "links": [{"href": "#/estudio/rm", "label": "Repasar seguridad en RM"}]
+  },
+  {
+   "id": "seg-rm-proyectil",
+   "title": "El tubo de oxígeno en la puerta del resonador",
+   "cat": "seguridad",
+   "level": 1,
+   "modality": "rm",
+   "image": null,
+   "context": "Un camillero trae a un paciente internado con oxígeno. Se acerca a la puerta de la sala del resonador con la camilla y el tubo de oxígeno del piso de internación.",
+   "steps": [
+    {
+     "q": "¿Qué hacés?",
+     "options": [
+      "Lo dejás pasar si el estudio no empezó todavía",
+      "Lo frenás antes de la puerta: nada entra sin verificar",
+      "Lo dejás pasar si el tubo queda lejos del túnel",
+      "Le pedís que entre rápido y saque el tubo enseguida"
+     ],
+     "answer": 1,
+     "explain": "El campo magnético está siempre presente. Un tubo de acero se convierte en un proyectil al acercarse al imán. Solo entran elementos rotulados como seguros o condicionales para RM."
+    },
+    {
+     "q": "¿Cómo se resuelve el oxígeno del paciente?",
+     "options": [
+      "Con la toma de pared de la sala o un tubo apto para RM",
+      "Suspendiendo el oxígeno durante todo el estudio",
+      "Dejando el tubo en la puerta con una tubuladura larga, sin avisar",
+      "Envolviendo el tubo en una manta para que no se mueva"
+     ],
+     "answer": 0,
+     "explain": "Se pasa al paciente a la camilla amagnética y se conecta al oxígeno de pared o a un cilindro de aluminio rotulado para RM. El material de internación queda afuera."
+    },
+    {
+     "q": "Si un objeto queda atrapado contra el imán con una persona en riesgo, ¿qué se hace?",
+     "options": [
+      "Se apaga la consola y se espera a que el campo baje solo",
+      "Se tira del objeto entre varias personas hasta sacarlo",
+      "Se activa el quench siguiendo el protocolo de emergencia",
+      "Se corta la luz de la sala desde el tablero general"
+     ],
+     "answer": 2,
+     "explain": "El campo no depende de la consola ni de la electricidad. El quench (descarga del helio) es la única forma de bajarlo rápido y se reserva para riesgo de vida."
+    }
+   ],
+   "takeaway": "El imán está siempre encendido. La puerta de la sala es tu punto de control.",
+   "links": [{"href": "#/estudio/rm", "label": "Repasar seguridad en RM"}]
+  },
+  {
+   "id": "seg-pediatrico",
+   "title": "Radiografía a un nene que no se queda quieto",
+   "cat": "seguridad",
+   "level": 2,
+   "modality": "rx",
+   "image": null,
+   "context": "Nene de 3 años con tos y fiebre, tórax frente. Llora, se mueve y la madre está en la sala. Ya hubo una placa movida.",
+   "steps": [
+    {
+     "q": "¿Quién conviene que sostenga al nene?",
+     "options": [
+      "La técnica, porque conoce la posición",
+      "Otra técnica del servicio, por turnos",
+      "Nadie: se repite hasta que salga quieto",
+      "El familiar, con delantal y fuera del haz primario"
+     ],
+     "answer": 3,
+     "explain": "El personal expuesto no sostiene pacientes de rutina. Lo hace un acompañante adulto (no embarazada), con delantal plomado, instruido y fuera del haz primario."
+    },
+    {
+     "q": "¿Qué ajuste técnico ayuda a evitar otra placa movida?",
+     "options": [
+      "El tiempo de exposición más corto posible, con mA alto",
+      "Un tiempo largo con mA bajo, para cuidar el tubo",
+      "Subir el kV al máximo y abrir toda la colimación",
+      "Usar parrilla para mejorar el contraste del tórax"
+     ],
+     "answer": 0,
+     "explain": "El tiempo corto congela el movimiento. En nenes chicos no se usa parrilla en tórax: hay poca dispersión y la parrilla obliga a más dosis."
+    },
+    {
+     "q": "¿Qué más corresponde cuidar en un paciente pediátrico?",
+     "options": [
+      "Usar la misma técnica que en un adulto delgado",
+      "Dejar el campo amplio para no cortar nada",
+      "Colimar estrictamente y usar la técnica pediátrica",
+      "Hacer siempre frente y perfil, aunque no los pidan"
+     ],
+     "answer": 2,
+     "explain": "Los niños son más radiosensibles y tienen más años por delante. Colimación ajustada, técnica propia para la edad y solo las proyecciones indicadas."
+    }
+   ],
+   "takeaway": "En pediatría: inmovilizar bien, tiempo corto, colimar y no repetir por apuro.",
+   "links": [{"href": "#/estudio/proteccion", "label": "Repasar protección radiológica"}]
+  },
+  {
+   "id": "con-reaccion-grave",
+   "title": "Reacción al contraste en la mesa de tomografía",
+   "cat": "contraste",
+   "level": 3,
+   "modality": "tc",
+   "image": null,
+   "context": "Mujer de 45 años, TC de abdomen con contraste yodado. Un minuto después de la inyección refiere picazón en la garganta, se pone ronca y empieza a respirar con ruido. Está pálida y sudorosa.",
+   "steps": [
+    {
+     "q": "¿Cómo clasificás lo que está pasando?",
+     "options": [
+      "Efecto fisiológico esperable: calor y gusto metálico",
+      "Reacción leve: alcanza con observarla diez minutos",
+      "Reacción grave: compromiso de la vía aérea",
+      "Crisis de ansiedad: conviene tranquilizarla y seguir"
+     ],
+     "answer": 2,
+     "explain": "La ronquera, el estridor y la dificultad respiratoria indican edema laríngeo. Es una reacción grave que puede progresar a anafilaxia en minutos."
+    },
+    {
+     "q": "¿Qué hacés en el primer momento?",
+     "options": [
+      "Pedís ayuda, avisás al médico y no la dejás sola",
+      "Terminás la adquisición para no perder el estudio",
+      "La bajás de la mesa y la mandás a la sala de espera",
+      "Vas a buscar al médico y la dejás acostada en la mesa"
+     ],
+     "answer": 0,
+     "explain": "Se detiene todo, se pide ayuda sin abandonar a la paciente, se activa el protocolo de emergencia y se acerca el carro de paro."
+    },
+    {
+     "q": "Mientras llega el médico, ¿qué podés preparar?",
+     "options": [
+      "Retirar el acceso venoso para que no entre más contraste",
+      "Darle agua y sentarla con la cabeza entre las rodillas",
+      "Una segunda dosis de contraste para repetir la fase",
+      "Oxígeno, signos vitales, el acceso venoso y la adrenalina lista"
+     ],
+     "answer": 3,
+     "explain": "Se mantiene el acceso venoso, se administra oxígeno, se controlan signos vitales y se deja la adrenalina preparada: la indica y la aplica el médico según el protocolo del servicio."
+    },
+    {
+     "q": "Una vez resuelto el episodio, ¿qué no puede faltar?",
+     "options": [
+      "Borrar la serie incompleta del sistema",
+      "Registrar la reacción, el contraste usado y avisar a la paciente",
+      "Reprogramar el mismo estudio para el día siguiente",
+      "Anotar solo el volumen inyectado en la planilla"
+     ],
+     "answer": 1,
+     "explain": "Se registra el tipo de reacción, el producto y el tratamiento, y la paciente se va informada por escrito: ese antecedente es el principal factor de riesgo para la próxima vez."
+    }
+   ],
+   "takeaway": "Reconocer rápido, pedir ayuda, no dejar sola a la paciente y conservar el acceso venoso.",
+   "links": [{"href": "#/estudio/contraste", "label": "Repasar medios de contraste"}]
+  },
+  {
+   "id": "con-extravasacion",
+   "title": "Dolor en el brazo durante la inyección",
+   "cat": "contraste",
+   "level": 2,
+   "modality": "tc",
+   "image": null,
+   "context": "Angio-TC con bomba a 4,5 ml/s por una vía 20 G en el pliegue del codo. A los pocos segundos el paciente grita que le arde el brazo y la curva de presión de la bomba sube de golpe.",
+   "steps": [
+    {
+     "q": "¿Qué hacés de inmediato?",
+     "options": [
+      "Bajás el caudal a la mitad y seguís inyectando",
+      "Detenés la inyección y vas a revisar el brazo",
+      "Esperás a que termine la fase arterial",
+      "Le pedís que aguante porque el ardor es normal"
+     ],
+     "answer": 1,
+     "explain": "Dolor intenso más aumento brusco de presión sugiere extravasación. Se frena la inyección en el momento: cada segundo suma volumen fuera de la vena."
+    },
+    {
+     "q": "El antebrazo está tenso e hinchado. ¿Qué medidas siguen?",
+     "options": [
+      "Masaje enérgico para repartir el contraste",
+      "Vendaje apretado desde la mano hasta el hombro",
+      "Avisar al médico, elevar el miembro y aplicar compresas",
+      "Calor seco y mandarlo a su casa sin más control"
+     ],
+     "answer": 2,
+     "explain": "Se avisa al médico, se eleva el miembro por encima del corazón, se aplican compresas y se controla. No se masajea ni se comprime."
+    },
+    {
+     "q": "¿Qué se podría haber hecho antes para bajar el riesgo?",
+     "options": [
+      "Probar la vía con solución fisiológica al caudal del estudio",
+      "Usar una vía más fina para lastimar menos la vena",
+      "Subir el límite de presión de la bomba al máximo",
+      "Inyectar sin mirar al paciente para no perder el tiempo"
+     ],
+     "answer": 0,
+     "explain": "La prueba con solución fisiológica al caudal previsto, mirando y palpando el sitio, detecta la mayoría de las vías que no van a tolerar la inyección."
+    }
+   ],
+   "takeaway": "Probar la vía antes, mirar al paciente al inyectar y frenar ante el primer dolor.",
+   "links": [{"href": "#/estudio/contraste", "label": "Repasar medios de contraste"}]
+  },
+  {
+   "id": "con-funcion-renal",
+   "title": "Contraste yodado y función renal",
+   "cat": "contraste",
+   "level": 2,
+   "modality": "tc",
+   "image": null,
+   "context": "Hombre de 72 años, diabético, con turno para TC de abdomen con contraste. Trae un análisis de hace diez días: creatinina 1,9 mg/dl. La orden no menciona la función renal.",
+   "steps": [
+    {
+     "q": "¿Qué dato conviene calcular con esa creatinina?",
+     "options": [
+      "El índice de masa corporal",
+      "El volumen de contraste por kilo",
+      "El tiempo de protrombina",
+      "La tasa de filtrado glomerular estimada"
+     ],
+     "answer": 3,
+     "explain": "La creatinina sola engaña. La TFG estimada, que tiene en cuenta edad y sexo, es la que se usa para estratificar el riesgo renal del contraste."
+    },
+    {
+     "q": "La TFG estimada da cerca de 36 ml/min/1,73 m². ¿Qué corresponde?",
+     "options": [
+      "Avisar al médico radiólogo antes de inyectar",
+      "Inyectar igual, porque es mayor que 15",
+      "Suspender el estudio sin consultar a nadie",
+      "Inyectar el doble de volumen para asegurar el realce"
+     ],
+     "answer": 0,
+     "explain": "Con función renal reducida la decisión es médica: se evalúa el riesgo y el beneficio, la hidratación, la dosis de contraste o un método alternativo. La técnica informa, no decide sola."
+    },
+    {
+     "q": "El paciente toma metformina. ¿Qué hacés con ese dato?",
+     "options": [
+      "No tiene relación con el contraste yodado",
+      "Se lo informás al médico, que indica si se suspende",
+      "Le decís que la deje de tomar para siempre",
+      "Le indicás vos que duplique la dosis ese día"
+     ],
+     "answer": 1,
+     "explain": "Con función renal reducida, las guías indican considerar la suspensión transitoria de la metformina. Es una indicación médica; tu tarea es detectarlo e informarlo."
+    }
+   ],
+   "takeaway": "Antes del contraste: función renal reciente, diabetes, metformina. Lo dudoso se consulta.",
+   "links": [
+    {"href": "#/mas/tool/tfg", "label": "Abrir la calculadora de TFG"},
+    {"href": "#/estudio/contraste", "label": "Repasar medios de contraste"}
+   ]
+  },
+  {
+   "id": "pac-identificacion",
+   "title": "Dos pacientes con el mismo apellido",
+   "cat": "paciente",
+   "level": 1,
+   "modality": "general",
+   "image": null,
+   "context": "Sala de espera llena. Llamás «¿Fernández?» y se levanta un señor que entra al vestidor. En la lista del día hay dos Fernández: uno para tórax y otro para columna lumbar.",
+   "steps": [
+    {
+     "q": "¿Cómo se identifica correctamente a un paciente?",
+     "options": [
+      "Preguntándole «¿usted es Fernández?» y esperando el sí",
+      "Mirando si coincide con la edad aproximada de la orden",
+      "Pidiéndole que diga su nombre completo y otro dato, como el DNI",
+      "Confiando en que respondió al llamado en la sala"
+     ],
+     "answer": 2,
+     "explain": "Se usan dos identificadores dichos por el paciente (nombre completo y DNI o fecha de nacimiento) y se cotejan con la orden. Las preguntas de sí o no no sirven: muchos pacientes asienten por nervios."
+    },
+    {
+     "q": "Además de la identidad, ¿qué verificás antes de posicionar?",
+     "options": [
+      "Estudio pedido, región y lado, contra la orden y lo que cuenta el paciente",
+      "Solo el número de turno que figura en la planilla",
+      "El nombre del médico que firmó la orden",
+      "La obra social y el número de afiliado"
+     ],
+     "answer": 0,
+     "explain": "Paciente correcto, estudio correcto, lado correcto. Si lo que dice el paciente no coincide con la orden, se frena y se consulta."
+    },
+    {
+     "q": "Si te das cuenta del error después de haber irradiado a la persona equivocada, ¿qué corresponde?",
+     "options": [
+      "Borrar la imagen y no comentarlo",
+      "Cambiar el nombre en el sistema y dejar el estudio",
+      "Hacerle también su estudio y no decir nada",
+      "Avisar al responsable del servicio y registrar el evento"
+     ],
+     "answer": 3,
+     "explain": "Es un evento de seguridad: se informa, se registra y se le explica al paciente. El registro sirve para corregir el proceso, no para castigar."
+    }
+   ],
+   "takeaway": "Dos identificadores dichos por el paciente, siempre, aunque haya apuro.",
+   "links": [{"href": "#/estudio/paciente", "label": "Repasar atención del paciente"}]
+  },
+  {
+   "id": "pac-politrauma",
+   "title": "Politraumatizado con collar cervical",
+   "cat": "paciente",
+   "level": 3,
+   "modality": "rx",
+   "image": null,
+   "context": "Hombre de 30 años, accidente de moto. Llega en tabla rígida con collar cervical. Piden columna cervical, tórax y pelvis. Se queja de dolor en el cuello.",
+   "steps": [
+    {
+     "q": "¿Qué hacés con el collar cervical?",
+     "options": [
+      "Lo retirás para que no se superponga en la imagen",
+      "Lo dejás puesto: solo lo retira el médico",
+      "Lo aflojás un poco para que esté más cómodo",
+      "Lo retirás solo para el perfil y lo volvés a poner"
+     ],
+     "answer": 1,
+     "explain": "La inmovilización no se toca hasta que el médico descarte lesión. El collar es radiolúcido y no impide el estudio."
+    },
+    {
+     "q": "¿Cómo obtenés el perfil cervical?",
+     "options": [
+      "Con el paciente sentado y la cabeza girada",
+      "Con el paciente de costado sobre la tabla",
+      "Con rayo horizontal, sin mover al paciente",
+      "Con el paciente de pie contra el estativo"
+     ],
+     "answer": 2,
+     "explain": "En trauma se mueven el tubo y el receptor, no el paciente. El perfil con rayo horizontal en decúbito supino es la primera proyección."
+    },
+    {
+     "q": "En el perfil solo se ve hasta C5. ¿Qué corresponde?",
+     "options": [
+      "Intentar descender los hombros o hacer la proyección del nadador, con autorización",
+      "Entregarlo así: lo importante es la columna alta",
+      "Pedirle al paciente que flexione el cuello hacia adelante",
+      "Subir el kV al máximo y repetir la misma proyección"
+     ],
+     "answer": 0,
+     "explain": "El perfil debe mostrar hasta la unión C7-T1. Si los hombros la tapan, se traccionan los brazos (si el médico lo autoriza) o se hace la proyección del nadador. Hoy suele resolverse con TC."
+    }
+   ],
+   "takeaway": "En trauma se mueve el equipo, no el paciente, y el perfil cervical llega hasta C7-T1.",
+   "links": [{"href": "#/estudio/paciente", "label": "Repasar atención del paciente"}]
+  },
+  {
+   "id": "pac-claustrofobia",
+   "title": "Paciente con miedo al resonador",
+   "cat": "paciente",
+   "level": 1,
+   "modality": "rm",
+   "image": null,
+   "context": "Mujer de 39 años para RM de cerebro. Al ver el túnel dice que no va a poder, que le falta el aire en lugares cerrados. El estudio dura unos veinte minutos.",
+   "steps": [
+    {
+     "q": "¿Cuál es el mejor primer paso?",
+     "options": [
+      "Decirle que es rápido y empezar sin más vueltas",
+      "Cancelar el estudio y pedir que vuelva sedada",
+      "Atarle la cabeza con más firmeza para que no se mueva",
+      "Explicarle el estudio, los ruidos, los tiempos y cómo avisarte"
+     ],
+     "answer": 3,
+     "explain": "Saber qué va a pasar, cuánto dura cada secuencia y que puede hablar con vos y tocar el timbre baja mucho la ansiedad. La mayoría de los pacientes termina el estudio con buena contención."
+    },
+    {
+     "q": "¿Qué recursos concretos ayudan dentro del túnel?",
+     "options": [
+      "Apagar la luz y la ventilación del túnel",
+      "Espejo, ojos cerrados o tapados, ventilación y hablarle entre secuencias",
+      "No hablarle para que no pierda la concentración",
+      "Dejar la puerta de la sala abierta durante la adquisición"
+     ],
+     "answer": 1,
+     "explain": "El espejo de la bobina, la luz y el aire del túnel, un acompañante en la sala (previo chequeo de seguridad) y avisarle cuánto falta son recursos simples y efectivos."
+    },
+    {
+     "q": "Si aun así no tolera el estudio, ¿qué corresponde?",
+     "options": [
+      "Suspender y avisar al médico para evaluar sedación u otra opción",
+      "Insistir hasta completar todas las secuencias",
+      "Darle un ansiolítico que tengas a mano en el servicio",
+      "Entregar las imágenes movidas sin aclarar nada"
+     ],
+     "answer": 0,
+     "explain": "No se fuerza a nadie. Se priorizan las secuencias clave, y si no alcanza, el médico define sedación, un equipo abierto u otro método. La medicación siempre es indicación médica."
+    }
+   ],
+   "takeaway": "La explicación previa y la voz durante el estudio son la mejor herramienta contra la claustrofobia.",
+   "links": [{"href": "#/estudio/paciente", "label": "Repasar atención del paciente"}]
+  },
+  {
+   "id": "tec-tc-metal",
+   "title": "TC de cadera con prótesis metálica",
+   "cat": "tecnica",
+   "level": 3,
+   "modality": "tc",
+   "image": null,
+   "context": "Paciente con prótesis total de cadera derecha y dolor. Piden TC de pelvis. En las primeras imágenes hay estrías claras y oscuras que tapan todo alrededor de la prótesis.",
+   "steps": [
+    {
+     "q": "¿Qué causa principalmente ese artefacto?",
+     "options": [
+      "El movimiento respiratorio del paciente",
+      "Un detector descalibrado del equipo",
+      "El endurecimiento del haz y la falta de fotones por el metal",
+      "Un campo de visión demasiado grande"
+     ],
+     "answer": 2,
+     "explain": "El metal absorbe casi todo el haz: llegan muy pocos fotones al detector y los que llegan son de alta energía. La reconstrucción lo traduce en estrías."
+    },
+    {
+     "q": "¿Qué ajustes de adquisición ayudan?",
+     "options": [
+      "Subir el kV y el mAs, y usar cortes finos",
+      "Bajar el kV a 80 y bajar el mAs",
+      "Aumentar el pitch al máximo disponible",
+      "Quitar el topograma para ahorrar dosis"
+     ],
+     "answer": 0,
+     "explain": "Más kV aumenta la penetración y más mAs reduce la falta de fotones. Los cortes finos disminuyen el volumen parcial sobre el metal."
+    },
+    {
+     "q": "¿Y en la reconstrucción?",
+     "options": [
+      "Usar el kernel más duro disponible y ventana estrecha",
+      "Activar el algoritmo de reducción de artefacto metálico y ventana amplia",
+      "Reconstruir solo en el plano axial con cortes gruesos",
+      "No hay nada que se pueda hacer después de adquirir"
+     ],
+     "answer": 1,
+     "explain": "Los algoritmos de reducción de artefacto metálico, un kernel más blando y una ventana amplia mejoran la lectura. Conviene guardar también la serie sin corrección, porque el algoritmo puede crear artefactos nuevos."
+    }
+   ],
+   "takeaway": "Metal en TC: más kV, más mAs, cortes finos y reducción de artefacto metálico.",
+   "links": [{"href": "#/estudio/tc", "label": "Repasar artefactos de TC"}]
+  }
+ ]
+}

@@ -1,0 +1,1337 @@
+{
+  "basics": [
+    {
+      "id": "principio-fisico",
+      "title": "Principio físico: protones, B0, radiofrecuencia y relajación",
+      "body": [
+        "La RM obtiene imágenes a partir de los núcleos de hidrógeno (protones) del agua y de la grasa del cuerpo. Cada protón se comporta como un pequeño imán. Fuera del resonador están orientados al azar; dentro del campo magnético principal (B0) se alinean con él y giran (precesan) a una frecuencia que depende de la intensidad del campo: la frecuencia de Larmor, de 42,58 MHz por tesla (≈ 63,9 MHz a 1,5 T y ≈ 127,7 MHz a 3 T). El resultado es una magnetización neta en la dirección de B0.",
+        "La bobina transmisora emite un pulso de radiofrecuencia (RF) exactamente a esa frecuencia: los protones absorben energía (resonancia), la magnetización se inclina hacia el plano transversal y los protones giran en fase. Al apagar el pulso, los protones vuelven al equilibrio (relajación) y emiten una señal de RF que captan las bobinas receptoras. Los gradientes (campos magnéticos variables en X, Y y Z) codifican de qué lugar del cuerpo viene cada señal, y son los que producen el ruido del equipo.",
+        "La relajación tiene dos componentes simultáneos e independientes. T1 (relajación longitudinal): recuperación de la magnetización en el eje de B0; la grasa recupera rápido (T1 corto) y el agua recupera lento (T1 largo). T2 (relajación transversal): pérdida de la coherencia de fase entre los protones; el agua libre mantiene la señal mucho tiempo (T2 largo) y los tejidos sólidos la pierden rápido (T2 corto). El contraste de la imagen surge de las diferencias de T1, T2 y densidad de protones entre los tejidos."
+      ],
+      "bullets": [
+        "No hay radiación ionizante: los riesgos de la RM son el campo magnético (siempre encendido), los gradientes y la radiofrecuencia.",
+        "Grasa: T1 corto, por eso es brillante en T1. Agua y líquidos: T1 largo y T2 largo, por eso son oscuros en T1 y brillantes en T2.",
+        "Hueso cortical, aire, calcio, tendones y ligamentos dan muy poca señal en todas las secuencias (pocos protones móviles o T2 muy corto).",
+        "T2* es la caída de señal real, más rápida que T2, porque suma las inhomogeneidades del campo; es lo que explotan las secuencias de eco de gradiente.",
+        "El gadolinio acorta el T1 de los tejidos donde se acumula: se ven brillantes en T1."
+      ]
+    },
+    {
+      "id": "tr-te-ponderacion",
+      "title": "TR y TE: cómo dan la ponderación",
+      "body": [
+        "El TR (tiempo de repetición) es el tiempo entre dos pulsos de excitación sucesivos sobre el mismo corte. Controla cuánto se recupera la magnetización longitudinal antes de volver a excitar y, por lo tanto, cuánto influye el T1 en la imagen: con TR corto, los tejidos de T1 largo (agua) no llegan a recuperarse y dan poca señal; con TR largo, todos se recuperan y las diferencias de T1 dejan de verse.",
+        "El TE (tiempo de eco) es el tiempo entre la excitación y la lectura de la señal. Controla cuánto influye el T2: con TE corto casi no hubo pérdida de fase y el T2 no pesa; con TE largo, solo conservan señal los tejidos de T2 largo (agua).",
+        "Combinando ambos: TR corto y TE corto dan una imagen ponderada en T1; TR largo y TE largo, en T2; TR largo y TE corto, en densidad protónica (DP). La combinación de TR corto y TE largo no se usa porque da poca señal y contraste mixto. Los valores de la tabla son orientativos para secuencias espín eco / turbo espín eco a 1,5 T."
+      ],
+      "bullets": [
+        "TR también determina el tiempo de adquisición: a mayor TR, estudio más largo.",
+        "Las secuencias de inversión-recuperación agregan un tercer tiempo, el TI (tiempo de inversión), que permite anular la señal de un tejido: grasa con TI corto (STIR), líquido con TI largo (FLAIR).",
+        "En eco de gradiente, además de TR y TE, el ángulo de inclinación (flip angle) define la ponderación: ángulos grandes ponderan en T1, ángulos chicos reducen el peso del T1.",
+        "A 3 T los T1 de los tejidos son más largos: los TR y TI se ajustan."
+      ],
+      "weights": [
+        {"w": "T1", "tr": "corto (400–700 ms)", "te": "corto (10–20 ms)"},
+        {"w": "T2", "tr": "largo (2500–5000 ms o más)", "te": "largo (80–120 ms)"},
+        {"w": "DP", "tr": "largo (2000–4000 ms)", "te": "corto (20–40 ms)"},
+        {"w": "FLAIR", "tr": "muy largo (8000–10000 ms), con TI ≈ 2000–2500 ms", "te": "largo (100–140 ms)"},
+        {"w": "STIR", "tr": "largo (3000–5000 ms), con TI ≈ 140–170 ms", "te": "intermedio a largo (30–80 ms)"}
+      ]
+    },
+    {
+      "id": "reconocer-ponderacion",
+      "title": "Cómo reconocer T1, T2, FLAIR y DP de un vistazo",
+      "body": [
+        "La regla más rápida es mirar el líquido: líquido cefalorraquídeo, humor vítreo, orina en la vejiga o líquido articular. Si el líquido es negro, la imagen es T1 (o FLAIR, si es cerebro). Si el líquido es blanco, es T2 (o STIR, o DP con saturación grasa). Después se mira la grasa (subcutánea, médula ósea) y, en el cerebro, la relación entre sustancia gris y sustancia blanca.",
+        "Ante la duda, mirar los parámetros en la imagen: TR y TE cortos indican T1; TR y TE largos, T2; la presencia de un TI indica inversión-recuperación (FLAIR o STIR)."
+      ],
+      "bullets": [
+        "T1: líquido negro, grasa blanca. En cerebro, la sustancia blanca es más clara que la gris (aspecto «anatómico»).",
+        "T2: líquido blanco. En cerebro, la sustancia gris es más clara que la blanca. La grasa es brillante en T2 turbo espín eco (salvo que tenga saturación grasa).",
+        "FLAIR: parece un T2 (sustancia gris más clara que la blanca) pero con el líquido cefalorraquídeo negro. Las lesiones con edema o gliosis quedan blancas y resaltan junto a los ventrículos y los surcos.",
+        "DP: contraste intermedio, líquido gris claro o levemente brillante; se reconoce sobre todo en articulaciones. Con saturación grasa: grasa y médula ósea oscuras y líquido brillante.",
+        "STIR: grasa negra de forma muy homogénea y líquido muy blanco; imagen con más ruido.",
+        "T1 con gadolinio: se ve como un T1, pero realzan los vasos, la mucosa nasal, la hipófisis y los plexos coroideos. Suele hacerse con saturación grasa fuera del cerebro.",
+        "Difusión (DWI): imagen de baja resolución y con ruido, de fondo gris oscuro; va acompañada del mapa ADC.",
+        "Cuidado: grasa, sangre subaguda (metahemoglobina), líquido con muchas proteínas, melanina y gadolinio son brillantes en T1."
+      ]
+    },
+    {
+      "id": "planos-orientacion",
+      "title": "Planos y orientación de los cortes",
+      "body": [
+        "A diferencia de la TC, la RM adquiere directamente en cualquier plano: axial, coronal, sagital u oblicuo. El estudio empieza con un localizador en tres planos (scout o survey), y sobre esas imágenes se programa cada secuencia siguiendo la anatomía real del paciente y no la posición de la camilla.",
+        "En cada región hay referencias anatómicas fijas para orientar los cortes; respetarlas hace que los estudios sean comparables entre sí y con los controles posteriores."
+      ],
+      "bullets": [
+        "Cerebro: axial paralelo a la línea que une las comisuras anterior y posterior (o a la base del cuerpo calloso), programado sobre el sagital medio; coronal perpendicular al axial. En hipocampos (epilepsia), coronal perpendicular al eje mayor del hipocampo.",
+        "Columna: sagital paralelo al eje del canal medular, corregido sobre el coronal si hay escoliosis; axial paralelo a cada disco intervertebral (en bloques angulados por nivel).",
+        "Rodilla: sagital perpendicular a la línea que une el borde posterior de los cóndilos femorales (o con leve oblicuidad siguiendo el ligamento cruzado anterior); coronal paralelo a esa línea.",
+        "Hombro: coronal oblicuo paralelo al tendón del supraespinoso (perpendicular a la glenoides); sagital oblicuo paralelo a la superficie de la glenoides.",
+        "Corazón: planos propios (eje corto, eje largo de dos y de cuatro cámaras) programados en pasos sucesivos.",
+        "Convención de presentación: axial visto desde los pies (la derecha del paciente queda a la izquierda de la imagen); coronal visto de frente; sagital con la parte anterior a la izquierda de la imagen.",
+        "La dirección de codificación de fase se elige para que los artefactos de movimiento y de flujo no caigan sobre la zona de interés, y para evitar el aliasing.",
+        "Cargar bien la posición del paciente en consola (cabeza o pies primero, supino o prono): de eso depende la rotulación de derecha e izquierda."
+      ]
+    },
+    {
+      "id": "bobinas",
+      "title": "Bobinas",
+      "body": [
+        "Las bobinas son las antenas del sistema. La bobina de cuerpo, integrada en el túnel, transmite los pulsos de RF en la mayoría de los estudios. Las bobinas de superficie o dedicadas se colocan lo más cerca posible de la región a estudiar y reciben la señal: cuanto más cerca está la bobina del tejido y más se ajusta a su tamaño, mayor es la relación señal-ruido.",
+        "Las bobinas multicanal (phased array) combinan varios elementos receptores: dan buena señal en un campo amplio y permiten la adquisición en paralelo (SENSE, GRAPPA, ASSET según el fabricante), que acorta el tiempo de estudio."
+      ],
+      "bullets": [
+        "Bobinas habituales: cabeza (o cabeza y cuello), columna (integrada en la camilla), rodilla, hombro, muñeca, tobillo y pie, flexibles multipropósito, de cuerpo o torso (abdomen, pelvis, corazón) y de mama.",
+        "Elegir la bobina más chica que cubra toda la región de interés.",
+        "Centrar la región de interés en el centro de la bobina, y la bobina en el isocentro del imán, donde el campo es más homogéneo.",
+        "Verificar que la bobina esté bien conectada y que los elementos activos seleccionados en consola correspondan a la región.",
+        "Seguridad: los cables no deben formar bucles ni cruzarse, ni tocar directamente la piel; colocar almohadillas entre el cable o la bobina y el paciente.",
+        "Las bobinas de superficie dan más señal cerca de la bobina y menos en profundidad: los filtros de normalización de intensidad compensan esa diferencia.",
+        "Tratar las bobinas con cuidado: son frágiles y un elemento dañado produce pérdida de señal o artefactos."
+      ]
+    },
+    {
+      "id": "saturacion-grasa",
+      "title": "Saturación grasa: FatSat, STIR y Dixon",
+      "body": [
+        "Suprimir la señal de la grasa sirve para tres cosas: hacer visible el edema y el líquido en T2 y DP (que de otro modo quedan tapados por la grasa brillante), hacer visible el realce con gadolinio en T1, y confirmar que una lesión contiene grasa. Hay tres técnicas principales, con ventajas y limitaciones distintas.",
+        "La saturación espectral (FatSat, CHESS, SPIR, SPAIR) aplica un pulso de RF selectivo a la frecuencia de la grasa, que precesa unos 220 Hz por debajo del agua a 1,5 T. El STIR anula la grasa por su T1 corto, con un pulso de inversión y un TI de unos 140–170 ms a 1,5 T. El Dixon adquiere ecos con agua y grasa en fase y en oposición de fase, y calcula por separado imágenes de solo agua y de solo grasa."
+      ],
+      "bullets": [
+        "Saturación espectral: buena relación señal-ruido y compatible con gadolinio. Necesita un campo muy homogéneo: falla lejos del isocentro, con metal, en FOV grandes y en zonas de geometría irregular (cuello, hombro, pie, dedos).",
+        "STIR: supresión muy homogénea, poco sensible a las inhomogeneidades del campo y útil cerca de metal y con FOV grandes. Tiene menos señal y no debe usarse después del gadolinio, porque anula todo lo que tiene T1 corto, incluido el tejido que realzó.",
+        "Dixon: supresión homogénea, compatible con gadolinio, y entrega cuatro imágenes en una adquisición (en fase, fuera de fase, agua y grasa). Puede presentar errores de intercambio entre agua y grasa (swap) en algunas zonas.",
+        "Fase y fuera de fase (opuesta): sirve para detectar grasa microscópica (esteatosis hepática, adenoma suprarrenal): la señal cae en la imagen fuera de fase.",
+        "Para mejorar la saturación espectral: centrar la región en el isocentro, ajustar el volumen de shim a la zona de interés y usar almohadillas que homogenicen la forma (por ejemplo, entre los dedos o alrededor del tobillo).",
+        "Regla práctica: después de gadolinio, saturación espectral o Dixon; nunca STIR."
+      ]
+    },
+    {
+      "id": "gadolinio",
+      "title": "Gadolinio: dosis, función renal y fibrosis sistémica nefrogénica",
+      "body": [
+        "Los medios de contraste con gadolinio son paramagnéticos: acortan el T1 de los tejidos donde llegan y los hacen brillar en las secuencias ponderadas en T1. Se usan para ver rotura de la barrera hematoencefálica, tumores, inflamación, infección, perfusión y vasos. La dosis estándar es de 0,1 mmol/kg, que con los preparados de concentración 0,5 mmol/ml equivale a 0,2 ml/kg (unos 14 ml para 70 kg). Hay preparados de concentración 1,0 mmol/ml, en los que la misma dosis equivale a 0,1 ml/kg: siempre verificar la concentración del producto antes de cargar la jeringa.",
+        "La fibrosis sistémica nefrogénica (FSN) es una enfermedad grave de la piel y de órganos internos que se describió en pacientes con insuficiencia renal grave expuestos a gadolinio, sobre todo con los agentes lineales menos estables. Con los agentes macrocíclicos actuales el riesgo es muy bajo, pero en pacientes con filtrado glomerular menor de 30 ml/min/1,73 m², en diálisis o con insuficiencia renal aguda, la decisión de usar contraste es médica y sigue el protocolo institucional."
+      ],
+      "bullets": [
+        "Antes de inyectar: cuestionario sobre reacciones previas a contrastes, asma o alergias, enfermedad renal, diálisis y embarazo. Función renal reciente en pacientes con factores de riesgo, según el protocolo del servicio.",
+        "Las reacciones adversas son menos frecuentes que con el contraste yodado, pero existen, incluidas las graves: observar al paciente después de la inyección y tener disponibles el equipo y la medicación de urgencia, fuera de la sala del imán.",
+        "Embarazo: el gadolinio atraviesa la placenta; se evita salvo indicación médica excepcional.",
+        "Lactancia: la cantidad que pasa a la leche es mínima; en general no se indica suspenderla, salvo que el protocolo del servicio diga otra cosa.",
+        "Inyección: manual o con bomba inyectora compatible con RM, a 1–3 ml/s según el estudio, seguida de 15–20 ml de solución fisiológica.",
+        "Se describió retención de pequeñas cantidades de gadolinio en el cerebro y otros tejidos después de dosis repetidas, mayor con los agentes lineales; no se demostró daño clínico, pero es un motivo más para usar agentes macrocíclicos y solo cuando están indicados.",
+        "Contrastes hepatoespecíficos (ácido gadoxético): parte de la dosis es captada por los hepatocitos y se elimina por la bilis, lo que permite una fase hepatobiliar a unos 20 min.",
+        "Registrar siempre el producto, la dosis y el lote."
+      ]
+    },
+    {
+      "id": "campo-1-5-vs-3t",
+      "title": "Campo de 1,5 T frente a 3 T",
+      "body": [
+        "La señal disponible aumenta con el campo: a 3 T la relación señal-ruido es, en teoría, aproximadamente el doble que a 1,5 T. Esa ganancia se puede usar para obtener más resolución espacial, cortes más finos o estudios más cortos. A cambio, a 3 T aumentan varios problemas físicos y de seguridad, y por eso 1,5 T sigue siendo el campo estándar para la mayoría de las indicaciones."
+      ],
+      "bullets": [
+        "Ventajas de 3 T: más señal; mejor angio-RM sin contraste (TOF); mejor espectroscopía, RM funcional y secuencias de susceptibilidad; más detalle en articulaciones pequeñas, cerebro y próstata.",
+        "SAR: la energía de RF depositada aumenta aproximadamente con el cuadrado del campo (unas cuatro veces a 3 T): se alcanza antes el límite y hay que adaptar las secuencias.",
+        "Susceptibilidad magnética: los artefactos por metal, aire y hueso son mayores a 3 T (peor cerca de prótesis; mejor para detectar microsangrados).",
+        "Desplazamiento químico: se duplica (≈ 440 Hz a 3 T frente a ≈ 220 Hz a 1,5 T).",
+        "Los T1 se alargan a 3 T: hay que ajustar TR y TI, y cambia algo el contraste en T1.",
+        "Artefacto dieléctrico (inhomogeneidad de B1): zonas de sombra en el abdomen y la pelvis, sobre todo con ascitis; se reduce con almohadillas dieléctricas y transmisión multicanal.",
+        "Más ruido acústico y mayor fuerza de atracción sobre objetos ferromagnéticos.",
+        "Implantes: un dispositivo declarado condicional para 1,5 T no puede asumirse seguro a 3 T. Verificar siempre las condiciones para el campo del equipo.",
+        "Los equipos de campo bajo o abiertos (0,2–1 T) tienen menos señal y estudios más largos, pero menos artefactos de susceptibilidad y mejor tolerancia en pacientes claustrofóbicos."
+      ]
+    },
+    {
+      "id": "sar-ruido",
+      "title": "SAR, estimulación nerviosa y ruido",
+      "body": [
+        "El SAR (tasa de absorción específica, en W/kg) mide la energía de radiofrecuencia que absorbe el cuerpo, que se transforma en calor. El equipo lo calcula a partir del peso cargado en consola: por eso el peso debe ser real. Los modos de operación definidos por la norma son: normal (hasta 2 W/kg en cuerpo entero y 3,2 W/kg en cabeza), controlado de primer nivel (hasta 4 W/kg en cuerpo entero, con supervisión médica) y de segundo nivel (solo investigación).",
+        "Los gradientes, al conmutar muy rápido, pueden producir estimulación nerviosa periférica (hormigueo o contracciones musculares, sobre todo con secuencias ecoplanares) y son la causa del ruido acústico, que puede superar los 100 dB."
+      ],
+      "bullets": [
+        "Aumentan el SAR: campo más alto, secuencias turbo espín eco con muchos pulsos de 180°, pulsos de saturación e inversión, ángulos de inclinación grandes, TR corto, muchos cortes y pacientes grandes.",
+        "Para bajar el SAR: aumentar el TR, reducir el número de cortes o el factor turbo, reducir el ángulo de refocalización, usar modos de RF de bajo SAR, pasar a eco de gradiente o intercalar pausas entre secuencias.",
+        "Pacientes con peor termorregulación (fiebre, lactantes, embarazadas, ancianos, obesos, pacientes sedados que no pueden avisar): mayor precaución, ventilación del túnel encendida y sin mantas gruesas.",
+        "Protección auditiva obligatoria para el paciente y para todo acompañante que quede en la sala: tapones, auriculares o ambos.",
+        "Dar siempre el timbre de llamada y mantener contacto verbal entre secuencias.",
+        "Prevención de quemaduras: evitar el contacto piel con piel (manos juntas, muslos, tobillos cruzados) y el contacto de la piel con la pared del túnel o con los cables; usar almohadillas.",
+        "Avisar al paciente que puede sentir calor y que debe tocar el timbre si la sensación es intensa o localizada."
+      ]
+    },
+    {
+      "id": "parametros-calidad",
+      "title": "Parámetros de calidad: FOV, matriz, espesor, NEX, señal-ruido y tiempo",
+      "body": [
+        "La calidad de una imagen de RM es un compromiso entre tres cosas: relación señal-ruido, resolución espacial y tiempo de adquisición. Mejorar una casi siempre cuesta alguna de las otras dos. La señal de cada vóxel es proporcional a su volumen: FOV dividido por la matriz en cada dirección, multiplicado por el espesor de corte.",
+        "En una secuencia convencional, el tiempo de adquisición es igual a TR por número de codificaciones de fase por NEX, dividido por el factor turbo (longitud del tren de ecos) y por el factor de adquisición en paralelo."
+      ],
+      "bullets": [
+        "FOV: más chico da más resolución, pero menos señal y riesgo de aliasing; debe ajustarse a la anatomía.",
+        "Matriz: más grande da más resolución, pero menos señal por vóxel; si se aumenta en la dirección de fase, aumenta el tiempo.",
+        "Espesor de corte: más fino da menos volumen parcial y menos señal. Al duplicar el espesor se duplica la señal.",
+        "NEX (NSA, promedios): duplicar el NEX duplica el tiempo, pero la relación señal-ruido solo mejora un 41 % (raíz cuadrada de 2).",
+        "Ancho de banda de recepción: más angosto da más señal, pero más desplazamiento químico, más artefacto por metal y TE mínimo más largo. Más ancho, lo contrario.",
+        "Factor turbo (tren de ecos): acorta el tiempo; si es muy largo produce borrosidad y aumenta el SAR.",
+        "Adquisición en paralelo: acorta el tiempo a costa de señal, y puede generar artefactos si el factor es alto o el FOV es chico.",
+        "Separación entre cortes (gap): un 10–20 % reduce la interferencia entre cortes vecinos (cross-talk).",
+        "FOV rectangular y sobremuestreo de fase: permiten adaptar el tiempo y evitar el aliasing.",
+        "Si el paciente no tolera o se mueve, conviene una secuencia más corta con algo menos de resolución: una imagen movida no sirve aunque tenga mucha resolución.",
+        "Más señal también se obtiene con una bobina mejor adaptada y bien colocada, sin costo de tiempo."
+      ]
+    }
+  ],
+  "sequences": [
+    {
+      "id": "t1-se",
+      "name": "T1 (SE / TSE)",
+      "family": "Espín eco",
+      "look": {
+        "liquido": "hipointenso (negro)",
+        "grasa": "hiperintensa (blanca)",
+        "sustanciaBlanca": "más clara que la gris",
+        "otros": "Músculo de señal intermedia; médula ósea grasa brillante; hueso cortical, aire, tendones y ligamentos negros. Brillan también la sangre subaguda (metahemoglobina), el líquido con muchas proteínas, la melanina y el gadolinio."
+      },
+      "uses": [
+        "Anatomía: es la secuencia «anatómica» de referencia",
+        "Médula ósea: la infiltración tumoral, el edema y las fracturas reemplazan la grasa brillante por señal baja",
+        "Detección de grasa, sangre subaguda y contenido proteico",
+        "Serie basal antes del gadolinio"
+      ],
+      "note": "TR y TE cortos. Comparar siempre el T1 sin contraste con el T1 con contraste para no confundir con realce algo que ya era brillante.",
+      "image": "rm-cerebro-t1-axial"
+    },
+    {
+      "id": "t2-tse",
+      "name": "T2 (TSE / FSE)",
+      "family": "Espín eco",
+      "look": {
+        "liquido": "hiperintenso (blanco)",
+        "grasa": "hiperintensa en turbo espín eco (algo menos que el líquido)",
+        "sustanciaBlanca": "más oscura que la gris",
+        "otros": "Músculo oscuro; hueso cortical, aire, tendones y ligamentos negros. El flujo rápido en los vasos produce vacío de señal (negro). El edema y la mayoría de las lesiones son brillantes."
+      },
+      "uses": [
+        "Detección de patología: edema, inflamación, tumores, quistes, desmielinización",
+        "Efecto mielográfico en columna (líquido cefalorraquídeo brillante alrededor de la médula y las raíces)",
+        "Evaluación de discos intervertebrales (el disco deshidratado pierde señal)",
+        "Anatomía de órganos pelvianos (útero, próstata)"
+      ],
+      "note": "TR y TE largos. En cerebro, las lesiones vecinas a los ventrículos pueden confundirse con el líquido cefalorraquídeo: por eso se complementa con FLAIR.",
+      "image": "rm-cerebro-t2-axial"
+    },
+    {
+      "id": "dp",
+      "name": "Densidad protónica (DP), con o sin saturación grasa",
+      "family": "Espín eco",
+      "look": {
+        "liquido": "intermedio a levemente hiperintenso; brillante en DP con saturación grasa",
+        "grasa": "hiperintensa (oscura si tiene saturación grasa)",
+        "sustanciaBlanca": "contraste escaso entre gris y blanca (la gris algo más clara)",
+        "otros": "Cartílago de señal intermedia; meniscos, tendones y ligamentos negros; músculo de señal intermedia."
+      },
+      "uses": [
+        "Articulaciones: meniscos, ligamentos, tendones y cartílago",
+        "DP con saturación grasa: la secuencia de trabajo en músculo-esquelético, muy sensible al edema óseo, al líquido y a las roturas",
+        "Buena relación señal-ruido con buen detalle anatómico"
+      ],
+      "note": "TR largo y TE corto. Por su TE corto es la secuencia más expuesta al artefacto de ángulo mágico en los tendones.",
+      "image": null
+    },
+    {
+      "id": "flair",
+      "name": "FLAIR",
+      "family": "Inversión-recuperación",
+      "look": {
+        "liquido": "hipointenso (negro): el líquido cefalorraquídeo está anulado",
+        "grasa": "hiperintensa",
+        "sustanciaBlanca": "más oscura que la gris (contraste tipo T2)",
+        "otros": "Edema, gliosis y desmielinización brillantes. El líquido patológico (sangre subaracnoidea, pus, proteínas) no se anula y queda brillante en los surcos."
+      },
+      "uses": [
+        "Lesiones de sustancia blanca: esclerosis múltiple, leucopatía vascular",
+        "Lesiones periventriculares y corticales, que en T2 se confunden con el líquido cefalorraquídeo",
+        "ACV: el infarto se hace visible en FLAIR a las pocas horas; la comparación con la difusión (mismatch DWI-FLAIR) orienta sobre el tiempo de evolución",
+        "Hemorragia subaracnoidea, meningitis, encefalitis"
+      ],
+      "note": "Es un T2 con un pulso de inversión y TI largo (≈ 2000–2500 ms a 1,5 T) que anula el líquido libre. Son frecuentes los artefactos de flujo del líquido cefalorraquídeo en la fosa posterior y los ventrículos. El oxígeno suplementario a alta concentración y el gadolinio previo pueden dar hiperseñal en los surcos.",
+      "image": "rm-cerebro-flair"
+    },
+    {
+      "id": "stir",
+      "name": "STIR",
+      "family": "Inversión-recuperación",
+      "look": {
+        "liquido": "hiperintenso (muy blanco)",
+        "grasa": "hipointensa (negra), suprimida de forma homogénea",
+        "sustanciaBlanca": "más oscura que la gris",
+        "otros": "Edema de médula ósea y de partes blandas muy brillante sobre fondo oscuro; músculo de señal intermedia a baja. Imagen con más ruido que un T2 con saturación espectral."
+      },
+      "uses": [
+        "Edema óseo: fracturas ocultas, fracturas por estrés, contusiones",
+        "Columna: fractura vertebral reciente frente a antigua, espondilodiscitis, metástasis, lesión ligamentaria",
+        "Infección e inflamación de partes blandas",
+        "Regiones donde la saturación espectral falla: cuello, plexo braquial, FOV grandes, cercanía de metal"
+      ],
+      "note": "Anula la grasa por su T1 corto (TI ≈ 140–170 ms a 1,5 T). No usar después del gadolinio: el tejido que realzó tiene T1 corto y también se anula.",
+      "image": null
+    },
+    {
+      "id": "t2-fatsat",
+      "name": "T2 con saturación grasa (T2 FatSat)",
+      "family": "Espín eco",
+      "look": {
+        "liquido": "hiperintenso (blanco)",
+        "grasa": "hipointensa (oscura)",
+        "sustanciaBlanca": "más oscura que la gris",
+        "otros": "Edema y líquido muy visibles sobre fondo oscuro; mejor relación señal-ruido que el STIR."
+      },
+      "uses": [
+        "Edema de médula ósea y de partes blandas",
+        "Abdomen y pelvis: lesiones hepáticas, colecciones, inflamación",
+        "Músculo-esquelético: tendones, ligamentos, derrame articular"
+      ],
+      "note": "La saturación espectral depende de la homogeneidad del campo: puede fallar lejos del isocentro, cerca de metal o en zonas de geometría irregular. Si falla, usar STIR o Dixon.",
+      "image": null
+    },
+    {
+      "id": "gre-t2star",
+      "name": "Eco de gradiente T2* (GRE)",
+      "family": "Eco de gradiente",
+      "look": {
+        "liquido": "hiperintenso",
+        "grasa": "intermedia a hiperintensa",
+        "sustanciaBlanca": "más oscura que la gris",
+        "otros": "Sangre (hemosiderina, desoxihemoglobina), calcio, hierro, metal y aire producen vacío de señal marcado, que se ve más grande que el objeto real (efecto de florecimiento o blooming)."
+      },
+      "uses": [
+        "Detección de hemorragia y microsangrados cerebrales, cavernomas",
+        "Calcificaciones",
+        "Columna cervical axial: buena diferenciación entre disco, osteofito y médula, con poco artefacto de flujo del líquido cefalorraquídeo",
+        "Articulaciones: cartílago, fibrocartílago triangular, sinovitis con hemosiderina"
+      ],
+      "note": "No tiene pulso de 180° que corrija las inhomogeneidades del campo: por eso es muy sensible a la susceptibilidad magnética. Eso es útil para detectar sangre y es un problema cerca de metal y de interfases con aire.",
+      "image": null
+    },
+    {
+      "id": "swi",
+      "name": "SWI (imagen ponderada en susceptibilidad)",
+      "family": "Eco de gradiente",
+      "look": {
+        "liquido": "intermedio a hiperintenso",
+        "grasa": "variable",
+        "sustanciaBlanca": "contraste escaso con la gris",
+        "otros": "Venas (sangre desoxigenada), microsangrados, hierro y calcio muy hipointensos. Las reconstrucciones de mínima intensidad (MinIP) muestran las venas como líneas continuas."
+      },
+      "uses": [
+        "Microsangrados: angiopatía amiloide, hipertensión arterial, daño axonal difuso postraumático",
+        "Cavernomas y otras malformaciones vasculares",
+        "Transformación hemorrágica del infarto; trombo arterial o venoso",
+        "Depósitos de hierro y calcificaciones (la imagen de fase ayuda a diferenciarlos)"
+      ],
+      "note": "Secuencia 3D de eco de gradiente de alta resolución que combina la magnitud con la fase; más sensible que el GRE T2* convencional. Los nombres varían según el fabricante (SWI, SWAN, VenoBOLD). Muy sensible al movimiento y a las interfases con aire de la base del cráneo.",
+      "image": null
+    },
+    {
+      "id": "dwi-adc",
+      "name": "Difusión (DWI) y mapa ADC",
+      "family": "Difusión",
+      "look": {
+        "liquido": "hipointenso en DWI con b alto; hiperintenso en el mapa ADC",
+        "grasa": "suprimida",
+        "sustanciaBlanca": "levemente distinta de la gris; imagen de baja resolución",
+        "otros": "Restricción verdadera de la difusión: brillante en DWI y oscuro en ADC (infarto agudo, absceso, tumores muy celulares, quiste epidermoide). Brillante en DWI y también brillante en ADC: efecto T2 (T2 shine-through), no es restricción."
+      },
+      "uses": [
+        "ACV isquémico agudo: positiva a los pocos minutos del inicio, mucho antes que la TC y el FLAIR",
+        "Diferenciar absceso (restringe) de tumor necrótico",
+        "Oncología: tumores muy celulares (linfoma), próstata, hígado, cuerpo entero",
+        "Colesteatoma (preferentemente con difusión no ecoplanar)"
+      ],
+      "note": "Mide el movimiento de las moléculas de agua. El valor b (en s/mm²) indica el grado de ponderación en difusión: cerebro b = 0 y b = 1000; abdomen b ≈ 50, 400–500 y 800; próstata con b alto (≥ 1400). Leer siempre la DWI junto con el mapa ADC. Al ser ecoplanar, se deforma en la base del cráneo y cerca de metal.",
+      "image": "rm-cerebro-dwi-acv"
+    },
+    {
+      "id": "t1-gd",
+      "name": "T1 con gadolinio",
+      "family": "Espín eco",
+      "look": {
+        "liquido": "hipointenso (negro)",
+        "grasa": "hiperintensa (oscura si se usa saturación grasa)",
+        "sustanciaBlanca": "más clara que la gris",
+        "otros": "Realzan (brillan) los vasos, las zonas con rotura de la barrera hematoencefálica, los tumores, la inflamación y la infección. Realce normal: hipófisis y tallo, plexos coroideos, mucosa nasal, duramadre y senos venosos."
+      },
+      "uses": [
+        "Tumores, metástasis, abscesos, meningitis",
+        "Lesiones desmielinizantes activas",
+        "Columna operada (fibrosis frente a recidiva herniaria), espondilodiscitis, tumores",
+        "Músculo-esquelético y cuerpo: masas, sinovitis, colecciones (con saturación grasa)"
+      ],
+      "note": "Adquirir el T1 previo con los mismos parámetros y en el mismo plano. Fuera del cerebro se usa saturación grasa (espectral o Dixon) para que la grasa brillante no oculte el realce. Nunca STIR después del contraste.",
+      "image": null
+    },
+    {
+      "id": "t1-3d",
+      "name": "T1 3D eco de gradiente (MPRAGE / BRAVO; VIBE / LAVA / THRIVE)",
+      "family": "Eco de gradiente",
+      "look": {
+        "liquido": "hipointenso (negro)",
+        "grasa": "hiperintensa en MPRAGE; suprimida en las secuencias de abdomen (VIBE, LAVA, THRIVE)",
+        "sustanciaBlanca": "mucho más clara que la gris (excelente contraste entre ambas en MPRAGE)",
+        "otros": "Vóxeles casi isotrópicos de alrededor de 1 mm, que permiten reformatear en cualquier plano."
+      },
+      "uses": [
+        "Cerebro: volumetría, epilepsia, neuronavegación, estudio con contraste de alta resolución",
+        "Abdomen: estudio dinámico con gadolinio en apnea (arterial, portal, tardía)",
+        "Mama: estudio dinámico",
+        "Angio-RM con contraste (variantes de la misma familia)"
+      ],
+      "note": "Se adquiere un volumen completo en lugar de cortes separados. Las secuencias de abdomen duran 15–20 s y dependen de la apnea. En cerebro, las metástasis pequeñas pueden verse algo menos que en T1 espín eco: seguir el protocolo del servicio.",
+      "image": null
+    },
+    {
+      "id": "tof",
+      "name": "Angio-RM TOF (tiempo de vuelo)",
+      "family": "Angio",
+      "look": {
+        "liquido": "hipointenso",
+        "grasa": "intermedia (puede verse en las imágenes MIP)",
+        "sustanciaBlanca": "fondo gris oscuro, saturado",
+        "otros": "La sangre que entra al corte con flujo rápido es muy brillante; el tejido estacionario queda saturado. Los tejidos de T1 muy corto (grasa, trombo subagudo con metahemoglobina) también brillan y pueden simular flujo."
+      },
+      "uses": [
+        "Polígono de Willis: aneurismas, estenosis, oclusiones",
+        "Arterias carótidas y vertebrales sin contraste",
+        "Venografía (TOF 2D) con banda de saturación del lado arterial",
+        "Pacientes en los que se quiere evitar el gadolinio"
+      ],
+      "note": "No usa contraste: la señal depende de la entrada de sangre «fresca» no saturada en el corte. Limitaciones: pierde señal con flujo lento, turbulento o paralelo al plano de corte, y tiende a sobrestimar las estenosis. Para arterias se coloca una banda de saturación por encima del volumen, que elimina la señal venosa.",
+      "image": "rm-angio-cerebral"
+    },
+    {
+      "id": "colangio-rm",
+      "name": "Colangio-RM (T2 muy pesado)",
+      "family": "Otras",
+      "look": {
+        "liquido": "muy hiperintenso: solo se ve el líquido estático (bilis, jugo pancreático, contenido intestinal, orina, líquido cefalorraquídeo)",
+        "grasa": "suprimida u oscura",
+        "sustanciaBlanca": "no aplica",
+        "otros": "Con TE muy largo, los órganos sólidos pierden casi toda la señal y el fondo queda negro. Los cálculos se ven como defectos de relleno negros dentro de la bilis brillante."
+      },
+      "uses": [
+        "Vía biliar: litiasis coledociana, estenosis, dilatación, variantes anatómicas",
+        "Conducto pancreático: pancreatitis crónica, lesiones quísticas, páncreas divisum",
+        "El mismo principio se usa en uro-RM y en mielo-RM"
+      ],
+      "note": "TE muy largo (≈ 500–1000 ms en las proyecciones gruesas). Se hace en proyecciones 2D de corte grueso en apnea y en 3D con sincronización respiratoria y reconstrucción MIP. El líquido del estómago y del duodeno se superpone: ayuno y, según el servicio, contraste oral negativo.",
+      "image": "rm-colangio"
+    },
+    {
+      "id": "cine-bssfp",
+      "name": "Cine / balanced SSFP (TrueFISP, FIESTA, bFFE)",
+      "family": "Eco de gradiente",
+      "look": {
+        "liquido": "muy hiperintenso",
+        "grasa": "hiperintensa",
+        "sustanciaBlanca": "no se usa de rutina en cerebro",
+        "otros": "Sangre brillante sin necesidad de contraste; miocardio y músculo oscuros. El contraste depende de la relación T2/T1. Aparece una línea negra en las interfases entre agua y grasa."
+      },
+      "uses": [
+        "Corazón: cine sincronizado con ECG para función ventricular, motilidad y válvulas",
+        "Localizadores rápidos y secuencias en apnea del abdomen (asas intestinales, vasos)",
+        "RM fetal",
+        "Variantes 3D de alta resolución (CISS, FIESTA-C) para pares craneales y oído interno"
+      ],
+      "note": "Secuencia muy rápida y con mucha señal. Es sensible a las inhomogeneidades del campo: produce bandas oscuras (banding) cerca de metal y de interfases con aire; se corrigen ajustando el shim y la frecuencia central.",
+      "image": null
+    }
+  ],
+  "protocols": [
+    {
+      "id": "rm-cerebro",
+      "region": "cabeza",
+      "name": "Cerebro estándar",
+      "indications": [
+        "Cefalea en estudio, mareos, síntomas neurológicos focales",
+        "Epilepsia (con secuencias dedicadas a los hipocampos)",
+        "Sospecha de tumor o metástasis",
+        "Enfermedad desmielinizante",
+        "Deterioro cognitivo, enfermedad vascular crónica"
+      ],
+      "coil": "Bobina de cabeza (o de cabeza y cuello)",
+      "position": "Decúbito supino, cabeza primero, cabeza centrada y sin rotación, inmovilizada con almohadillas laterales; almohadón bajo las rodillas. Protección auditiva y timbre de llamada.",
+      "center": "Centrado en el nasion / la glabela",
+      "sequences": [
+        {"name": "Localizador en tres planos", "purpose": "Programación de las secuencias"},
+        {"name": "Sagital T1", "purpose": "Anatomía de la línea media: cuerpo calloso, hipófisis, tronco, unión craneocervical"},
+        {"name": "Axial T2", "purpose": "Detección general de patología; vacíos de flujo de los grandes vasos"},
+        {"name": "Axial FLAIR", "purpose": "Lesiones de sustancia blanca, periventriculares y corticales"},
+        {"name": "Axial DWI (b = 0 y b = 1000) con mapa ADC", "purpose": "Isquemia aguda, abscesos, lesiones muy celulares"},
+        {"name": "Axial T2* GRE o SWI", "purpose": "Sangrado, microsangrados, calcificaciones"},
+        {"name": "Coronal T2", "purpose": "Lóbulos temporales, hipocampos, órbitas, línea media"},
+        {"name": "Axial T1 (o T1 3D)", "purpose": "Anatomía y serie basal si se va a inyectar contraste"},
+        {"name": "T1 con gadolinio en tres planos o T1 3D (según indicación)", "purpose": "Realce de tumores, infección, inflamación, desmielinización activa"}
+      ],
+      "contrast": "No de rutina; gadolinio (0,1 mmol/kg) si hay sospecha de tumor, metástasis, infección o enfermedad desmielinizante, o ante un hallazgo en las secuencias sin contraste, por indicación médica.",
+      "duration": "≈ 20–25 min sin contraste; 30–35 min con contraste",
+      "tips": [
+        "Orientar los cortes axiales paralelos a la línea que une las comisuras anterior y posterior, sobre el sagital medio: permite comparar con estudios previos.",
+        "Cubrir desde el foramen magno hasta el vértex.",
+        "En esclerosis múltiple, el FLAIR sagital (o 3D) muestra mejor las lesiones del cuerpo calloso.",
+        "En epilepsia, agregar cortes coronales finos de T2 y FLAIR perpendiculares al eje del hipocampo.",
+        "Si el paciente se mueve, empezar por las secuencias más importantes (DWI, FLAIR, T2) y usar secuencias con corrección de movimiento (PROPELLER, BLADE, MultiVane)."
+      ],
+      "pitfalls": [
+        "Artefactos de flujo del líquido cefalorraquídeo en FLAIR (fosa posterior, ventrículos), que simulan lesión o sangrado.",
+        "Artefactos de pulsación de los senos venosos y de las carótidas en la dirección de fase, sobre todo después del contraste.",
+        "Artefactos de susceptibilidad en DWI y T2* en la base del cráneo y cerca de aparatos de ortodoncia.",
+        "Cabeza rotada: cortes asimétricos que simulan asimetrías.",
+        "No hacer el T1 previo al contraste con los mismos parámetros."
+      ],
+      "image": "rm-cerebro-t2-axial"
+    },
+    {
+      "id": "rm-cerebro-acv",
+      "region": "cabeza",
+      "name": "Cerebro ACV (protocolo rápido)",
+      "indications": [
+        "Sospecha de ACV isquémico agudo",
+        "ACV del despertar o de hora de inicio desconocida (comparación entre DWI y FLAIR)",
+        "Accidente isquémico transitorio",
+        "Sospecha de ACV de fosa posterior con TC normal"
+      ],
+      "coil": "Bobina de cabeza (o de cabeza y cuello)",
+      "position": "Decúbito supino, cabeza primero, cabeza inmovilizada. Paciente con monitoreo compatible con RM si corresponde.",
+      "center": "Centrado en el nasion / la glabela",
+      "sequences": [
+        {"name": "Localizador", "purpose": "Programación"},
+        {"name": "Axial DWI (b = 0 y b = 1000) con mapa ADC", "purpose": "Detectar el infarto agudo: brillante en DWI y oscuro en ADC"},
+        {"name": "Axial FLAIR", "purpose": "Estimar el tiempo de evolución (lesión visible en DWI y todavía no visible en FLAIR sugiere pocas horas); lesiones previas"},
+        {"name": "Axial T2* GRE o SWI", "purpose": "Descartar hemorragia; ver el trombo dentro del vaso"},
+        {"name": "Angio-RM 3D TOF del polígono de Willis", "purpose": "Oclusión o estenosis de gran vaso"},
+        {"name": "Perfusión con gadolinio (opcional, según el centro)", "purpose": "Tejido en riesgo (penumbra)"},
+        {"name": "Angio-RM de vasos de cuello con gadolinio (opcional)", "purpose": "Estenosis u oclusión carotídea o vertebral, disección"}
+      ],
+      "contrast": "No en el protocolo básico; gadolinio solo si se hace perfusión o angio-RM de cuello con contraste, por indicación médica.",
+      "duration": "≈ 10–15 min",
+      "tips": [
+        "La prioridad es el tiempo: empezar siempre por la difusión, que es la secuencia que decide.",
+        "El cribado de seguridad es obligatorio aunque sea una urgencia: si el paciente no puede responder, se interroga al familiar y se revisa la historia clínica; ante la duda, decide el médico.",
+        "Verificar que bombas de infusión, monitores, tubo de oxígeno y camilla sean aptos para RM antes de entrar a la sala.",
+        "Si el paciente está agitado, usar secuencias rápidas o con corrección de movimiento.",
+        "Leer la DWI junto con el ADC para confirmar restricción verdadera."
+      ],
+      "pitfalls": [
+        "T2 shine-through: lesión brillante en DWI que no es aguda (el ADC no está bajo).",
+        "Distorsión de la DWI en la base del cráneo, que puede ocultar infartos pequeños del tronco.",
+        "Difusión falsamente negativa en las primeras horas en infartos pequeños de fosa posterior.",
+        "Movimiento.",
+        "El TOF sobrestima las estenosis y pierde señal con flujo lento: puede simular una oclusión."
+      ],
+      "image": "rm-cerebro-dwi-acv"
+    },
+    {
+      "id": "rm-hipofisis",
+      "region": "cabeza",
+      "name": "Hipófisis (silla turca)",
+      "indications": [
+        "Hiperprolactinemia, sospecha de microadenoma",
+        "Macroadenoma: extensión supraselar y a los senos cavernosos",
+        "Alteraciones hormonales hipofisarias, diabetes insípida",
+        "Alteración del campo visual de origen quiasmático",
+        "Control posquirúrgico"
+      ],
+      "coil": "Bobina de cabeza",
+      "position": "Decúbito supino, cabeza primero, cabeza centrada, sin rotación ni inclinación, bien inmovilizada.",
+      "center": "Centrado en el nasion / la glabela",
+      "sequences": [
+        {"name": "Localizador", "purpose": "Programación"},
+        {"name": "Sagital T1 fino (2–3 mm, FOV pequeño)", "purpose": "Anatomía de la silla turca, tallo hipofisario y neurohipófisis (brillante en T1)"},
+        {"name": "Coronal T1 fino (2–3 mm)", "purpose": "Glándula, senos cavernosos y quiasma; serie basal"},
+        {"name": "Coronal T2 fino", "purpose": "Quistes, relación con el quiasma óptico y con las carótidas"},
+        {"name": "Coronal T1 dinámico durante la inyección de gadolinio", "purpose": "Microadenoma: realza más tarde que la glándula normal y se ve hipointenso en las primeras fases"},
+        {"name": "Coronal y sagital T1 con gadolinio", "purpose": "Extensión de la lesión, senos cavernosos"},
+        {"name": "Axial T2 o FLAIR de todo el cerebro (según protocolo)", "purpose": "Descartar otra patología"}
+      ],
+      "contrast": "Sí, habitualmente: gadolinio con adquisición dinámica coronal. Algunos servicios usan media dosis para el estudio de microadenomas; seguir el protocolo del servicio.",
+      "duration": "≈ 25–30 min",
+      "tips": [
+        "Cortes finos, de 2–3 mm, casi sin separación, y FOV pequeño (≈ 16–18 cm).",
+        "Coronal perpendicular al piso de la silla turca (o paralelo al tallo hipofisario), programado sobre el sagital medio.",
+        "En el dinámico: repetir la misma serie coronal cada 20–30 s durante unos 2–3 min, empezando junto con la inyección.",
+        "La cabeza debe estar bien derecha: la simetría es clave para valorar la glándula y la desviación del tallo."
+      ],
+      "pitfalls": [
+        "Artefacto de susceptibilidad del seno esfenoidal (aire) sobre el piso de la silla.",
+        "Artefacto de pulsación de las carótidas en la dirección de fase, que cruza la glándula: elegir bien la dirección de fase.",
+        "Volumen parcial con cortes gruesos: se pierden los microadenomas.",
+        "Adquisición tardía sin dinámico: el microadenoma se iguala con la glándula y deja de verse."
+      ],
+      "image": null
+    },
+    {
+      "id": "rm-oidos-apc",
+      "region": "cabeza",
+      "name": "Oídos / ángulo pontocerebeloso",
+      "indications": [
+        "Hipoacusia neurosensorial unilateral o asimétrica",
+        "Acúfenos, vértigo",
+        "Sospecha de schwannoma vestibular (neurinoma del acústico)",
+        "Parálisis facial, espasmo hemifacial, neuralgia del trigémino",
+        "Evaluación previa al implante coclear; colesteatoma (con difusión)"
+      ],
+      "coil": "Bobina de cabeza",
+      "position": "Decúbito supino, cabeza primero, cabeza centrada y simétrica, bien inmovilizada.",
+      "center": "Centrado en el nasion / la glabela (o a la altura de los conductos auditivos externos)",
+      "sequences": [
+        {"name": "Localizador", "purpose": "Programación"},
+        {"name": "Axial T2 o FLAIR de todo el cerebro", "purpose": "Descartar patología central (lesiones de tronco, desmielinización, isquemia)"},
+        {"name": "Axial T2 3D de alta resolución (CISS / FIESTA-C / DRIVE), cortes de 0,5–0,8 mm", "purpose": "Nervios facial y vestibulococlear dentro del conducto auditivo interno; líquido de la cóclea y del laberinto"},
+        {"name": "Axial T1 fino (2–3 mm) de los peñascos", "purpose": "Serie basal; hemorragia o contenido proteico en el laberinto"},
+        {"name": "Axial y coronal T1 finos con gadolinio (con saturación grasa según protocolo)", "purpose": "Schwannoma, neuritis, laberintitis, meningioma"},
+        {"name": "DWI (preferentemente no ecoplanar) coronal o axial, según indicación", "purpose": "Colesteatoma: restringe la difusión"}
+      ],
+      "contrast": "Sí en la mayoría de las indicaciones (hipoacusia asimétrica, parálisis facial, sospecha de tumor). Algunos servicios hacen solo el T2 3D como cribado de schwannoma; seguir el protocolo.",
+      "duration": "≈ 25–30 min",
+      "tips": [
+        "El T2 3D debe cubrir ambos conductos auditivos internos completos y el oído interno; permite reformatear en el plano sagital oblicuo perpendicular al conducto para ver los cuatro nervios.",
+        "Cortes finos y FOV pequeño en las series T1.",
+        "Una cabeza simétrica permite comparar ambos lados en el mismo corte.",
+        "Pedir al paciente que no trague ni mueva la mandíbula durante las secuencias de alta resolución."
+      ],
+      "pitfalls": [
+        "Artefactos de susceptibilidad entre el hueso y el aire de la mastoides, sobre todo en eco de gradiente y difusión ecoplanar.",
+        "Bandas oscuras (banding) en las secuencias de tipo SSFP.",
+        "Artefacto de flujo del líquido cefalorraquídeo en la cisterna del ángulo pontocerebeloso.",
+        "Médula ósea grasa del ápex petroso, brillante en T1: no confundir con realce (comparar con el T1 previo o usar saturación grasa).",
+        "Movimiento mínimo: arruina las secuencias submilimétricas."
+      ],
+      "image": null
+    },
+    {
+      "id": "rm-columna-cervical",
+      "region": "columna",
+      "name": "Columna cervical",
+      "indications": [
+        "Cervicalgia con irradiación al brazo (cervicobraquialgia)",
+        "Hernia de disco; estenosis de canal y foraminal",
+        "Mielopatía",
+        "Enfermedad desmielinizante medular",
+        "Traumatismo con déficit neurológico; tumor, infección"
+      ],
+      "coil": "Bobina de cuello (o de cabeza y cuello) combinada con la bobina de columna",
+      "position": "Decúbito supino, cabeza primero, cuello en posición neutra, hombros descendidos, brazos a los costados, almohadón bajo las rodillas.",
+      "center": "Centrado en C4 (a la altura del cartílago tiroides)",
+      "sequences": [
+        {"name": "Localizador en tres planos", "purpose": "Programación; conteo de vértebras desde C2"},
+        {"name": "Sagital T2", "purpose": "Médula, discos, canal; mielopatía (hiperseñal intramedular)"},
+        {"name": "Sagital T1", "purpose": "Médula ósea de los cuerpos vertebrales, anatomía"},
+        {"name": "Sagital STIR", "purpose": "Edema óseo, lesión ligamentaria, lesiones medulares"},
+        {"name": "Axial T2* GRE (o axial T2)", "purpose": "Hernias, forámenes, relación entre disco, osteofito y médula"},
+        {"name": "Sagital y axial T1 con gadolinio (según indicación)", "purpose": "Tumor, infección, desmielinización activa"}
+      ],
+      "contrast": "No de rutina; gadolinio en tumor, infección, enfermedad desmielinizante o columna operada, por indicación médica.",
+      "duration": "≈ 20–25 min",
+      "tips": [
+        "Cubrir desde la unión craneocervical (clivus) hasta T1–T2 en los sagitales.",
+        "Sagital paralelo al eje del canal medular, corregido sobre el coronal.",
+        "Axiales angulados paralelos a cada disco, de C2–C3 a C7–T1, o en un bloque continuo según el protocolo.",
+        "Colocar una banda de saturación anterior sobre la faringe y la laringe para reducir los artefactos de deglución y de respiración.",
+        "Pedir al paciente que evite tragar durante las secuencias."
+      ],
+      "pitfalls": [
+        "Artefacto de deglución y de pulsación de las carótidas.",
+        "Artefacto de flujo del líquido cefalorraquídeo en el axial T2, que simula lesiones: por eso se prefiere el GRE T2* axial.",
+        "Artefacto de truncamiento (Gibbs) en el sagital: línea brillante central en la médula que simula siringomielia.",
+        "El GRE exagera la estenosis foraminal por susceptibilidad.",
+        "Pérdida de señal en la unión cervicotorácica en pacientes de hombros anchos."
+      ],
+      "image": "rm-cervical-sagital"
+    },
+    {
+      "id": "rm-columna-dorsal",
+      "region": "columna",
+      "name": "Columna dorsal",
+      "indications": [
+        "Dorsalgia persistente",
+        "Compresión medular (urgencia)",
+        "Fractura vertebral: reciente frente a antigua, osteoporótica frente a patológica",
+        "Metástasis, mieloma",
+        "Espondilodiscitis; mielitis, enfermedad desmielinizante; tumores intrarraquídeos"
+      ],
+      "coil": "Bobina de columna (integrada en la camilla)",
+      "position": "Decúbito supino, cabeza o pies primero según el equipo, brazos a los costados, almohadón bajo las rodillas.",
+      "center": "Centrado en T6–T7 (mitad del esternón)",
+      "sequences": [
+        {"name": "Localizador sagital amplio, incluyendo C2 o el sacro", "purpose": "Conteo de vértebras"},
+        {"name": "Sagital T2", "purpose": "Médula, discos, canal"},
+        {"name": "Sagital T1", "purpose": "Médula ósea: metástasis, fracturas"},
+        {"name": "Sagital STIR", "purpose": "Edema óseo (fractura reciente), infección, lesiones tumorales"},
+        {"name": "Axial T2 en los niveles de interés", "purpose": "Compresión medular, hernias, masa paravertebral"},
+        {"name": "Sagital y axial T1 con gadolinio y saturación grasa (según indicación)", "purpose": "Tumor, infección, extensión epidural"}
+      ],
+      "contrast": "No de rutina; gadolinio en tumor, infección o enfermedad desmielinizante, por indicación médica.",
+      "duration": "≈ 20–25 min",
+      "tips": [
+        "El conteo de niveles es el punto crítico: usar un localizador sagital que incluya C2 (o el sacro) y dejar documentado el nivel.",
+        "Banda de saturación anterior sobre el corazón y la aorta; elegir la dirección de fase para que los artefactos cardíacos no caigan sobre la columna.",
+        "En compresión medular puede ser necesario estudiar toda la columna con sagitales T2 y T1.",
+        "Los axiales se colocan sobre los niveles patológicos vistos en el sagital."
+      ],
+      "pitfalls": [
+        "Error de nivel por conteo incorrecto.",
+        "Artefacto de flujo del líquido cefalorraquídeo por detrás de la médula dorsal, que simula malformación vascular o lesión.",
+        "Artefacto de movimiento cardíaco y respiratorio.",
+        "Artefacto de truncamiento en la médula.",
+        "Cifosis marcada: parte de la columna se aleja de la bobina y pierde señal."
+      ],
+      "image": null
+    },
+    {
+      "id": "rm-columna-lumbar",
+      "region": "columna",
+      "name": "Columna lumbar",
+      "indications": [
+        "Lumbalgia con irradiación (lumbociatalgia)",
+        "Hernia de disco, estenosis de canal",
+        "Síndrome de cola de caballo (urgencia)",
+        "Fractura vertebral, metástasis",
+        "Espondilodiscitis; control posquirúrgico"
+      ],
+      "coil": "Bobina de columna (integrada en la camilla)",
+      "position": "Decúbito supino, cabeza o pies primero según el equipo, almohadón bajo las rodillas para reducir la lordosis y el dolor, brazos sobre el tórax o a los costados.",
+      "center": "Centrado en L3 (unos 3–5 cm por encima de las crestas ilíacas)",
+      "sequences": [
+        {"name": "Localizador en tres planos", "purpose": "Programación; conteo de vértebras desde el sacro"},
+        {"name": "Sagital T2", "purpose": "Discos, canal, cono medular y raíces de la cola de caballo"},
+        {"name": "Sagital T1", "purpose": "Médula ósea, forámenes (grasa perirradicular), cambios de los platillos vertebrales"},
+        {"name": "Sagital STIR", "purpose": "Edema óseo, fractura reciente, infección, lesión de los elementos posteriores"},
+        {"name": "Axial T2 paralelo a los discos (L3–L4, L4–L5 y L5–S1 como mínimo)", "purpose": "Hernias, canal, recesos laterales, forámenes"},
+        {"name": "Axial T1 (según protocolo)", "purpose": "Raíces en los forámenes; serie basal para el contraste"},
+        {"name": "Sagital y axial T1 con gadolinio y saturación grasa (según indicación)", "purpose": "Columna operada (fibrosis frente a recidiva herniaria), infección, tumor"}
+      ],
+      "contrast": "No de rutina; gadolinio en columna operada, infección o tumor, por indicación médica.",
+      "duration": "≈ 20–25 min",
+      "tips": [
+        "Cubrir en los sagitales desde T11–T12 (para incluir el cono medular) hasta el sacro, y lateralmente ambos forámenes.",
+        "Banda de saturación anterior sobre el abdomen (aorta, asas intestinales, pared abdominal).",
+        "Axiales angulados paralelos a cada disco; si hay hallazgos en otros niveles, agregarlos.",
+        "Dirección de fase craneocaudal en los sagitales (con sobremuestreo) para que el movimiento del abdomen no caiga sobre la columna.",
+        "Si el paciente tiene mucho dolor, empezar por el sagital T2 y el axial T2, que son las secuencias que más información dan."
+      ],
+      "pitfalls": [
+        "Error de conteo cuando hay vértebra de transición lumbosacra: documentar cómo se numeró.",
+        "Artefactos de respiración y de pulsación aórtica.",
+        "Artefacto por material de osteosíntesis: usar turbo espín eco con ancho de banda alto y STIR en lugar de saturación espectral.",
+        "No incluir el cono medular.",
+        "Axiales mal angulados, que simulan o deforman protrusiones."
+      ],
+      "image": "rm-lumbar-sagital-t2-normal"
+    },
+    {
+      "id": "rm-rodilla",
+      "region": "msk",
+      "name": "Rodilla",
+      "indications": [
+        "Traumatismo con sospecha de lesión de meniscos o de ligamentos",
+        "Dolor o bloqueo articular, derrame",
+        "Lesiones del cartílago, osteocondritis",
+        "Fractura oculta, edema óseo, osteonecrosis",
+        "Control posquirúrgico"
+      ],
+      "coil": "Bobina de rodilla",
+      "position": "Decúbito supino, pies primero. Rodilla en leve flexión (10–15°) y leve rotación externa (10–15°), inmovilizada con almohadillas dentro de la bobina.",
+      "center": "Centrado en el polo inferior de la rótula (interlínea articular)",
+      "sequences": [
+        {"name": "Localizador en tres planos", "purpose": "Programación"},
+        {"name": "Sagital DP con saturación grasa", "purpose": "Meniscos, ligamentos cruzados, cartílago, edema óseo"},
+        {"name": "Sagital DP o T1 sin saturación grasa", "purpose": "Anatomía de los meniscos y de los ligamentos; médula ósea"},
+        {"name": "Coronal DP con saturación grasa", "purpose": "Ligamentos colaterales, cuerpo de los meniscos, edema óseo"},
+        {"name": "Coronal T1", "purpose": "Médula ósea, líneas de fractura"},
+        {"name": "Axial DP con saturación grasa", "purpose": "Cartílago rotuliano, retináculos, hueco poplíteo"}
+      ],
+      "contrast": "No de rutina; gadolinio en tumores, infección o sinovitis, por indicación médica.",
+      "duration": "≈ 20–25 min",
+      "tips": [
+        "Cortes de 3 mm con separación mínima y FOV de ≈ 14–16 cm.",
+        "La leve rotación externa de la rodilla (o la oblicuidad del plano sagital) alinea el ligamento cruzado anterior con el plano de corte.",
+        "Coronal paralelo a la línea que une el borde posterior de los cóndilos femorales, programado sobre el axial; sagital perpendicular a esa línea.",
+        "Inmovilizar bien: es un estudio de alta resolución y un movimiento mínimo borra los meniscos.",
+        "Con material metálico: STIR en lugar de saturación espectral, turbo espín eco con ancho de banda alto y secuencias de reducción de artefacto metálico si el equipo las tiene."
+      ],
+      "pitfalls": [
+        "Ángulo mágico en el tendón rotuliano y en el cuerno posterior del menisco externo, en secuencias de TE corto.",
+        "Artefacto de pulsación de la arteria poplítea en la dirección de fase: orientar la fase para que no cruce la zona de interés.",
+        "Saturación grasa heterogénea en la periferia del campo.",
+        "Volumen parcial en las raíces meniscales.",
+        "Aliasing si la otra rodilla queda cerca de la bobina."
+      ],
+      "image": "rm-rodilla-sagital-normal"
+    },
+    {
+      "id": "rm-hombro",
+      "region": "msk",
+      "name": "Hombro",
+      "indications": [
+        "Dolor de hombro con sospecha de lesión del manguito rotador",
+        "Pinzamiento subacromial",
+        "Inestabilidad, luxación; lesión del labrum (preferentemente con artro-RM)",
+        "Patología del tendón de la porción larga del bíceps",
+        "Fractura oculta, osteonecrosis"
+      ],
+      "coil": "Bobina de hombro (o bobina flexible)",
+      "position": "Decúbito supino, cabeza primero, brazo al costado del cuerpo en rotación neutra o leve rotación externa (palma hacia arriba o pulgar hacia arriba), con almohadilla bajo el codo. Paciente desplazado hacia el lado opuesto para acercar el hombro al centro del imán. Inmovilizar el brazo con cincha y no apoyar la mano sobre el abdomen.",
+      "center": "Centrado en la articulación glenohumeral (cabeza del húmero)",
+      "sequences": [
+        {"name": "Localizador en tres planos", "purpose": "Programación"},
+        {"name": "Axial DP con saturación grasa", "purpose": "Labrum, tendón subescapular, bíceps en la corredera, cartílago glenohumeral"},
+        {"name": "Coronal oblicuo DP o T2 con saturación grasa", "purpose": "Tendones supraespinoso e infraespinoso, bursa subacromial, edema"},
+        {"name": "Coronal oblicuo T1 (o DP sin saturación grasa)", "purpose": "Anatomía, médula ósea, articulación acromioclavicular"},
+        {"name": "Sagital oblicuo T2 con saturación grasa", "purpose": "Manguito rotador en eje corto, intervalo de los rotadores"},
+        {"name": "Sagital oblicuo T1", "purpose": "Atrofia e infiltración grasa de los músculos del manguito; forma del acromion"}
+      ],
+      "contrast": "No de rutina. Artro-RM (gadolinio diluido intraarticular, inyectado por el médico) para labrum e inestabilidad, con secuencias T1 con saturación grasa en los tres planos.",
+      "duration": "≈ 20–30 min",
+      "tips": [
+        "Coronal oblicuo paralelo al tendón del supraespinoso (perpendicular a la glenoides), programado sobre el axial.",
+        "Sagital oblicuo paralelo a la superficie de la glenoides; debe cubrir hacia medial lo suficiente para ver los vientres musculares.",
+        "Evitar la rotación interna del brazo: superpone los tendones y dificulta la lectura.",
+        "Pedir respiración tranquila y separar el brazo del tórax con una almohadilla para reducir el movimiento respiratorio.",
+        "Como el hombro queda lejos del isocentro, verificar la calidad de la saturación grasa; si falla, usar STIR o Dixon."
+      ],
+      "pitfalls": [
+        "Ángulo mágico en el supraespinoso (cerca de su inserción) en secuencias de TE corto: simula tendinosis.",
+        "Saturación grasa heterogénea por la posición fuera del centro.",
+        "Movimiento respiratorio.",
+        "Rotación interna del brazo.",
+        "Aliasing del tórax si no se usa sobremuestreo."
+      ],
+      "image": "rm-hombro"
+    },
+    {
+      "id": "rm-cadera",
+      "region": "msk",
+      "name": "Cadera / pelvis ósea",
+      "indications": [
+        "Dolor de cadera con radiografía normal",
+        "Necrosis avascular de la cabeza femoral",
+        "Fractura oculta del cuello femoral o del sacro; fracturas por estrés",
+        "Choque femoroacetabular, lesión del labrum (preferentemente con artro-RM)",
+        "Sacroileítis, bursitis, lesiones musculares y tendinosas"
+      ],
+      "coil": "Bobina de cuerpo (torso) multicanal combinada con la bobina de columna",
+      "position": "Decúbito supino, pies primero. Piernas extendidas, pies en leve rotación interna (≈ 15°) sujetos con cinta. Brazos sobre el tórax.",
+      "center": "Centrado a la altura de las cabezas femorales (unos centímetros por encima de la sínfisis pubiana)",
+      "sequences": [
+        {"name": "Localizador en tres planos", "purpose": "Programación"},
+        {"name": "Coronal T1 de ambas caderas", "purpose": "Médula ósea, necrosis avascular, líneas de fractura; comparación entre los dos lados"},
+        {"name": "Coronal STIR de ambas caderas", "purpose": "Edema óseo, derrame, edema muscular; articulaciones sacroilíacas"},
+        {"name": "Axial T1 y axial T2 con saturación grasa de la pelvis", "purpose": "Musculatura, bursas, sacro, ramas pubianas"},
+        {"name": "Coronal y sagital DP con saturación grasa de la cadera sintomática (FOV pequeño)", "purpose": "Cartílago, labrum, cabeza femoral"},
+        {"name": "Axial oblicuo DP con saturación grasa, paralelo al cuello femoral", "purpose": "Labrum anterior, unión entre cabeza y cuello (choque femoroacetabular)"}
+      ],
+      "contrast": "No de rutina. Gadolinio endovenoso en tumores o infección; artro-RM para el labrum, según indicación médica.",
+      "duration": "≈ 25–30 min",
+      "tips": [
+        "Empezar con secuencias de FOV amplio de toda la pelvis: una fractura de sacro o de rama pubiana puede manifestarse como dolor de cadera.",
+        "Luego, FOV pequeño (≈ 16–20 cm) de la cadera sintomática para ver el cartílago y el labrum.",
+        "La rotación interna simétrica de los pies permite comparar ambos lados.",
+        "Con prótesis de cadera: STIR, turbo espín eco con ancho de banda alto y secuencias de reducción de artefacto metálico (MARS, SEMAC, MAVRIC, según el equipo)."
+      ],
+      "pitfalls": [
+        "Saturación grasa heterogénea en FOV grandes y en pacientes anchos: preferir STIR o Dixon.",
+        "Artefactos de peristaltismo y de la vejiga.",
+        "Aliasing en la dirección de fase.",
+        "Pies sin sujetar: rotación asimétrica y movimiento.",
+        "Médula ósea roja normal en adultos jóvenes (señal intermedia en T1), que puede simular infiltración."
+      ],
+      "image": null
+    },
+    {
+      "id": "rm-tobillo",
+      "region": "msk",
+      "name": "Tobillo",
+      "indications": [
+        "Esguince con mala evolución: lesiones ligamentarias",
+        "Lesión del tendón de Aquiles, de los tendones peroneos o del tibial posterior",
+        "Lesión osteocondral del astrágalo",
+        "Fractura oculta o por estrés; edema óseo",
+        "Fascitis plantar, síndrome del seno del tarso, osteomielitis"
+      ],
+      "coil": "Bobina de tobillo y pie (o bobina de rodilla o flexible)",
+      "position": "Decúbito supino, pies primero. Pie en posición neutra (≈ 90° respecto de la pierna), inmovilizado con almohadillas dentro de la bobina.",
+      "center": "Centrado a la altura de los maléolos",
+      "sequences": [
+        {"name": "Localizador en tres planos", "purpose": "Programación"},
+        {"name": "Sagital T1", "purpose": "Anatomía, médula ósea, tendón de Aquiles, fascia plantar"},
+        {"name": "Sagital STIR", "purpose": "Edema óseo y de partes blandas"},
+        {"name": "Axial DP o T2 con saturación grasa", "purpose": "Tendones en eje corto; ligamentos peroneoastragalino anterior y posterior, sindesmosis"},
+        {"name": "Axial T1 (o DP sin saturación grasa)", "purpose": "Anatomía de los tendones y del túnel del tarso"},
+        {"name": "Coronal DP con saturación grasa", "purpose": "Cúpula astragalina, ligamento deltoideo, ligamento peroneocalcáneo, seno del tarso"}
+      ],
+      "contrast": "No de rutina; gadolinio en infección (osteomielitis, absceso), tumores o sinovitis, por indicación médica.",
+      "duration": "≈ 20–25 min",
+      "tips": [
+        "Cubrir desde la tibia distal hasta la planta del pie; cortes de 3 mm.",
+        "El STIR sagital es más confiable que la saturación espectral en esta región, porque la forma del pie altera la homogeneidad del campo.",
+        "Rellenar con almohadillas el espacio alrededor del tobillo: mejora la saturación grasa y la inmovilización.",
+        "Una leve flexión plantar (≈ 20°) reduce el artefacto de ángulo mágico en los tendones que rodean los maléolos; seguir el protocolo del servicio.",
+        "Axial perpendicular al eje de la tibia; coronal paralelo a la línea que une los maléolos."
+      ],
+      "pitfalls": [
+        "Ángulo mágico en los tendones peroneos y en los tibiales donde se curvan detrás de los maléolos.",
+        "Saturación grasa heterogénea en el talón y en el antepié.",
+        "Movimiento del pie por posición incómoda.",
+        "Artefacto de pulsación de los vasos tibiales.",
+        "Aliasing del otro pie."
+      ],
+      "image": null
+    },
+    {
+      "id": "rm-muneca",
+      "region": "msk",
+      "name": "Muñeca",
+      "indications": [
+        "Dolor del lado cubital: lesión del fibrocartílago triangular",
+        "Lesión de los ligamentos escafolunar y lunopiramidal",
+        "Fractura oculta de escafoides; necrosis avascular (escafoides, semilunar)",
+        "Tenosinovitis, gangliones, masas",
+        "Artritis inflamatoria; síndrome del túnel carpiano"
+      ],
+      "coil": "Bobina de muñeca (o bobina flexible pequeña)",
+      "position": "Decúbito prono con el brazo extendido por encima de la cabeza (posición de «Superman»), con la muñeca en el centro del imán; o decúbito supino con el brazo al costado y el paciente desplazado hacia el lado opuesto. Mano en pronación, dedos extendidos, inmovilizada con almohadillas.",
+      "center": "Centrado en la articulación radiocarpiana",
+      "sequences": [
+        {"name": "Localizador en tres planos", "purpose": "Programación"},
+        {"name": "Coronal T1", "purpose": "Anatomía y médula ósea: fracturas, necrosis"},
+        {"name": "Coronal DP o T2 con saturación grasa", "purpose": "Fibrocartílago triangular, ligamentos intrínsecos, edema óseo"},
+        {"name": "Coronal GRE T2* 3D de corte fino (≈ 1 mm)", "purpose": "Ligamentos escafolunar y lunopiramidal, fibrocartílago triangular, cartílago"},
+        {"name": "Axial T2 con saturación grasa", "purpose": "Tendones, túnel carpiano, gangliones"},
+        {"name": "Axial T1", "purpose": "Anatomía de los tendones y del nervio mediano"},
+        {"name": "Sagital DP o T2 con saturación grasa", "purpose": "Alineación del carpo, cara volar y dorsal"}
+      ],
+      "contrast": "No de rutina. Gadolinio endovenoso en artritis inflamatoria, masas o infección; artro-RM para ligamentos y fibrocartílago triangular, según indicación médica.",
+      "duration": "≈ 25–30 min",
+      "tips": [
+        "Es un estudio de alta resolución: FOV pequeño (≈ 8–10 cm) y cortes de 2–3 mm, o más finos en 3D.",
+        "La posición de «Superman» da mejor señal y mejor saturación grasa porque la muñeca queda en el isocentro, pero es incómoda: acolchar bien el hombro y el brazo y priorizar las secuencias clave al principio.",
+        "Coronal paralelo a la línea que une las apófisis estiloides del radio y del cúbito, programado sobre el axial.",
+        "Inmovilizar también los dedos."
+      ],
+      "pitfalls": [
+        "Movimiento por incomodidad o dolor de hombro en la posición de «Superman».",
+        "Saturación grasa heterogénea si la muñeca queda lejos del isocentro (brazo al costado).",
+        "Ángulo mágico en los tendones.",
+        "Aliasing del cuerpo o de la cabeza con FOV pequeño.",
+        "Baja relación señal-ruido si se usa una bobina grande."
+      ],
+      "image": null
+    },
+    {
+      "id": "rm-abdomen-higado",
+      "region": "abdomen",
+      "name": "Abdomen / hígado con contraste dinámico",
+      "indications": [
+        "Caracterización de lesión focal hepática",
+        "Vigilancia y diagnóstico de hepatocarcinoma en hígado cirrótico",
+        "Metástasis hepáticas (detección y evaluación prequirúrgica)",
+        "Esteatosis y sobrecarga de hierro",
+        "Lesiones de páncreas, riñón y suprarrenales (con adaptaciones del protocolo)"
+      ],
+      "coil": "Bobina de cuerpo (torso) multicanal combinada con la bobina de columna",
+      "position": "Decúbito supino, pies primero o cabeza primero según el equipo, brazos elevados por encima de la cabeza (o a los costados, separados del cuerpo con almohadillas). Sensor o faja respiratoria colocados. Acceso venoso conectado a la bomba inyectora antes de empezar.",
+      "center": "Centrado en el apéndice xifoides (borde costal inferior)",
+      "sequences": [
+        {"name": "Localizador en tres planos en apnea", "purpose": "Programación"},
+        {"name": "Coronal y axial T2 single-shot (HASTE / SSFSE)", "purpose": "Visión general rápida; quistes, vía biliar, líquido libre"},
+        {"name": "Axial T1 en fase y fuera de fase (o Dixon)", "purpose": "Esteatosis, grasa microscópica en lesiones hepáticas y suprarrenales, hierro"},
+        {"name": "Axial T2 con saturación grasa (apnea o sincronización respiratoria)", "purpose": "Detección y caracterización de lesiones"},
+        {"name": "Axial DWI (b ≈ 50, 400–500 y 800) con mapa ADC", "purpose": "Detección de lesiones, sobre todo metástasis"},
+        {"name": "Axial T1 3D con saturación grasa (VIBE / LAVA / THRIVE) sin contraste", "purpose": "Serie basal"},
+        {"name": "Dinámico T1 3D con saturación grasa: arterial tardía (≈ 25–35 s o por detección del bolo), portal (≈ 60–80 s) y tardía (≈ 3–5 min)", "purpose": "Patrón de realce de las lesiones: hipervascular, lavado, realce progresivo"},
+        {"name": "Fase hepatobiliar (≈ 20 min), solo con contraste hepatoespecífico", "purpose": "Lesiones sin hepatocitos funcionantes: quedan hipointensas"}
+      ],
+      "contrast": "Sí: gadolinio 0,1 mmol/kg con bomba inyectora a ≈ 2 ml/s, seguido de 20 ml de solución fisiológica. Con contraste hepatoespecífico (ácido gadoxético), la dosis y el caudal son los que indica el prospecto y el protocolo del servicio.",
+      "duration": "≈ 30–40 min",
+      "tips": [
+        "Ayuno de 4–6 h: reduce el peristaltismo y distiende la vesícula.",
+        "Ensayar la apnea antes de empezar: la apnea en espiración es más reproducible entre series.",
+        "Las series pre y poscontraste deben tener exactamente los mismos parámetros, para poder compararlas y hacer sustracciones.",
+        "El momento de la fase arterial tardía es el punto crítico: usar detección del bolo (fluoroscopia de RM, bolus tracking) o test bolus si el equipo lo permite.",
+        "Con contraste hepatoespecífico se puede aprovechar la espera hasta la fase hepatobiliar para adquirir el T2 y la difusión.",
+        "Si el paciente no puede mantener la apnea: secuencias con sincronización respiratoria, single-shot o radiales en respiración libre."
+      ],
+      "pitfalls": [
+        "Artefacto respiratorio (ghosting) en las series del dinámico: es la causa más frecuente de estudio no diagnóstico.",
+        "Fase arterial demasiado temprana o demasiado tardía.",
+        "Artefacto dieléctrico en pacientes con ascitis (más marcado a 3 T).",
+        "Saturación grasa heterogénea cerca del diafragma y en la periferia.",
+        "Aliasing de los brazos en la dirección de fase si quedan a los costados.",
+        "Errores de intercambio entre agua y grasa en Dixon."
+      ],
+      "image": null
+    },
+    {
+      "id": "rm-colangio",
+      "region": "abdomen",
+      "name": "Colangio-RM",
+      "indications": [
+        "Sospecha de litiasis coledociana",
+        "Ictericia obstructiva, dilatación de la vía biliar",
+        "Estenosis biliares, colangitis esclerosante",
+        "Evaluación previa o posterior a cirugía biliar; variantes anatómicas",
+        "Conducto pancreático: pancreatitis crónica o recurrente, lesiones quísticas"
+      ],
+      "coil": "Bobina de cuerpo (torso) multicanal combinada con la bobina de columna",
+      "position": "Decúbito supino, brazos elevados o a los costados separados del cuerpo. Sensor o faja respiratoria colocados.",
+      "center": "Centrado en el apéndice xifoides (borde costal inferior)",
+      "sequences": [
+        {"name": "Localizador en tres planos en apnea", "purpose": "Programación"},
+        {"name": "Coronal y axial T2 single-shot (HASTE / SSFSE)", "purpose": "Anatomía; ubicación de la vía biliar y del páncreas para programar la colangio"},
+        {"name": "Axial T2 con saturación grasa", "purpose": "Parénquima hepático y pancreático, pared de la vía biliar"},
+        {"name": "Axial T1 en fase y fuera de fase o T1 3D con saturación grasa", "purpose": "Páncreas (normalmente brillante en T1), cálculos pigmentarios, sangre"},
+        {"name": "Colangio 2D de corte grueso (≈ 40 mm), proyecciones radiales centradas en el colédoco, en apnea", "purpose": "Imagen de conjunto del árbol biliar y del conducto pancreático en 1–2 s por proyección"},
+        {"name": "Colangio 3D T2 de corte fino con sincronización respiratoria, con reconstrucción MIP", "purpose": "Detalle de la vía biliar; los cortes fuente permiten ver cálculos pequeños"}
+      ],
+      "contrast": "No de rutina. Gadolinio si se sospecha tumor (colangiocarcinoma, páncreas) o complicación, completando con un protocolo de abdomen dinámico por indicación médica.",
+      "duration": "≈ 20–30 min",
+      "tips": [
+        "Ayuno de 4–6 h: vesícula distendida y menos líquido en el estómago y el duodeno.",
+        "Algunos servicios dan un contraste oral negativo (por ejemplo, jugo de ananá o de arándanos) para anular el líquido gástrico y duodenal, que se superpone a la vía biliar.",
+        "Mirar siempre los cortes finos fuente y los T2 axiales: los cálculos pequeños desaparecen en el MIP y en las proyecciones gruesas.",
+        "La secuencia 3D depende de una respiración regular: explicar al paciente que respire tranquilo y parejo.",
+        "Repetir la proyección gruesa en apnea varias veces permite distinguir una contracción del esfínter de Oddi de una estenosis real."
+      ],
+      "pitfalls": [
+        "Superposición de líquido gástrico, duodenal, ascitis o quistes.",
+        "Artefacto respiratorio en la secuencia 3D: borrosidad y falsas estenosis.",
+        "Falsos defectos de relleno: aerobilia, vacío de flujo de la bilis, compresión pulsátil por la arteria hepática, clips quirúrgicos.",
+        "Volumen parcial en las proyecciones gruesas y en el MIP, que oculta cálculos pequeños.",
+        "Vía biliar colapsada en pacientes sin ayuno."
+      ],
+      "image": "rm-colangio"
+    },
+    {
+      "id": "rm-pelvis-femenina",
+      "region": "pelvis",
+      "name": "Pelvis femenina",
+      "indications": [
+        "Miomas: mapeo previo al tratamiento",
+        "Endometriosis profunda, adenomiosis",
+        "Masa anexial indeterminada por ecografía",
+        "Estadificación de cáncer de cuello uterino y de endometrio",
+        "Malformaciones uterinas"
+      ],
+      "coil": "Bobina de cuerpo (torso o pelvis) multicanal combinada con la bobina de columna",
+      "position": "Decúbito supino, pies primero o cabeza primero según el equipo, brazos sobre el tórax. Bobina centrada sobre la pelvis, con una faja para reducir el movimiento respiratorio de la pared abdominal.",
+      "center": "Centrado unos 2–3 cm por encima de la sínfisis pubiana",
+      "sequences": [
+        {"name": "Localizador en tres planos", "purpose": "Programación"},
+        {"name": "Sagital T2 de alta resolución", "purpose": "Útero (endometrio, zona de unión, miometrio), cuello, vagina, vejiga y recto; plano de referencia para orientar el resto"},
+        {"name": "Axial oblicuo T2, perpendicular al eje del útero o del cuello según la indicación", "purpose": "Invasión miometrial o parametrial; cavidad uterina"},
+        {"name": "Coronal o axial T2 de la pelvis", "purpose": "Ovarios, anexos, pared pelviana"},
+        {"name": "Axial T1 sin y con saturación grasa", "purpose": "Sangre (endometriomas) y grasa (teratomas): la sangre sigue brillante con saturación grasa y la grasa se apaga"},
+        {"name": "Axial DWI (b alto ≈ 800–1000) con mapa ADC", "purpose": "Tumores, ganglios, implantes"},
+        {"name": "T1 3D con saturación grasa, dinámico con gadolinio (según indicación)", "purpose": "Invasión miometrial, caracterización de masas anexiales, estadificación"}
+      ],
+      "contrast": "Según la indicación: sí en masas anexiales y en estadificación oncológica; generalmente no en miomas simples o malformaciones. Decisión médica.",
+      "duration": "≈ 30–40 min",
+      "tips": [
+        "Ayuno de 4 h y, por indicación médica, antiespasmódico (butilbromuro de hioscina o glucagón) para reducir el peristaltismo.",
+        "Vejiga a medio llenar: orinar aproximadamente una hora antes del estudio.",
+        "El sagital T2 es la secuencia clave: sobre él se programan los planos oblicuos según el eje del útero o del cuello.",
+        "Banda de saturación sobre la grasa de la pared abdominal anterior.",
+        "En endometriosis profunda algunos servicios usan gel vaginal y rectal y preparación intestinal: seguir el protocolo del servicio.",
+        "Preguntar por dispositivo intrauterino, embarazo y fecha de la última menstruación."
+      ],
+      "pitfalls": [
+        "Peristaltismo intestinal: borrosidad sobre el útero y los anexos.",
+        "Movimiento respiratorio de la pared abdominal anterior (ghosting).",
+        "Vejiga muy llena (movimiento, incomodidad) o vacía.",
+        "Plano oblicuo mal orientado: sobrestima o subestima la invasión.",
+        "Contracciones miometriales transitorias, que simulan miomas o adenomiosis."
+      ],
+      "image": null
+    },
+    {
+      "id": "rm-prostata",
+      "region": "pelvis",
+      "name": "Próstata multiparamétrica",
+      "indications": [
+        "PSA elevado o tacto rectal sospechoso, antes de la biopsia",
+        "Biopsia previa negativa con sospecha clínica persistente",
+        "Estadificación local de cáncer de próstata",
+        "Vigilancia activa",
+        "Sospecha de recidiva después del tratamiento"
+      ],
+      "coil": "Bobina de cuerpo (torso o pelvis) multicanal combinada con la bobina de columna",
+      "position": "Decúbito supino, pies primero o cabeza primero según el equipo, brazos sobre el tórax. Bobina centrada sobre la sínfisis pubiana y bien ajustada.",
+      "center": "Centrado en la sínfisis pubiana",
+      "sequences": [
+        {"name": "Localizador en tres planos", "purpose": "Programación"},
+        {"name": "Axial T2 de alta resolución (corte de 3 mm sin separación, FOV pequeño)", "purpose": "Anatomía zonal; lesiones de la zona de transición; cápsula"},
+        {"name": "Sagital T2 y coronal T2 de alta resolución", "purpose": "Ápex, base, vesículas seminales, extensión extraprostática"},
+        {"name": "Axial DWI con b alto (≥ 1400, adquirido o calculado) y mapa ADC", "purpose": "Secuencia dominante para las lesiones de la zona periférica"},
+        {"name": "Axial T1 3D dinámico con gadolinio (resolución temporal de ≈ 7–15 s, durante al menos 2 min)", "purpose": "Realce precoz focal"},
+        {"name": "Axial T1 de toda la pelvis", "purpose": "Hemorragia posbiopsia (brillante en T1), ganglios, hueso"}
+      ],
+      "contrast": "Gadolinio para el estudio dinámico en el protocolo multiparamétrico; algunos servicios hacen estudios biparamétricos (sin contraste) en casos seleccionados. Decisión médica.",
+      "duration": "≈ 30–40 min",
+      "tips": [
+        "Recto vacío: el gas rectal deforma la difusión. Pedir que evacúe antes del estudio; algunos servicios indican un microenema.",
+        "Antiespasmódico por indicación médica.",
+        "Los cortes axiales de T2, de difusión y del dinámico deben tener la misma posición y el mismo espesor, para poder correlacionarlos.",
+        "Axial perpendicular al eje mayor de la próstata (o al recto), programado sobre el sagital.",
+        "Con los equipos actuales no hace falta bobina endorrectal en la mayoría de los casos.",
+        "Después de una biopsia conviene esperar unas 6 semanas: la hemorragia altera la señal."
+      ],
+      "pitfalls": [
+        "Distorsión de la difusión por gas en el recto.",
+        "Prótesis de cadera: artefacto de susceptibilidad marcado en difusión.",
+        "Hemorragia posbiopsia, que simula o tapa lesiones.",
+        "Movimiento y peristaltismo.",
+        "Aliasing con FOV pequeño si no se usa sobremuestreo."
+      ],
+      "image": null
+    },
+    {
+      "id": "rm-angio-cerebral",
+      "region": "vascular",
+      "name": "Angio-RM cerebral",
+      "indications": [
+        "Sospecha o control de aneurisma intracraneal",
+        "Estenosis u oclusión de arterias intracraneales",
+        "ACV o accidente isquémico transitorio (complemento del estudio de cerebro)",
+        "Malformaciones vasculares",
+        "Trombosis venosa cerebral (venografía por RM)"
+      ],
+      "coil": "Bobina de cabeza (o de cabeza y cuello si se incluyen los vasos del cuello)",
+      "position": "Decúbito supino, cabeza primero, cabeza centrada, sin rotación, bien inmovilizada.",
+      "center": "Centrado en el nasion / la glabela",
+      "sequences": [
+        {"name": "Localizador en tres planos", "purpose": "Programación"},
+        {"name": "3D TOF arterial en varios bloques superpuestos, desde el foramen magno hasta por encima del cuerpo calloso", "purpose": "Polígono de Willis y ramas principales, sin contraste"},
+        {"name": "Reconstrucciones MIP rotadas (eje vertical y eje horizontal) y MIP selectivos por territorio", "purpose": "Visión de conjunto de los vasos"},
+        {"name": "Venografía: TOF 2D o contraste de fase (según indicación)", "purpose": "Senos venosos; trombosis venosa"},
+        {"name": "Angio-RM con gadolinio de vasos de cuello (según indicación)", "purpose": "Carótidas y vertebrales desde el arco aórtico"},
+        {"name": "Secuencias de cerebro (T2, FLAIR, DWI) según el pedido", "purpose": "Parénquima"}
+      ],
+      "contrast": "No para el TOF. Gadolinio para la angio-RM de vasos de cuello, para la venografía con contraste o cuando el TOF no es concluyente, por indicación médica.",
+      "duration": "≈ 10–15 min solo la angio; más el tiempo del estudio de cerebro si se pide",
+      "tips": [
+        "Banda de saturación por encima del volumen para eliminar la señal venosa (seno sagital superior); para la venografía, la banda se coloca por debajo.",
+        "Cortes orientados perpendiculares a los vasos principales: el efecto de entrada es mayor.",
+        "Mirar siempre las imágenes fuente además del MIP: los aneurismas pequeños y las estenosis se confirman en los cortes.",
+        "Incluir desde las arterias vertebrales distales y las carótidas internas intrapetrosas hasta las ramas distales de las arterias cerebrales.",
+        "El TOF es muy sensible al movimiento: insistir en la inmovilidad."
+      ],
+      "pitfalls": [
+        "Pérdida de señal por flujo lento, turbulento o paralelo al plano: sobrestima estenosis y puede simular una oclusión.",
+        "Sustancias de T1 corto (trombo subagudo, grasa) que brillan en el TOF y simulan flujo.",
+        "Artefacto en «persiana» entre bloques.",
+        "Artefacto de susceptibilidad por clips o coils: pérdida de señal alrededor.",
+        "Los aneurismas menores de 3 mm pueden pasar inadvertidos."
+      ],
+      "image": "rm-angio-cerebral"
+    },
+    {
+      "id": "rm-mama",
+      "region": "mama",
+      "name": "Mama (ficha general)",
+      "indications": [
+        "Estadificación de cáncer de mama diagnosticado: extensión, multifocalidad, mama contralateral",
+        "Cribado en mujeres de alto riesgo",
+        "Evaluación de la respuesta a la quimioterapia neoadyuvante",
+        "Carcinoma oculto (ganglio axilar positivo con mamografía y ecografía normales)",
+        "Evaluación de prótesis mamarias (protocolo específico, sin contraste)"
+      ],
+      "coil": "Bobina de mama dedicada (bilateral)",
+      "position": "Decúbito prono, cabeza o pies primero según el equipo, mamas colgando libremente dentro de la bobina, sin pliegues ni compresión, pezones centrados. Brazos por encima de la cabeza o a los costados según la bobina. Acceso venoso colocado y conectado a la bomba inyectora antes de posicionar.",
+      "center": "Centrado en el centro de la bobina, a la altura de los pezones",
+      "sequences": [
+        {"name": "Localizador en tres planos", "purpose": "Programación; verificar que ambas mamas y las axilas estén incluidas"},
+        {"name": "Axial T2 (con o sin saturación grasa) o STIR", "purpose": "Quistes, edema, ganglios; caracterización de las lesiones"},
+        {"name": "Axial T1 sin saturación grasa", "purpose": "Anatomía, grasa dentro de las lesiones, ganglios"},
+        {"name": "Axial DWI con mapa ADC (según protocolo)", "purpose": "Ayuda a la caracterización de las lesiones"},
+        {"name": "Axial T1 3D con saturación grasa sin contraste", "purpose": "Serie basal para la sustracción"},
+        {"name": "Dinámico: la misma serie T1 3D repetida 4–6 veces después del gadolinio (la primera a ≈ 60–90 s; total de 5–7 min)", "purpose": "Detectar las lesiones que realzan y obtener las curvas de realce (progresiva, en meseta, con lavado)"},
+        {"name": "Posproceso: sustracciones, MIP y curvas tiempo-intensidad", "purpose": "Lectura del estudio"},
+        {"name": "Secuencias específicas de silicona (en pacientes con prótesis)", "purpose": "Integridad de los implantes"}
+      ],
+      "contrast": "Sí, imprescindible para la detección de cáncer: gadolinio 0,1 mmol/kg con bomba inyectora a ≈ 2 ml/s, seguido de 20 ml de solución fisiológica. No se usa contraste si el estudio es solo para evaluar la integridad de las prótesis.",
+      "duration": "≈ 25–35 min",
+      "tips": [
+        "En mujeres premenopáusicas conviene programar el estudio en la segunda semana del ciclo (días 7 a 14), para reducir el realce del tejido normal; en estadificación de un cáncer ya diagnosticado no se demora el estudio.",
+        "La paciente no debe moverse entre la serie basal y las series con contraste: de eso depende la sustracción. Dedicar tiempo a que esté cómoda antes de empezar.",
+        "Verificar la homogeneidad de la saturación grasa en ambas mamas antes de inyectar; ajustar el shim si hace falta.",
+        "Dirección de fase de derecha a izquierda en el plano axial, para que el artefacto del corazón no cruce las mamas.",
+        "Incluir ambas axilas y la pared torácica.",
+        "Anotar la fecha de la última menstruación, tratamientos hormonales, cirugías, biopsias y radioterapia previas."
+      ],
+      "pitfalls": [
+        "Movimiento entre series: artefactos en la sustracción que simulan o tapan realces.",
+        "Saturación grasa heterogénea, sobre todo en mamas grandes o cerca de la axila.",
+        "Realce de fondo intenso por la fase del ciclo menstrual.",
+        "Artefacto de pulsación cardíaca sobre la mama si la dirección de fase es anteroposterior.",
+        "Pliegues de piel o mama comprimida contra la bobina: zonas de señal alterada.",
+        "Clips o marcadores metálicos: vacío de señal."
+      ],
+      "image": null
+    }
+  ],
+  "safety": {
+    "zones": [
+      {"zone": "Zona I", "desc": "Área de acceso libre para el público general, fuera del entorno de la RM: entrada, pasillos, sala de espera general. No hay riesgo magnético."},
+      {"zone": "Zona II", "desc": "Interfaz entre el área pública y las zonas restringidas: recepción, vestuarios y sala de preparación. Los pacientes están bajo supervisión del personal de RM; aquí se hace el cribado de seguridad y el paciente se cambia y deja todos sus objetos."},
+      {"zone": "Zona III", "desc": "Área de acceso restringido y controlado físicamente (puerta con llave o con código), que incluye la sala de comando. Solo ingresa personal de RM o personas ya cribadas y acompañadas. Un objeto o dispositivo ferromagnético puede causar aquí un accidente grave, por la cercanía del campo."},
+      {"zone": "Zona IV", "desc": "La sala del imán. Se ingresa solo desde la Zona III, bajo supervisión directa del personal de RM y con el cribado completo. Debe estar señalizada con la advertencia de que el imán está siempre encendido."}
+    ],
+    "screening": [
+      "¿Tiene marcapasos, cardiodesfibrilador implantable o cables de marcapasos que hayan quedado de un dispositivo anterior?",
+      "¿Lo operaron de la cabeza o le colocaron un clip en un aneurisma cerebral?",
+      "¿Tiene un neuroestimulador, un estimulador medular o cualquier otro dispositivo electrónico implantado?",
+      "¿Tiene un implante coclear u otro implante en el oído? ¿Usa audífonos?",
+      "¿Tiene una válvula cardíaca artificial, stents, filtro de vena cava, coils o algún otro dispositivo colocado en el corazón o en los vasos?",
+      "¿Trabajó alguna vez con metales (soldadura, tornería, amoladora) o tuvo alguna vez una esquirla o un cuerpo extraño metálico en los ojos?",
+      "¿Tiene balas, perdigones, esquirlas u otros fragmentos metálicos en el cuerpo?",
+      "¿Tiene prótesis articulares, clavos, placas, tornillos o alambres de alguna cirugía?",
+      "¿Tiene una bomba de insulina o de infusión de medicamentos, un sensor de glucosa, un catéter implantable (port) o una válvula de derivación de líquido cefalorraquídeo (programable)?",
+      "¿Tiene prótesis dental removible, aparatos de ortodoncia, prótesis ocular, expansores mamarios o prótesis de pene?",
+      "¿Usa parches con medicación sobre la piel? ¿Tiene tatuajes, maquillaje permanente o piercings?",
+      "¿Qué cirugías tuvo, y cuándo? ¿Le hicieron una endoscopía con cápsula o le colocaron clips por endoscopía en las últimas semanas?",
+      "¿Está embarazada o podría estarlo? ¿Está amamantando? ¿Tiene colocado un dispositivo intrauterino (DIU)?",
+      "¿Tiene enfermedad de los riñones, está en diálisis o tiene un trasplante renal?",
+      "¿Tuvo alguna vez una reacción a un medio de contraste? ¿Tiene asma o alergias importantes?",
+      "¿Sufre de claustrofobia? ¿Tuvo dificultades en una resonancia anterior? ¿Puede permanecer acostado e inmóvil durante el estudio?"
+    ],
+    "implants": [
+      {"item": "Marcapasos / cardiodesfibrilador implantable (CDI)", "status": "Contraindicado salvo dispositivo RM-condicional verificado", "note": "Solo se estudia si el sistema completo (generador y cables) es condicional, se cumplen las condiciones del fabricante y existe un protocolo institucional: control y programación del dispositivo antes y después por cardiología, y monitoreo durante el estudio. Los cables abandonados o epicárdicos son un riesgo adicional. Nunca ingresar a la Zona IV sin esa verificación."},
+      {"item": "Clips de aneurisma cerebral", "status": "Contraindicado hasta verificar documentalmente el modelo", "note": "Los clips ferromagnéticos pueden desplazarse y causar una hemorragia mortal. Los clips modernos de titanio o de aleaciones no ferromagnéticas suelen ser condicionales, pero hace falta el protocolo quirúrgico o la tarjeta del implante: la palabra del paciente no alcanza."},
+      {"item": "Implante coclear", "status": "Contraindicado o RM-condicional según el modelo", "note": "Contiene un imán interno y electrónica. Algunos modelos permiten RM a 1,5 T con vendaje compresivo o con extracción previa del imán, según el fabricante. Produce un artefacto extenso. El procesador externo siempre se retira."},
+      {"item": "Neuroestimuladores (estimulación cerebral profunda, medular, vagal, sacra)", "status": "Contraindicado salvo dispositivo RM-condicional verificado", "note": "Riesgo de calentamiento de los electrodos y de lesión neurológica. Cada modelo tiene condiciones estrictas (tipo de bobina transmisora, límite de SAR, región permitida, dispositivo apagado o en modo RM)."},
+      {"item": "Cuerpo extraño metálico intraocular", "status": "Contraindicado", "note": "Puede desplazarse y lesionar la retina o el nervio óptico. Ante un antecedente de trabajo con metales o de lesión ocular por metal, se hace una radiografía de órbitas (o se revisa una TC previa) antes del estudio, según el protocolo del servicio."},
+      {"item": "Esquirlas, balas y perdigones", "status": "Evaluación caso por caso", "note": "Depende del material y, sobre todo, de la ubicación (cercanía a vasos, médula, ojo u órganos vitales). Decisión médica, con radiografías previas si hace falta."},
+      {"item": "Prótesis ortopédicas, placas, tornillos y clavos", "status": "Generalmente RM-condicional", "note": "La mayoría son de titanio o de aleaciones no ferromagnéticas y están fijadas al hueso. Producen artefacto de susceptibilidad y pueden calentarse levemente: avisar al paciente que informe cualquier sensación de calor. Los fijadores externos requieren una evaluación específica."},
+      {"item": "Stents coronarios y vasculares, filtros de vena cava, coils", "status": "Generalmente RM-condicional", "note": "La mayoría de los stents coronarios actuales pueden estudiarse a 1,5 T y a 3 T, incluso inmediatamente después de colocados; verificar el modelo. Algunos dispositivos débilmente ferromagnéticos requieren esperar unas 6 semanas."},
+      {"item": "Válvulas cardíacas protésicas y anillos de anuloplastia", "status": "Generalmente RM-condicional", "note": "Casi todas pueden estudiarse a 1,5 T y a 3 T: las fuerzas del campo son mucho menores que las del latido cardíaco. Verificar el modelo. Producen artefacto local."},
+      {"item": "Dispositivo intrauterino (DIU)", "status": "RM-seguro o RM-condicional según el modelo", "note": "Los DIU de cobre y los hormonales habituales pueden estudiarse a 1,5 T y a 3 T. Algunos modelos antiguos o de otros países contienen acero inoxidable: verificar ante la duda."},
+      {"item": "Tatuajes y maquillaje permanente", "status": "No contraindica; precaución", "note": "Algunos pigmentos contienen óxidos metálicos y pueden producir calor, ardor o enrojecimiento local. Advertir al paciente que avise de inmediato; puede colocarse una compresa fría. El maquillaje común de ojos debe retirarse antes del estudio."},
+      {"item": "Bomba de insulina y sensor continuo de glucosa", "status": "RM-inseguro: retirar antes de ingresar", "note": "Las bombas externas y los sensores se dañan con el campo y pueden funcionar mal. Se retiran y quedan fuera de la Zona IV; coordinar con el paciente y con el médico el tiempo sin infusión. Las bombas implantables de medicación requieren evaluación específica según el fabricante."},
+      {"item": "Parches transdérmicos", "status": "Precaución: retirar si tienen lámina metálica", "note": "Algunos parches (nicotina, analgésicos, hormonas, nitroglicerina) tienen un respaldo metalizado que puede calentarse y quemar la piel. Se retiran antes del estudio por indicación médica y se reemplazan después."},
+      {"item": "Embarazo", "status": "Permitido con indicación médica; sin gadolinio", "note": "No se demostraron efectos nocivos de la RM sin contraste sobre el feto. Se realiza cuando la información es necesaria y no puede esperar, preferentemente a 1,5 T y en modo de operación normal. El gadolinio se evita. Consentimiento según la norma del servicio. Las trabajadoras embarazadas pueden seguir trabajando en el servicio, pero se recomienda que no permanezcan en la sala durante la adquisición."},
+      {"item": "Claustrofobia", "status": "No es contraindicación; requiere manejo", "note": "Explicar el estudio con calma, mostrar el equipo, mantener contacto por el intercomunicador, dar el timbre, usar antifaz o prisma espejado, ventilación y música, entrar con los pies primero cuando la región lo permita, permitir un acompañante cribado y acortar el protocolo. Sedación solo por indicación médica."}
+    ],
+    "labels": [
+      {"label": "RM seguro", "desc": "Objeto que no representa ningún riesgo conocido en ningún entorno de RM: no es metálico, no conduce la electricidad y no es magnético (por ejemplo, plástico, vidrio, silicona). Se identifica con un cuadrado verde con las letras «MR»."},
+      {"label": "RM condicional", "desc": "Objeto que es seguro solo si se cumplen las condiciones especificadas por el fabricante: intensidad máxima del campo (1,5 T, 3 T), gradiente espacial máximo, SAR máximo, tipo de bobina, región que se puede estudiar y tiempo máximo de exploración. Se identifica con un triángulo amarillo con las letras «MR». Hay que leer las condiciones y verificarlas para el equipo propio antes de cada estudio."},
+      {"label": "RM inseguro", "desc": "Objeto que representa un riesgo inaceptable en cualquier entorno de RM, en general por ser ferromagnético (tubos de oxígeno de acero, tijeras, camillas y sillas de ruedas comunes, bombas de infusión comunes). Nunca debe ingresar a la Zona IV. Se identifica con un círculo rojo cruzado por una barra, con las letras «MR»."}
+    ],
+    "emergencies": [
+      {
+        "title": "Quench",
+        "what": "Pérdida brusca de la superconductividad del imán: el helio líquido hierve, pasa a gas y sale al exterior por el conducto de evacuación (tubo de quench), mientras el campo magnético cae en decenas de segundos. Puede ser espontáneo o provocado con el botón de emergencia. Si el conducto de evacuación falla, el helio entra a la sala como una nube fría y blanca, desplaza el oxígeno (riesgo de asfixia) y puede causar quemaduras por frío; además, el aumento de presión puede dificultar la apertura de la puerta.",
+        "do": [
+          "Evacuar de inmediato al paciente y a todas las personas de la sala del imán.",
+          "Si entra helio a la sala: no permanecer en ella, mantener la puerta abierta para igualar la presión y ventilar, y no volver a entrar hasta que el servicio técnico lo autorice.",
+          "Avisar al médico, al responsable del servicio y al servicio técnico del fabricante.",
+          "Accionar el botón de quench solo cuando hay riesgo de vida: una persona atrapada contra el imán por un objeto ferromagnético que no se puede liberar de otra forma, o un incendio en la sala que obliga a entrar con equipos ferromagnéticos.",
+          "Recordar que el botón de quench no es el botón de parada de emergencia eléctrica ni el de parada de la camilla: conocer la ubicación y la función de cada uno.",
+          "Aun después de un quench, no asumir que el campo es cero hasta que el servicio técnico lo confirme."
+        ]
+      },
+      {
+        "title": "Efecto misil",
+        "what": "Un objeto ferromagnético (tubo de oxígeno, tijera, silla de ruedas, camilla, pie de suero, matafuegos, lustradora, herramientas) que entra a la sala es atraído hacia el imán y acelerado como un proyectil. La fuerza aumenta bruscamente al acercarse a la boca del túnel. Puede herir o matar al paciente o al personal y dañar el equipo.",
+        "do": [
+          "Prevención: el imán está siempre encendido. Cribado de toda persona que ingresa (pacientes, acompañantes, médicos, personal de limpieza y de mantenimiento) y control estricto del acceso a las Zonas III y IV.",
+          "Usar solo material identificado como RM seguro o RM condicional: camilla, silla de ruedas, tubo de oxígeno, monitor y bomba aptos para RM.",
+          "Vaciar los bolsillos antes de entrar: tijeras, lapiceras, llaves, celular, tarjetas, hebillas, estetoscopio.",
+          "Si un objeto quedó adherido al imán sin lesionar a nadie: no intentar retirarlo por la fuerza, sacar al paciente de la sala y llamar al servicio técnico.",
+          "Si hay una persona atrapada o lesionada y no se la puede liberar: accionar el quench de emergencia y pedir ayuda médica.",
+          "Registrar todo incidente, aunque no haya habido lesiones."
+        ]
+      },
+      {
+        "title": "Paro cardiorrespiratorio en sala",
+        "what": "El paciente presenta un paro cardiorrespiratorio u otra emergencia médica grave dentro de la sala del imán. El equipo de reanimación, el carro de paro, el desfibrilador y los tubos de oxígeno comunes son ferromagnéticos y no pueden ingresar a la Zona IV.",
+        "do": [
+          "Detener la secuencia y pedir ayuda (activar el código de emergencia del establecimiento).",
+          "Sacar la camilla del túnel y retirar al paciente de la Zona IV de inmediato, iniciando las compresiones torácicas mientras se lo traslada si es posible.",
+          "Continuar la reanimación en un área segura preestablecida, fuera de la sala del imán, donde puede usarse el carro de paro y el desfibrilador.",
+          "Impedir el ingreso del equipo de emergencias a la Zona IV: el personal de RM es responsable de controlar la puerta también durante la emergencia.",
+          "No hacer quench por un paro cardiorrespiratorio: el campo tarda en caer y el quench agrega riesgos; lo correcto es sacar al paciente.",
+          "Practicar periódicamente el simulacro de evacuación con todo el equipo."
+        ]
+      },
+      {
+        "title": "Quemaduras por RF",
+        "what": "La radiofrecuencia induce corrientes en materiales conductores y en circuitos cerrados formados por el propio cuerpo. Puede producir quemaduras, incluso de tercer grado, en los puntos de contacto: piel con piel (manos juntas, muslos, tobillos cruzados), piel con la pared del túnel, cables enrollados o cruzados, electrodos y sensores no aptos, parches metalizados, ropa con fibras metálicas. Es el accidente más frecuente en RM.",
+        "do": [
+          "Prevención: paciente con bata del servicio, sin ropa propia con fibras metálicas ni objetos metálicos.",
+          "Colocar almohadillas aislantes entre la piel y la pared del túnel, entre la piel y las bobinas o los cables, y entre las zonas de piel que se tocan (manos, muslos, rodillas, tobillos).",
+          "Los cables deben salir rectos por el centro del túnel, sin bucles, sin cruzarse y sin tocar la piel; usar solo electrodos y sensores aptos para RM y retirar los que no se usan.",
+          "Cargar el peso real del paciente y respetar los límites de SAR.",
+          "Indicar al paciente que avise por el timbre ante cualquier sensación de calor o ardor; vigilancia especial en pacientes sedados, inconscientes o con alteración de la sensibilidad, que no pueden avisar.",
+          "Si el paciente refiere calor o ardor: detener la secuencia de inmediato, revisar la zona, enfriar con compresas frías, avisar al médico y registrar el incidente."
+        ]
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "name": "Movimiento / flujo (ghosting)",
+      "look": "Copias repetidas («fantasmas») de la estructura que se mueve y borrosidad, propagadas siempre a lo largo de la dirección de codificación de fase, incluso fuera de la anatomía. El flujo pulsátil de arterias y senos venosos produce fantasmas redondeados a distancias regulares del vaso.",
+      "cause": "Movimiento del paciente, respiración, latido cardíaco, peristaltismo, deglución, o flujo pulsátil de sangre o de líquido cefalorraquídeo durante la adquisición. La codificación de fase se completa a lo largo de toda la secuencia, por eso el error se distribuye en esa dirección.",
+      "fix": "Explicar el estudio, lograr una posición cómoda e inmovilizar. Usar secuencias más rápidas, apnea, sincronización respiratoria o cardíaca, bandas de saturación sobre el tejido que se mueve o sobre el vaso, compensación de flujo, secuencias radiales con corrección de movimiento (PROPELLER, BLADE, MultiVane) e intercambiar las direcciones de fase y de frecuencia para que el artefacto no cruce la zona de interés. Antiespasmódico por indicación médica en abdomen y pelvis."
+    },
+    {
+      "name": "Susceptibilidad magnética",
+      "look": "Vacío de señal (zona negra) con borde brillante y deformación de la anatomía alrededor de un metal o en las interfases entre aire y tejido o entre hueso y tejido (senos paranasales, base del cráneo, mastoides). Con frecuencia se acompaña de falla de la saturación grasa.",
+      "cause": "Los materiales con distinta susceptibilidad magnética deforman localmente el campo: los protones precesan a frecuencias distintas, pierden fase y su señal se registra en una posición equivocada. Es máximo en eco de gradiente y en secuencias ecoplanares (difusión), y aumenta con el campo.",
+      "fix": "Retirar todo el metal removible. Usar espín eco o turbo espín eco en lugar de eco de gradiente, TE corto, ancho de banda de recepción alto, cortes finos y vóxeles pequeños, STIR o Dixon en lugar de saturación espectral, orientar la dirección de frecuencia según el eje mayor del implante y usar las secuencias de reducción de artefacto metálico (MARS, SEMAC, MAVRIC, según el equipo). Preferir 1,5 T a 3 T cuando hay implantes."
+    },
+    {
+      "name": "Aliasing (wrap-around)",
+      "look": "La anatomía que queda fuera del FOV aparece «doblada» y superpuesta en el lado opuesto de la imagen (por ejemplo, la nariz sobre el occipital, o los brazos sobre el abdomen). Ocurre en la dirección de fase; en las adquisiciones 3D también en la dirección de corte.",
+      "cause": "El FOV es más chico que la región que emite señal y que la bobina capta: el equipo no puede distinguir la señal de fuera del FOV y le asigna una posición dentro de él.",
+      "fix": "Agrandar el FOV, activar el sobremuestreo de fase (antialiasing, «no phase wrap»), colocar la dirección de fase en el eje más angosto de la anatomía, usar bandas de saturación sobre el tejido de fuera del FOV y usar bobinas de superficie que no capten señal lejana."
+    },
+    {
+      "name": "Desplazamiento químico",
+      "look": "Una banda negra en un borde y una banda blanca en el borde opuesto de las interfases entre agua y grasa (riñones, vejiga, órbitas, platillos vertebrales), en la dirección de frecuencia. En eco de gradiente fuera de fase se ve una línea negra que rodea todos los órganos en contacto con grasa («tinta china»).",
+      "cause": "Los protones de la grasa precesan a una frecuencia algo menor que los del agua (≈ 220 Hz a 1,5 T y ≈ 440 Hz a 3 T), y el equipo, que ubica las señales por su frecuencia, los coloca desplazados unos píxeles. El artefacto de tinta china se debe a que el agua y la grasa del mismo vóxel se cancelan cuando están en oposición de fase.",
+      "fix": "Aumentar el ancho de banda de recepción, usar saturación grasa, intercambiar las direcciones de fase y de frecuencia para mover el artefacto, y elegir un TE en fase en eco de gradiente. La cancelación en fuera de fase también tiene uso diagnóstico (detección de grasa microscópica)."
+    },
+    {
+      "name": "Gibbs (truncamiento)",
+      "look": "Líneas finas paralelas, claras y oscuras alternadas, junto a un borde de alto contraste (calota y cerebro, líquido cefalorraquídeo y médula, menisco y líquido). En la médula espinal puede simular una siringomielia; en el menisco, una rotura.",
+      "cause": "La imagen se reconstruye con un número limitado de datos (matriz finita): los cambios bruscos de señal no se pueden representar con exactitud y aparecen oscilaciones cerca del borde.",
+      "fix": "Aumentar la matriz (sobre todo en la dirección de fase) o reducir el FOV para tener vóxeles más chicos, y aplicar los filtros de reconstrucción del equipo. Ante la duda, repetir con otra resolución o en otro plano: el artefacto cambia y la lesión real no."
+    },
+    {
+      "name": "Cremallera (zipper / RF)",
+      "look": "Una o varias líneas de puntos alternados, claros y oscuros, que cruzan toda la imagen en la dirección de fase, en una posición fija de la dirección de frecuencia. A veces, ruido difuso o un patrón en «espiga» en toda la imagen.",
+      "cause": "Entrada de radiofrecuencia externa a la sala, que funciona como una jaula de Faraday: puerta mal cerrada, blindaje dañado, o equipos electrónicos dentro de la sala (monitores, bombas, oxímetros, luces defectuosas). Los picos de ruido aislados suelen deberse a descargas estáticas o a fallas de hardware.",
+      "fix": "Verificar que la puerta esté bien cerrada, retirar o apagar los equipos electrónicos que estén dentro de la sala y repetir la secuencia. Si persiste con la puerta cerrada y la sala vacía, avisar al servicio técnico (blindaje de RF, bobina o cadena de recepción)."
+    },
+    {
+      "name": "Ángulo mágico",
+      "look": "Aumento de señal dentro de un tendón o un ligamento normal en las secuencias de TE corto (T1, DP, eco de gradiente), que simula tendinosis o rotura parcial. Típico en el supraespinoso, el tendón rotuliano, los tendones peroneos y los tibiales en el tobillo.",
+      "cause": "Las fibras de colágeno muy ordenadas tienen normalmente un T2 muy corto (por eso los tendones son negros). Cuando las fibras forman un ángulo de unos 55° con el campo principal B0, ese T2 se alarga y el tendón da señal en secuencias de TE corto.",
+      "fix": "Confirmar en una secuencia de TE largo (T2, TE mayor de ≈ 40–60 ms): la señal del ángulo mágico desaparece y la de la patología real persiste. Si hace falta, cambiar la posición de la articulación para modificar el ángulo del tendón respecto de B0."
+    },
+    {
+      "name": "Inhomogeneidad de la saturación grasa",
+      "look": "Zonas donde la grasa no se suprimió y sigue brillante, junto a otras donde sí se suprimió; a veces se suprime el agua en lugar de la grasa y el tejido queda oscuro. La grasa no suprimida puede simular edema o realce. Típico en la periferia del FOV, cuello, hombro, mama, tobillo, pie y dedos, y cerca de metal.",
+      "cause": "La saturación espectral depende de que la grasa esté exactamente en la frecuencia esperada. Las inhomogeneidades del campo (región lejos del isocentro, geometría irregular, interfases con aire, metal) desplazan esa frecuencia y el pulso de saturación no actúa sobre la grasa.",
+      "fix": "Centrar la región en el isocentro, ajustar el volumen de shim a la zona de interés y repetir el ajuste de frecuencia, reducir el FOV, rellenar con almohadillas los espacios de aire alrededor de la región, retirar el metal, o cambiar de técnica: STIR (sin gadolinio) o Dixon."
+    },
+    {
+      "name": "Volumen parcial",
+      "look": "Señal intermedia y bordes poco definidos; estructuras pequeñas que desaparecen o lesiones aparentes donde dos tejidos distintos comparten el mismo vóxel (por ejemplo, un pseudodesgarro en la raíz meniscal, o líquido cefalorraquídeo promediado con la corteza cerebral).",
+      "cause": "El vóxel es demasiado grande (corte grueso, matriz baja o FOV grande) y contiene más de un tejido: la señal que se muestra es el promedio. La interferencia entre cortes vecinos (cross-talk) produce un efecto parecido cuando no hay separación entre cortes.",
+      "fix": "Usar cortes más finos, mayor matriz o menor FOV (aceptando menos señal o más tiempo), adquisiciones 3D con vóxeles isotrópicos, orientar los cortes perpendiculares a la estructura de interés y confirmar el hallazgo en un segundo plano. Dejar una separación del 10–20 % entre cortes o adquirirlos intercalados."
+    }
+  ]
+}

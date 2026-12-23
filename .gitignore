@@ -1,0 +1,7 @@
+model-src/
+vol-src/
+__pycache__/
+*.pyc
+tools/_npm/
+tools/_tmp/
+tools/_parts.tsv
