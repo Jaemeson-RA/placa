@@ -1,4 +1,5 @@
 // Atlas 3D por capas — modelo BodyParts3D (CC BY-SA 2.1 JP) + ligamentos de Z-Anatomy (CC BY-SA 4.0)
+// + órganos femeninos de HuBMAP CCF 3D Reference Object Library (CC BY 4.0), capa 'mujer'
 import * as THREE from 'three';
 import { OrbitControls } from '../vendor/OrbitControls.js';
 
@@ -8,6 +9,7 @@ export const LAYERS = [
   { id: 'esqueleto', name: 'Esqueleto', order: 1 },
   { id: 'ligamentos', name: 'Ligamentos', order: 1.5 },
   { id: 'organos', name: 'Órganos', order: 2 },
+  { id: 'mujer', name: 'Órganos femeninos', order: 2.2, sex: 'f' },
   { id: 'vasos', name: 'Corazón y vasos', order: 3 },
   { id: 'nervioso', name: 'Encéfalo', order: 4 },
 ];
@@ -24,6 +26,7 @@ export const SYS = {
   digestivo: { name: 'Aparato digestivo', color: 0xc58a5c },
   urinario: { name: 'Aparato urinario', color: 0xa8563c },
   genital: { name: 'Aparato genital', color: 0xc9a08f },
+  mama: { name: 'Mama', color: 0xd9a39a },
   endocrino: { name: 'Sistema endocrino', color: 0xd7b04c },
   linfatico: { name: 'Sistema linfático', color: 0x86608f },
   sentidos: { name: 'Órganos de los sentidos', color: 0xe9e9ee },
@@ -35,7 +38,13 @@ export const SYS = {
 };
 
 // colores particulares por nombre (inglés) para que los órganos se distingan
+// estructuras solo masculinas del modelo base: se ocultan en el modelo femenino
+const MALE = /penis|epididymis|seminal vesicle|testis|prostate|^urinary bladder$|^urethra$/;
+
 const TINT = [
+  [/breast fat/, 0xe6cf9a], [/mammary lobes/, 0xd98a8a], [/lactiferous/, 0xf2ead6], [/areola|nipple/, 0xa9705f],
+  [/ovary/, 0xead8c6], [/uterine tube|fallopian/, 0xdfb09e], [/vagina/, 0xd69c96],
+  [/^(?!.*(vein|artery|ligament)).*(uter|cervi|cornua)/, 0xc4807a],
   [/liver/, 0x8c4a3a], [/gallbladder/, 0x5d8a4e], [/stomach/, 0xd9a08a], [/kidney/, 0x8f4a3c],
   [/spleen/, 0x6d3f55], [/pancrea/, 0xdcc07a], [/colon|rectum|appendix|taenia/, 0xc79a78],
   [/jejunum|ileum|duodenum/, 0xd8a890], [/bladder/, 0xd9c27e], [/trachea|bronchus/, 0xcfd9de],
@@ -43,7 +52,7 @@ const TINT = [
   [/thalamus|caudate|putamen|pallidus|amygdala|hippocampus/, 0xb98f8a], [/diaphragm/, 0xb9655a],
 ];
 
-const XRAY_GAIN = { piel: 0.16, musculos: 0.05, esqueleto: 1.0, ligamentos: 0.1, organos: 0.3, vasos: 0.5, nervioso: 0.32 };
+const XRAY_GAIN = { piel: 0.16, musculos: 0.05, esqueleto: 1.0, ligamentos: 0.1, organos: 0.3, mujer: 0.3, vasos: 0.5, nervioso: 0.32 };
 
 const XRAY_VS = `
 #include <clipping_planes_pars_vertex>
@@ -103,6 +112,7 @@ export class Atlas {
     this.onSelect = opts.onSelect || (() => {});
     this.onProgress = opts.onProgress || (() => {});
     this.onHistory = () => {};
+    this.sex = 'm';        // 'm' modelo masculino, 'f' con órganos femeninos
     this.hist = [];        // estados anteriores (piezas ocultas + cámara) para el botón Volver
     this.onLandmark = opts.onLandmark || (() => {});
     this.lm = []; this.lmOn = false; this.lmSel = null;
@@ -181,13 +191,26 @@ export class Atlas {
       const group = new THREE.Group(); group.visible = false; this.scene.add(group);
       this.layers[L.id] = { id: L.id, name: L.name, group, meshes: [], loaded: false, loading: null, visible: false, opacity: 1, order: L.order };
       for (const e of this.index.layers[L.id]) {
-        this.parts.set(e.id, { ...e, layer: L.id, name: this.names[e.id] || e.en, mesh: null, hidden: false });
+        this.parts.set(e.id, { ...e, layer: L.id, name: this.names[e.id] || e.en, mesh: null, hidden: false, off: L.sex ? L.sex !== this.sex : (this.sex === 'f' && MALE.test(e.en)) });
       }
     }
     return this;
   }
 
-  list() { return [...this.parts.values()]; }
+  list() { return [...this.parts.values()].filter(p => !p.off); }
+
+  // ---------- modelo masculino / femenino ('m' | 'f')
+  async setSex(sex) {
+    this.sex = sex === 'f' ? 'f' : 'm';
+    for (const p of this.parts.values()) {
+      const L = LAYERS.find(l => l.id === p.layer);
+      p.off = L.sex ? L.sex !== this.sex : (this.sex === 'f' && MALE.test(p.en));
+      if (p.mesh) p.mesh.visible = !p.hidden && !p.off;
+    }
+    if (this.selected && this.selected.off) this.select(null);
+    for (const L of LAYERS) if (L.sex) await this.setLayer(L.id, L.sex === this.sex);
+    this.render();
+  }
 
   // ---------- reparos óseos de posicionamiento
   async loadLandmarks() {
@@ -304,7 +327,7 @@ export class Atlas {
         g.setIndex(new THREE.BufferAttribute(idx, 1));
         g.computeVertexNormals(); g.computeBoundingBox(); g.computeBoundingSphere();
         const mesh = new THREE.Mesh(g, this._mat(part));
-        mesh.renderOrder = L.order; mesh.userData.part = part; mesh.visible = !part.hidden;
+        mesh.renderOrder = L.order; mesh.userData.part = part; mesh.visible = !part.hidden && !part.off;
         part.mesh = mesh; L.group.add(mesh); L.meshes.push(mesh);
       }
       L.loaded = true; this.onProgress(id, false); this.render();
@@ -316,12 +339,14 @@ export class Atlas {
     const L = this.layers[id];
     if (opacity != null) L.opacity = opacity;
     if (visible != null) L.visible = visible;
+    const def = LAYERS.find(l => l.id === id);
+    if (def.sex && def.sex !== this.sex) L.visible = false;
     if (L.visible) await this.loadLayer(id);
     L.group.visible = L.visible;
     this.mats.forEach(m => { if (m.userData.layer === id) this._applyOpacity(m, L); });
     this.render();
   }
-  state() { return LAYERS.map(l => ({ id: l.id, name: l.name, visible: this.layers[l.id].visible, opacity: this.layers[l.id].opacity, count: this.index.layers[l.id].length })); }
+  state() { return LAYERS.filter(l => !l.sex || l.sex === this.sex).map(l => ({ id: l.id, name: l.name, visible: this.layers[l.id].visible, opacity: this.layers[l.id].opacity, count: this.index.layers[l.id].filter(e => !this.parts.get(e.id).off).length })); }
 
   setXray(on) { this.xray = on; this._refreshMaterials(); }
 
@@ -384,7 +409,7 @@ export class Atlas {
   hide(part) { this._snap(); part.hidden = true; if (part.mesh) part.mesh.visible = false; if (this.selected === part) this.select(null); this.render(); }
   isolate(part) {
     this._snap();
-    for (const p of this.parts.values()) { p.hidden = p !== part; if (p.mesh) p.mesh.visible = !p.hidden; }
+    for (const p of this.parts.values()) { p.hidden = p !== part; if (p.mesh) p.mesh.visible = !p.hidden && !p.off; }
     this.focusPart(part, true); this.render();
   }
   // ---------- historial: Volver deshace el último enfoque, aislamiento u ocultamiento
@@ -398,13 +423,13 @@ export class Atlas {
   back() {
     const h = this.hist.pop(); if (!h) return;
     const hid = new Set(h.hidden);
-    for (const p of this.parts.values()) { p.hidden = hid.has(p.id); if (p.mesh) p.mesh.visible = !p.hidden; }
+    for (const p of this.parts.values()) { p.hidden = hid.has(p.id); if (p.mesh) p.mesh.visible = !p.hidden && !p.off; }
     this._tween = { t0: performance.now(), ms: 420, p0: this.camera.position.clone(), p1: h.p, c0: this.controls.target.clone(), c1: h.c };
     this.render(); this.onHistory(this.hist.length);
   }
   clearHistory() { this.hist.length = 0; this.onHistory(0); }
-  showAll() { for (const p of this.parts.values()) { p.hidden = false; if (p.mesh) p.mesh.visible = true; } this.render(); }
-  hiddenCount() { let n = 0; for (const p of this.parts.values()) if (p.hidden) n++; return n; }
+  showAll() { for (const p of this.parts.values()) { p.hidden = false; if (p.mesh) p.mesh.visible = !p.off; } this.render(); }
+  hiddenCount() { let n = 0; for (const p of this.parts.values()) if (p.hidden && !p.off) n++; return n; }
 
   // ---------- cámara
   _box(part) { return new THREE.Box3(new THREE.Vector3(...part.mn), new THREE.Vector3(part.mn[0] + part.sz[0], part.mn[1] + part.sz[1], part.mn[2] + part.sz[2])); }

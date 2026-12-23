@@ -11,9 +11,11 @@ async function ensure() {
     const [names, an] = await Promise.all([data('names_es'), data('atlas_notes')]);
     notes = an?.notes || [];
     atlas = new Atlas(host);
+    try { atlas.sex = localStorage.getItem('placa.sexo') === 'f' ? 'f' : 'm'; } catch (e) {}
     await atlas.init(names || {});
     await atlas.loadLandmarks();
     await Promise.all([atlas.setLayer('esqueleto', true, 1), atlas.setLayer('organos', true, 1), atlas.setLayer('piel', true, 0.22)]);
+    await atlas.setSex(atlas.sex);
     atlas.view('anterior');
     return atlas;
   })();
@@ -61,12 +63,12 @@ export async function mountAtlas(view, params = {}) {
 
   function layersPanel() {
     panel = 'layers';
-    sheet('Capas', a.state().map(l => `<div class="layer ${l.visible ? 'on' : ''}" data-l="${l.id}">
+    sheet('Capas', `<div class="seg" style="margin-bottom:10px"><button data-sex="m" class="${a.sex === 'm' ? 'on' : ''}">Hombre</button><button data-sex="f" class="${a.sex === 'f' ? 'on' : ''}">Mujer</button></div>` + a.state().map(l => `<div class="layer ${l.visible ? 'on' : ''}" data-l="${l.id}">
       <button class="sw" data-a="tog" aria-label="Mostrar u ocultar ${esc(l.name)}">${ic(l.visible ? 'eye' : 'eye-off')}</button>
       <div><b>${esc(l.name)}</b><em>${l.count} estructuras</em></div><span class="tiny muted">${Math.round(l.opacity * 100)}%</span>
       <input type="range" min="5" max="100" value="${Math.round(l.opacity * 100)}" aria-label="Opacidad de ${esc(l.name)}"></div>`).join('') +
       (a.hiddenCount() ? `<button class="btn ghost sm block" data-a="showall" style="margin-top:10px">Mostrar las ${a.hiddenCount()} estructuras ocultas</button>` : '') +
-      `<p class="tiny muted" style="margin-top:12px">Modelo: BodyParts3D © The Database Center for Life Science, CC BY-SA 2.1 Japón. Ligamentos y articulaciones: Z-Anatomy, CC BY-SA 4.0.</p>`);
+      `<p class="tiny muted" style="margin-top:12px">Modelo: BodyParts3D © The Database Center for Life Science, CC BY-SA 2.1 Japón. Ligamentos y articulaciones: Z-Anatomy, CC BY-SA 4.0. Órganos femeninos: HuBMAP CCF 3D Reference Object Library, CC BY 4.0.${a.sex === 'f' ? ' En el modelo «Mujer», el esqueleto, los músculos y la piel siguen siendo los del modelo base masculino, y la ubicación de los órganos femeninos es aproximada.' : ''}</p>`);
   }
   function clipPanel() {
     panel = 'clip';
@@ -111,7 +113,9 @@ export async function mountAtlas(view, params = {}) {
 
   // ---- búsqueda
   const q = $('#a-q', root);
-  const all = a.list().map(p => ({ p, k: norm(p.name) + ' ' + p.en })).concat(a.lm.map(l => ({ l, p: { name: l.name }, k: norm(l.name + ' reparo') })));
+  let all = [];
+  const index = () => { all = a.list().map(p => ({ p, k: norm(p.name) + ' ' + p.en })).concat(a.lm.map(l => ({ l, p: { name: l.name }, k: norm(l.name + ' reparo') }))); };
+  index();
   const results = () => {
     root.querySelector('.a-results')?.remove();
     const s = norm(q.value.trim()); if (s.length < 2) return;
@@ -134,6 +138,16 @@ export async function mountAtlas(view, params = {}) {
     }
     if (!e.target.closest('.a-top')) root.querySelector('.a-results')?.remove();
     const v = e.target.closest('[data-v]'); if (v) { a.view(v.dataset.v); return; }
+    const sx = e.target.closest('[data-sex]');
+    if (sx) {
+      if (sx.dataset.sex !== a.sex) {
+        sx.innerHTML = '<i class="spin"></i>';
+        await a.setSex(sx.dataset.sex); a.clearHistory(); index();
+        try { localStorage.setItem('placa.sexo', a.sex); } catch (err) {}
+      }
+      if (panel === 'layers') layersPanel();
+      return;
+    }
     const c = e.target.closest('[data-c]');
     if (c) { clipAxis = c.dataset.c || null; a.setClip(clipAxis, clipT); $('[data-a=clip]', root).classList.toggle('on', !!clipAxis); clipPanel(); return; }
     const b = e.target.closest('[data-a]'); if (!b) return;
@@ -174,6 +188,7 @@ export async function mountAtlas(view, params = {}) {
   if (mode === 'free' && lastMode !== 'free') {
     const def = { esqueleto: 1, organos: 1, piel: 0.22 };
     for (const l of LAYERS) await a.setLayer(l.id, l.id in def, def[l.id] ?? 1);
+    await a.setSex(a.sex);
     a.showAll(); a.setClip(null); a.select(null, true); setX(false); a.view('anterior');
   }
   if (mode !== 'free') a.clearHistory();

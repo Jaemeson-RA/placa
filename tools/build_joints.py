@@ -112,7 +112,8 @@ def main():
     open(os.path.join(OUT, "ligamentos.bin"), "wb").write(blob)
     index["layers"]["ligamentos"] = entries
     index["credit"] = ("BodyParts3D, (c) The Database Center for Life Science, CC BY-SA 2.1 Japan. "
-                       "Ligamentos y articulaciones: Z-Anatomy, CC BY-SA 4.0")
+                       "Ligamentos y articulaciones: Z-Anatomy, CC BY-SA 4.0"
+                       + (". Órganos femeninos: HuBMAP CCF 3D Reference Object Library, CC BY 4.0" if "mujer" in index["layers"] else ""))
     json.dump(index, open(ip, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     print("ligamentos", len(entries), "piezas", sum(e["nt"] for e in entries), "tri", round(len(blob) / 1e6, 2), "MB")
 
