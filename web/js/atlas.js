@@ -1,4 +1,4 @@
-// Atlas 3D por capas — modelo BodyParts3D (CC BY-SA 2.1 JP)
+// Atlas 3D por capas — modelo BodyParts3D (CC BY-SA 2.1 JP) + ligamentos de Z-Anatomy (CC BY-SA 4.0)
 import * as THREE from 'three';
 import { OrbitControls } from '../vendor/OrbitControls.js';
 
@@ -6,6 +6,7 @@ export const LAYERS = [
   { id: 'piel', name: 'Piel', order: 6 },
   { id: 'musculos', name: 'Músculos', order: 5 },
   { id: 'esqueleto', name: 'Esqueleto', order: 1 },
+  { id: 'ligamentos', name: 'Ligamentos', order: 1.5 },
   { id: 'organos', name: 'Órganos', order: 2 },
   { id: 'vasos', name: 'Corazón y vasos', order: 3 },
   { id: 'nervioso', name: 'Encéfalo', order: 4 },
@@ -17,7 +18,7 @@ export const SYS = {
   hueso: { name: 'Hueso', color: 0xe8e0cc },
   cartilago: { name: 'Cartílago', color: 0xbfd6dd },
   disco: { name: 'Disco intervertebral', color: 0x8fb6cb },
-  ligamento: { name: 'Ligamento', color: 0xd6d2c4 },
+  ligamento: { name: 'Ligamento', color: 0xcfae7a },
   diente: { name: 'Diente', color: 0xf6f3ea },
   respiratorio: { name: 'Aparato respiratorio', color: 0xd99a9c },
   digestivo: { name: 'Aparato digestivo', color: 0xc58a5c },
@@ -42,7 +43,7 @@ const TINT = [
   [/thalamus|caudate|putamen|pallidus|amygdala|hippocampus/, 0xb98f8a], [/diaphragm/, 0xb9655a],
 ];
 
-const XRAY_GAIN = { piel: 0.16, musculos: 0.05, esqueleto: 1.0, organos: 0.3, vasos: 0.5, nervioso: 0.32 };
+const XRAY_GAIN = { piel: 0.16, musculos: 0.05, esqueleto: 1.0, ligamentos: 0.1, organos: 0.3, vasos: 0.5, nervioso: 0.32 };
 
 const XRAY_VS = `
 #include <clipping_planes_pars_vertex>
@@ -101,6 +102,8 @@ export class Atlas {
     this.el = el;
     this.onSelect = opts.onSelect || (() => {});
     this.onProgress = opts.onProgress || (() => {});
+    this.onHistory = () => {};
+    this.hist = [];        // estados anteriores (piezas ocultas + cámara) para el botón Volver
     this.onLandmark = opts.onLandmark || (() => {});
     this.lm = []; this.lmOn = false; this.lmSel = null;
     this.layers = {};      // id -> {group, meshes, loaded, visible, opacity}
@@ -214,7 +217,7 @@ export class Atlas {
     this.render();
     if (!silent) this.onLandmark(this.lmSel);
   }
-  focusLandmark(l) { const p = new THREE.Vector3(...l.p); this.fit(new THREE.Box3(p.clone().addScalar(-0.11), p.clone().addScalar(0.11))); }
+  focusLandmark(l) { this._snap(); const p = new THREE.Vector3(...l.p); this.fit(new THREE.Box3(p.clone().addScalar(-0.11), p.clone().addScalar(0.11))); }
   _pickLandmark(px, py, rect) {
     let best = null, bd = 24;
     const v = new THREE.Vector3(), cam = new THREE.Vector3();
@@ -378,11 +381,28 @@ export class Atlas {
     this.select(part); this.focusPart(part);
     return part;
   }
-  hide(part) { part.hidden = true; if (part.mesh) part.mesh.visible = false; if (this.selected === part) this.select(null); this.render(); }
+  hide(part) { this._snap(); part.hidden = true; if (part.mesh) part.mesh.visible = false; if (this.selected === part) this.select(null); this.render(); }
   isolate(part) {
+    this._snap();
     for (const p of this.parts.values()) { p.hidden = p !== part; if (p.mesh) p.mesh.visible = !p.hidden; }
-    this.focusPart(part); this.render();
+    this.focusPart(part, true); this.render();
   }
+  // ---------- historial: Volver deshace el último enfoque, aislamiento u ocultamiento
+  _snap() {
+    const hidden = []; for (const p of this.parts.values()) if (p.hidden) hidden.push(p.id);
+    this.hist.push({ hidden, p: this.camera.position.clone(), c: this.controls.target.clone() });
+    if (this.hist.length > 25) this.hist.shift();
+    this.onHistory(this.hist.length);
+  }
+  canBack() { return this.hist.length > 0; }
+  back() {
+    const h = this.hist.pop(); if (!h) return;
+    const hid = new Set(h.hidden);
+    for (const p of this.parts.values()) { p.hidden = hid.has(p.id); if (p.mesh) p.mesh.visible = !p.hidden; }
+    this._tween = { t0: performance.now(), ms: 420, p0: this.camera.position.clone(), p1: h.p, c0: this.controls.target.clone(), c1: h.c };
+    this.render(); this.onHistory(this.hist.length);
+  }
+  clearHistory() { this.hist.length = 0; this.onHistory(0); }
   showAll() { for (const p of this.parts.values()) { p.hidden = false; if (p.mesh) p.mesh.visible = true; } this.render(); }
   hiddenCount() { let n = 0; for (const p of this.parts.values()) if (p.hidden) n++; return n; }
 
@@ -413,7 +433,7 @@ export class Atlas {
     this.camera.position.lerpVectors(w.p0, w.p1, k); this.controls.target.lerpVectors(w.c0, w.c1, k);
     if (k >= 1) this._tween = null; this.render();
   }
-  focusPart(part) { this.fit(this._box(part).expandByScalar(0.03)); }
+  focusPart(part, noSnap) { if (!noSnap) this._snap(); this.fit(this._box(part).expandByScalar(0.03)); }
   bodyBox() { return new THREE.Box3(new THREE.Vector3(-0.33, 0, -0.14), new THREE.Vector3(0.33, this.height, 0.14)); }
   view(name) {
     const dirs = { anterior: [0, 0, 1], posterior: [0, 0, -1], derecha: [-1, 0, 0], izquierda: [1, 0, 0], superior: [0, 1, 0.001] };

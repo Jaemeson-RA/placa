@@ -27,7 +27,7 @@ export async function mountAtlas(view, params = {}) {
   view.classList.add('flush');
   view.innerHTML = `<div class="atlas" id="atlas">
     <div class="a-load"><i class="spin"></i>Cargando modelo 3D…</div>
-    <div class="a-top"><label class="search">${ic('search')}<input id="a-q" type="search" placeholder="Buscar estructura…" autocomplete="off" enterkeyhint="search"></label></div>
+    <div class="a-top"><button class="fab" data-a="back" aria-label="Volver a la vista anterior" hidden>${ic('undo')}</button><label class="search">${ic('search')}<input id="a-q" type="search" placeholder="Buscar estructura…" autocomplete="off" enterkeyhint="search"></label></div>
     <div class="a-views">${[['anterior', 'ANT'], ['posterior', 'POST'], ['derecha', 'DER'], ['izquierda', 'IZQ'], ['superior', 'SUP']].map(v => `<button data-v="${v[0]}">${v[1]}</button>`).join('')}</div>
     <div class="a-side">
       <button class="fab" data-a="layers" aria-label="Capas">${ic('layers')}</button>
@@ -51,6 +51,9 @@ export async function mountAtlas(view, params = {}) {
   const hint = $('#a-hint', root);
   const setX = on => { a.setXray(on); root.classList.toggle('xr', on); $('[data-a=xray]', root).classList.toggle('on', on); };
   setX(a.xray);
+  const backBtn = $('[data-a=back]', root);
+  a.onHistory = n => { backBtn.hidden = !n || mode !== 'free'; };
+  a.onHistory(a.hist.length);
   a.onProgress = (id, on) => { hint.textContent = on ? 'Cargando capa…' : ''; };
 
   const close = () => { panel = null; ui.innerHTML = ''; };
@@ -63,7 +66,7 @@ export async function mountAtlas(view, params = {}) {
       <div><b>${esc(l.name)}</b><em>${l.count} estructuras</em></div><span class="tiny muted">${Math.round(l.opacity * 100)}%</span>
       <input type="range" min="5" max="100" value="${Math.round(l.opacity * 100)}" aria-label="Opacidad de ${esc(l.name)}"></div>`).join('') +
       (a.hiddenCount() ? `<button class="btn ghost sm block" data-a="showall" style="margin-top:10px">Mostrar las ${a.hiddenCount()} estructuras ocultas</button>` : '') +
-      `<p class="tiny muted" style="margin-top:12px">Modelo: BodyParts3D © The Database Center for Life Science, CC BY-SA 2.1 Japón.</p>`);
+      `<p class="tiny muted" style="margin-top:12px">Modelo: BodyParts3D © The Database Center for Life Science, CC BY-SA 2.1 Japón. Ligamentos y articulaciones: Z-Anatomy, CC BY-SA 4.0.</p>`);
   }
   function clipPanel() {
     panel = 'clip';
@@ -136,13 +139,14 @@ export async function mountAtlas(view, params = {}) {
     const b = e.target.closest('[data-a]'); if (!b) return;
     const act = b.dataset.a, sel = a.selected;
     if (act === 'close') { close(); if (sel) a.select(null, true); if (a.lmSel) a.selectLandmark(null, true); }
+    else if (act === 'back') { a.back(); if (panel === 'layers') layersPanel(); }
     else if (act === 'marks') { await setMarks(!a.lmOn); if (!a.lmOn && panel === 'lm') close(); }
     else if (act === 'lmfocus' && a.lmSel) a.focusLandmark(a.lmSel);
     else if (act === 'lmbone' && a.lmSel) { const id = a.lmSel.bone; a.selectLandmark(null, true); await a.reveal(id); }
     else if (act === 'layers') panel === 'layers' ? close() : layersPanel();
     else if (act === 'clip') panel === 'clip' ? close() : clipPanel();
     else if (act === 'xray') setX(!a.xray);
-    else if (act === 'reset') { a.showAll(); clipAxis = null; a.setClip(null); $('[data-a=clip]', root).classList.remove('on'); a.select(null, true); close(); a.view('anterior'); }
+    else if (act === 'reset') { a.showAll(); clipAxis = null; a.setClip(null); $('[data-a=clip]', root).classList.remove('on'); a.select(null, true); close(); a.view('anterior'); a.clearHistory(); }
     else if (act === 'showall') { a.showAll(); layersPanel(); }
     else if (act === 'tog') { const id = b.closest('.layer').dataset.l; b.innerHTML = '<i class="spin"></i>'; await a.setLayer(id, !a.layers[id].visible); if (panel === 'layers') layersPanel(); }
     else if (act === 'focus' && sel) a.focusPart(sel);
@@ -160,7 +164,7 @@ export async function mountAtlas(view, params = {}) {
     if (pr && pr.view3d) {
       mode = 'beam';
       await a.setLayer('esqueleto', true, 1); await a.setLayer('piel', true, 0.5);
-      for (const id of ['musculos', 'vasos', 'nervioso']) if (a.layers[id].visible) await a.setLayer(id, false);
+      for (const id of ['musculos', 'vasos', 'nervioso', 'ligamentos']) if (a.layers[id].visible) await a.setLayer(id, false);
       a.showAll(); a.setClip(null); setX(true); a.beamView(pr.view3d);
       ui.innerHTML = `<div class="a-beam">${ic('radiation')}<div style="flex:1"><b>${esc(pr.name)}</b><span>Vista desde el tubo · rayo central: ${esc(pr.centralRay || '')}</span></div><a class="btn sm" href="#/estudio/rx/${esc(pr.id)}">Ficha</a></div>`;
       hint.textContent = '';
@@ -172,6 +176,7 @@ export async function mountAtlas(view, params = {}) {
     for (const l of LAYERS) await a.setLayer(l.id, l.id in def, def[l.id] ?? 1);
     a.showAll(); a.setClip(null); a.select(null, true); setX(false); a.view('anterior');
   }
+  if (mode !== 'free') a.clearHistory();
   if (mode !== 'free' && a.lmOn) await setMarks(false);
   lastMode = mode;
   if (params.s) a.reveal(params.s);
@@ -182,7 +187,7 @@ export async function mountAtlas(view, params = {}) {
 
 async function runQuiz(a, ui, hint, setX) {
   setX(false); a.setClip(null); a.showAll();
-  const pools = { esqueleto: 'Huesos', organos: 'Órganos', vasos: 'Corazón y vasos', musculos: 'Músculos', nervioso: 'Encéfalo' };
+  const pools = { esqueleto: 'Huesos', ligamentos: 'Ligamentos', organos: 'Órganos', vasos: 'Corazón y vasos', musculos: 'Músculos', nervioso: 'Encéfalo' };
   let layer = 'esqueleto', n = 0, ok = 0;
   const baseName = p => p.name.replace(/\s+(derech[oa]|izquierd[oa])\b/i, '');
   async function next() {

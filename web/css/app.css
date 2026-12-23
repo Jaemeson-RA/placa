@@ -158,6 +158,8 @@ details.acc .acc-b{padding:0 14px 14px}
 .a-side{position:absolute;right:10px;top:64px;display:flex;flex-direction:column;gap:7px;z-index:3}
 .fab{width:44px;height:44px;border-radius:13px;background:#121922d9;border:1px solid var(--line);color:var(--text);display:grid;place-items:center;backdrop-filter:blur(10px)}
 [data-theme=light] .fab{background:#ffffffd9}
+.fab[hidden]{display:none}
+.a-top .fab{flex:none}
 .fab.on{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
 .fab small{font-size:9px;font-weight:700;letter-spacing:.03em}
 .a-views{position:absolute;left:10px;top:64px;display:flex;flex-direction:column;gap:6px;z-index:3}
