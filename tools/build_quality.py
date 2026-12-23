@@ -40,6 +40,39 @@ DEFECTS = [
     ('grilla', 'Corte de grilla',
      'Un lado de la imagen pierde densidad y contraste de forma progresiva. La grilla absorbió parte del haz primario porque el tubo estaba descentrado, angulado contra las láminas o fuera de la distancia focal.',
      'Se repite alineando el rayo central con el centro de la grilla, sin angular en contra de las láminas y a la distancia que indica la grilla.'),
+    ('rotacion', 'Rotación del paciente',
+     'El paciente quedó girado respecto del receptor. En el tórax, las apófisis espinosas dejan de estar a la misma distancia de los extremos internos de las dos clavículas. La rotación deforma la silueta del corazón y del mediastino y hace que un pulmón se vea más oscuro que el otro.',
+     'Se repite con los dos hombros y las dos caderas apoyados por igual contra el receptor. Antes de disparar, mirá al paciente desde atrás y comprobá que el plano coronal quede paralelo al detector.'),
+    ('inspiracion', 'Inspiración insuficiente',
+     'La placa se tomó sin una inspiración profunda. Se cuentan menos de nueve o diez arcos costales posteriores por encima del diafragma, el corazón parece más grande y los vasos se amontonan en las bases y simulan opacidades.',
+     'Se repite en inspiración máxima sostenida. Explicá la maniobra, ensayala una vez y disparás al final de la segunda inspiración profunda.'),
+]
+
+# Radiografías reales con defecto (Wikimedia Commons). Los archivos ya están en web/img/real/.
+# (id, defecto, base de comparación, parte, entra en el quiz, anotada, texto)
+REAL = [
+    ('real-torax-collar', 'artefacto', 'rx-torax-pa-normal', 'Tórax PA', True, False, 'Un collar grande quedó dentro del campo y tapa los vértices pulmonares y las clavículas.'),
+    ('real-torax-cadena', 'artefacto', 'rx-torax-pa-normal', 'Tórax PA', True, False, 'Una cadena fina cruza los vértices y la parte alta del mediastino.'),
+    ('real-torax-corpino', 'artefacto', 'rx-torax-pa-normal', 'Tórax PA', True, False, 'Los aros metálicos y el broche del corpiño se proyectan sobre las bases pulmonares.'),
+    ('real-torax-corpino-abdomen', 'artefacto', 'rx-torax-pa-normal', 'Tórax y abdomen', True, False, 'Los aros, los reguladores y los ganchos del corpiño se superponen a las bases pulmonares y al abdomen superior.'),
+    ('real-torax-broches', 'artefacto', 'rx-torax-pa-normal', 'Tórax PA', True, False, 'Cuatro broches metálicos de la ropa se proyectan sobre las bases: pueden confundirse con nódulos calcificados.'),
+    ('real-torax-bolsillos', 'artefacto', 'rx-torax-pa-normal', 'Tórax PA', True, False, 'Quedaron puestos la ropa y lo que había en los bolsillos: monedas, llaves, un alfiler de gancho, broches y un colgante en el cuello.'),
+    ('real-torax-saturada', 'quemada', 'rx-torax-pa-normal', 'Tórax AP portátil', True, False, 'El pulmón derecho quedó negro y sin trama: el detector se saturó por sobreexposición y esa zona no se puede valorar.'),
+    ('real-torax-rotada', 'rotacion', 'rx-torax-pa-normal', 'Tórax PA', False, True, 'La apófisis espinosa no queda centrada entre los extremos internos de las clavículas. Además está poco inspirada y con ruido: el corazón y el botón aórtico parecen más grandes de lo que son. Las anotaciones del autor están en inglés.'),
+    ('real-torax-inspiracion', 'inspiracion', 'rx-torax-pa-normal', 'Tórax AP sentado', False, True, 'Con tan poco aire, los hilios parecen agrandados y los vasos amontonados en las bases simulan opacidades. Las anotaciones del autor están en inglés.'),
+    ('real-torax-lat-sabanas', 'artefacto', 'rx-torax-lat-normal', 'Tórax lateral', False, True, 'Los pliegues de la sábana, debajo del paciente, dibujan líneas que simulan opacidades reticulares del pulmón (flecha).'),
+]
+REAL_META = [
+    ('real-torax-inspiracion', 'Apparent enlargement of hilum and air space opacities at lung bases due to under inspiration.jpg', 'Cerevisae', 'CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0', 'https://commons.wikimedia.org/wiki/File:Apparent_enlargement_of_hilum_and_air_space_opacities_at_lung_bases_due_to_under_inspiration.jpg'),
+    ('real-torax-lat-sabanas', 'Bed sheets artifact on lateral chest radiograph.jpg', 'Mikael Häggström', 'CC0', 'https://creativecommons.org/publicdomain/zero/1.0/deed.en', 'https://commons.wikimedia.org/wiki/File:Bed_sheets_artifact_on_lateral_chest_radiograph.jpg'),
+    ('real-torax-collar', 'Chest X-ray 1300274 cr.jpg', 'Nevit Dilmen', 'CC BY-SA 3.0', 'https://creativecommons.org/licenses/by-sa/3.0', 'https://commons.wikimedia.org/wiki/File:Chest_X-ray_1300274_cr.jpg'),
+    ('real-torax-saturada', 'Image saturation due to overexposure on chest X-ray.jpg', 'Cerevisae', 'CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0', 'https://commons.wikimedia.org/wiki/File:Image_saturation_due_to_overexposure_on_chest_X-ray.jpg'),
+    ('real-torax-broches', 'Medical X-Ray imaging APN02 nevit.jpg', 'Nevit Dilmen', 'CC BY-SA 3.0', 'https://creativecommons.org/licenses/by-sa/3.0', 'https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_APN02_nevit.jpg'),
+    ('real-torax-bolsillos', 'Medical X-Ray imaging BDH02 nevit.jpg', 'Nevit Dilmen', 'CC BY-SA 3.0', 'https://creativecommons.org/licenses/by-sa/3.0', 'https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_BDH02_nevit.jpg'),
+    ('real-torax-corpino-abdomen', 'Medical X-Ray imaging PCN06 nevit.jpg', 'Nevit Dilmen', 'CC BY-SA 3.0', 'https://creativecommons.org/licenses/by-sa/3.0', 'https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_PCN06_nevit.jpg'),
+    ('real-torax-corpino', 'Medical X-Ray imaging PDL06 nevit.jpg', 'Nevit Dilmen', 'CC BY-SA 3.0', 'https://creativecommons.org/licenses/by-sa/3.0', 'https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_PDL06_nevit.jpg'),
+    ('real-torax-cadena', 'Medical X-Ray imaging PTD06 nevit.jpg', 'Nevit Dilmen', 'CC BY-SA 3.0', 'https://creativecommons.org/licenses/by-sa/3.0', 'https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_PTD06_nevit.jpg'),
+    ('real-torax-rotada', 'Normal chest radiograph which is under-inspired and is rotated.jpg', 'Cerevisae', 'CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0', 'https://commons.wikimedia.org/wiki/File:Normal_chest_radiograph_which_is_under-inspired_and_is_rotated.jpg'),
 ]
 
 GOOD = {
@@ -232,7 +265,7 @@ def main():
         f.unlink()
     cat_path = WEB / 'content' / 'images.json'
     cat = json.loads(cat_path.read_text(encoding='utf-8'))
-    cat['images'] = [i for i in cat['images'] if not i['id'].startswith('cal-')]
+    cat['images'] = [i for i in cat['images'] if not i['id'].startswith(('cal-', 'real-'))]
     by = {i['id']: i for i in cat['images']}
     names = {d[0]: d[1] for d in DEFECTS}
     items = []
@@ -254,6 +287,21 @@ def main():
             'title': src['title'], 'author': f"{src['author']} (imagen original); defecto simulado para Placa",
             'license': src['license'], 'licenseUrl': src.get('licenseUrl'), 'source': src['source']})
         items.append({'id': iid, 'base': base, 'part': part, 'ok': False, 'defect': defect, 'text': text})
+    rmeta = {m[0]: m for m in REAL_META}
+    for iid, defect, base, part, quiz, annotated, text in REAL:
+        assert defect in names and base in by and iid in rmeta, iid
+        _, title, author, lic, lic_url, source = rmeta[iid]
+        w, h = Image.open(WEB / 'img' / 'real' / f'{iid}.jpg').size
+        cat['images'].append({
+            'id': iid, 'file': f'img/real/{iid}.jpg', 'w': w, 'h': h, 'modality': 'rx',
+            'region': by[base]['region'], 'normal': False, 'qc': True, 'real': True, 'annotated': annotated,
+            'finding': f'{part}: {names[defect].lower()}. Radiografía real. {text}',
+            'title': title, 'author': author + ' (reducida y en escala de grises para Placa)',
+            'license': lic, 'licenseUrl': lic_url, 'source': source})
+        it = {'id': iid, 'base': base, 'part': part, 'ok': False, 'defect': defect, 'real': True, 'text': 'Radiografía real. ' + text}
+        if not quiz:
+            it['quiz'] = False
+        items.append(it)
     cat_path.write_text(json.dumps(cat, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     doc = {'defects': [{'id': a, 'name': b, 'what': c, 'fix': d} for a, b, c, d in DEFECTS], 'items': items}
     (WEB / 'content' / 'calidad.json').write_text(json.dumps(doc, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')

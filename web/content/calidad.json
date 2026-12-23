@@ -41,6 +41,18 @@
    "name": "Corte de grilla",
    "what": "Un lado de la imagen pierde densidad y contraste de forma progresiva. La grilla absorbió parte del haz primario porque el tubo estaba descentrado, angulado contra las láminas o fuera de la distancia focal.",
    "fix": "Se repite alineando el rayo central con el centro de la grilla, sin angular en contra de las láminas y a la distancia que indica la grilla."
+  },
+  {
+   "id": "rotacion",
+   "name": "Rotación del paciente",
+   "what": "El paciente quedó girado respecto del receptor. En el tórax, las apófisis espinosas dejan de estar a la misma distancia de los extremos internos de las dos clavículas. La rotación deforma la silueta del corazón y del mediastino y hace que un pulmón se vea más oscuro que el otro.",
+   "fix": "Se repite con los dos hombros y las dos caderas apoyados por igual contra el receptor. Antes de disparar, mirá al paciente desde atrás y comprobá que el plano coronal quede paralelo al detector."
+  },
+  {
+   "id": "inspiracion",
+   "name": "Inspiración insuficiente",
+   "what": "La placa se tomó sin una inspiración profunda. Se cuentan menos de nueve o diez arcos costales posteriores por encima del diafragma, el corazón parece más grande y los vasos se amontonan en las bases y simulan opacidades.",
+   "fix": "Se repite en inspiración máxima sostenida. Explicá la maniobra, ensayala una vez y disparás al final de la segunda inspiración profunda."
   }
  ],
  "items": [
@@ -365,6 +377,99 @@
    "ok": false,
    "defect": "quemada",
    "text": "Las partes blandas quedaron negras: no se pueden ver las almohadillas grasas, que son el signo indirecto de fractura."
+  },
+  {
+   "id": "real-torax-collar",
+   "base": "rx-torax-pa-normal",
+   "part": "Tórax PA",
+   "ok": false,
+   "defect": "artefacto",
+   "real": true,
+   "text": "Radiografía real. Un collar grande quedó dentro del campo y tapa los vértices pulmonares y las clavículas."
+  },
+  {
+   "id": "real-torax-cadena",
+   "base": "rx-torax-pa-normal",
+   "part": "Tórax PA",
+   "ok": false,
+   "defect": "artefacto",
+   "real": true,
+   "text": "Radiografía real. Una cadena fina cruza los vértices y la parte alta del mediastino."
+  },
+  {
+   "id": "real-torax-corpino",
+   "base": "rx-torax-pa-normal",
+   "part": "Tórax PA",
+   "ok": false,
+   "defect": "artefacto",
+   "real": true,
+   "text": "Radiografía real. Los aros metálicos y el broche del corpiño se proyectan sobre las bases pulmonares."
+  },
+  {
+   "id": "real-torax-corpino-abdomen",
+   "base": "rx-torax-pa-normal",
+   "part": "Tórax y abdomen",
+   "ok": false,
+   "defect": "artefacto",
+   "real": true,
+   "text": "Radiografía real. Los aros, los reguladores y los ganchos del corpiño se superponen a las bases pulmonares y al abdomen superior."
+  },
+  {
+   "id": "real-torax-broches",
+   "base": "rx-torax-pa-normal",
+   "part": "Tórax PA",
+   "ok": false,
+   "defect": "artefacto",
+   "real": true,
+   "text": "Radiografía real. Cuatro broches metálicos de la ropa se proyectan sobre las bases: pueden confundirse con nódulos calcificados."
+  },
+  {
+   "id": "real-torax-bolsillos",
+   "base": "rx-torax-pa-normal",
+   "part": "Tórax PA",
+   "ok": false,
+   "defect": "artefacto",
+   "real": true,
+   "text": "Radiografía real. Quedaron puestos la ropa y lo que había en los bolsillos: monedas, llaves, un alfiler de gancho, broches y un colgante en el cuello."
+  },
+  {
+   "id": "real-torax-saturada",
+   "base": "rx-torax-pa-normal",
+   "part": "Tórax AP portátil",
+   "ok": false,
+   "defect": "quemada",
+   "real": true,
+   "text": "Radiografía real. El pulmón derecho quedó negro y sin trama: el detector se saturó por sobreexposición y esa zona no se puede valorar."
+  },
+  {
+   "id": "real-torax-rotada",
+   "base": "rx-torax-pa-normal",
+   "part": "Tórax PA",
+   "ok": false,
+   "defect": "rotacion",
+   "real": true,
+   "text": "Radiografía real. La apófisis espinosa no queda centrada entre los extremos internos de las clavículas. Además está poco inspirada y con ruido: el corazón y el botón aórtico parecen más grandes de lo que son. Las anotaciones del autor están en inglés.",
+   "quiz": false
+  },
+  {
+   "id": "real-torax-inspiracion",
+   "base": "rx-torax-pa-normal",
+   "part": "Tórax AP sentado",
+   "ok": false,
+   "defect": "inspiracion",
+   "real": true,
+   "text": "Radiografía real. Con tan poco aire, los hilios parecen agrandados y los vasos amontonados en las bases simulan opacidades. Las anotaciones del autor están en inglés.",
+   "quiz": false
+  },
+  {
+   "id": "real-torax-lat-sabanas",
+   "base": "rx-torax-lat-normal",
+   "part": "Tórax lateral",
+   "ok": false,
+   "defect": "artefacto",
+   "real": true,
+   "text": "Radiografía real. Los pliegues de la sábana, debajo del paciente, dibujan líneas que simulan opacidades reticulares del pulmón (flecha).",
+   "quiz": false
   }
  ]
 }

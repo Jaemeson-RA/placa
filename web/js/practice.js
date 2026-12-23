@@ -192,18 +192,18 @@ export async function qualityHub({ setTop, page, head }) {
   setTop('Control de calidad', true);
   const [d] = await Promise.all([data('calidad'), images()]);
   if (!d) return page('<p class="empty">Este entrenamiento todavía no está disponible.</p>');
-  const seen = d.items.filter(i => i.id in S.cal).length, ok = d.items.filter(i => S.cal[i.id]).length;
+  const qi = d.items.filter(i => i.quiz !== false), seen = qi.filter(i => i.id in S.cal).length, ok = qi.filter(i => S.cal[i.id]).length;
   page(`${head('Entrenamiento', 'Control de calidad', 'Antes de enviar una radiografía hay que decidir si sirve. Mirá los ejemplos y después practicá: ¿la aceptás o la repetís?')}
     <section class="sec"><a class="btn block" href="#/practica/calidad/quiz">Empezar: 10 radiografías ${ic('arrow-right')}</a>
-      <p class="tiny muted" style="margin-top:8px;text-align:center">${seen ? `${ok} de ${d.items.length} radiografías bien evaluadas` : `${d.items.length} radiografías: ${d.items.filter(i => i.ok).length} bien hechas y ${d.items.filter(i => !i.ok).length} con defecto`}</p></section>
+      <p class="tiny muted" style="margin-top:8px;text-align:center">${seen ? `${ok} de ${qi.length} radiografías bien evaluadas` : `${qi.length} radiografías: ${qi.filter(i => i.ok).length} bien hechas y ${qi.filter(i => !i.ok).length} con defecto`}</p></section>
     <section class="sec"><div class="sec-h"><h3 class="h-md">Ejemplos: bien y mal</h3><span class="tiny muted">${d.defects.length} defectos</span></div>
-      ${d.defects.map((f, n) => { const l = d.items.filter(i => i.defect === f.id); const e = l[0];
-        return acc(f.name, `<div class="grid c2">${pic(e.base, 'Bien hecha')}${pic(e.id, 'Con defecto')}</div>
+      ${d.defects.map((f, n) => { const l = d.items.filter(i => i.defect === f.id).sort((a, b) => (b.real ? 1 : 0) - (a.real ? 1 : 0)); const e = l[0];
+        return acc(f.name, `<div class="grid c2">${pic(e.base, 'Bien hecha')}${pic(e.id, e.real ? 'Con defecto (real)' : 'Con defecto')}</div>
           <p class="small" style="margin-top:10px;line-height:1.5">${esc(f.what)}</p>
           <p class="small" style="margin-top:8px;line-height:1.5"><b>Cómo se corrige.</b> ${esc(f.fix)}</p>
-          ${l.length > 1 ? `<p class="eyebrow" style="margin:12px 0 6px">Más ejemplos</p><div class="grid" style="grid-template-columns:repeat(3,1fr)">${l.slice(1, 4).map(i => pic(i.id, i.part)).join('')}</div>` : ''}`, n === 0); }).join('')}
+          ${l.length > 1 ? `<p class="eyebrow" style="margin:12px 0 6px">Más ejemplos</p><div class="grid" style="grid-template-columns:repeat(3,1fr)">${l.slice(1, 7).map(i => pic(i.id, i.part + (i.real ? ' (real)' : ''))).join('')}</div>` : ''}`, n === 0); }).join('')}
     </section>
-    <section class="sec"><p class="small muted" style="line-height:1.5">Los defectos están simulados digitalmente sobre radiografías reales normales. La rotación, la inspiración insuficiente y otros errores de posicionamiento no se pueden simular: están en los casos prácticos de técnica.</p></section>`);
+    <section class="sec"><p class="small muted" style="line-height:1.5">Los ejemplos marcados como reales son radiografías auténticas de Wikimedia Commons: objetos olvidados, sobreexposición, rotación e inspiración insuficiente. En los demás, el defecto está simulado digitalmente sobre una radiografía real normal. Los autores figuran en <a href="#/mas/creditos">Créditos</a>.</p></section>`);
 }
 
 export async function qualityQuiz({ setTop, page }) {
@@ -212,7 +212,7 @@ export async function qualityQuiz({ setTop, page }) {
   if (!d) return page('<p class="empty">Este entrenamiento todavía no está disponible.</p>');
   const def = Object.fromEntries(d.defects.map(f => [f.id, f]));
   // primero las que nunca vio o falló; 4 bien hechas y 6 con defecto
-  const pick = (ok, n) => shuffle(d.items.filter(i => i.ok === ok)).sort((a, b) => (S.cal[a.id] ? 1 : 0) - (S.cal[b.id] ? 1 : 0)).slice(0, n);
+  const pick = (ok, n) => shuffle(d.items.filter(i => i.ok === ok && i.quiz !== false)).sort((a, b) => (S.cal[a.id] ? 1 : 0) - (S.cal[b.id] ? 1 : 0)).slice(0, n);
   const set = shuffle([...pick(true, 4), ...pick(false, 6)]);
   let k = 0, okN = 0; const marks = [];
   const finish = (it, good, html, box = '#fb') => {
