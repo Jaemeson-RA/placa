@@ -35,6 +35,10 @@
   {
    "id": "paciente",
    "name": "Paciente y quirófano"
+  },
+  {
+   "id": "mamografia",
+   "name": "Mamografía"
   }
  ],
  "questions": [
@@ -2515,6 +2519,566 @@
    ],
    "answer": 2,
    "explain": "La justificación es médica: cuando la vida de la madre está en juego, el estudio se hace. A la técnica le toca optimizar: una sola fase si alcanza, rango ajustado y protocolo de baja dosis."
+  },
+  {
+   "id": "mam-001",
+   "topic": "mamografia",
+   "level": 1,
+   "q": "¿Cuáles son las dos proyecciones básicas de cada mama en una mamografía de tamizaje?",
+   "options": [
+    "Craneocaudal y lateral estricta a 90° (mediolateral)",
+    "Mediolateral oblicua y craneocaudal exagerada lateral",
+    "Craneocaudal y mediolateral oblicua",
+    "Lateromedial a 90° y proyección de cola axilar"
+   ],
+   "answer": 2,
+   "explain": "El tamizaje estándar son cuatro imágenes: CC y MLO de cada mama. La MLO es la que más tejido muestra y la CC la complementa con el tejido medial."
+  },
+  {
+   "id": "mam-002",
+   "topic": "mamografia",
+   "level": 2,
+   "q": "Paciente alta y delgada, de tórax largo. ¿Qué angulación del brazo es la más probable para la MLO?",
+   "options": [
+    "Entre 50° y 60°",
+    "Entre 30° y 40°, como en pacientes bajas y robustas",
+    "90°, para que el haz quede horizontal",
+    "0°, igual que en la craneocaudal"
+   ],
+   "answer": 0,
+   "explain": "El ángulo sigue al músculo pectoral: más vertical (50° a 60°) en pacientes altas y delgadas, más horizontal (30° a 40°) en bajas y robustas. Los valores son orientativos; se mira el pectoral de cada paciente."
+  },
+  {
+   "id": "mam-003",
+   "topic": "mamografia",
+   "level": 2,
+   "q": "En la MLO, ¿con qué estructura tiene que quedar paralelo el plano del detector?",
+   "options": [
+    "Con el esternón, para incluir todo el tejido medial",
+    "Con la clavícula, para no cortar la región superior",
+    "Con el pliegue inframamario, para que quede abierto",
+    "Con el músculo pectoral mayor"
+   ],
+   "answer": 3,
+   "explain": "Con el detector paralelo a las fibras del pectoral, el músculo relajado deja llevar hacia adelante el máximo de tejido. Por eso el ángulo cambia con el biotipo."
+  },
+  {
+   "id": "mam-004",
+   "topic": "mamografia",
+   "level": 1,
+   "q": "En una MLO bien posicionada, ¿hasta dónde debe verse el músculo pectoral?",
+   "options": [
+    "Alcanza con que asome apenas en la esquina superior de la imagen",
+    "Hasta la altura del pezón o por debajo",
+    "No debe verse: indica que la paciente está rotada",
+    "Solo hasta el tercio superior de la mama, sin pasar la axila"
+   ],
+   "answer": 1,
+   "explain": "El pectoral tiene que llegar a la línea pectoral-pezón o más abajo, ancho arriba y con borde anterior recto o convexo. Es la garantía de que entró el tejido posterior."
+  },
+  {
+   "id": "mam-005",
+   "topic": "mamografia",
+   "level": 2,
+   "q": "La regla del centímetro compara la línea pectoral-pezón entre la CC y la MLO. ¿Qué establece?",
+   "options": [
+    "Que el pezón debe quedar a 1 cm del borde del detector en ambas proyecciones",
+    "Que la medida en la CC no debe ser más de 1 cm menor que en la MLO",
+    "Que el espesor comprimido no puede variar más de 1 cm entre ambas mamas",
+    "Que el pectoral debe medir al menos 1 cm de ancho en la CC"
+   ],
+   "answer": 1,
+   "explain": "Si la línea de la CC es más de 1 cm más corta que la de la MLO, a la CC le falta tejido posterior. Casi siempre se corrige elevando mejor el pliegue inframamario."
+  },
+  {
+   "id": "mam-006",
+   "topic": "mamografia",
+   "level": 2,
+   "q": "¿A qué altura colocás el bucky para la craneocaudal?",
+   "options": [
+    "A la altura del pezón con la mama colgando libremente",
+    "A la altura del apéndice xifoides en todas las pacientes",
+    "Dos centímetros por debajo del pliegue inframamario en reposo",
+    "A la del pliegue inframamario elevado"
+   ],
+   "answer": 3,
+   "explain": "Primero se eleva la mama hasta donde llega con naturalidad el pliegue inframamario y después se sube el bucky a ese nivel. Así entra el tejido posterior sin perder el superior."
+  },
+  {
+   "id": "mam-007",
+   "topic": "mamografia",
+   "level": 2,
+   "q": "En la CC se ve una lesión en el borde externo, cortada por el límite de la imagen. ¿Qué proyección complementaria corresponde?",
+   "options": [
+    "CC exagerada lateral (XCCL)",
+    "Proyección de escote (CV), que muestra el tejido medial",
+    "Caudocraneal (FB), que acerca las lesiones superiores al detector",
+    "Lateromedial a 90° (LM), para lesiones del sector interno"
+   ],
+   "answer": 0,
+   "explain": "La XCCL rota a la paciente para apoyar sobre el detector el tejido lateral y posterior, incluida la cola axilar. Se agrega a la CC, no la reemplaza."
+  },
+  {
+   "id": "mam-008",
+   "topic": "mamografia",
+   "level": 2,
+   "q": "¿Qué proyección muestra el tejido posteromedial de ambas mamas en la misma imagen?",
+   "options": [
+    "La CC exagerada lateral, con la paciente rotada hacia afuera",
+    "La proyección axilar o de cola axilar",
+    "La proyección de escote (cleavage, CV)",
+    "La tangencial con marcador metálico en la piel"
+   ],
+   "answer": 2,
+   "explain": "En la proyección de escote se apoyan las dos mamas y se centra en el espacio entre ellas. Hay que cuidar que la celda del exposímetro quede bajo tejido mamario o usar técnica manual."
+  },
+  {
+   "id": "mam-009",
+   "topic": "mamografia",
+   "level": 3,
+   "q": "Una lesión se ve más alta en el perfil a 90° que en la MLO. ¿Dónde está?",
+   "options": [
+    "En el sector medial (interno)",
+    "En el sector lateral (externo), porque lo externo sube",
+    "En la región retroareolar, que no cambia de altura",
+    "No se puede saber sin una ecografía complementaria"
+   ],
+   "answer": 0,
+   "explain": "Regla de triangulación: al pasar de la MLO al perfil estricto, las lesiones mediales suben y las laterales bajan. Las centrales casi no cambian de altura."
+  },
+  {
+   "id": "mam-010",
+   "topic": "mamografia",
+   "level": 2,
+   "q": "¿Qué técnica se usa para caracterizar un grupo de microcalcificaciones?",
+   "options": [
+    "Compresión localizada con foco grueso y rejilla, sin separar la mama del detector",
+    "Proyección rolada con foco de 0,3 mm y máxima compresión",
+    "Magnificación con foco de 0,1 mm, sin rejilla",
+    "Craneocaudal exagerada con el doble de mAs"
+   ],
+   "answer": 2,
+   "explain": "La magnificación con foco fino muestra la forma y la distribución de las calcificaciones. La rejilla se retira porque la separación de aire ya reduce la radiación dispersa."
+  },
+  {
+   "id": "mam-011",
+   "topic": "mamografia",
+   "level": 2,
+   "q": "¿En qué consiste la maniobra de Eklund?",
+   "options": [
+    "En comprimir el implante al máximo para adelgazarlo y ver a través de él",
+    "En desplazar el implante hacia atrás y traer el tejido hacia adelante",
+    "En rotar a la paciente 90° para proyectar el implante fuera del campo",
+    "En angular el tubo 30° hacia caudal para separar el implante del pectoral"
+   ],
+   "answer": 1,
+   "explain": "El implante se empuja hacia atrás y arriba, contra la pared torácica, y se comprime solo el tejido mamario. Así el tejido anterior se ve sin el implante superpuesto."
+  },
+  {
+   "id": "mam-012",
+   "topic": "mamografia",
+   "level": 3,
+   "q": "Paciente con cifosis marcada que no logra acercar el tórax para la CC. ¿Qué alternativa es válida?",
+   "options": [
+    "Repetir la CC con mayor compresión hasta que entre el tejido",
+    "Reemplazarla por una magnificación craneocaudal sin rejilla",
+    "Hacer solo la MLO y dar el estudio por completo",
+    "La proyección caudocraneal (FB)"
+   ],
+   "answer": 3,
+   "explain": "En la caudocraneal el tubo queda abajo y el detector arriba, lo que permite estudiar a pacientes que no pueden acercarse al bucky. Hay que dejar anotado el cambio de proyección."
+  },
+  {
+   "id": "mam-013",
+   "topic": "mamografia",
+   "level": 3,
+   "q": "¿Para qué sirven las proyecciones roladas (RL y RM)?",
+   "options": [
+    "Para incluir la cola axilar y el tejido lateral profundo cuando la MLO habitual los deja afuera",
+    "Para reducir la dosis glandular en mamas de gran espesor comprimido",
+    "Para estudiar la piel en tangencial con un marcador radiopaco",
+    "Para separar tejido superpuesto y ubicar una lesión vista solo en CC"
+   ],
+   "answer": 3,
+   "explain": "Al rodar la mitad superior de la mama hacia un lado, una lesión real se desplaza y una superposición se deshace. El sentido del desplazamiento indica si está en la mitad superior o en la inferior."
+  },
+  {
+   "id": "mam-014",
+   "topic": "mamografia",
+   "level": 3,
+   "q": "Se sospecha que unas calcificaciones están en la piel. ¿Qué proyección lo confirma?",
+   "options": [
+    "Lateromedial a 90° con compresión máxima y sin marcador",
+    "Tangencial, con marcador sobre la zona",
+    "Craneocaudal exagerada medial con la paciente rotada",
+    "Proyección de escote con técnica manual"
+   ],
+   "answer": 1,
+   "explain": "Con el haz rasante a la piel en el punto marcado, las calcificaciones dérmicas quedan proyectadas dentro de la línea cutánea. Eso confirma un hallazgo benigno."
+  },
+  {
+   "id": "mam-015",
+   "topic": "mamografia",
+   "level": 3,
+   "q": "Hay que ver en perfil estricto una lesión del cuadrante interno. ¿Qué lateral conviene?",
+   "options": [
+    "Mediolateral (ML), porque el haz entra por el lado de la lesión",
+    "Cualquiera de las dos: la distancia al detector no influye en la nitidez",
+    "Lateromedial (LM): la lesión queda cerca del detector",
+    "Ninguna: el perfil estricto no muestra el sector interno"
+   ],
+   "answer": 2,
+   "explain": "La lesión va del lado del detector, para reducir la borrosidad geométrica. En la LM el detector se apoya en el esternón, junto al tejido medial."
+  },
+  {
+   "id": "mam-016",
+   "topic": "mamografia",
+   "level": 2,
+   "q": "En la MLO, ¿para qué se sostiene la mama «arriba y afuera» mientras baja la paleta?",
+   "options": [
+    "Para abrir el pliegue inframamario y evitar que la mama caiga",
+    "Para que el pezón quede superpuesto al tejido y no se confunda con un nódulo",
+    "Para reducir el espesor del músculo pectoral dentro de la imagen",
+    "Para que la celda del exposímetro quede debajo del tejido adiposo"
+   ],
+   "answer": 0,
+   "explain": "Elevar la mama y alejarla de la pared torácica despliega el tejido, abre el pliegue inframamario y evita la mama caída, donde las estructuras se superponen."
+  },
+  {
+   "id": "mam-017",
+   "topic": "mamografia",
+   "level": 1,
+   "q": "¿Por qué la mamografía usa kilovoltajes bajos, del orden de 25 a 32 kV?",
+   "options": [
+    "Porque así la radiación dispersa desaparece y no hace falta rejilla",
+    "Porque el tubo de mamografía no soporta tensiones mayores sin dañarse",
+    "Para aumentar el contraste entre tejidos blandos",
+    "Para acortar el tiempo de exposición y evitar el movimiento"
+   ],
+   "answer": 2,
+   "explain": "A baja energía predomina el efecto fotoeléctrico, que depende de la composición del tejido. Así se distinguen estructuras de densidad muy parecida, como glándula, grasa y tumor."
+  },
+  {
+   "id": "mam-018",
+   "topic": "mamografia",
+   "level": 2,
+   "q": "¿Cómo se orienta el tubo para aprovechar el efecto talón?",
+   "options": [
+    "Cátodo hacia la pared torácica",
+    "Ánodo hacia la pared torácica y cátodo hacia el pezón",
+    "Cátodo hacia el lado axilar en la MLO y hacia el medial en la CC",
+    "Es indistinto: en mamografía el efecto talón no existe"
+   ],
+   "answer": 0,
+   "explain": "El haz es más intenso del lado del cátodo. Se lo ubica hacia la pared torácica, donde la mama es más gruesa, y el ánodo hacia el pezón."
+  },
+  {
+   "id": "mam-019",
+   "topic": "mamografia",
+   "level": 3,
+   "q": "¿Qué función cumple el filtro de molibdeno o de rodio en el haz?",
+   "options": [
+    "Endurece el haz todo lo posible para atravesar mamas densas",
+    "Elimina la radiación dispersa antes de que llegue al detector",
+    "Aumenta el número de fotones de baja energía para mejorar el contraste",
+    "Recorta las energías muy bajas y las superiores a su borde K"
+   ],
+   "answer": 3,
+   "explain": "El filtro quita los fotones muy blandos, que solo darían dosis en piel, y atenúa con fuerza los que superan su borde K. Queda una banda de energía útil para el contraste."
+  },
+  {
+   "id": "mam-020",
+   "topic": "mamografia",
+   "level": 2,
+   "q": "En la magnificación, ¿por qué se retira la rejilla?",
+   "options": [
+    "Porque con foco fino no se produce radiación dispersa en la mama",
+    "Porque la separación de aire ya reduce la dispersa",
+    "Porque la rejilla no entra debajo de la plataforma de magnificación",
+    "Porque así se puede usar el foco grueso con menos tiempo de exposición"
+   ],
+   "answer": 1,
+   "explain": "Al separar la mama del detector, gran parte de la radiación dispersa se abre y no lo alcanza. Mantener la rejilla solo sumaría dosis y tiempo de exposición."
+  },
+  {
+   "id": "mam-021",
+   "topic": "mamografia",
+   "level": 1,
+   "q": "¿Cuál de estos NO es un efecto de la compresión?",
+   "options": [
+    "Reduce la dosis glandular al disminuir el espesor",
+    "Aumenta la radiación dispersa",
+    "Disminuye la borrosidad por movimiento al inmovilizar la mama",
+    "Separa estructuras superpuestas y uniforma el espesor"
+   ],
+   "answer": 1,
+   "explain": "Al reducir el espesor, la compresión disminuye la radiación dispersa y mejora el contraste. Además baja la dosis, inmoviliza y separa el tejido."
+  },
+  {
+   "id": "mam-022",
+   "topic": "mamografia",
+   "level": 2,
+   "q": "¿Dónde debe quedar la celda del control automático de exposición?",
+   "options": [
+    "Debajo del músculo pectoral, que es la estructura más gruesa",
+    "Siempre en la posición más cercana a la pared torácica",
+    "Debajo del tejido adiposo, para no sobreexponer la imagen",
+    "Debajo del tejido glandular más denso"
+   ],
+   "answer": 3,
+   "explain": "Si la celda queda bajo grasa, la exposición se corta antes y el tejido denso sale subexpuesto y con ruido. Muchos equipos digitales buscan solos la zona más densa."
+  },
+  {
+   "id": "mam-023",
+   "topic": "mamografia",
+   "level": 2,
+   "q": "¿Cuál es la ventaja principal de la tomosíntesis (DBT) frente a la mamografía 2D?",
+   "options": [
+    "Reduce la superposición de tejidos",
+    "Elimina la necesidad de comprimir la mama durante el estudio",
+    "No usa radiación ionizante, a diferencia de la mamografía digital",
+    "Reemplaza a la biopsia cuando la lesión es sospechosa"
+   ],
+   "answer": 0,
+   "explain": "El tubo recorre un arco y se reconstruyen cortes finos, lo que separa estructuras que en la 2D se superponen. La compresión y el posicionamiento son los mismos."
+  },
+  {
+   "id": "mam-024",
+   "topic": "mamografia",
+   "level": 3,
+   "q": "Según el criterio ACR/MQSA, ¿cuál es el límite de dosis glandular media por proyección, medido con el fantoma estándar?",
+   "options": [
+    "1 mGy",
+    "10 mGy",
+    "3 mGy",
+    "0,3 mGy"
+   ],
+   "answer": 2,
+   "explain": "El límite es 3 mGy por proyección para el fantoma que simula una mama comprimida de 4,2 cm con 50 % de tejido glandular. Es un límite de control de calidad del equipo, no un tope por paciente."
+  },
+  {
+   "id": "mam-025",
+   "topic": "mamografia",
+   "level": 1,
+   "q": "¿Qué significan las siglas PGMI?",
+   "options": [
+    "Perfecta, Buena, Moderada, Inadecuada",
+    "Posición, Geometría, Movimiento, Identificación",
+    "Pectoral, Glándula, Mamila, Inframamario",
+    "Proyección, Grilla, Magnificación, Incidencia"
+   ],
+   "answer": 0,
+   "explain": "Es un sistema de auditoría de la calidad de posicionamiento: Perfect, Good, Moderate, Inadequate. Una imagen inadecuada obliga a repetir."
+  },
+  {
+   "id": "mam-026",
+   "topic": "mamografia",
+   "level": 1,
+   "q": "En las dos MLO aparecen puntos blancos finos sobre la región axilar. ¿Qué pensás primero y qué hacés?",
+   "options": [
+    "Calcificaciones ganglionares: avisás al médico y no repetís",
+    "Píxeles muertos del detector: llamás al servicio técnico y seguís con la próxima paciente",
+    "Desodorante o talco: limpiás la piel y repetís",
+    "Artefacto de rejilla: repetís con más kV"
+   ],
+   "answer": 2,
+   "explain": "Los desodorantes y talcos tienen partículas radiopacas que simulan microcalcificaciones. Se limpia la piel y se repite; si persisten, se avisa al médico."
+  },
+  {
+   "id": "mam-027",
+   "topic": "mamografia",
+   "level": 2,
+   "q": "MLO con la mama caída y el pliegue inframamario cerrado. ¿Cuál es la causa más probable?",
+   "options": [
+    "La angulación del brazo fue excesiva para el biotipo de la paciente",
+    "No se sostuvo la mama arriba y afuera al comprimir",
+    "La celda del exposímetro quedó debajo del tejido adiposo",
+    "La paciente respiró durante la exposición y la imagen salió movida"
+   ],
+   "answer": 1,
+   "explain": "Si la mano se retira antes de que la paleta fije el tejido, la mama cae y el pliegue se cierra. Hay que sostener hasta el final y traccionar el abdomen hacia abajo."
+  },
+  {
+   "id": "mam-028",
+   "topic": "mamografia",
+   "level": 2,
+   "q": "Borrosidad en la mitad inferior de la MLO, con trabéculas poco definidas. ¿Qué la explica mejor?",
+   "options": [
+    "Polvo sobre la superficie del detector o de la paleta",
+    "Un kV demasiado bajo para el espesor de la mama",
+    "Retención de la imagen anterior en el detector",
+    "Movimiento por compresión insuficiente"
+   ],
+   "answer": 3,
+   "explain": "Cuando la paleta apoya sobre un pectoral grueso, la parte inferior de la mama queda poco comprimida y se mueve. Es la localización típica de la borrosidad por movimiento."
+  },
+  {
+   "id": "mam-029",
+   "topic": "mamografia",
+   "level": 3,
+   "q": "No conseguís el pezón de perfil sin perder tejido posterior. ¿Qué hacés?",
+   "options": [
+    "Priorizás el pezón de perfil, aunque se pierda tejido posterior",
+    "Repetís la proyección hasta lograr las dos cosas, las veces que haga falta",
+    "Lo dejás así y no agregás nada: el pezón nunca se confunde con una lesión",
+    "Priorizás el tejido y sumás una imagen con el pezón de perfil"
+   ],
+   "answer": 3,
+   "explain": "Nunca se sacrifica tejido mamario por el perfil del pezón. Si hace falta, se agrega una imagen anterior con el pezón de perfil o se lo señala con un marcador."
+  },
+  {
+   "id": "mam-030",
+   "topic": "mamografia",
+   "level": 3,
+   "q": "En la imagen aparece, tenue, la silueta de la mama estudiada antes. ¿Cómo se llama el artefacto?",
+   "options": [
+    "Artefacto de rejilla por movimiento incompleto de la grilla",
+    "Imagen fantasma (ghosting)",
+    "Línea muerta del detector",
+    "Pliegue cutáneo por arrastre de la paleta"
+   ],
+   "answer": 1,
+   "explain": "Es la retención de señal de la exposición anterior en el detector. Se previene respetando el tiempo entre exposiciones; si persiste, hay que recalibrar."
+  },
+  {
+   "id": "mam-031",
+   "topic": "mamografia",
+   "level": 2,
+   "q": "Según el manual de control de calidad del ACR, ¿cada cuánto hace la técnica la imagen del fantoma?",
+   "options": [
+    "Una vez por año, junto con la visita del físico médico",
+    "Cada seis meses, junto con la prueba de fuerza de compresión",
+    "Semanalmente",
+    "Solo cuando el equipo se instala o se cambia el tubo"
+   ],
+   "answer": 2,
+   "explain": "La imagen del fantoma es semanal: se cuentan fibras, grupos de puntos y masas, y se compara con la línea de base. La frecuencia exacta puede variar según la norma local."
+  },
+  {
+   "id": "mam-032",
+   "topic": "mamografia",
+   "level": 2,
+   "q": "¿Qué indica una categoría BI-RADS 0?",
+   "options": [
+    "Estudio incompleto: faltan imágenes o comparar",
+    "Estudio normal, sin ningún hallazgo para describir en el informe",
+    "Hallazgo benigno que no requiere otro control que el habitual",
+    "Malignidad ya confirmada por biopsia antes del tratamiento"
+   ],
+   "answer": 0,
+   "explain": "BI-RADS 0 significa que hace falta completar con proyecciones adicionales, ecografía o estudios previos. El estudio normal es BI-RADS 1."
+  },
+  {
+   "id": "mam-033",
+   "topic": "mamografia",
+   "level": 2,
+   "q": "BI-RADS 3 es un hallazgo probablemente benigno. ¿Qué probabilidad de malignidad y qué conducta se le asocian?",
+   "options": [
+    "Entre 10 % y 50 %; biopsia percutánea",
+    "0 %; control habitual de tamizaje",
+    "Hasta 2 %; control a corto plazo",
+    "95 % o más; biopsia y tratamiento"
+   ],
+   "answer": 2,
+   "explain": "En BI-RADS 3 la probabilidad de malignidad es de hasta 2 % y se indica seguimiento a corto plazo, habitualmente a los 6 meses. A partir de la categoría 4 se indica biopsia."
+  },
+  {
+   "id": "mam-034",
+   "topic": "mamografia",
+   "level": 2,
+   "q": "¿Qué describe la categoría de densidad C del BI-RADS?",
+   "options": [
+    "Mama heterogéneamente densa",
+    "Mama casi totalmente adiposa, de lectura sencilla",
+    "Áreas dispersas de densidad fibroglandular",
+    "Mama extremadamente densa, con sensibilidad muy reducida"
+   ],
+   "answer": 0,
+   "explain": "A: casi totalmente adiposa. B: áreas dispersas de densidad fibroglandular. C: heterogéneamente densa, puede ocultar masas pequeñas. D: extremadamente densa."
+  },
+  {
+   "id": "mam-035",
+   "topic": "mamografia",
+   "level": 3,
+   "q": "¿Qué morfología de calcificaciones es la más sospechosa?",
+   "options": [
+    "Groseras en «pochoclo», típicas del fibroadenoma involucionado",
+    "Vasculares, en vías paralelas tipo «riel de tren»",
+    "Redondas y dispersas en ambas mamas",
+    "Lineales finas o ramificadas"
+   ],
+   "answer": 3,
+   "explain": "Las calcificaciones lineales finas o ramificadas dibujan el molde de un conducto y son las de mayor sospecha. Las otras tres son típicamente benignas."
+  },
+  {
+   "id": "mam-036",
+   "topic": "mamografia",
+   "level": 2,
+   "q": "¿Qué margen de una masa es el más sospechoso de malignidad?",
+   "options": [
+    "Circunscripto, bien definido en todo su contorno",
+    "Espiculado",
+    "Oscurecido por tejido glandular vecino",
+    "Microlobulado"
+   ],
+   "answer": 1,
+   "explain": "El margen espiculado, con líneas que irradian desde la masa, es el de mayor valor predictivo de malignidad. El circunscripto orienta a benignidad."
+  },
+  {
+   "id": "mam-037",
+   "topic": "mamografia",
+   "level": 2,
+   "q": "Paciente con implantes en ambas mamas, sin contractura. ¿Cuántas imágenes tiene el estudio estándar?",
+   "options": [
+    "Cuatro: CC y MLO de cada lado con el implante incluido",
+    "Ocho: cuatro con implante y cuatro con Eklund",
+    "Seis: las cuatro habituales más dos laterales a 90°",
+    "Dos: una MLO de cada lado con técnica manual"
+   ],
+   "answer": 1,
+   "explain": "Se hacen CC y MLO de cada mama con el implante incluido y se repiten con desplazamiento del implante. Las primeras muestran el tejido posterior; las segundas, el anterior bien comprimido."
+  },
+  {
+   "id": "mam-038",
+   "topic": "mamografia",
+   "level": 2,
+   "q": "Paciente con marcapasos en la región pectoral izquierda. ¿Qué cuidás al posicionar?",
+   "options": [
+    "Suspendés el estudio: el marcapasos contraindica la mamografía",
+    "Comprimís con más fuerza para desplazar el generador fuera del campo",
+    "Hacés solo las CC, porque la MLO siempre incluye el generador",
+    "No comprimir sobre el generador ni los cables"
+   ],
+   "answer": 3,
+   "explain": "La mamografía no daña el marcapasos, pero comprimir sobre el generador duele y puede lesionar la piel. Se incluye el tejido posible y se anota lo que no pudo verse."
+  },
+  {
+   "id": "mam-039",
+   "topic": "mamografia",
+   "level": 2,
+   "q": "Paciente en período de lactancia con indicación de mamografía. ¿Qué le pedís?",
+   "options": [
+    "Que amamante o se extraiga leche justo antes",
+    "Que suspenda la lactancia durante un mes antes de hacerse el estudio",
+    "Que no amamante durante las 48 horas posteriores por la radiación",
+    "Nada especial: la lactancia no modifica la densidad de la mama"
+   ],
+   "answer": 0,
+   "explain": "Con la mama vaciada disminuye la densidad y la compresión se tolera mejor. La mamografía no afecta la leche: puede seguir amamantando después."
+  },
+  {
+   "id": "mam-040",
+   "topic": "mamografia",
+   "level": 1,
+   "q": "En plena compresión la paciente dice que no aguanta y pide parar. ¿Qué hacés?",
+   "options": [
+    "Terminás la exposición igual, porque repetir implica más dosis",
+    "Le explicás que falta poco y seguís comprimiendo hasta la fuerza habitual",
+    "Liberás la compresión, explicás y reintentás si acepta",
+    "Das el estudio por terminado y anotás que la paciente no colaboró"
+   ],
+   "answer": 2,
+   "explain": "La paciente puede retirar su consentimiento en cualquier momento. Se libera, se conversa y se reintenta de forma gradual solo si ella acepta; si no, se registra la limitación."
   }
  ]
 }

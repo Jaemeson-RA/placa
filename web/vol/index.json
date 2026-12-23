@@ -4,7 +4,7 @@
    "id": "tc-torax",
    "title": "TC de tórax",
    "modality": "tc",
-   "desc": "Tomografía de tórax sin contraste endovenoso, cortes finos: se ven pulmones, mediastino, corazón, caja torácica y el abdomen superior.",
+   "desc": "Tomografía de tórax sin contraste endovenoso: se ven pulmones, mediastino, corazón, caja torácica y el abdomen superior.",
    "dims": [
     253,
     196,

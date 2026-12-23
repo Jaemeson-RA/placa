@@ -2,7 +2,7 @@
 import { esc, ic, $, data, S, save, touchDay, shuffle, figure, imgSync, row } from './core.js';
 
 const CATS = { lectura: 'Lectura de imagen', tecnica: 'Técnica y calidad', seguridad: 'Seguridad', contraste: 'Contraste', paciente: 'Paciente' };
-const MOD = { rx: 'Rx', tc: 'TC', rm: 'RM', fluoro: 'Quirófano', general: 'General' };
+const MOD = { rx: 'Rx', tc: 'TC', rm: 'RM', mamo: 'Mamografía', fluoro: 'Quirófano', general: 'General' };
 const L = 'ABCDE';
 
 export async function practiceHub(view, page, head, cat = 'todos') {

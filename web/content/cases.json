@@ -23,9 +23,9 @@
     {
      "q": "¿Por qué importa corregirlo antes de entregar el estudio?",
      "options": [
-      "Porque la rotación aumenta la dosis del paciente",
+      "Porque la rotación aumenta mucho la dosis del paciente",
       "Porque la rotación borra los senos costofrénicos",
-      "Porque la rotación deforma la silueta cardíaca y el mediastino",
+      "Porque la rotación deforma corazón y mediastino",
       "Porque la rotación impide ver las escápulas"
      ],
      "answer": 2,
@@ -34,9 +34,9 @@
     {
      "q": "¿Cómo lo reposicionás?",
      "options": [
-      "Hombros rodados hacia adelante y ambos apoyados por igual contra el receptor",
+      "Hombros hacia adelante, apoyados por igual en el receptor",
       "Mentón más alto y brazos cruzados por delante del pecho",
-      "Un paso hacia atrás para aumentar la distancia al receptor",
+      "Un paso hacia atrás para aumentar la distancia al receptor de imagen",
       "Pies juntos y el peso del cuerpo sobre una sola pierna"
      ],
      "answer": 0,
@@ -44,7 +44,12 @@
     }
    ],
    "takeaway": "Antes de aceptar un tórax, mirá las clavículas: equidistantes de las espinosas significa que no hay rotación.",
-   "links": [{"href": "#/atlas?p=torax-pa", "label": "Ver el tórax PA en el atlas"}]
+   "links": [
+    {
+     "href": "#/atlas?p=torax-pa",
+     "label": "Ver el tórax PA en el atlas"
+    }
+   ]
   },
   {
    "id": "tec-inspiracion",
@@ -135,7 +140,12 @@
     }
    ],
    "takeaway": "Flexión suave, 5°–7° cefálico y, en trauma, rayo horizontal.",
-   "links": [{"href": "#/atlas?p=rodilla-lat", "label": "Ver el perfil de rodilla en el atlas"}]
+   "links": [
+    {
+     "href": "#/atlas?p=rodilla-lat",
+     "label": "Ver el perfil de rodilla en el atlas"
+    }
+   ]
   },
   {
    "id": "tec-portatil-uti",
@@ -181,7 +191,12 @@
     }
    ],
    "takeaway": "En portátiles: avisar, alejar, delantal y rayo perpendicular al receptor.",
-   "links": [{"href": "#/estudio/proteccion", "label": "Repasar protección radiológica"}]
+   "links": [
+    {
+     "href": "#/estudio/proteccion",
+     "label": "Repasar protección radiológica"
+    }
+   ]
   },
   {
    "id": "seg-embarazo",
@@ -227,7 +242,12 @@
     }
    ],
    "takeaway": "Siempre preguntar por embarazo en edad fértil. Ante la duda: frenar, avisar y registrar.",
-   "links": [{"href": "#/estudio/proteccion", "label": "Repasar protección radiológica"}]
+   "links": [
+    {
+     "href": "#/estudio/proteccion",
+     "label": "Repasar protección radiológica"
+    }
+   ]
   },
   {
    "id": "seg-arco-c",
@@ -284,7 +304,12 @@
     }
    ],
    "takeaway": "Tubo abajo, receptor cerca, pulsado, colimado y el equipo del lado del intensificador.",
-   "links": [{"href": "#/estudio/proteccion", "label": "Repasar protección radiológica"}]
+   "links": [
+    {
+     "href": "#/estudio/proteccion",
+     "label": "Repasar protección radiológica"
+    }
+   ]
   },
   {
    "id": "seg-rm-marcapasos",
@@ -309,7 +334,7 @@
     {
      "q": "El paciente recuerda que le pusieron un marcapasos hace tres años. ¿Qué información necesitás?",
      "options": [
-      "Marca y modelo del generador y de los catéteres, para ver sus condiciones",
+      "Marca y modelo del generador y de los catéteres",
       "Solo la fecha de la cirugía, para contar las seis semanas",
       "La última radiografía de tórax, para ver si se movió",
       "El peso del paciente, para calcular el SAR permitido"
@@ -330,7 +355,12 @@
     }
    ],
    "takeaway": "El cuestionario se revisa hablando con el paciente y mirando: cicatrices, parches, audífonos.",
-   "links": [{"href": "#/estudio/rm", "label": "Repasar seguridad en RM"}]
+   "links": [
+    {
+     "href": "#/estudio/rm",
+     "label": "Repasar seguridad en RM"
+    }
+   ]
   },
   {
    "id": "seg-rm-proyectil",
@@ -376,7 +406,12 @@
     }
    ],
    "takeaway": "El imán está siempre encendido. La puerta de la sala es tu punto de control.",
-   "links": [{"href": "#/estudio/rm", "label": "Repasar seguridad en RM"}]
+   "links": [
+    {
+     "href": "#/estudio/rm",
+     "label": "Repasar seguridad en RM"
+    }
+   ]
   },
   {
    "id": "seg-pediatrico",
@@ -390,10 +425,10 @@
     {
      "q": "¿Quién conviene que sostenga al nene?",
      "options": [
-      "La técnica, porque conoce la posición",
+      "La técnica, porque conoce bien la posición",
       "Otra técnica del servicio, por turnos",
-      "Nadie: se repite hasta que salga quieto",
-      "El familiar, con delantal y fuera del haz primario"
+      "Nadie: se repite hasta que salga bien quieto",
+      "El familiar, con delantal, fuera del haz"
      ],
      "answer": 3,
      "explain": "El personal expuesto no sostiene pacientes de rutina. Lo hace un acompañante adulto (no embarazada), con delantal plomado, instruido y fuera del haz primario."
@@ -422,7 +457,12 @@
     }
    ],
    "takeaway": "En pediatría: inmovilizar bien, tiempo corto, colimar y no repetir por apuro.",
-   "links": [{"href": "#/estudio/proteccion", "label": "Repasar protección radiológica"}]
+   "links": [
+    {
+     "href": "#/estudio/proteccion",
+     "label": "Repasar protección radiológica"
+    }
+   ]
   },
   {
    "id": "con-reaccion-grave",
@@ -470,7 +510,7 @@
      "q": "Una vez resuelto el episodio, ¿qué no puede faltar?",
      "options": [
       "Borrar la serie incompleta del sistema",
-      "Registrar la reacción, el contraste usado y avisar a la paciente",
+      "Registrar la reacción y el contraste, y avisarle",
       "Reprogramar el mismo estudio para el día siguiente",
       "Anotar solo el volumen inyectado en la planilla"
      ],
@@ -479,7 +519,12 @@
     }
    ],
    "takeaway": "Reconocer rápido, pedir ayuda, no dejar sola a la paciente y conservar el acceso venoso.",
-   "links": [{"href": "#/estudio/contraste", "label": "Repasar medios de contraste"}]
+   "links": [
+    {
+     "href": "#/estudio/contraste",
+     "label": "Repasar medios de contraste"
+    }
+   ]
   },
   {
    "id": "con-extravasacion",
@@ -525,7 +570,12 @@
     }
    ],
    "takeaway": "Probar la vía antes, mirar al paciente al inyectar y frenar ante el primer dolor.",
-   "links": [{"href": "#/estudio/contraste", "label": "Repasar medios de contraste"}]
+   "links": [
+    {
+     "href": "#/estudio/contraste",
+     "label": "Repasar medios de contraste"
+    }
+   ]
   },
   {
    "id": "con-funcion-renal",
@@ -572,8 +622,14 @@
    ],
    "takeaway": "Antes del contraste: función renal reciente, diabetes, metformina. Lo dudoso se consulta.",
    "links": [
-    {"href": "#/mas/tool/tfg", "label": "Abrir la calculadora de TFG"},
-    {"href": "#/estudio/contraste", "label": "Repasar medios de contraste"}
+    {
+     "href": "#/mas/tool/tfg",
+     "label": "Abrir la calculadora de TFG"
+    },
+    {
+     "href": "#/estudio/contraste",
+     "label": "Repasar medios de contraste"
+    }
    ]
   },
   {
@@ -599,9 +655,9 @@
     {
      "q": "Además de la identidad, ¿qué verificás antes de posicionar?",
      "options": [
-      "Estudio pedido, región y lado, contra la orden y lo que cuenta el paciente",
-      "Solo el número de turno que figura en la planilla",
-      "El nombre del médico que firmó la orden",
+      "Estudio, región y lado, contra la orden y el paciente",
+      "Solo el número de turno que figura en la planilla del día",
+      "El nombre y la matrícula del médico que firmó la orden",
       "La obra social y el número de afiliado"
      ],
      "answer": 0,
@@ -620,7 +676,12 @@
     }
    ],
    "takeaway": "Dos identificadores dichos por el paciente, siempre, aunque haya apuro.",
-   "links": [{"href": "#/estudio/paciente", "label": "Repasar atención del paciente"}]
+   "links": [
+    {
+     "href": "#/estudio/paciente",
+     "label": "Repasar atención del paciente"
+    }
+   ]
   },
   {
    "id": "pac-politrauma",
@@ -656,17 +717,22 @@
     {
      "q": "En el perfil solo se ve hasta C5. ¿Qué corresponde?",
      "options": [
-      "Intentar descender los hombros o hacer la proyección del nadador, con autorización",
-      "Entregarlo así: lo importante es la columna alta",
+      "Descender los hombros o hacer la del nadador, si lo autorizan",
+      "Entregarlo así: lo importante es ver bien la columna alta",
       "Pedirle al paciente que flexione el cuello hacia adelante",
-      "Subir el kV al máximo y repetir la misma proyección"
+      "Subir el kV al máximo y repetir la misma proyección lateral"
      ],
      "answer": 0,
      "explain": "El perfil debe mostrar hasta la unión C7-T1. Si los hombros la tapan, se traccionan los brazos (si el médico lo autoriza) o se hace la proyección del nadador. Hoy suele resolverse con TC."
     }
    ],
    "takeaway": "En trauma se mueve el equipo, no el paciente, y el perfil cervical llega hasta C7-T1.",
-   "links": [{"href": "#/estudio/paciente", "label": "Repasar atención del paciente"}]
+   "links": [
+    {
+     "href": "#/estudio/paciente",
+     "label": "Repasar atención del paciente"
+    }
+   ]
   },
   {
    "id": "pac-claustrofobia",
@@ -691,8 +757,8 @@
     {
      "q": "¿Qué recursos concretos ayudan dentro del túnel?",
      "options": [
-      "Apagar la luz y la ventilación del túnel",
-      "Espejo, ojos cerrados o tapados, ventilación y hablarle entre secuencias",
+      "Apagar la luz y la ventilación del túnel para calmarla",
+      "Espejo, ojos tapados, ventilación y hablarle seguido",
       "No hablarle para que no pierda la concentración",
       "Dejar la puerta de la sala abierta durante la adquisición"
      ],
@@ -712,7 +778,12 @@
     }
    ],
    "takeaway": "La explicación previa y la voz durante el estudio son la mejor herramienta contra la claustrofobia.",
-   "links": [{"href": "#/estudio/paciente", "label": "Repasar atención del paciente"}]
+   "links": [
+    {
+     "href": "#/estudio/paciente",
+     "label": "Repasar atención del paciente"
+    }
+   ]
   },
   {
    "id": "tec-tc-metal",
@@ -726,9 +797,9 @@
     {
      "q": "¿Qué causa principalmente ese artefacto?",
      "options": [
-      "El movimiento respiratorio del paciente",
-      "Un detector descalibrado del equipo",
-      "El endurecimiento del haz y la falta de fotones por el metal",
+      "El movimiento respiratorio del paciente durante el giro",
+      "Un detector descalibrado, que dibuja un anillo",
+      "El endurecimiento del haz y la falta de fotones",
       "Un campo de visión demasiado grande"
      ],
      "answer": 2,
@@ -749,8 +820,8 @@
      "q": "¿Y en la reconstrucción?",
      "options": [
       "Usar el kernel más duro disponible y ventana estrecha",
-      "Activar el algoritmo de reducción de artefacto metálico y ventana amplia",
-      "Reconstruir solo en el plano axial con cortes gruesos",
+      "Activar la reducción de artefacto metálico y abrir la ventana",
+      "Reconstruir solo en el plano axial y con cortes más gruesos",
       "No hay nada que se pueda hacer después de adquirir"
      ],
      "answer": 1,
@@ -758,7 +829,318 @@
     }
    ],
    "takeaway": "Metal en TC: más kV, más mAs, cortes finos y reducción de artefacto metálico.",
-   "links": [{"href": "#/estudio/tc", "label": "Repasar artefactos de TC"}]
+   "links": [
+    {
+     "href": "#/estudio/tc",
+     "label": "Repasar artefactos de TC"
+    }
+   ]
+  },
+  {
+   "id": "mam-mlo-incompleta",
+   "title": "MLO sin pliegue inframamario y con pectoral corto",
+   "cat": "tecnica",
+   "level": 2,
+   "modality": "mamo",
+   "image": null,
+   "context": "Revisás en el monitor la MLO derecha de un tamizaje. El músculo pectoral aparece como un triángulo chico en la esquina superior y termina muy por encima del pezón. La mama se ve caída y el pliegue inframamario no está en la imagen.",
+   "steps": [
+    {
+     "q": "¿Cómo clasificás esta imagen?",
+     "options": [
+      "Aceptable: el pectoral se ve, y con eso alcanza para informar",
+      "Deficiente: falta tejido posterior e inferior",
+      "Perfecta: el pezón de perfil es el único criterio que importa en la MLO",
+      "No se puede evaluar sin compararla antes con la craneocaudal"
+     ],
+     "answer": 1,
+     "explain": "El pectoral tiene que llegar a la altura del pezón y el pliegue inframamario tiene que verse abierto. Si faltan los dos, hay tejido posterior e inferior fuera de la imagen: se repite."
+    },
+    {
+     "q": "¿Qué corregís para que el pectoral llegue hasta la altura del pezón?",
+     "options": [
+      "Aumentás la fuerza de compresión todo lo posible, sin cambiar la posición de la paciente",
+      "Bajás el bucky para que el brazo quede colgando por detrás del detector",
+      "Cambiás a un perfil a 90°, que siempre muestra más músculo pectoral",
+      "Ajustás el ángulo al pectoral y traés mama y músculo hacia adelante"
+     ],
+     "answer": 3,
+     "explain": "El detector va paralelo al pectoral, con la esquina en el hueco axilar y el hombro relajado. Desde el borde lateral se llevan la mama y el músculo hacia adelante y hacia medial."
+    },
+    {
+     "q": "¿Y para que el pliegue inframamario quede abierto?",
+     "options": [
+      "Sostenés la mama arriba y afuera hasta que la paleta la fije",
+      "Pedís a la paciente que se aleje un paso del equipo y arquee la espalda",
+      "Subís el kV para que el abdomen superpuesto se vea más transparente",
+      "Angulás el brazo 10° más, sin tocar la mama ni el abdomen"
+     ],
+     "answer": 0,
+     "explain": "La mama se eleva y se aleja de la pared torácica, y la mano se retira recién cuando la paleta sostiene el tejido. Con la otra mano se tracciona el abdomen hacia abajo."
+    }
+   ],
+   "takeaway": "En la MLO revisá siempre lo mismo: pectoral hasta la altura del pezón, mama sostenida arriba y afuera, pliegue inframamario abierto y pezón de perfil.",
+   "links": [
+    {
+     "href": "#/estudio/mamografia",
+     "label": "Repasar mamografía"
+    }
+   ]
+  },
+  {
+   "id": "mam-cc-tejido-lateral",
+   "title": "CC que deja afuera tejido lateral y posterior",
+   "cat": "tecnica",
+   "level": 2,
+   "modality": "mamo",
+   "image": null,
+   "context": "En la MLO izquierda se ve un nódulo en la región superior y posterior. En la CC del mismo lado no aparece. Medís la línea pectoral-pezón: 9,5 cm en la MLO y 7 cm en la CC.",
+   "steps": [
+    {
+     "q": "¿Qué dato te indica que la CC es insuficiente?",
+     "options": [
+      "Que el pezón está de perfil y centrado en la imagen",
+      "Que no se ve el músculo pectoral, que es obligatorio en toda craneocaudal",
+      "Que la línea pectoral-pezón mide más de 1 cm menos que en la MLO",
+      "Que el marcador de lateralidad quedó del lado axilar"
+     ],
+     "answer": 2,
+     "explain": "Regla del centímetro: la línea de la CC no debe ser más de 1 cm más corta que la de la MLO. Acá la diferencia es de 2,5 cm: falta tejido posterior. El pectoral en la CC solo se ve en alrededor de un tercio de las pacientes."
+    },
+    {
+     "q": "Repetís la CC. ¿Qué maniobra recupera tejido posterior?",
+     "options": [
+      "Elevar el pliegue inframamario y traccionar la mama hacia adelante",
+      "Bajar el bucky por debajo del pliegue para que la mama apoye sola por su peso",
+      "Pedir a la paciente que eleve el hombro y gire la cabeza hacia el lado estudiado",
+      "Reducir la compresión para que el tejido no se escape hacia atrás"
+     ],
+     "answer": 0,
+     "explain": "Se eleva la mama, se sube el bucky a ese nivel y se tira el tejido hacia adelante con las dos manos, con el hombro bajo y relajado."
+    },
+    {
+     "q": "Con la CC corregida, el nódulo, que es lateral y profundo, sigue sin entrar. ¿Qué proyección se agrega?",
+     "options": [
+      "Una proyección de escote (CV), que muestra el tejido posterior medial",
+      "Una magnificación craneocaudal centrada en el pezón",
+      "Una caudocraneal con la misma centración que la CC",
+      "Una CC exagerada lateral (XCCL)"
+     ],
+     "answer": 3,
+     "explain": "La XCCL rota a la paciente para apoyar sobre el detector el tejido lateral y posterior, incluida la cola axilar. La indica el médico; vos tenés que saber cuándo proponerla y cómo hacerla."
+    }
+   ],
+   "takeaway": "Una lesión tiene que verse en dos proyecciones para quedar ubicada. Si la CC no la muestra, primero corregí la CC y después pensá en la XCCL.",
+   "links": [
+    {
+     "href": "#/estudio/mamografia",
+     "label": "Repasar mamografía"
+    }
+   ]
+  },
+  {
+   "id": "mam-implantes",
+   "title": "Paciente con implantes mamarios",
+   "cat": "tecnica",
+   "level": 2,
+   "modality": "mamo",
+   "image": null,
+   "context": "Mujer de 46 años, control anual. En la anamnesis refiere implantes de silicona retroglandulares colocados hace ocho años. Está nerviosa: le dijeron que la mamografía puede romper el implante.",
+   "steps": [
+    {
+     "q": "¿Qué protocolo de imágenes corresponde?",
+     "options": [
+      "Ocho imágenes: con implante y con Eklund",
+      "Cuatro imágenes habituales con la máxima compresión posible",
+      "Solo ecografía: los implantes contraindican la mamografía",
+      "Dos perfiles a 90° con exposición automática"
+     ],
+     "answer": 0,
+     "explain": "CC y MLO de cada mama con el implante incluido, y las mismas cuatro con desplazamiento del implante. Además, corresponde explicarle que la compresión correcta no rompe el implante."
+    },
+    {
+     "q": "En las proyecciones con el implante incluido, ¿cómo manejás la compresión y la exposición?",
+     "options": [
+      "Compresión máxima y exposición automática, como en cualquier mama",
+      "Sin compresión alguna y con el doble de kV para atravesar el implante",
+      "Compresión suave, solo para inmovilizar, y técnica manual",
+      "Compresión máxima y celda del exposímetro debajo del implante"
+     ],
+     "answer": 2,
+     "explain": "Con el implante en el campo se comprime lo justo para inmovilizar. El exposímetro automático no es confiable, porque el implante es muy denso: se usa técnica manual o el modo para implantes del equipo."
+    },
+    {
+     "q": "La mama izquierda está dura y el implante no se desplaza: contractura capsular. ¿Qué hacés?",
+     "options": [
+      "Forzás la maniobra de Eklund hasta que el implante ceda",
+      "No forzás; sumás un perfil a 90° y lo registrás",
+      "Omitís ese lado y hacés solo la mama derecha",
+      "Repetís las proyecciones con implante aumentando el mAs al máximo"
+     ],
+     "answer": 1,
+     "explain": "Un implante encapsulado no se fuerza. Se hacen las proyecciones con implante y se suele agregar un perfil a 90°, según el protocolo del servicio. Queda anotado y se avisa al médico."
+    }
+   ],
+   "takeaway": "Implantes: ocho imágenes, compresión suave y técnica manual con el implante en el campo, compresión normal con el implante desplazado. Si no se desplaza, no se fuerza.",
+   "links": [
+    {
+     "href": "#/estudio/mamografia",
+     "label": "Repasar mamografía"
+    }
+   ]
+  },
+  {
+   "id": "mam-desodorante",
+   "title": "Puntos blancos en la axila",
+   "cat": "tecnica",
+   "level": 1,
+   "modality": "mamo",
+   "image": null,
+   "context": "Terminás las cuatro proyecciones de un tamizaje. Al revisar las dos MLO ves, en la región axilar de ambos lados, un sembrado de puntos blancos muy finos. En las CC no aparecen. La paciente todavía está en el vestuario.",
+   "steps": [
+    {
+     "q": "¿Qué es lo más probable?",
+     "options": [
+      "Microcalcificaciones agrupadas en la cola axilar de ambas mamas",
+      "Píxeles defectuosos del detector, que aparecen en cualquier zona",
+      "Polvo dentro del tubo de rayos X",
+      "Residuos de desodorante o talco en la piel"
+     ],
+     "answer": 3,
+     "explain": "Bilateral, solo en la axila y solo en las MLO: es el patrón típico del desodorante. Un defecto del detector aparecería en el mismo lugar de la imagen en todas las proyecciones."
+    },
+    {
+     "q": "¿Qué hacés antes de dar el estudio por terminado?",
+     "options": [
+      "Borrás las imágenes y anotás que la paciente no cumplió la preparación",
+      "Limpiás la piel y repetís las proyecciones afectadas",
+      "Aplicás un filtro de posprocesado para ocultar los puntos",
+      "Repetís todo el estudio con magnificación y foco fino"
+     ],
+     "answer": 1,
+     "explain": "Le preguntás si usó desodorante, limpiás las axilas con un paño húmedo, secás y repetís solo las MLO. Las imágenes rechazadas se registran en el análisis de repeticiones."
+    },
+    {
+     "q": "Después de limpiar, del lado derecho siguen unos puntos en el mismo lugar de la mama. ¿Cómo seguís?",
+     "options": [
+      "Volvés a limpiar y repetís hasta que desaparezcan",
+      "Los atribuís al detector y entregás el estudio sin comentarios",
+      "Avisás al médico antes de que la paciente se retire",
+      "Le decís a la paciente que tiene calcificaciones sospechosas"
+     ],
+     "answer": 2,
+     "explain": "Si persisten sobre la mama después de limpiar, pueden ser calcificaciones reales, de la piel o del tejido. El médico decide si hace falta una magnificación o una tangencial. A la paciente no se le adelanta ninguna interpretación."
+    }
+   ],
+   "takeaway": "Preguntá por desodorante, talco y cremas antes de empezar. Si un artefacto no se va al limpiar, deja de ser un artefacto hasta que el médico diga lo contrario.",
+   "links": [
+    {
+     "href": "#/estudio/mamografia",
+     "label": "Repasar mamografía"
+    }
+   ]
+  },
+  {
+   "id": "mam-dolor-compresion",
+   "title": "La paciente pide parar la compresión",
+   "cat": "paciente",
+   "level": 1,
+   "modality": "mamo",
+   "image": null,
+   "context": "Primera mamografía de una mujer de 41 años, muy ansiosa. En la MLO izquierda, cuando la paleta todavía está bajando, se pone pálida y te dice: «Pará, por favor, no aguanto».",
+   "steps": [
+    {
+     "q": "¿Cuál es tu primera acción?",
+     "options": [
+      "Mantenés la compresión y disparás rápido para terminar de una vez",
+      "Liberás la compresión de inmediato",
+      "Le pedís que aguante, porque sin compresión el estudio no sirve",
+      "Llamás a otra técnica para que sostenga a la paciente"
+     ],
+     "answer": 1,
+     "explain": "Pidió parar: se para. Además, una paciente pálida puede estar por desmayarse; hay que soltarla, sentarla y quedarse con ella."
+    },
+    {
+     "q": "Ya sentada y más tranquila, ¿qué le explicás?",
+     "options": [
+      "Para qué sirve comprimir, cuánto dura y que puede pedir parar",
+      "Que el dolor es normal y que no hay nada que se pueda hacer al respecto",
+      "Que si no tolera la compresión el estudio tendrá que hacerse con anestesia",
+      "Que el informe saldrá mal por su culpa si no colabora esta vez"
+     ],
+     "answer": 0,
+     "explain": "Saber que la compresión baja la dosis, evita repetir, dura pocos segundos y que ella conserva el control reduce mucho la ansiedad. El consentimiento se sostiene con información."
+    },
+    {
+     "q": "Acepta seguir. ¿Cómo reintentás?",
+     "options": [
+      "Con la misma fuerza de antes, pero sin avisarle cuándo empieza",
+      "Sin compresión, aumentando el mAs para compensar el espesor",
+      "Reemplazando todas las proyecciones por magnificaciones",
+      "Compresión gradual, avisando, hasta piel tensa o su límite"
+     ],
+     "answer": 3,
+     "explain": "Se comprime de a poco, preguntando, y se expone apenas se llega al punto. Si queda por debajo de lo ideal, se anota. Si no acepta continuar, el estudio se detiene y se registra la limitación."
+    }
+   ],
+   "takeaway": "Una compresión algo menor, bien tolerada, vale más que un estudio abandonado. La paciente siempre puede decir basta, y eso se respeta y se documenta.",
+   "links": [
+    {
+     "href": "#/estudio/mamografia",
+     "label": "Repasar mamografía"
+    }
+   ]
+  },
+  {
+   "id": "mam-una-proyeccion",
+   "title": "Lesión que se ve en una sola proyección",
+   "cat": "tecnica",
+   "level": 3,
+   "modality": "mamo",
+   "image": null,
+   "context": "En un tamizaje aparece una densidad de 1 cm en la CC derecha, sector externo, sin correlato claro en la MLO. La médica radióloga cita a la paciente y te pide las proyecciones complementarias para aclararla.",
+   "steps": [
+    {
+     "q": "¿Qué proyección ayuda a saber si es tejido superpuesto o una lesión real?",
+     "options": [
+      "Una proyección de escote con técnica manual",
+      "Una caudocraneal con la paleta grande",
+      "Compresión localizada sobre la zona",
+      "Una MLO de la mama contralateral"
+     ],
+     "answer": 2,
+     "explain": "La paleta chica separa el tejido de esa zona: una superposición se dispersa y una lesión real persiste, con los bordes mejor definidos. Se centra midiendo desde el pezón en la CC original."
+    },
+    {
+     "q": "La densidad persiste. Sigue viéndose solo en CC y hay que saber si está arriba o abajo. ¿Qué recurso sirve?",
+     "options": [
+      "CC roladas: ver hacia dónde se desplaza",
+      "Repetir la misma CC con el doble de mAs y sin modificar la posición",
+      "Una magnificación sin compresión, para no deformar la lesión",
+      "Una tangencial con marcador en el pezón"
+     ],
+     "answer": 0,
+     "explain": "Se rueda la mitad superior de la mama hacia lateral o hacia medial. Si la lesión se mueve en el mismo sentido, está en la mitad superior; si va en sentido contrario, en la inferior. El rótulo con el sentido es indispensable."
+    },
+    {
+     "q": "Para completar la ubicación piden un perfil estricto. La lesión es externa. ¿Cuál elegís?",
+     "options": [
+      "Lateromedial (LM), que acerca al detector las lesiones internas",
+      "Mediolateral (ML): detector del lado externo",
+      "Caudocraneal (FB), con el detector por arriba",
+      "Cualquiera, con el brazo a 45°"
+     ],
+     "answer": 1,
+     "explain": "La lesión va del lado del detector. En la ML el detector queda sobre el lado externo de la mama, así que una lesión lateral se ve más nítida."
+    }
+   ],
+   "takeaway": "Lesión en una sola proyección: compresión localizada para saber si es real, roladas y perfil estricto para ubicarla. Las indica la médica; vos tenés que dominarlas.",
+   "links": [
+    {
+     "href": "#/estudio/mamografia",
+     "label": "Repasar mamografía"
+    }
+   ]
   }
  ]
 }

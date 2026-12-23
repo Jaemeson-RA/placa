@@ -1,0 +1,1177 @@
+{
+ "intro": "La mamografía es la radiografía de la mama hecha con un equipo dedicado, bajo kilovoltaje y compresión. Es el estudio donde más pesa tu trabajo: una lesión que queda fuera de la imagen por un mal posicionamiento no la puede encontrar nadie. Acá tenés la técnica, las proyecciones, los criterios de calidad y el vocabulario que necesitás para el examen y para la sala.",
+ "basics": [
+  {
+   "id": "anatomia",
+   "title": "Anatomía de la glándula mamaria",
+   "body": [
+    "La mama se apoya sobre el músculo pectoral mayor, del que la separa el espacio retromamario (grasa). Se extiende, en términos generales, de la segunda a la sexta o séptima costilla y del borde del esternón a la línea axilar media, con una prolongación hacia la axila: la cola axilar o cola de Spence.",
+    "El tejido glandular se organiza en 15 a 20 lóbulos. Cada lóbulo está formado por lobulillos y drena por un conducto galactóforo que termina en el pezón. La unidad ductolobulillar terminal es el sitio donde se origina la mayoría de las lesiones, benignas y malignas.",
+    "Los ligamentos de Cooper son tabiques fibrosos que van de la fascia profunda a la piel y sostienen la glándula. En la imagen se ven como líneas finas y curvas; cuando una lesión los retrae aparecen la distorsión y la retracción cutánea."
+   ],
+   "bullets": [
+    "Tres tejidos en la imagen: fibroglandular (denso, blanco), adiposo (radiolúcido, oscuro) y conectivo de sostén.",
+    "Con la edad y después de la menopausia el tejido glandular suele involucionar y lo reemplaza grasa: la mama se vuelve más radiolúcida. La terapia hormonal puede mantener o aumentar la densidad.",
+    "Bordes móviles: lateral e inferior. Bordes fijos: medial y superior. Todo posicionamiento mueve el tejido móvil hacia el fijo, nunca al revés.",
+    "Pliegue inframamario: límite inferior de la mama; tiene que verse abierto en la MLO.",
+    "Los ganglios axilares de nivel bajo suelen entrar en la MLO."
+   ]
+  },
+  {
+   "id": "localizacion",
+   "title": "Cuadrantes, cola axilar y método del reloj",
+   "body": [
+    "Para ubicar una lesión se combinan tres datos: el cuadrante, la hora del reloj y la profundidad. Los cuadrantes son superoexterno, superointerno, inferoexterno e inferointerno, más la región retroareolar o central y la cola axilar.",
+    "En el método del reloj mirás cada mama de frente, con el pezón en el centro. Como las mamas son imágenes en espejo, la misma hora no significa lo mismo de cada lado: en la mama derecha las 9 son externas; en la izquierda, las 9 son internas."
+   ],
+   "bullets": [
+    "Mama derecha: cuadrante superoexterno entre las 9 y las 12. Mama izquierda: cuadrante superoexterno entre las 12 y las 3.",
+    "El cuadrante superoexterno concentra la mayor cantidad de tejido glandular y es donde se encuentra la mayor proporción de cánceres.",
+    "Profundidad: tercio anterior (cerca del pezón), medio y posterior (cerca del pectoral). Se suele anotar también la distancia al pezón en centímetros.",
+    "En la CC ves la mama dividida en mitad externa e interna; en la MLO y en el perfil, en mitad superior e inferior. Una lesión necesita dos proyecciones para quedar ubicada."
+   ]
+  },
+  {
+   "id": "tecnica-dedicada",
+   "title": "Por qué una técnica dedicada",
+   "body": [
+    "Los tejidos de la mama tienen densidades y números atómicos muy parecidos entre sí. Con los kilovoltajes de la radiología general casi no habría diferencia entre glándula, grasa y un tumor. A baja energía predomina el efecto fotoeléctrico, que depende mucho de la composición del tejido, y esas pequeñas diferencias se traducen en contraste.",
+    "Además hay que mostrar detalles muy pequeños: microcalcificaciones de décimas de milímetro y espículas finas. Por eso el equipo combina haz de baja energía, foco muy chico, compresión, rejilla específica y un detector de alta resolución."
+   ],
+   "bullets": [
+    "Kilovoltaje orientativo: 25 a 32 kV en mamografía 2D, según espesor, densidad y combinación ánodo/filtro.",
+    "Ventana del tubo de berilio, para no absorber los fotones de baja energía que se necesitan.",
+    "Distancia foco-detector fija, en general entre 60 y 70 cm según el equipo.",
+    "Formatos habituales de detector: 18 x 24 cm y 24 x 30 cm."
+   ]
+  },
+  {
+   "id": "anodo-filtro",
+   "title": "Tubo y combinaciones ánodo/filtro",
+   "body": [
+    "El ánodo y el filtro se eligen para que el haz tenga la energía justa para el espesor de cada mama. El molibdeno emite radiación característica de unos 17,5 y 19,6 keV; el rodio, de unos 20,2 y 22,7 keV, algo más penetrante. El tungsteno no aporta característica útil en este rango: trabaja con el espectro continuo, que el filtro se encarga de recortar.",
+    "El filtro deja pasar las energías inmediatamente por debajo de su borde K y atenúa mucho las que están por encima, además de eliminar las muy bajas, que solo darían dosis en piel sin llegar al detector."
+   ],
+   "bullets": [
+    "Mo/Mo: mamas delgadas o poco densas. Máximo contraste, poca penetración.",
+    "Mo/Rh: espesores intermedios.",
+    "Rh/Rh: mamas gruesas o densas; haz más penetrante y menos dosis que Mo/Mo para el mismo espesor.",
+    "W/Rh y W/Ag: los más usados en equipos digitales actuales. El detector digital tolera un haz algo más duro y la dosis baja; la plata se reserva en general para los espesores mayores.",
+    "W/Al: se usa en tomosíntesis en algunos equipos.",
+    "Los espesores a los que el equipo cambia de combinación dependen del fabricante; en modo automático lo decide el equipo."
+   ]
+  },
+  {
+   "id": "foco-talon",
+   "title": "Foco fino y efecto talón",
+   "body": [
+    "El tubo de mamografía tiene dos focos nominales: uno de alrededor de 0,3 mm para las proyecciones de contacto y uno de alrededor de 0,1 mm para la magnificación. Cuanto más chico es el foco, menor es la penumbra geométrica y mejor se definen las microcalcificaciones.",
+    "Por el efecto talón, el haz es más intenso del lado del cátodo que del lado del ánodo. En mamografía se aprovecha: el cátodo se ubica hacia la pared torácica, donde la mama es más gruesa, y el ánodo hacia el pezón, donde es más delgada."
+   ],
+   "bullets": [
+    "Cátodo hacia la pared torácica, ánodo hacia el pezón: la exposición queda más pareja a lo largo de la mama.",
+    "El rayo central incide cerca del borde torácico del detector, perpendicular a él, para no dejar tejido posterior fuera de la imagen.",
+    "El foco de 0,1 mm admite menos corriente: los tiempos de exposición en magnificación son más largos y el movimiento se vuelve un riesgo."
+   ]
+  },
+  {
+   "id": "kv-mas-cae",
+   "title": "kV, mAs y control automático de exposición",
+   "body": [
+    "En la práctica casi siempre trabajás con control automático de exposición (CAE o AEC). Según el modo, el equipo elige solo el mAs, o también el kV, o además la combinación ánodo/filtro, a partir del espesor comprimido y de una preexposición muy breve que mide cuánta radiación atraviesa la mama.",
+    "En los equipos con celda móvil, la celda tiene que quedar debajo de la zona de tejido glandular más denso, que suele estar por detrás del pezón. Si queda debajo de grasa, el equipo corta antes de tiempo y la zona densa sale subexpuesta y ruidosa. Muchos equipos digitales buscan solos la región más densa sobre el propio detector."
+   ],
+   "bullets": [
+    "La celda nunca debe quedar fuera de la mama ni parcialmente en aire: el equipo cortaría casi de inmediato.",
+    "Con implantes incluidos en el campo, el CAE no es confiable: se usa técnica manual o el modo para implantes del equipo.",
+    "En la proyección de escote, cuidá que la celda quede debajo de tejido mamario y no del espacio entre las dos mamas; si no se puede, técnica manual.",
+    "En digital, una subexposición se ve como ruido (imagen granulada), no como una imagen clara. Revisá el indicador de exposición que da el equipo.",
+    "Tiempos de exposición largos (mama gruesa, magnificación) favorecen la borrosidad por movimiento."
+   ]
+  },
+  {
+   "id": "rejilla",
+   "title": "Rejilla antidifusora",
+   "body": [
+    "La radiación dispersa reduce el contraste, y en la mama el contraste es todo. Por eso las proyecciones de contacto se hacen con rejilla móvil, de relación baja comparada con la de radiología general (orientativo: 4:1 o 5:1), o con rejillas celulares en algunos equipos.",
+    "La rejilla obliga a aumentar la exposición, pero la mejora de contraste lo justifica. Se retira en la magnificación, donde la separación de aire entre la mama y el detector ya cumple esa función."
+   ],
+   "bullets": [
+    "Si la rejilla no se mueve o se mueve mal, sus líneas aparecen en la imagen.",
+    "En tomosíntesis, algunos equipos retiran la rejilla y otros usan una diseñada para el barrido: depende del fabricante."
+   ]
+  },
+  {
+   "id": "compresion",
+   "title": "Compresión: por qué, cuánto y cuándo parar",
+   "body": [
+    "La compresión es la herramienta de calidad más importante que manejás. No se comprime para aplastar sino para extender el tejido y dejarlo inmóvil.",
+    "Se comprime de forma gradual, primero con el pedal y al final, si hace falta, con el ajuste manual, hablando con la paciente. El punto de llegada es la piel tensa al tacto, o antes si la paciente llega a su límite de tolerancia. Más allá de la piel tensa, sumar fuerza casi no reduce el espesor y solo agrega dolor."
+   ],
+   "bullets": [
+    "Reduce el espesor: menos dosis glandular y menos radiación dispersa.",
+    "Inmoviliza: menos borrosidad por movimiento.",
+    "Acerca las estructuras al detector: menos borrosidad geométrica.",
+    "Separa estructuras superpuestas y uniforma el espesor, de modo que toda la mama queda bien expuesta.",
+    "Fuerza: las normas de control de calidad piden que el sistema motorizado alcance al menos unos 111 N (25 libras) y no supere los 200 N (45 libras), valores ACR/MQSA. En el uso clínico la fuerza aplicada suele quedar por debajo del máximo y varía mucho de una paciente a otra (orientativo: entre 80 y 150 N).",
+    "La paleta debe quedar paralela al detector y su borde torácico, alineado con el borde del detector.",
+    "Comprimí menos y con criterio en mamas con implantes incluidos, cirugía reciente, mastitis, catéteres o marcapasos. Ante un dolor intenso, soltá."
+   ]
+  },
+  {
+   "id": "magnificacion",
+   "title": "Magnificación",
+   "body": [
+    "Se separa la mama del detector con una plataforma, de modo que la imagen se proyecta ampliada. El factor habitual está entre 1,5 y 1,8, según la plataforma del equipo. Se usa para estudiar la forma y la distribución de microcalcificaciones y los márgenes de una masa.",
+    "Para que la ampliación no se traduzca en penumbra se usa el foco fino de 0,1 mm. La rejilla se retira: la separación de aire hace que buena parte de la radiación dispersa no llegue al detector."
+   ],
+   "bullets": [
+    "Factor de magnificación = distancia foco-detector / distancia foco-objeto.",
+    "Casi siempre se combina con compresión localizada y paleta chica.",
+    "La mama queda más cerca del foco: la dosis en esa zona es mayor que en una proyección de contacto.",
+    "Tiempos de exposición más largos: pedí apnea y asegurá bien la inmovilización.",
+    "Proyecciones habituales para calcificaciones: CC y lateral a 90° magnificadas."
+   ]
+  },
+  {
+   "id": "ffdm-dbt-cem",
+   "title": "Mamografía digital, tomosíntesis y mamografía con contraste",
+   "body": [
+    "Mamografía digital de campo completo (FFDM): un detector plano reemplaza a la película. Tiene mayor rango dinámico, permite el posprocesado y la lectura en monitores de alta resolución. Los sistemas CR (chasis con placa de fósforo) son una forma intermedia, con menor eficiencia.",
+    "Tomosíntesis (DBT): el tubo recorre un arco sobre la mama comprimida (entre unos 15° y 50°, según el fabricante) y toma varias exposiciones de baja dosis. Con ellas se reconstruyen cortes finos, del orden de 1 mm. Reduce la superposición de tejidos: mejora la detección, sobre todo de masas y distorsiones, y disminuye las rellamadas. A partir de los cortes se puede generar una imagen 2D sintetizada, que evita sumar la dosis de una 2D convencional.",
+    "Mamografía con contraste (CEM): se inyecta contraste yodado por vía endovenosa y se adquieren, para cada proyección, dos imágenes casi simultáneas: una de baja energía, equivalente a una mamografía común, y una de alta energía, por encima del borde K del yodo (33,2 keV). El equipo las recombina y muestra las zonas que captan contraste."
+   ],
+   "bullets": [
+    "DBT: el posicionamiento y la compresión son los mismos que en 2D. El barrido dura más que una exposición común, así que el movimiento es más probable.",
+    "DBT: las microcalcificaciones a veces se valoran mejor en la 2D o en la sintetizada; por eso se leen juntas.",
+    "CEM: valen los cuidados de cualquier contraste yodado (alergias, función renal, vía permeable, control después de la inyección). Dosis, caudal y tiempos los fija el protocolo del servicio; como orientación, la adquisición empieza unos 2 minutos después de la inyección y se completa dentro de los 10 minutos.",
+    "CEM: la dosis es algo mayor que la de una mamografía 2D."
+   ]
+  },
+  {
+   "id": "dosis",
+   "title": "Dosis glandular media",
+   "body": [
+    "El tejido en riesgo en la mama es el glandular. Por eso la magnitud de referencia es la dosis glandular media (DGM): la dosis promedio que recibe el tejido glandular. No se mide directamente: se calcula a partir del kerma en aire en la entrada, la capa hemirreductora, el espesor y la composición de la mama.",
+    "Los valores de referencia se definen con fantomas. Son límites de control de calidad del equipo, no un tope para cada paciente: una mama gruesa y densa recibe, lógicamente, más dosis."
+   ],
+   "bullets": [
+    "ACR/MQSA: la DGM por proyección no debe superar 3 mGy para el fantoma estándar, que simula una mama comprimida de 4,2 cm con 50 % de tejido glandular.",
+    "EUREF (guías europeas): fija niveles aceptables y deseables según el espesor. Para 4,5 cm de PMMA, que equivalen a una mama de unos 5,3 cm, el nivel aceptable es 2,5 mGy y el deseable, 2,0 mGy.",
+    "En la práctica digital, la DGM de una proyección de mama promedio suele estar entre 1 y 2 mGy (orientativo, según equipo y modo).",
+    "Tomosíntesis: dosis del mismo orden que una 2D. Si se suman 2D y DBT, la dosis prácticamente se duplica; la 2D sintetizada evita ese aumento.",
+    "Lo que depende de vos: buena compresión, técnica adecuada y, sobre todo, no repetir."
+   ]
+  },
+  {
+   "id": "tamizaje-diagnostica",
+   "title": "Tamizaje y mamografía diagnóstica",
+   "body": [
+    "Mamografía de tamizaje (screening): se hace a mujeres sin síntomas, para detectar el cáncer antes de que sea palpable. Son cuatro imágenes: CC y MLO de cada mama.",
+    "Mamografía diagnóstica: se hace cuando hay un síntoma (nódulo palpable, secreción por el pezón, retracción, cambios en la piel), cuando el tamizaje mostró algo que hay que aclarar, o en el seguimiento de pacientes tratadas. A las cuatro básicas se suman las proyecciones complementarias que indique el médico o la médica, con su supervisión."
+   ],
+   "bullets": [
+    "Edad y frecuencia del tamizaje dependen del programa. En Argentina, el programa nacional recomienda mamografía cada dos años entre los 50 y los 69 años en mujeres sin síntomas y con riesgo promedio; varias sociedades científicas recomiendan control anual desde los 40. Verificá la recomendación vigente para el examen.",
+    "En mujeres con riesgo aumentado el esquema lo define el médico (inicio más temprano, resonancia, ecografía).",
+    "Conseguir los estudios anteriores es parte del estudio: la comparación es lo que permite ver un cambio."
+   ]
+  }
+ ],
+ "projections": [
+  {
+   "id": "cc",
+   "name": "Craneocaudal",
+   "abbr": "CC",
+   "type": "basica",
+   "purpose": "Una de las dos proyecciones básicas. Muestra la mama de arriba hacia abajo: permite ubicar las lesiones como externas o internas. Tiene que incluir todo el tejido medial, que es el que la MLO puede perder, y la mayor cantidad posible de tejido lateral y posterior.",
+   "position": [
+    "Brazo del equipo en 0°. Paciente de pie, frente al equipo, con los pies apenas separados. Vos te ubicás del lado medial de la mama que vas a estudiar.",
+    "Con la mano plana debajo de la mama, elevá el pliegue inframamario hasta donde llegue con naturalidad. Subí el bucky hasta esa altura: el borde del detector queda a nivel del pliegue inframamario elevado.",
+    "Con una mano abajo y otra arriba, tirá la mama hacia adelante, separándola de la pared torácica, y apoyala centrada sobre el detector, con el pezón de perfil y en la línea media.",
+    "Pedile que gire la cabeza hacia el lado contrario y que se acerque al equipo. Apoyá la mama contralateral sobre la esquina del detector para que entre todo el tejido medial.",
+    "El brazo del lado estudiado cuelga relajado, con el hombro bajo y el húmero en leve rotación externa. Pasá tu brazo por detrás de la espalda de la paciente y apoyá la mano en ese hombro para que no lo suba ni se aleje.",
+    "Traé hacia adelante el tejido lateral sin rotar la mama y alisá los pliegues del borde externo.",
+    "Bajá la paleta despacio, retirando la mano hacia el pezón mientras sostenés el tejido en su lugar. Compresión hasta piel tensa.",
+    "Verificá que no entren en el campo el mentón, el pelo, los aros, el hombro ni la otra mama. Apnea y exposición."
+   ],
+   "beam": "Haz vertical, de craneal a caudal, perpendicular al detector. Brazo del equipo en 0°.",
+   "compression": "Paleta estándar, paralela al detector. Compresión gradual hasta piel tensa. El borde torácico de la paleta roza las costillas, sin pellizcar la piel por arriba de la mama.",
+   "criteria": [
+    "Se ve todo el tejido medial y la mayor parte del lateral, sin tejido glandular cortado por el borde de la imagen.",
+    "Pezón de perfil y en la línea media de la imagen: la mama no está rotada hacia adentro ni hacia afuera.",
+    "Línea pectoral-pezón: su medida en la CC no es más de 1 cm menor que en la MLO (regla del centímetro).",
+    "Se ve la grasa retromamaria por detrás del tejido glandular. El músculo pectoral aparece en el borde posterior en alrededor de un tercio de las pacientes: es señal de buena inclusión, pero no es exigible en todas.",
+    "Sin pliegues cutáneos, sin movimiento, sin artefactos.",
+    "Imagen simétrica con la del otro lado: las dos CC, enfrentadas, forman una imagen en espejo.",
+    "Rotulado correcto: lateralidad y proyección, con el marcador del lado axilar (externo)."
+   ],
+   "errors": [
+    "Bucky demasiado bajo: la mama cae, se pierde tejido superior y posterior. Elevá el pliegue inframamario y subí el bucky hasta ese nivel.",
+    "Bucky demasiado alto: se pierde tejido inferior y posterior, y a la paciente le molesta el borde. Bajalo hasta el nivel del pliegue elevado.",
+    "Falta tejido medial: la paciente quedó rotada o alejada. Hacela girar levemente hacia el equipo y apoyá la otra mama sobre la esquina del detector.",
+    "Falta tejido lateral: no se trajo hacia adelante el borde externo. Corregí en esa misma CC; si la lesión es muy lateral o posterior, hace falta una CC exagerada lateral.",
+    "Pezón desviado hacia adentro o hacia afuera: la mama quedó rotada. Volvé a centrar antes de comprimir.",
+    "Pliegue en el borde lateral: alisalo con los dedos hacia afuera mientras baja la paleta.",
+    "Hombro elevado o tenso: tensa el pectoral y aleja la mama. Pedile que lo afloje y mantené tu mano encima."
+   ],
+   "tip": "La línea pectoral-pezón de la CC casi siempre se queda corta por no elevar lo suficiente el pliegue inframamario. Subí la mama primero y el bucky después, no al revés."
+  },
+  {
+   "id": "mlo",
+   "name": "Mediolateral oblicua",
+   "abbr": "MLO",
+   "type": "basica",
+   "purpose": "Es la proyección que más tejido mamario muestra en una sola imagen: incluye la cola axilar, el cuadrante superoexterno, el músculo pectoral y el pliegue inframamario. Permite ubicar las lesiones como superiores o inferiores.",
+   "position": [
+    "Angulá el brazo del equipo para que el detector quede paralelo al músculo pectoral de la paciente. Orientativo: 30° a 40° en pacientes bajas y robustas, 40° a 50° en el biotipo medio, 50° a 60° en pacientes altas y delgadas. Usá el mismo ángulo en los dos lados, salvo una asimetría evidente, y dejalo registrado.",
+    "Paciente de pie, frente al equipo, con los pies hacia el equipo y el lado a estudiar junto al detector. Ajustá la altura para que la esquina superior del detector quede en el hueco axilar, por detrás del pliegue del pectoral y por delante del dorsal ancho.",
+    "El brazo del lado estudiado descansa sobre el borde superior del detector, con el codo flexionado y la mano apoyada sin fuerza en la manija. El hombro tiene que quedar bajo y relajado: si la paciente se cuelga, el pectoral se tensa y entra menos tejido.",
+    "Con la mano plana, tomá la mama y el borde lateral del pectoral y llevalos hacia adelante y hacia medial: movés el tejido móvil hacia el fijo. Girá a la paciente hacia el detector hasta que el borde lateral de la mama y las costillas apoyen sobre él.",
+    "Sostené la mama arriba y afuera: la elevás y la alejás de la pared torácica. Así se abre el pliegue inframamario y el tejido no se superpone sobre sí mismo.",
+    "Bajá la paleta sin soltar la mama. La esquina superior de la paleta pasa justo por debajo de la clavícula y su borde, junto al esternón. Retirá la mano hacia el pezón recién cuando la paleta ya sostiene el tejido.",
+    "Con la otra mano, tirá hacia abajo la piel del abdomen para abrir el pliegue inframamario y eliminar pliegues en la parte inferior.",
+    "Pedile que aparte la otra mama con la mano si se interpone. Verificá pezón de perfil, pliegue abierto y ausencia de pliegues en la axila. Apnea y exposición."
+   ],
+   "beam": "Haz oblicuo, de superomedial a inferolateral, perpendicular al detector. Brazo angulado entre 30° y 60° según el biotipo, con el detector paralelo al músculo pectoral.",
+   "compression": "Paleta estándar. La compresión se reparte entre el pectoral y la mama: si el músculo queda demasiado grueso dentro del campo, la parte anterior e inferior de la mama queda poco comprimida y aparece movimiento. Compresión gradual hasta piel tensa.",
+   "criteria": [
+    "El músculo pectoral llega hasta la altura del pezón (línea pectoral-pezón) o más abajo.",
+    "Pectoral ancho arriba y más fino hacia abajo, con borde anterior recto o convexo: indica músculo relajado y buen ángulo.",
+    "Pliegue inframamario visible y abierto, sin superposición del abdomen.",
+    "Pezón de perfil.",
+    "Mama sostenida arriba y afuera: no cae, y los conductos se dirigen hacia adelante o levemente hacia arriba.",
+    "Se ve la grasa retromamaria por detrás de todo el tejido glandular.",
+    "Sin pliegues en la axila ni en el pliegue inframamario, sin movimiento, sin artefactos.",
+    "Las dos MLO son simétricas: enfrentadas, los pectorales forman una V.",
+    "Rotulado correcto, con el marcador arriba, del lado axilar."
+   ],
+   "errors": [
+    "Pectoral corto, que no llega a la altura del pezón: ángulo que no acompaña al músculo, detector muy alto o muy bajo, o tejido lateral que no se trajo hacia adelante. Revisá el ángulo, la altura de la esquina en la axila y la maniobra de movilización.",
+    "Pectoral angosto o de borde cóncavo: músculo tenso. Hacé que afloje el hombro y la mano; que no se cuelgue de la manija.",
+    "Mama caída, con el pezón apuntando hacia abajo: no se sostuvo arriba y afuera hasta que la paleta la fijó. Repetí sosteniendo hasta el final.",
+    "Pliegue inframamario cerrado o no incluido: faltó elevar la mama y traccionar el abdomen hacia abajo, o la paciente quedó con la cadera lejos del equipo. Acercá la cadera y abrí el pliegue.",
+    "Pliegues cutáneos en la axila: alisá la piel hacia arriba y hacia afuera antes de completar la compresión.",
+    "Pezón fuera de perfil: paciente poco o demasiado girada. Corregí la rotación sin perder tejido posterior.",
+    "Borrosidad en la mitad inferior: la paleta apoya sobre un pectoral grueso y comprime poco la mama. Sacá el exceso de músculo y de hombro del campo, o usá una paleta flexible si el equipo la tiene.",
+    "Hombro, húmero o mama contralateral dentro del campo: reubicá el brazo y pedile que aparte la otra mama."
+   ],
+   "tip": "El ángulo no se elige por costumbre: se mira el borde libre del pectoral de cada paciente y se pone el detector paralelo a él. Con el músculo relajado y paralelo al detector entra el máximo de tejido."
+  },
+  {
+   "id": "ml",
+   "name": "Lateral a 90° mediolateral",
+   "abbr": "ML",
+   "type": "complementaria",
+   "purpose": "Perfil estricto con el detector del lado externo. Sirve para ubicar con exactitud una lesión (triangulación junto con la CC y la MLO), para mostrar niveles en la leche de calcio y para ver mejor las lesiones del sector externo, que quedan más cerca del detector.",
+   "position": [
+    "Brazo del equipo en 90°. Detector del lado lateral de la mama, con su borde superior a la altura de la axila.",
+    "Brazo de la paciente del lado estudiado elevado y apoyado sobre el borde del detector, relajado.",
+    "Llevá la mama hacia adelante y hacia medial, y sostenela arriba y afuera, igual que en la MLO.",
+    "Girá levemente a la paciente hacia el detector y bajá la paleta, que pasa junto al esternón.",
+    "Abrí el pliegue inframamario traccionando el abdomen hacia abajo. Pezón de perfil. Apnea y exposición."
+   ],
+   "beam": "Haz horizontal, de medial a lateral, perpendicular al detector. Brazo en 90°.",
+   "compression": "Paleta estándar, compresión gradual hasta piel tensa.",
+   "criteria": [
+    "Pezón de perfil y mama sostenida arriba y afuera, sin caída.",
+    "Pliegue inframamario abierto.",
+    "Se ve una franja angosta de pectoral en el borde posterior; es normal que se vea mucho menos músculo que en la MLO.",
+    "Sin pliegues ni movimiento. Rotulado ML con lateralidad."
+   ],
+   "errors": [
+    "Mama caída: faltó sostenerla hasta que la paleta la fijó.",
+    "Tejido posterior insuficiente: la paciente quedó lejos del detector o con el brazo tenso. Acercala y relajá el hombro.",
+    "Pliegue inframamario cerrado: traccioná el abdomen hacia abajo antes de terminar de comprimir."
+   ],
+   "tip": "Triangulación: al pasar de la MLO al perfil estricto, una lesión medial sube y una lesión lateral baja. Si no cambia de altura, está cerca del centro."
+  },
+  {
+   "id": "lm",
+   "name": "Lateral a 90° lateromedial",
+   "abbr": "LM",
+   "type": "complementaria",
+   "purpose": "Perfil estricto con el detector del lado interno. Es el perfil de elección para las lesiones mediales, porque quedan cerca del detector y se ven más nítidas. También resulta útil en pacientes con cifosis, marcapasos, esternón prominente o cirugía torácica reciente.",
+   "position": [
+    "Brazo del equipo en 90°. El borde del detector se apoya sobre el esternón, con su borde superior a la altura de la escotadura supraesternal.",
+    "Paciente con el mentón apoyado sobre el borde superior del detector y el cuello levemente extendido. El brazo del lado estudiado se eleva y pasa por encima del detector, con el codo flexionado.",
+    "Llevá la mama hacia adelante y hacia medial contra el detector, sostenida arriba y afuera.",
+    "Girá levemente a la paciente hacia el detector. La paleta baja por el lado externo, pasando por delante del dorsal ancho.",
+    "Abrí el pliegue inframamario. Pezón de perfil. Apnea y exposición."
+   ],
+   "beam": "Haz horizontal, de lateral a medial, perpendicular al detector. Brazo en 90°.",
+   "compression": "Paleta estándar desde el lado externo, compresión gradual hasta piel tensa.",
+   "criteria": [
+    "Pezón de perfil, mama sin caída, pliegue inframamario abierto.",
+    "Tejido medial bien incluido, con una franja de pectoral en el borde posterior.",
+    "Sin pliegues ni movimiento. Rotulado LM con lateralidad."
+   ],
+   "errors": [
+    "Tejido medial cortado: el detector no quedó bien apoyado en el esternón.",
+    "Molestia en el esternón o en las costillas: acomodá a la paciente y comprimí de forma progresiva.",
+    "Brazo o axila dentro del campo: elevá más el brazo y revisá el borde superior."
+   ],
+   "tip": "Regla para elegir el perfil: la lesión va del lado del detector. Lesión externa, ML; lesión interna, LM. Si no se sabe dónde está, lo define el médico."
+  },
+  {
+   "id": "xccl",
+   "name": "Craneocaudal exagerada lateral",
+   "abbr": "XCCL",
+   "type": "complementaria",
+   "purpose": "Muestra el tejido lateral y posterior, incluida buena parte de la cola axilar, que la CC habitual no alcanza. Se indica cuando una lesión se ve en la MLO pero no en la CC, o cuando queda cortada en el borde externo de la CC.",
+   "position": [
+    "Partí de la posición de CC, con el bucky a la altura del pliegue inframamario elevado.",
+    "Rotá a la paciente hacia el lado contrario, de modo que la parte externa de la mama y la cola axilar queden apoyadas sobre el detector. El pezón queda desplazado hacia medial en la imagen.",
+    "El brazo del lado estudiado descansa relajado, con el hombro bajo y hacia atrás, para que la cabeza del húmero no se interponga.",
+    "Tirá la mama hacia adelante y comprimí cuidando que no queden pliegues en el borde lateral.",
+    "Algunos protocolos angulan el tubo unos 5° para librar la cabeza del húmero."
+   ],
+   "beam": "Haz vertical, craneocaudal. Brazo en 0°, o con unos 5° de angulación si el hombro molesta, según el protocolo.",
+   "compression": "Paleta estándar, compresión gradual hasta piel tensa. El hombro relajado es clave para que la paleta baje sin obstáculo.",
+   "criteria": [
+    "Se ve el tejido lateral y posterior, con parte del músculo pectoral en el borde externo de la imagen.",
+    "La lesión buscada queda incluida y sin cortes.",
+    "Sin pliegues, sin superposición del hombro. Rotulado XCCL con lateralidad."
+   ],
+   "errors": [
+    "Hombro elevado, que frena la paleta o se superpone: relajá el hombro y llevá el brazo hacia atrás.",
+    "Rotación insuficiente: el tejido axilar sigue fuera del campo. Girá más a la paciente.",
+    "Pliegues laterales: alisá hacia afuera mientras baja la paleta."
+   ],
+   "tip": "No reemplaza a la CC: se agrega. En la XCCL se sacrifica el tejido medial a propósito."
+  },
+  {
+   "id": "xccm",
+   "name": "Craneocaudal exagerada medial",
+   "abbr": "XCCM",
+   "type": "complementaria",
+   "purpose": "Muestra el tejido medial y posterior de una mama cuando la CC habitual no lo incluye por completo. Se usa menos que la XCCL; para el tejido medial profundo de ambas mamas suele preferirse la proyección de escote.",
+   "position": [
+    "Partí de la posición de CC.",
+    "Rotá a la paciente hacia el lado que se estudia, de modo que la parte interna de la mama quede centrada sobre el detector. El pezón queda desplazado hacia lateral en la imagen.",
+    "Tirá el tejido medial hacia adelante. La otra mama puede quedar parcialmente apoyada sobre el detector.",
+    "Cabeza girada hacia el lado contrario. Comprimí y exponé en apnea."
+   ],
+   "beam": "Haz vertical, craneocaudal. Brazo en 0°.",
+   "compression": "Paleta estándar, compresión gradual. Cuidá que el borde de la paleta no presione sobre el esternón.",
+   "criteria": [
+    "Tejido medial y posterior incluido hasta la grasa retromamaria.",
+    "Lesión buscada dentro de la imagen, sin pliegues. Rotulado XCCM con lateralidad."
+   ],
+   "errors": [
+    "Rotación insuficiente: sigue faltando tejido medial.",
+    "Dolor sobre el esternón por el borde de la paleta: reacomodá y bajá la compresión de forma progresiva."
+   ],
+   "tip": "Si la celda del exposímetro queda fuera del tejido denso, pasá a técnica manual o reubicá la celda."
+  },
+  {
+   "id": "cv",
+   "name": "Proyección de escote (cleavage)",
+   "abbr": "CV",
+   "type": "complementaria",
+   "purpose": "Muestra en la misma imagen el tejido posteromedial de las dos mamas. Se indica para lesiones mediales profundas que la CC no logra incluir.",
+   "position": [
+    "Partí de la posición de CC, con el bucky a la altura de los pliegues inframamarios elevados.",
+    "Paciente de frente, centrada, con el esternón sobre la línea media del detector. Apoyá las dos mamas sobre el detector.",
+    "Parada detrás de la paciente, tomá las dos mamas, elevalas y traé hacia adelante el tejido medial de ambas.",
+    "Cabeza girada hacia un lado. Si lo que interesa es una mama en particular, podés descentrar levemente hacia ese lado.",
+    "Comprimí cuidando no pellizcar la piel del escote. Apnea y exposición."
+   ],
+   "beam": "Haz vertical, craneocaudal, centrado en el espacio entre las mamas o levemente desplazado hacia el lado de interés. Brazo en 0°.",
+   "compression": "Paleta estándar, compresión gradual. La piel del escote es sensible: avisá antes de comprimir.",
+   "criteria": [
+    "Se ve el tejido medial y posterior de ambas mamas, con el espacio entre ellas en el centro.",
+    "Exposición correcta del tejido mamario, sin subexposición. Sin pliegues.",
+    "Rotulado CV, con indicación del lado si la imagen está descentrada."
+   ],
+   "errors": [
+    "Imagen subexpuesta: la celda quedó debajo del espacio entre las mamas, donde casi no hay tejido. Usá técnica manual o descentrá para que la celda quede bajo tejido mamario.",
+    "Pliegues de piel en el escote: alisá antes de comprimir.",
+    "Tejido medial insuficiente: faltó elevar y traer hacia adelante las dos mamas."
+   ],
+   "tip": "Es la proyección donde más falla el exposímetro automático. Antes de disparar, mirá dónde queda la celda."
+  },
+  {
+   "id": "spot",
+   "name": "Compresión localizada (spot)",
+   "abbr": "S",
+   "type": "complementaria",
+   "purpose": "Aplica más compresión sobre una zona chica con una paleta pequeña. Separa el tejido superpuesto: una lesión real persiste y sus bordes se definen mejor; una imagen formada por superposición se dispersa o desaparece.",
+   "position": [
+    "Ubicá la lesión en la imagen original: medí la distancia desde el pezón hacia atrás y hacia el costado (externo o interno, superior o inferior).",
+    "Trasladá esas medidas a la mama de la paciente, teniendo en cuenta que al comprimir el tejido se extiende, y marcá el punto con el dedo.",
+    "Posicioná en la misma proyección en la que se vio la lesión (CC, MLO o lateral) y centrá la paleta chica sobre el punto.",
+    "Comprimí de forma gradual: la zona tolera más compresión que con la paleta grande, pero duele más. Avisale.",
+    "Si el campo queda muy colimado, verificá que la lesión esté adentro antes de exponer. Apnea y exposición."
+   ],
+   "beam": "El de la proyección de origen (CC, MLO, ML o LM), centrado sobre la zona de interés.",
+   "compression": "Paleta localizada pequeña. Compresión mayor que la habitual sobre un área reducida, siempre gradual y avisando.",
+   "criteria": [
+    "La zona de interés está centrada bajo la paleta y dentro del campo.",
+    "El espesor local es menor que en la proyección original y la imagen no tiene movimiento.",
+    "Rotulado con la proyección de origen y la indicación de compresión localizada."
+   ],
+   "errors": [
+    "La lesión quedó fuera de la paleta: error de medición o de traslado a la piel. Volvé a medir desde el pezón.",
+    "Movimiento: el tiempo de exposición es más largo y la paciente siente más dolor. Explicá antes y pedí apnea.",
+    "Colimación excesiva, que impide reconocer la zona: dejá margen suficiente para orientarse."
+   ],
+   "tip": "Muchas veces se combina con magnificación. Si te piden las dos cosas, el foco es el de 0,1 mm y la rejilla se retira."
+  },
+  {
+   "id": "mag",
+   "name": "Magnificación",
+   "abbr": "M",
+   "type": "complementaria",
+   "purpose": "Amplía una zona para estudiar con detalle las microcalcificaciones (forma, cantidad, distribución) y los márgenes de una masa.",
+   "position": [
+    "Colocá la plataforma de magnificación y retirá la rejilla; en la mayoría de los equipos, al montar la plataforma se selecciona solo el foco fino. Verificalo.",
+    "Elegí la paleta de magnificación o de compresión localizada.",
+    "Posicioná en la proyección pedida. Para calcificaciones lo habitual es CC y lateral a 90°, para ver si sedimentan.",
+    "Centrá la zona de interés midiendo desde el pezón, como en la compresión localizada.",
+    "Comprimí, pedí apnea y exponé. Avisale que tiene que quedarse muy quieta: el tiempo de exposición es más largo."
+   ],
+   "beam": "El de la proyección de origen. Foco fino de 0,1 mm, sin rejilla, con la mama separada del detector por la plataforma. Factor orientativo: 1,5 a 1,8.",
+   "compression": "Paleta de magnificación o localizada, compresión firme y gradual. La inmovilidad es crítica.",
+   "criteria": [
+    "Zona de interés centrada y completa dentro del campo.",
+    "Nitidez suficiente para distinguir la forma de cada calcificación; sin movimiento.",
+    "Rotulado con proyección, lateralidad e indicación de magnificación."
+   ],
+   "errors": [
+    "Se usó el foco grueso: la imagen ampliada sale con penumbra. Verificá el foco antes de exponer.",
+    "Rejilla colocada: aumenta la dosis sin necesidad. Retirala.",
+    "Movimiento: reforzá la explicación, la apnea y la compresión.",
+    "Zona de interés fuera del campo: el campo útil es chico. Medí bien antes de comprimir."
+   ],
+   "tip": "En el perfil magnificado, la leche de calcio se deposita en el fondo de los microquistes y forma una imagen en taza de té. Es un signo de benignidad, y solo se ve si el haz es horizontal."
+  },
+  {
+   "id": "tan",
+   "name": "Tangencial",
+   "abbr": "TAN",
+   "type": "complementaria",
+   "purpose": "Proyecta sobre el borde de la mama una zona de piel o un nódulo palpable. Sirve para confirmar que unas calcificaciones están en la piel y para mostrar una lesión palpable contra la grasa subcutánea, sin tejido denso superpuesto.",
+   "position": [
+    "Colocá un marcador radiopaco sobre la zona palpable o sobre la piel donde se proyectan las calcificaciones. Para las calcificaciones cutáneas el punto se suele ubicar con una paleta fenestrada con coordenadas.",
+    "Rotá la mama, y angulá el brazo del equipo si hace falta, hasta que el haz pase rasante a la piel en el punto marcado.",
+    "El marcador tiene que quedar de perfil en el borde de la mama.",
+    "Comprimí con paleta chica o estándar, según el tamaño de la zona. Apnea y exposición."
+   ],
+   "beam": "Tangente a la piel en el punto de interés. La angulación del brazo y la rotación de la mama se ajustan en cada caso; se registra el ángulo usado.",
+   "compression": "Paleta chica o estándar, compresión gradual. Puede combinarse con magnificación.",
+   "criteria": [
+    "El marcador se ve de perfil, sobre el borde cutáneo.",
+    "La zona de interés queda proyectada sobre la piel o la grasa subcutánea, sin tejido glandular superpuesto.",
+    "Rotulado TAN con lateralidad y ángulo."
+   ],
+   "errors": [
+    "El marcador se proyecta dentro de la mama y no en el borde: el haz no quedó tangente. Rotá más la mama o cambiá el ángulo.",
+    "Marcador desplazado al comprimir: fijalo bien y volvé a controlar antes de exponer."
+   ],
+   "tip": "Si las calcificaciones quedan dentro de la línea de la piel en la tangencial, son dérmicas: hallazgo benigno. Esa conclusión la da el médico; tu parte es lograr la tangente."
+  },
+  {
+   "id": "rolada",
+   "name": "Proyecciones roladas",
+   "abbr": "RL / RM",
+   "type": "complementaria",
+   "purpose": "Se rota el tejido alrededor del eje del pezón para separar estructuras superpuestas y saber en qué mitad de la mama está una lesión que solo se ve en una proyección, casi siempre la CC.",
+   "position": [
+    "Posicioná como para una CC, pero antes de comprimir tomá la mama con una mano arriba y otra abajo.",
+    "Rodá la mitad superior hacia lateral (RL) o hacia medial (RM), mientras la mitad inferior va en sentido contrario.",
+    "Mantené la rotación mientras baja la paleta y comprimí.",
+    "Rotulá según la dirección en la que se desplazó la mitad superior: RL si fue hacia lateral, RM si fue hacia medial."
+   ],
+   "beam": "Vertical, craneocaudal, igual que en la CC. También se pueden hacer roladas a partir del perfil, rodando la mitad externa hacia arriba o hacia abajo.",
+   "compression": "Paleta estándar o localizada. La compresión tiene que sostener la rotación sin que el tejido vuelva a su lugar.",
+   "criteria": [
+    "El tejido se ve efectivamente rotado respecto de la CC original.",
+    "La zona de interés sigue dentro del campo.",
+    "El rótulo indica el sentido de la rotación; sin ese dato la imagen no se puede interpretar."
+   ],
+   "errors": [
+    "Rotación perdida al comprimir: sostené el tejido hasta que la paleta lo fije.",
+    "Rótulo ausente o equivocado: la conclusión sobre la ubicación sale al revés."
+   ],
+   "tip": "Lectura: si la lesión se mueve en el mismo sentido que la mitad superior, está en la mitad superior; si se mueve en sentido contrario, está en la inferior. Si la imagen se deshace, era superposición."
+  },
+  {
+   "id": "at",
+   "name": "Axilar o de cola axilar",
+   "abbr": "AT",
+   "type": "complementaria",
+   "purpose": "Muestra la cola axilar y la parte baja de la axila, con sus ganglios, cuando la MLO no las incluye bien o hay un hallazgo palpable en esa región.",
+   "position": [
+    "Angulá el brazo del equipo de modo que el detector quede paralelo a la cola axilar. La oblicuidad varía según la paciente y el protocolo (orientativo: 20° a 30°; algunos servicios parten del ángulo de la MLO).",
+    "Paciente girada para que la cola axilar y la axila apoyen sobre el detector. El brazo descansa sobre el borde superior, con el codo flexionado y el hombro relajado.",
+    "Traé hacia adelante y hacia medial el tejido de la cola axilar y sostenelo mientras baja la paleta.",
+    "Comprimí con cuidado: es una zona sensible y la piel hace pliegues con facilidad. Apnea y exposición."
+   ],
+   "beam": "Oblicuo, de superomedial a inferolateral, perpendicular al detector. Angulación según la paciente y el protocolo del servicio.",
+   "compression": "Paleta estándar o chica, compresión gradual. No hace falta incluir toda la mama.",
+   "criteria": [
+    "Cola axilar y región axilar baja incluidas, con el músculo pectoral visible.",
+    "Sin pliegues cutáneos gruesos ni superposición del húmero.",
+    "Rotulado AT con lateralidad."
+   ],
+   "errors": [
+    "Pliegues axilares: alisá la piel antes de completar la compresión.",
+    "Hombro tenso, que impide bajar la paleta: relajá el brazo y bajá un poco el detector.",
+    "Residuos de desodorante en el campo: limpiá la piel antes de exponer."
+   ],
+   "tip": "La axila es el lugar donde más aparecen los artefactos por desodorante. Preguntá y limpiá antes."
+  },
+  {
+   "id": "eklund",
+   "name": "Desplazamiento de implante (maniobra de Eklund)",
+   "abbr": "ID",
+   "type": "complementaria",
+   "purpose": "En pacientes con implantes, permite comprimir y ver el tejido mamario sin el implante superpuesto. Se hace en CC y en MLO de cada mama, además de las proyecciones con el implante incluido.",
+   "position": [
+    "Explicale la maniobra antes de empezar: mucha gente teme que el implante se dañe.",
+    "Con la paciente inclinada hacia adelante, tomá la mama y ubicá con los dedos el borde anterior del implante.",
+    "Empujá el implante hacia atrás y hacia arriba, contra la pared torácica, mientras traés el tejido mamario hacia adelante, sobre el detector.",
+    "Apoyá el tejido sobre el detector. El borde del bucky ayuda a mantener el implante atrás.",
+    "Bajá la paleta sobre el tejido desplazado. Cuando la paleta sostiene el tejido, retirá los dedos despacio para que el implante no vuelva hacia adelante.",
+    "Completá la compresión como en una mama sin implante. Acá se puede usar el exposímetro automático, porque el implante quedó fuera del campo."
+   ],
+   "beam": "El de la proyección correspondiente: vertical en la CC con desplazamiento, oblicuo en la MLO con desplazamiento.",
+   "compression": "Sobre el tejido desplazado, compresión normal hasta piel tensa. En las proyecciones con el implante incluido, en cambio, la compresión es suave, solo para inmovilizar.",
+   "criteria": [
+    "El implante queda fuera del campo o apenas asoma en el borde posterior.",
+    "El tejido anterior está bien comprimido y expuesto, con el pezón de perfil.",
+    "Rotulado con la proyección y la indicación de implante desplazado (ID)."
+   ],
+   "errors": [
+    "El implante vuelve a entrar en el campo: los dedos se retiraron antes de que la paleta fijara el tejido.",
+    "Implante que no se desplaza por contractura capsular: no lo fuerces. Avisá y completá con las proyecciones con implante y un perfil a 90°, según el protocolo del servicio.",
+    "Subexposición o sobreexposición por usar el automático con el implante dentro del campo: en ese caso, técnica manual."
+   ],
+   "tip": "Los implantes retropectorales suelen desplazarse con más facilidad que los retroglandulares. Preguntá siempre el tipo de implante y el año de colocación."
+  },
+  {
+   "id": "fb",
+   "name": "Caudocraneal (desde abajo)",
+   "abbr": "FB",
+   "type": "complementaria",
+   "purpose": "Es una CC invertida: el haz entra por la cara inferior de la mama y el detector queda arriba. Acerca al detector las lesiones de la mitad superior y resuelve la CC en pacientes con cifosis marcada, en mamas muy chicas, en varones y en pacientes con marcapasos o catéter.",
+   "position": [
+    "Girá el brazo del equipo 180°: el tubo queda abajo y el detector arriba.",
+    "Paciente de pie, inclinada hacia adelante, con una pierna a cada lado del cabezal del tubo si el equipo lo requiere.",
+    "Elevá la mama y apoyá su cara superior contra el detector, que queda por encima. Ajustá la altura para que el borde del detector quede en el límite superior de la mama.",
+    "Tirá el tejido hacia adelante, con el pezón de perfil y centrado.",
+    "La paleta sube desde abajo. Pedile que retraiga el abdomen para que no entre en el campo. Apnea y exposición."
+   ],
+   "beam": "Vertical, de caudal a craneal, perpendicular al detector. Brazo en 180°.",
+   "compression": "La paleta comprime desde la cara inferior. Compresión gradual hasta piel tensa.",
+   "criteria": [
+    "Los mismos de la CC: pezón de perfil y centrado, tejido medial y lateral incluidos, tejido posterior suficiente.",
+    "Abdomen fuera del campo.",
+    "Rotulado FB con lateralidad."
+   ],
+   "errors": [
+    "Abdomen dentro del campo: pedile que lo retraiga y que se incline un poco más.",
+    "Tejido superior fuera de la imagen: el detector quedó bajo. Subilo hasta el límite superior de la mama.",
+    "Paciente inestable por la postura: asegurá el apoyo, ofrecé la manija y trabajá sin apuro."
+   ],
+   "tip": "Si una paciente con cifosis no puede acercar el tórax para la CC, no insistas con una CC incompleta: la FB es la alternativa válida. Dejá anotado por qué se cambió."
+  }
+ ],
+ "quality": [
+  {
+   "id": "pgmi",
+   "title": "Sistema PGMI",
+   "body": [
+    "PGMI es un sistema de evaluación de la calidad de posicionamiento nacido en el programa de tamizaje británico. Clasifica cada estudio en una de cuatro categorías: P (perfecta), G (buena), M (moderada) e I (inadecuada).",
+    "Se usa para auditorías y para la formación continua: una técnica revisa una muestra de sus propios estudios o de los de sus colegas con criterios fijos. Lo importante para el examen es conocer los criterios y saber qué defecto baja de categoría."
+   ],
+   "bullets": [
+    "P: se cumplen todos los criterios de posicionamiento, compresión, exposición, simetría y rotulado, sin artefactos ni pliegues.",
+    "G: defectos menores que no afectan el diagnóstico, por ejemplo una leve asimetría o un pliegue pequeño que no tapa tejido.",
+    "M: defectos más notorios, pero la imagen todavía sirve para el diagnóstico: pectoral que no llega del todo a la altura del pezón, pezón fuera de perfil pero identificable, pliegue inframamario poco claro.",
+    "I: falta una parte significativa de la mama, la compresión o la exposición son incorrectas, hay movimiento o artefactos que tapan tejido, o el rotulado es erróneo. Hay que repetir.",
+    "Metas habituales de los programas que lo usan (orientativo): al menos 75 % de estudios P o G y menos de 3 % inadecuados."
+   ]
+  },
+  {
+   "id": "criterios-cc",
+   "title": "Criterios de calidad de la CC",
+   "body": [
+    "La pregunta que tenés que hacerte frente a cada CC es si entró todo el tejido posible sin rotar la mama."
+   ],
+   "bullets": [
+    "Todo el tejido medial visible.",
+    "La mayor parte del tejido lateral visible, sin tejido glandular cortado en el borde.",
+    "Pezón de perfil y en la línea media.",
+    "Línea pectoral-pezón de la CC no más de 1 cm menor que la de la MLO.",
+    "Grasa retromamaria visible; pectoral visible en alrededor de un tercio de los casos.",
+    "Sin pliegues, sin movimiento, sin artefactos, bien expuesta.",
+    "Simétrica con la CC del otro lado y bien rotulada."
+   ]
+  },
+  {
+   "id": "criterios-mlo",
+   "title": "Criterios de calidad de la MLO",
+   "body": [
+    "La MLO es la proyección que más tejido muestra y también la que más criterios tiene. Revisalos siempre en el mismo orden, de arriba hacia abajo."
+   ],
+   "bullets": [
+    "Pectoral hasta la altura del pezón o más abajo.",
+    "Pectoral ancho arriba, de borde anterior recto o convexo (músculo relajado).",
+    "Pezón de perfil.",
+    "Mama sostenida arriba y afuera, sin caída.",
+    "Pliegue inframamario abierto y visible.",
+    "Grasa retromamaria visible por detrás del tejido glandular.",
+    "Sin pliegues, sin movimiento, sin artefactos, bien expuesta.",
+    "Simétrica con la MLO del otro lado (pectorales en V) y bien rotulada."
+   ]
+  },
+  {
+   "id": "linea-pectoral-pezon",
+   "title": "Línea pectoral-pezón y regla del centímetro",
+   "body": [
+    "La línea pectoral-pezón, también llamada línea posterior del pezón, mide cuánto tejido posterior entró en la imagen. En la MLO se traza desde el pezón, perpendicular al borde anterior del músculo pectoral, o hasta el borde de la imagen si el músculo no llega tan abajo. En la CC se traza desde el pezón, hacia atrás, hasta el pectoral o hasta el borde de la imagen.",
+    "Regla del centímetro: la medida obtenida en la CC no debe ser más de 1 cm menor que la de la MLO. Si la diferencia es mayor, a la CC le falta tejido posterior."
+   ],
+   "bullets": [
+    "Si la línea de la MLO no alcanza el pectoral a la altura del pezón, el defecto está en la MLO.",
+    "La regla sirve para comparar las dos proyecciones del mismo lado, no una mama con la otra.",
+    "Las estaciones de trabajo permiten medirla con la herramienta de distancia."
+   ]
+  },
+  {
+   "id": "simetria-rotulado",
+   "title": "Simetría y rotulado",
+   "body": [
+    "Las imágenes se presentan enfrentadas, como en espejo: las dos CC juntas y las dos MLO juntas. La simetría de posicionamiento es lo que permite al médico comparar un lado con el otro; una asimetría creada por la técnica puede simular un hallazgo o esconderlo.",
+    "El rotulado es un criterio de calidad con peso propio: una imagen perfecta con la lateralidad equivocada es una imagen inadecuada."
+   ],
+   "bullets": [
+    "Cada imagen lleva lateralidad y proyección: derecha o izquierda, más CC, MLO, ML, XCCL u otra. Según el equipo, las siglas aparecen en inglés (R/L) o en castellano (D/I).",
+    "El marcador se ubica siempre del lado axilar de la mama: externo en la CC, superior en la MLO y en los perfiles.",
+    "Datos obligatorios: identificación de la paciente, fecha, institución e identificación de quien hizo el estudio. En digital van en la cabecera DICOM; verificá que la paciente seleccionada en la lista de trabajo sea la correcta.",
+    "Usá el mismo ángulo de MLO en los dos lados y, si es posible, el mismo que en el estudio anterior.",
+    "Registrá el ángulo, la fuerza y el espesor; en digital suelen quedar grabados automáticamente.",
+    "Las cicatrices, los lunares sobreelevados y las zonas palpables se señalan con marcadores radiopacos, según el código del servicio."
+   ]
+  },
+  {
+   "id": "movimiento",
+   "title": "Movimiento y borrosidad",
+   "body": [
+    "La borrosidad por movimiento es difícil de ver en el monitor de adquisición y fácil de pasar por alto. Buscala ampliando la imagen: las trabéculas y los ligamentos de Cooper pierden definición y las calcificaciones se ven estiradas o desaparecen.",
+    "Aparece sobre todo en la parte inferior de la MLO, donde la compresión suele ser menor, y en las exposiciones largas: mamas gruesas, magnificación y tomosíntesis."
+   ],
+   "bullets": [
+    "Causas: compresión insuficiente, tiempo de exposición largo, paciente que respira o se mueve, mama que se desliza, paleta apoyada sobre un pectoral grueso.",
+    "Prevención: explicar antes, comprimir hasta piel tensa, pedir apnea y exponer apenas termina la compresión.",
+    "Si el tiempo de exposición es muy largo, revisá el modo de exposición y consultá: un haz algo más penetrante lo acorta.",
+    "Una imagen movida se repite: el movimiento puede borrar las microcalcificaciones."
+   ]
+  },
+  {
+   "id": "pliegues",
+   "title": "Pliegues cutáneos",
+   "body": [
+    "Un pliegue de piel se ve como una banda o una línea densa, a veces acompañada de una línea oscura de aire atrapado. Molesta porque puede tapar una lesión o simularla.",
+    "Los lugares típicos son la axila y el pliegue inframamario en la MLO, y el borde lateral en la CC."
+   ],
+   "bullets": [
+    "En la CC: alisá el borde externo hacia afuera con los dedos mientras baja la paleta.",
+    "En la MLO: alisá la piel de la axila hacia arriba y traccioná el abdomen hacia abajo para abrir el pliegue inframamario.",
+    "Un pliegue pequeño, que no se superpone con tejido glandular, puede aceptarse. Uno que tapa tejido obliga a repetir.",
+    "En pacientes con piel laxa o con mucho tejido axilar puede no ser posible eliminarlos todos: priorizá que el tejido glandular quede libre."
+   ]
+  },
+  {
+   "id": "repeticiones",
+   "title": "Causas de repetición",
+   "body": [
+    "Cada repetición es dosis adicional, más molestia para la paciente y tiempo de sala. El análisis de repeticiones forma parte del control de calidad: se registra cada imagen rechazada con su causa y se revisa de forma periódica para detectar patrones."
+   ],
+   "bullets": [
+    "Posicionamiento: la causa más frecuente. Tejido cortado, pectoral corto, pliegue inframamario ausente.",
+    "Movimiento de la paciente.",
+    "Artefactos: desodorante, pelo, objetos, pliegues.",
+    "Exposición incorrecta: celda mal ubicada, técnica manual equivocada, implante dentro del campo con automático.",
+    "Fallas del equipo o del detector.",
+    "Error de identificación o de lateralidad.",
+    "Valores de referencia orientativos: una tasa de repetición por debajo del 2 % al 3 % se considera buena; las guías piden investigar si la tasa cambia de forma marcada respecto del período anterior.",
+    "Antes de repetir, preguntate si la nueva imagen va a aportar información que falta. Si el defecto no afecta el diagnóstico, no se repite."
+   ]
+  }
+ ],
+ "birads": {
+  "note": "La categoría BI-RADS la asigna el médico o la médica radióloga al informar, no la técnica. Vos tenés que conocer el vocabulario para entender los pedidos, saber qué proyecciones complementarias suelen seguir a cada hallazgo y hablar el mismo idioma que el resto del equipo. Nunca le comuniques una categoría ni una impresión diagnóstica a la paciente. Los valores corresponden al ACR BI-RADS, 5.ª edición.",
+  "categories": [
+   {
+    "cat": "0",
+    "name": "Incompleto",
+    "meaning": "El estudio no alcanza para llegar a una conclusión. Faltan imágenes adicionales o la comparación con estudios anteriores.",
+    "action": "Completar con proyecciones complementarias, ecografía u otro método, o conseguir los estudios previos. Es la categoría típica de la rellamada después del tamizaje."
+   },
+   {
+    "cat": "1",
+    "name": "Negativo",
+    "meaning": "No hay ningún hallazgo para describir. Mamas simétricas, sin masas, distorsiones ni calcificaciones sospechosas.",
+    "action": "Control habitual según edad y riesgo."
+   },
+   {
+    "cat": "2",
+    "name": "Hallazgo benigno",
+    "meaning": "Hay un hallazgo, pero es claramente benigno: fibroadenoma calcificado, quiste oleoso, ganglio intramamario, calcificaciones vasculares, implantes, cambios posquirúrgicos estables.",
+    "action": "Control habitual según edad y riesgo."
+   },
+   {
+    "cat": "3",
+    "name": "Hallazgo probablemente benigno",
+    "meaning": "Probabilidad de malignidad mayor que 0 % y de hasta 2 %.",
+    "action": "Seguimiento a corto plazo, habitualmente a los 6 meses, y luego controles hasta completar 2 o 3 años de estabilidad, según el criterio médico."
+   },
+   {
+    "cat": "4",
+    "name": "Hallazgo sospechoso",
+    "meaning": "Probabilidad de malignidad mayor que 2 % y menor que 95 %. Se subdivide en 4A, baja sospecha (más de 2 % y hasta 10 %); 4B, sospecha moderada (más de 10 % y hasta 50 %), y 4C, alta sospecha (más de 50 % y menos de 95 %).",
+    "action": "Diagnóstico histológico: biopsia."
+   },
+   {
+    "cat": "5",
+    "name": "Altamente sugestivo de malignidad",
+    "meaning": "Probabilidad de malignidad de 95 % o más. Ejemplo clásico: masa irregular, densa y espiculada, con calcificaciones lineales finas.",
+    "action": "Diagnóstico histológico: biopsia. Si el resultado es benigno, se considera discordante y se vuelve a evaluar."
+   },
+   {
+    "cat": "6",
+    "name": "Malignidad conocida, confirmada por biopsia",
+    "meaning": "Cáncer ya diagnosticado por biopsia, estudiado antes del tratamiento definitivo; por ejemplo, para estadificar o para controlar la respuesta a la quimioterapia neoadyuvante.",
+    "action": "Tratamiento: escisión quirúrgica cuando esté clínicamente indicada."
+   }
+  ],
+  "density": [
+   {
+    "cat": "A",
+    "name": "Mamas casi totalmente adiposas",
+    "desc": "Predomina la grasa. La mamografía tiene su mayor sensibilidad."
+   },
+   {
+    "cat": "B",
+    "name": "Áreas dispersas de densidad fibroglandular",
+    "desc": "Hay tejido denso repartido en algunas zonas, con amplio predominio de grasa."
+   },
+   {
+    "cat": "C",
+    "name": "Mamas heterogéneamente densas",
+    "desc": "El tejido denso puede ocultar masas pequeñas."
+   },
+   {
+    "cat": "D",
+    "name": "Mamas extremadamente densas",
+    "desc": "La sensibilidad de la mamografía disminuye. Suele complementarse con ecografía u otro método, según indique el médico."
+   }
+  ]
+ },
+ "findings": [
+  {
+   "id": "masas",
+   "title": "Masas",
+   "body": [
+    "Una masa es una lesión que ocupa espacio y se ve en dos proyecciones distintas. Si solo se ve en una, hasta que se confirme se la llama asimetría. Se describe por su forma, su margen y su densidad."
+   ],
+   "bullets": [
+    "Forma: ovalada, redonda o irregular. La irregular es la más sospechosa.",
+    "Margen: circunscripto, oscurecido (tapado por tejido vecino), microlobulado, indistinto o espiculado. El circunscripto orienta a benignidad; el espiculado es el más sospechoso.",
+    "Densidad, comparada con el tejido glandular: alta, igual, baja o con contenido graso. Las lesiones que contienen grasa son, en la práctica, benignas (quiste oleoso, lipoma, hamartoma, ganglio).",
+    "Proyecciones que suelen pedirse: compresión localizada, con o sin magnificación, para ver el margen, y perfil estricto para ubicarla. Después, ecografía."
+   ]
+  },
+  {
+   "id": "calcificaciones",
+   "title": "Calcificaciones",
+   "body": [
+    "Son el hallazgo donde más pesa la calidad técnica: son muy pequeñas y el movimiento las borra. Se describen por su morfología y por su distribución."
+   ],
+   "bullets": [
+    "Típicamente benignas: cutáneas (con centro radiolúcido), vasculares (en vías paralelas), groseras o en pochoclo (fibroadenoma involucionado), en vara gruesa (secretoras), redondas, en anillo o cáscara de huevo, distróficas (posquirúrgicas o posradioterapia), leche de calcio (sedimentan en el perfil) y de sutura.",
+    "Morfología sospechosa: amorfas, groseras heterogéneas, pleomórficas finas y lineales finas o lineales finas ramificadas. Estas últimas son las de mayor sospecha, porque dibujan el molde de un conducto.",
+    "Distribución, de menor a mayor sospecha: difusa, regional, agrupada, lineal y segmentaria.",
+    "Proyecciones que suelen pedirse: magnificación en CC y en perfil a 90°. Si se sospecha que están en la piel, tangencial."
+   ]
+  },
+  {
+   "id": "distorsion",
+   "title": "Distorsión de la arquitectura",
+   "body": [
+    "El tejido pierde su disposición normal sin que se vea una masa definida: líneas finas o espículas que convergen hacia un punto, o retracción y deformación del borde del tejido glandular.",
+    "Si no hay antecedente de cirugía o traumatismo en esa zona, es un hallazgo sospechoso. Puede corresponder a un cáncer o a una cicatriz radial, y requiere estudio."
+   ],
+   "bullets": [
+    "Es uno de los hallazgos que más fácilmente se pasan por alto; la tomosíntesis lo muestra mejor que la mamografía 2D.",
+    "Por eso importa tanto la anamnesis: una cicatriz quirúrgica marcada en la piel explica una distorsión en ese lugar.",
+    "Proyecciones que suelen pedirse: compresión localizada, con o sin magnificación, y tomosíntesis si está disponible."
+   ]
+  },
+  {
+   "id": "asimetrias",
+   "title": "Asimetrías",
+   "body": [
+    "Son áreas de tejido fibroglandular que no tienen equivalente en la mama contralateral y que no cumplen los criterios de masa. La mayoría corresponde a tejido normal superpuesto o distribuido de forma desigual."
+   ],
+   "bullets": [
+    "Asimetría: se ve en una sola proyección. Casi siempre es superposición de tejido.",
+    "Asimetría global: ocupa al menos un cuadrante. En general es una variante normal, salvo que sea palpable.",
+    "Asimetría focal: ocupa menos de un cuadrante, se ve en dos proyecciones y mantiene una forma parecida en ambas, pero no tiene bordes convexos como una masa.",
+    "Asimetría en desarrollo: es nueva, más grande o más densa que en el estudio anterior. Es sospechosa y hay que estudiarla.",
+    "Proyecciones que suelen pedirse: compresión localizada, roladas, perfil estricto. Una asimetría de posicionamiento se evita con MLO y CC simétricas."
+   ]
+  },
+  {
+   "id": "ganglios",
+   "title": "Ganglios axilares e intramamarios",
+   "body": [
+    "En la parte alta de la MLO es normal ver ganglios axilares. También hay ganglios dentro de la mama, más frecuentes en el cuadrante superoexterno."
+   ],
+   "bullets": [
+    "Ganglio de aspecto normal: ovalado o con forma de riñón, de margen circunscripto, con una zona central radiolúcida que corresponde al hilio graso. Puede ser grande si casi todo es grasa.",
+    "Ganglio que llama la atención: redondeado, denso, sin hilio graso visible, de tamaño aumentado respecto del estudio anterior o con margen indistinto.",
+    "Las adenopatías axilares bilaterales tienen muchas causas no mamarias; el dato de una vacunación reciente en el brazo o de una infección ayuda al médico. Preguntalo en la anamnesis.",
+    "Si te piden evaluar la axila: proyección axilar o de cola axilar, con la piel limpia de desodorante."
+   ]
+  },
+  {
+   "id": "piel-pezon",
+   "title": "Piel y pezón",
+   "body": [
+    "La piel normal mide alrededor de 2 mm de espesor, y algo más en la región inferior y periareolar. Como es lo que tenés a la vista, sos quien primero puede notar un cambio y dejarlo registrado."
+   ],
+   "bullets": [
+    "Engrosamiento cutáneo: focal o difuso. Se ve en mastitis, después de radioterapia, en insuficiencia cardíaca y en el carcinoma inflamatorio.",
+    "Retracción de la piel o del pezón: la retracción reciente es un dato de alarma; la que la paciente tiene desde siempre no lo es. Preguntá desde cuándo.",
+    "Lesiones cutáneas: lunares sobreelevados, verrugas y quistes sebáceos se proyectan sobre la mama y pueden simular una masa. Se marcan con un marcador radiopaco.",
+    "Secreción por el pezón: preguntá si es espontánea, de un solo lado y de qué color. La secreción espontánea, unilateral, de un solo orificio y con sangre o cristalina es la que se estudia.",
+    "Pezón fuera de perfil: puede simular una masa retroareolar. Si no se logra el perfil, se señala con un marcador o se agrega una imagen."
+   ]
+  },
+  {
+   "id": "avisar",
+   "title": "Qué avisar al médico antes de que la paciente se vaya",
+   "body": [
+    "No te corresponde diagnosticar, pero sí reconocer cuándo un estudio no puede darse por terminado sin que alguien lo vea. Avisar a tiempo evita una rellamada y, a veces, un retraso en el diagnóstico.",
+    "A la paciente no se le adelanta ninguna interpretación. Alcanza con decirle que el médico va a revisar las imágenes y que quizás haga falta alguna más."
+   ],
+   "bullets": [
+    "Nódulo palpable que la paciente refiere o que notás al posicionar, se vea o no en la imagen. Marcalo y avisá.",
+    "Masa, distorsión o grupo de calcificaciones que te llaman la atención en el monitor de adquisición.",
+    "Cambio evidente respecto del estudio anterior, si lo tenés a la vista.",
+    "Retracción reciente de la piel o del pezón, piel enrojecida o engrosada, secreción con sangre, herida o úlcera.",
+    "Adenopatía axilar llamativa.",
+    "Sospecha de rotura de un implante o cambio de su forma.",
+    "Estudio técnicamente limitado que no pudiste completar: dolor, movilidad reducida, paciente que no toleró la compresión. Tiene que quedar escrito.",
+    "Cualquier incidente durante el estudio: lipotimia, caída, lesión de la piel."
+   ]
+  }
+ ],
+ "artifacts": [
+  {
+   "name": "Movimiento",
+   "look": "Pérdida de nitidez, a veces solo en un sector: trabéculas borrosas y calcificaciones estiradas o que desaparecen. Es más frecuente en la mitad inferior de la MLO.",
+   "cause": "Compresión insuficiente, exposición larga, paciente que respira o se mueve, mama que se desliza bajo la paleta.",
+   "fix": "Explicá antes, comprimí hasta piel tensa, pedí apnea y exponé enseguida. Revisá la imagen ampliada antes de liberar a la paciente y repetí si está movida."
+  },
+  {
+   "name": "Pliegue cutáneo",
+   "look": "Banda o línea densa, a veces con una línea oscura de aire al lado, en la axila, en el pliegue inframamario o en el borde lateral de la CC.",
+   "cause": "Piel que se dobla sobre sí misma al comprimir.",
+   "fix": "Alisá la piel con los dedos mientras baja la paleta. Repetí solo si el pliegue se superpone con tejido glandular."
+  },
+  {
+   "name": "Desodorante, talco o crema",
+   "look": "Puntos blancos finos y brillantes, agrupados en la axila o sobre la piel; pueden simular microcalcificaciones. Las cremas con óxido de zinc y algunas pomadas dan imágenes parecidas.",
+   "cause": "Productos con partículas radiopacas (aluminio, zinc, talco) sobre la piel.",
+   "fix": "Indicá en la preparación que venga sin desodorante, talco ni crema. Si aparecen, limpiá la piel con un paño húmedo, secá y repetí la proyección. Si persisten en el mismo lugar, avisá al médico."
+  },
+  {
+   "name": "Pelo",
+   "look": "Líneas finas, curvas y de mayor densidad, en general en el borde posterior o superior de la imagen.",
+   "cause": "Pelo de la cabeza, sobre todo largo o trenzado, que cae entre el tubo y el detector. También vello axilar o del tórax.",
+   "fix": "Pedile que se recoja el pelo y revisá el campo antes de exponer."
+  },
+  {
+   "name": "Polvo o suciedad en el detector o la paleta",
+   "look": "Puntos o manchas que aparecen siempre en el mismo lugar de la imagen, en pacientes distintas. Los puntos blancos pueden confundirse con calcificaciones.",
+   "cause": "Polvo, restos de desinfectante, gel, sangre o contraste sobre el bucky o la paleta. Paletas rayadas o fisuradas.",
+   "fix": "Limpiá bucky y paleta entre pacientes con el producto que indica el fabricante. Si el artefacto persiste después de limpiar, hacé una imagen de campo uniforme y avisá al físico médico o al servicio técnico."
+  },
+  {
+   "name": "Artefacto de rejilla",
+   "look": "Líneas finas, paralelas y regulares en toda la imagen, o un patrón de trama.",
+   "cause": "La rejilla no se movió o se movió de forma incompleta durante la exposición, por falla mecánica o por una exposición demasiado corta. Rejilla mal colocada.",
+   "fix": "Verificá que la rejilla esté bien montada y repetí. Si se repite, el equipo queda fuera de uso hasta que lo revise el servicio técnico."
+  },
+  {
+   "name": "Imagen fantasma (ghosting)",
+   "look": "Silueta tenue de la exposición anterior superpuesta a la imagen actual: por ejemplo, el contorno de una mama o de una paleta chica.",
+   "cause": "Retención de señal en el detector entre una exposición y la siguiente. En sistemas CR, borrado incompleto de la placa.",
+   "fix": "Respetá el tiempo mínimo entre exposiciones que indica el fabricante. Si persiste, hace falta recalibrar el detector; en CR, borrar las placas. Avisá al físico médico."
+  },
+  {
+   "name": "Píxeles o líneas muertas",
+   "look": "Puntos, líneas o columnas de un solo tono, blancas o negras, siempre en la misma posición.",
+   "cause": "Elementos defectuosos del detector, falla de lectura o calibración vencida.",
+   "fix": "Hacé una imagen de campo uniforme para confirmarlo y la calibración de detector que indica el fabricante. Si no se corrige, intervienen el servicio técnico y el físico médico, que definen si el equipo puede seguir en uso."
+  },
+  {
+   "name": "Objetos y partes del cuerpo en el campo",
+   "look": "Sombras densas superpuestas: collar, aros, lentes, mentón, nariz, hombro, dedos de la paciente, la mama contralateral o el abdomen.",
+   "cause": "Preparación incompleta o falta de control del campo antes de exponer.",
+   "fix": "Pedile que se saque collares, aros largos y lentes. Antes de disparar, mirá el campo luminoso completo: cabeza girada, hombro bajo, abdomen retraído, otra mama apartada."
+  },
+  {
+   "name": "Dispositivos y materiales médicos",
+   "look": "Imágenes metálicas o densas de forma reconocible: clips quirúrgicos, marcadores de biopsia, reservorio y catéter, generador y cables de marcapasos, apósitos o cintas.",
+   "cause": "Material implantado o adherido a la piel.",
+   "fix": "No se corrige: se registra en la anamnesis para que el médico lo sepa. Retirá lo que sea removible, como apósitos y cintas, si la indicación médica lo permite."
+  }
+ ],
+ "special": [
+  {
+   "id": "anamnesis",
+   "title": "Anamnesis antes del estudio",
+   "body": [
+    "Unos minutos de preguntas antes de posicionar le ahorran al médico muchas dudas y a la paciente, una rellamada. La ficha queda con el estudio."
+   ],
+   "bullets": [
+    "Motivo del estudio: control o síntoma. Si hay un nódulo, que lo señale con un dedo.",
+    "Antecedentes personales y familiares de cáncer de mama o de ovario, con el parentesco y la edad.",
+    "Cirugías y biopsias de mama: cuándo y de qué lado. Radioterapia. Implantes: tipo y año.",
+    "Fecha de la última menstruación, posibilidad de embarazo, lactancia, menopausia, tratamiento hormonal.",
+    "Estudios anteriores: pedilos o ubicalos en el sistema para la comparación.",
+    "Inspección: marcá cicatrices, lunares sobreelevados y zonas palpables con los marcadores radiopacos que use el servicio. Cada servicio tiene su código (por ejemplo, un tipo de marcador para lesiones cutáneas, otro para lo palpable y una línea para las cicatrices).",
+    "Preparación: sin desodorante, talco, crema ni perfume en mamas y axilas. Torso descubierto, sin collares.",
+    "Vacunación reciente en el brazo o infección: puede explicar un ganglio axilar aumentado."
+   ]
+  },
+  {
+   "id": "implantes",
+   "title": "Implantes mamarios",
+   "body": [
+    "El implante tapa parte del tejido. Por eso el estudio estándar tiene ocho imágenes: cuatro con el implante incluido (CC y MLO de cada lado) y cuatro con desplazamiento del implante, con la maniobra de Eklund.",
+    "Las proyecciones con implante muestran el tejido posterior y el propio implante. Las de desplazamiento muestran el tejido anterior bien comprimido."
+   ],
+   "bullets": [
+    "Con implante incluido: compresión suave, solo la necesaria para inmovilizar, y técnica manual o modo para implantes. El exposímetro automático no es confiable con el implante en el campo.",
+    "Con desplazamiento: compresión normal sobre el tejido; se puede usar el automático.",
+    "Si el implante no se desplaza por contractura capsular, no fuerces. Se suele agregar un perfil a 90° a las proyecciones con implante, según el protocolo del servicio.",
+    "Explicale que la compresión correcta no rompe el implante.",
+    "Anotá ubicación (retroglandular o retropectoral), material y año. Si notás deformidad o un cambio de forma, avisá.",
+    "La resonancia es el método de elección para evaluar la integridad de los implantes de silicona; la mamografía evalúa el tejido."
+   ]
+  },
+  {
+   "id": "mastectomia",
+   "title": "Paciente mastectomizada u operada",
+   "body": [
+    "Después de una mastectomía se estudia la mama que queda, con CC y MLO. El lado mastectomizado, en general, no se estudia con mamografía de rutina; hay servicios que piden proyecciones del lecho o de la axila. Seguí el protocolo y la indicación médica.",
+    "En la cirugía conservadora (cuadrantectomía o tumorectomía) la mama operada se estudia completa. Suele estar más sensible, sobre todo si recibió radioterapia."
+   ],
+   "bullets": [
+    "Marcá la cicatriz con un marcador radiopaco lineal.",
+    "La piel irradiada es más frágil y la mama más dura: comprimí con más cuidado y avisá.",
+    "Algunos protocolos suman proyecciones magnificadas del lecho quirúrgico en los primeros controles.",
+    "Si hay linfedema o vaciamiento axilar, cuidá el brazo de ese lado al posicionar.",
+    "Mama reconstruida: la conducta depende del tipo de reconstrucción y de la indicación médica.",
+    "Tené presente la carga emocional de estos controles: privacidad, tiempo y trato cuidadoso."
+   ]
+  },
+  {
+   "id": "varon",
+   "title": "Mama masculina",
+   "body": [
+    "El motivo más frecuente es un nódulo o un aumento de volumen detrás de la aréola. Lo habitual es que se trate de ginecomastia, pero el cáncer de mama en el varón existe y se estudia igual.",
+    "Se hacen CC y MLO de ambos lados, para comparar."
+   ],
+   "bullets": [
+    "Con poco tejido y pectoral desarrollado, la mama se escapa de la paleta: una paleta chica ayuda.",
+    "La caudocraneal (FB) puede resultar más fácil que la CC.",
+    "Si hay mucho vello en el tórax puede dar artefactos; tenelo en cuenta al mirar la imagen.",
+    "Mismo trato y misma privacidad que con cualquier paciente. Muchos varones llegan incómodos a un servicio pensado para mujeres.",
+    "El mismo abordaje sirve para personas trans: preguntá por tratamiento hormonal, cirugías e implantes, y usá el nombre con el que la persona se identifica."
+   ]
+  },
+  {
+   "id": "tamanos",
+   "title": "Mamas muy grandes y muy pequeñas",
+   "body": [
+    "Mamas muy grandes: usá el detector y la paleta de 24 x 30 cm. Si aun así la mama no entra en una sola imagen, se hace un mosaico: varias imágenes superpuestas de cada proyección, hasta cubrir todo el tejido.",
+    "Mamas muy pequeñas: el problema es sostener el tejido mientras baja la paleta sin que tus dedos entren en el campo."
+   ],
+   "bullets": [
+    "Mosaico: empezá por la parte posterior, con el pectoral, y seguí hacia anterior. Cada imagen se superpone un poco con la vecina para no dejar tejido sin ver.",
+    "En el mosaico, cada imagen se comprime y se expone según la parte de la mama que contiene.",
+    "En mamas grandes, sostené bien el peso de la mama arriba y afuera en la MLO; es donde más se cae.",
+    "Mamas pequeñas: paleta de 18 x 24 cm o paleta chica. Usá una espátula o tu mano plana para sostener el tejido hasta el último momento.",
+    "En mamas pequeñas y firmes cuesta abrir el pliegue inframamario: bajá un poco el ángulo de la MLO y acercá bien la cadera.",
+    "Registrá cuántas imágenes componen cada proyección."
+   ]
+  },
+  {
+   "id": "movilidad",
+   "title": "Silla de ruedas, cifosis y movilidad reducida",
+   "body": [
+    "Casi todas las pacientes pueden estudiarse si adaptás el equipo a ellas, y no al revés. El equipo baja lo suficiente para trabajar con la paciente sentada."
+   ],
+   "bullets": [
+    "Silla de ruedas: frená la silla, retirá o bajá los apoyabrazos si se puede y acercala de frente para la CC y algo girada para la MLO. Un almohadón en la espalda la ayuda a inclinarse hacia adelante.",
+    "Si puede pasar a una silla o banqueta sin apoyabrazos, es más fácil; pedí ayuda para el traslado.",
+    "Cifosis: la CC suele ser imposible porque el tórax no se acerca. Alternativas: caudocraneal (FB) y perfil lateromedial (LM). En la MLO, aumentar el ángulo suele ayudar.",
+    "Hombro congelado o brazo que no se eleva: adaptá la altura del detector y aceptá un brazo más bajo. A veces un perfil a 90° reemplaza a la MLO.",
+    "Pectus excavatum o carinatum, esternón prominente: ajustá la rotación de la paciente y considerá la LM.",
+    "Trabajá con otra persona si hay riesgo de caída. Nunca dejes sola a una paciente inestable junto al equipo.",
+    "Dejá anotado qué proyecciones se cambiaron y por qué: el médico tiene que saber que es un estudio adaptado."
+   ]
+  },
+  {
+   "id": "dispositivos",
+   "title": "Marcapasos y catéteres implantables",
+   "body": [
+    "El generador del marcapasos y el reservorio de un catéter implantable quedan bajo la piel de la región pectoral, justo donde la MLO necesita apoyar. La mamografía no los daña, pero comprimirlos duele y puede lesionar la piel o desplazarlos."
+   ],
+   "bullets": [
+    "Preguntá en la anamnesis y palpá la zona para saber dónde está el dispositivo.",
+    "No comprimas directamente sobre el generador, el reservorio ni el trayecto de los cables o del catéter.",
+    "Incluí todo el tejido posible sin apoyar la paleta sobre el dispositivo. Si queda tejido sin ver, avisá y anotalo.",
+    "Alternativas útiles: caudocraneal (FB) en lugar de la CC, perfil lateromedial (LM), compresión algo menor.",
+    "Si el dispositivo es reciente, la zona está más sensible. Consultá al médico antes de comprimir cerca.",
+    "Lo mismo vale para monitores cardíacos implantables, neuroestimuladores y catéteres de diálisis en la zona."
+   ]
+  },
+  {
+   "id": "embarazo-lactancia",
+   "title": "Embarazo y lactancia",
+   "body": [
+    "A toda paciente en edad fértil se le pregunta si puede estar embarazada. Durante el embarazo el primer método suele ser la ecografía. La mamografía no está contraindicada de forma absoluta: la dosis que recibe el útero es muy baja. Pero la decisión de hacerla es médica, caso por caso.",
+    "Durante la lactancia la mama es más densa y está distendida, lo que baja la sensibilidad del estudio."
+   ],
+   "bullets": [
+    "Si la paciente refiere embarazo o posibilidad de embarazo y eso no figura en el pedido, no hagas el estudio sin consultar al médico.",
+    "Si se hace durante el embarazo, seguí el protocolo de radioprotección del servicio y dejá constancia.",
+    "Lactancia: pedile que amamante o se extraiga leche inmediatamente antes del estudio. Con la mama vacía baja la densidad y la compresión duele menos.",
+    "La mamografía no afecta la leche: puede seguir amamantando después con normalidad.",
+    "Puede salir leche al comprimir: avisale antes y tené apósitos a mano."
+   ]
+  },
+  {
+   "id": "comunicacion",
+   "title": "Dolor, ansiedad, consentimiento y privacidad",
+   "body": [
+    "El miedo al dolor y al resultado es la causa principal de que una paciente no vuelva. Lo que hacés y decís en la sala influye directamente en la calidad de la imagen (una paciente tensa contrae el pectoral) y en que el tamizaje se sostenga en el tiempo."
+   ],
+   "bullets": [
+    "Presentate, confirmá la identidad con dos datos y explicá qué vas a hacer antes de tocarla.",
+    "Explicá para qué sirve la compresión, que dura pocos segundos y que se libera sola después de la exposición.",
+    "Decile que puede pedirte que pares en cualquier momento. Si lo pide, soltá de inmediato. Después se conversa.",
+    "Comprimí de forma gradual y preguntá cómo va. Ella marca el límite: una compresión algo menor, bien tolerada, es mejor que una imagen movida o un estudio abandonado.",
+    "Si no acepta continuar, no se continúa. Registrá qué proyecciones se hicieron, con qué limitación, y avisá al médico.",
+    "Turno: en mujeres que menstrúan, la semana siguiente a la menstruación suele ser la de menor sensibilidad mamaria.",
+    "Privacidad: puerta cerrada, bata, nadie más en la sala sin su acuerdo, y solo la mama en estudio descubierta.",
+    "No adelantes resultados. Si pregunta, explicá que el informe lo hace el médico y cómo y cuándo lo va a recibir.",
+    "Atención a la lipotimia: puede ocurrir de pie y con la mama comprimida. Si la ves pálida o sudorosa, soltá la compresión y sentala."
+   ]
+  },
+  {
+   "id": "procedimientos",
+   "title": "Procedimientos intervencionistas",
+   "body": [
+    "En los procedimientos el médico es quien punza; vos preparás el equipo y el material, posicionás, adquirís las imágenes y acompañás a la paciente, que está despierta. Verificá la identidad, el lado y el consentimiento informado firmado antes de empezar."
+   ],
+   "bullets": [
+    "Marcación prequirúrgica con arpón: se usa una paleta fenestrada con coordenadas alfanuméricas. Se elige el abordaje por la piel más cercana a la lesión, se toma una imagen para leer las coordenadas, el médico introduce la aguja y se controla la profundidad con la proyección ortogonal. Liberado el arpón, se hacen las dos imágenes finales (CC y perfil), que acompañan a la paciente al quirófano.",
+    "Durante la marcación la paciente no puede moverse mientras la mama está comprimida: sostenela y explicale cada paso. Fijá el extremo externo del arpón con un apósito, sin traccionar.",
+    "Biopsia estereotáxica: el equipo toma dos imágenes anguladas (habitualmente a +15° y -15°) y calcula la profundidad de la lesión. Se hace en mesa prona o con un accesorio en el mamógrafo vertical, con la paciente sentada o en decúbito lateral. Se usa sobre todo para calcificaciones.",
+    "En la biopsia: preparás el campo, posicionás para que la lesión quede dentro de la ventana, adquirís el par estereotáxico y los controles. Las muestras se radiografían para confirmar que contienen calcificaciones. Suele dejarse un clip marcador y se hace una mamografía de control (CC y perfil) para verificar su posición.",
+    "Después de una biopsia se comprime la zona para la hemostasia y se dan las indicaciones por escrito, según el protocolo.",
+    "Galactografía: estudia la secreción por un solo conducto. El médico canaliza el orificio que secreta con una cánula fina e inyecta una cantidad pequeña de contraste yodado; después se hacen CC y perfil a 90°, habitualmente con magnificación. Se comprime poco, para no expulsar el contraste. No se hace si hay mastitis o absceso. La paciente no debe exprimir el pezón antes del estudio: si no hay secreción, no se puede identificar el conducto.",
+    "Radiografía de la pieza quirúrgica: confirma que la lesión, el arpón y el clip están en la pieza. Se hace con magnificación y compresión suave, en el mamógrafo o en un equipo específico, y el resultado se comunica al quirófano mientras la paciente sigue anestesiada. Es una tarea con prioridad."
+   ]
+  }
+ ],
+ "qc": [
+  {
+   "test": "Limpieza de bucky, paleta y sala",
+   "freq": "Diaria y entre pacientes",
+   "who": "Técnica/o",
+   "detail": "Desinfectar las superficies de contacto con el producto que indica el fabricante. Evita infecciones cruzadas y artefactos por suciedad."
+  },
+  {
+   "test": "Inspección visual del equipo (lista de verificación)",
+   "freq": "Mensual",
+   "who": "Técnica/o",
+   "detail": "Movimientos y frenos del brazo, indicador de ángulo, luz de campo, paletas sin fisuras ni bordes filosos, liberación automática y manual de la compresión, pedales, cables, protector facial."
+  },
+  {
+   "test": "Imagen del fantoma de calidad",
+   "freq": "Semanal",
+   "who": "Técnica/o",
+   "detail": "Se expone el fantoma de acreditación en condiciones clínicas y se cuentan fibras, grupos de microcalcificaciones y masas visibles; además se buscan artefactos. Como referencia, el fantoma ACR para mamografía digital tiene 6 fibras, 6 grupos de puntos y 6 masas, y el mínimo aceptable es 2, 3 y 2. El fantoma anterior (6, 5 y 5) pedía 4, 3 y 3. Lo importante es comparar con la línea de base y registrar."
+  },
+  {
+   "test": "Evaluación de artefactos con campo uniforme",
+   "freq": "Semanal o mensual, según el fabricante; anual por el físico médico",
+   "who": "Técnica/o y físico/a médico/a",
+   "detail": "Exposición de un bloque uniforme para detectar píxeles o líneas muertas, manchas, imagen fantasma y falta de uniformidad. Se hace con cada combinación ánodo/filtro y tamaño de foco de uso clínico en la evaluación anual."
+  },
+  {
+   "test": "Calibración del detector",
+   "freq": "Según el fabricante (semanal a mensual)",
+   "who": "Técnica/o",
+   "detail": "Calibración de ganancia o de campo plano. Corrige las diferencias de respuesta entre los elementos del detector. Si se omite aparecen artefactos de uniformidad."
+  },
+  {
+   "test": "Indicador de espesor de compresión",
+   "freq": "Mensual",
+   "who": "Técnica/o",
+   "detail": "Se comprime un fantoma de espesor conocido y se compara con el valor que marca el equipo. Tolerancia orientativa: 5 mm. Importa porque el exposímetro automático usa el espesor para elegir la técnica."
+  },
+  {
+   "test": "Fuerza de compresión",
+   "freq": "Semestral",
+   "who": "Técnica/o",
+   "detail": "Con una balanza y una toalla para proteger el bucky, se mide la fuerza máxima del modo motorizado: tiene que quedar entre 111 y 200 N (25 a 45 libras), criterio ACR/MQSA. También se verifica que la compresión se mantenga durante la exposición."
+  },
+  {
+   "test": "Monitores de la estación de adquisición y de diagnóstico",
+   "freq": "Limpieza frecuente; control con patrón de prueba semanal o mensual",
+   "who": "Técnica/o (adquisición); técnica/o o físico/a médico/a (diagnóstico)",
+   "detail": "Se revisa un patrón de prueba (TG18-QC, SMPTE o el del fabricante): escalones de gris, parches de 5 % y 95 %, resolución y ausencia de artefactos. Los monitores de diagnóstico tienen controles de luminancia más estrictos. También se controla la iluminación ambiente de la sala de informes."
+  },
+  {
+   "test": "Análisis de repeticiones y rechazos",
+   "freq": "Trimestral",
+   "who": "Técnica/o",
+   "detail": "Se cuentan las imágenes repetidas o rechazadas, clasificadas por causa, sobre el total de exposiciones. Sirve para detectar necesidades de capacitación o fallas del equipo. Hay que investigar si la tasa cambia de forma marcada respecto del período anterior."
+  },
+  {
+   "test": "Impresora y negatoscopio, si se imprime en película",
+   "freq": "Semanal a mensual",
+   "who": "Técnica/o",
+   "detail": "Control sensitométrico y de artefactos de la impresora, y limpieza y uniformidad de los negatoscopios. En servicios que todavía usan película y revelado húmedo se suman los controles diarios de la procesadora y la limpieza del cuarto oscuro."
+  },
+  {
+   "test": "Revisión del programa de control de calidad",
+   "freq": "Trimestral",
+   "who": "Técnica/o responsable de calidad, con el médico responsable",
+   "detail": "Verificar que todas las pruebas se hicieron en fecha, que los resultados están dentro de tolerancia y que las acciones correctivas quedaron documentadas."
+  },
+  {
+   "test": "Evaluación anual del equipo",
+   "freq": "Anual, y después de reparaciones importantes",
+   "who": "Físico/a médico/a",
+   "detail": "Dosis glandular media, exactitud y reproducibilidad del kV, capa hemirreductora, desempeño del exposímetro automático, colimación y coincidencia del campo luminoso con el de radiación, resolución espacial, relación señal-ruido y contraste-ruido, uniformidad y artefactos, revisión de los controles hechos por las técnicas."
+  },
+  {
+   "test": "Nota sobre frecuencias",
+   "freq": "Variable",
+   "who": "Servicio",
+   "detail": "Las frecuencias indicadas son las habituales del manual del ACR. Las exactas dependen del fabricante del equipo, del tipo de detector y de la norma local vigente (en Argentina, la autoridad sanitaria nacional y la jurisdicción). Las guías europeas (EUREF) incluyen controles diarios de uniformidad y de estabilidad del exposímetro. Para el examen, estudiá las que dé tu programa."
+  }
+ ]
+}

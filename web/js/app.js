@@ -55,6 +55,8 @@ async function home() {
       ${row('#/practica/3d', 'Identificá estructuras en 3D', `${S.atlas3d.ok}/${S.atlas3d.n} aciertos hasta ahora`, `<span class="tic" style="width:44px;height:44px;border-radius:8px;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent)">${ic('target')}</span>`)}
     </div></section>` : ''}
     <section class="sec"><div class="grid c2">
+      <a class="tile violet" href="#/estudio/mamografia"><span class="tic">${ic('scan-line')}</span><b>Mamografía</b><span>Proyecciones, calidad y BI-RADS</span></a>
+      <a class="tile ok" href="#/estudio/cortes"><span class="tic">${ic('layers')}</span><b>Visor de cortes</b><span>TC y RM reales en tres planos</span></a>
       <a class="tile" href="#/estudio/modalidades"><span class="tic">${ic('monitor')}</span><b>Modalidades</b><span>Cómo se forma cada imagen</span></a>
       <a class="tile amber" href="#/estudio/proteccion"><span class="tic">${ic('shield')}</span><b>Radioprotección</b><span>ALARA, límites y dosis</span></a>
       <a class="tile violet" href="#/estudio/contraste"><span class="tic">${ic('syringe')}</span><b>Contraste</b><span>Yodado, gadolinio, reacciones</span></a>
@@ -71,6 +73,7 @@ function estudio() {
       ${row('#/estudio/rx', 'Radiología convencional', 'Incidencias: posición, rayo central y criterios de calidad')}
       ${row('#/estudio/tc', 'Tomografía computada', 'Protocolos, ventanas, fases de contraste, artefactos')}
       ${row('#/estudio/rm', 'Resonancia magnética', 'Secuencias, protocolos, seguridad y artefactos')}
+      ${row('#/estudio/mamografia', 'Mamografía', 'Proyecciones, compresión, calidad, BI-RADS y control de calidad')}
       ${row('#/estudio/cortes', 'Visor de cortes', 'Estudios reales de TC y RM en los tres planos, con ventanas')}
       ${row('#/estudio/proteccion', 'Radioprotección', 'Principios, límites de dosis y dosis típicas')}
       ${row('#/estudio/contraste', 'Medios de contraste', 'Yodado, gadolinio, bario, reacciones y extravasación')}
@@ -212,6 +215,46 @@ async function proteccion(tab = 'principios') {
   page(`${head('Estudio', 'Radioprotección')}<div style="margin-top:12px">${chips([['principios', 'Principios'], ['limites', 'Límites de dosis'], ['dosis', 'Dosis típicas']], tab)}</div>${(body[tab] || body.principios)()}`);
   view.onclick = e => { const c = e.target.closest('[data-chip]'); if (c) location.replace('#/estudio/proteccion/' + c.dataset.chip); };
 }
+// ---------- mamografía
+const mErr = list => (list || []).map(e => typeof e === 'string' ? `<div class="fix"><span>${esc(e)}</span></div>` : `<div class="fix"><b>${esc(e.issue || e.name || e.error || '')}</b><span>${esc(e.fix || e.detail || e.desc || '')}</span></div>`).join('');
+const mCard = x => typeof x === 'string' ? `<div class="card" style="margin-bottom:10px"><p>${esc(x)}</p></div>` : basicsCard({ title: x.title || x.name || '', body: [].concat(x.body || x.desc || x.detail || []), bullets: x.bullets || x.points || x.tips || [] });
+const MAMO_TABS = [['bases', 'Bases'], ['proyecciones', 'Proyecciones'], ['calidad', 'Calidad'], ['birads', 'BI-RADS'], ['hallazgos', 'Hallazgos'], ['artefactos', 'Artefactos'], ['especiales', 'Casos especiales'], ['control', 'Control de calidad']];
+async function mamografia(tab = 'bases', id) {
+  const d = await data('mamo'); if (!d) return missing();
+  if (tab === 'p') {
+    const p = (d.projections || []).find(x => x.id === id); if (!p) return missing();
+    setTop(p.abbr || p.name, true);
+    if (!S.seen['mamo-' + p.id]) { S.seen['mamo-' + p.id] = 1; save(); }
+    page(`${head(p.type === 'basica' ? 'Proyección básica' : 'Proyección complementaria', p.name, p.purpose)}
+      ${p.beam ? `<div class="block"><div class="card" style="border-color:var(--accent);background:var(--accent-soft)"><p class="eyebrow" style="color:var(--accent)">Haz y angulación</p><p style="font-weight:600;margin-top:3px">${esc(p.beam)}</p></div></div>` : ''}
+      ${block('Posicionamiento', steps(p.position), 'person-standing')}
+      ${block('Compresión', p.compression ? prose(p.compression) : '', 'sliders-horizontal')}
+      ${block('Criterios de calidad', bul(p.criteria, 'check'), 'check', 'ok')}
+      ${block('Errores frecuentes', mErr(p.errors), 'triangle-alert', 'amber')}
+      ${block('En la práctica', p.tip ? prose(p.tip) : '', 'zap')}`);
+    return;
+  }
+  setTop('Mamografía', true);
+  const projs = d.projections || [];
+  const group = (t, title) => { const l = projs.filter(p => p.type === t); return l.length ? `<p class="eyebrow" style="margin:16px 0 8px">${title}</p><div class="rows">${l.map(p => row(`#/estudio/mamografia/p/${p.id}`, `${p.abbr ? p.abbr + ' · ' : ''}${p.name}`, p.purpose, S.seen['mamo-' + p.id] ? '<i class="dot" title="Vista"></i>' : '<i class="dot off"></i>')).join('')}</div>` : ''; };
+  const b = d.birads || {};
+  const body = {
+    bases: () => `${d.intro ? `<div class="block">${prose(d.intro)}</div>` : ''}${(d.basics || []).map(mCard).join('')}`,
+    proyecciones: () => group('basica', 'Básicas') + group('complementaria', 'Complementarias'),
+    calidad: () => (d.quality || []).map(mCard).join(''),
+    birads: () => `${b.note ? `<div class="block"><div class="note">${ic('info')}<span>${esc(b.note)}</span></div></div>` : ''}
+      <p class="eyebrow" style="margin:16px 0 8px">Categorías</p><div class="rows">${(b.categories || []).map((c, i) => acc(`${c.cat} · ${c.name}`, `<p class="small">${esc(c.meaning)}</p><p class="small" style="margin-top:6px"><b>Conducta: </b>${esc(c.action)}</p>`, i === 0)).join('')}</div>
+      ${b.density?.length ? `<p class="eyebrow" style="margin:16px 0 8px">Densidad mamaria</p>${table(['Tipo', 'Patrón', 'Descripción'], b.density.map(x => [x.cat, x.name, x.desc]))}` : ''}`,
+    hallazgos: () => (d.findings || []).map(mCard).join(''),
+    artefactos: () => artifacts(d.artifacts),
+    especiales: () => (d.special || []).map(mCard).join(''),
+    control: () => `<div class="rows">${(d.qc || []).map(q => acc(q.test, `${kv([['Frecuencia', q.freq], ['Responsable', q.who]])}<p class="small" style="margin-top:8px">${esc(q.detail || '')}</p>`)).join('')}</div>`,
+  };
+  page(`${head('Estudio', 'Mamografía', 'Técnica, posicionamiento, calidad y lectura básica para preparar el examen.')}
+    <div style="margin-top:12px">${chips(MAMO_TABS, body[tab] ? tab : 'bases')}</div>${(body[tab] || body.bases)()}
+    <section class="sec"><div class="grid" style="grid-template-columns:1fr 1fr"><a class="btn ghost sm" href="#/practica/quiz/mamografia">${ic('clipboard-check')}Preguntas</a><a class="btn ghost sm" href="#/practica">${ic('stethoscope')}Casos</a></div></section>`);
+  view.onclick = e => { const c = e.target.closest('[data-chip]'); if (c) location.replace('#/estudio/mamografia/' + c.dataset.chip); };
+}
 async function contraste() {
   const d = await data('proteccion'); const c = d?.contrast; if (!c) return missing();
   setTop('Contraste', true);
@@ -299,6 +342,7 @@ async function route() {
     else if (b === 'tc') await tc(c, d);
     else if (b === 'rm') await rm(c, d);
     else if (b === 'proteccion') await proteccion(c);
+    else if (b === 'mamografia') await mamografia(c, d);
     else if (b === 'contraste') await contraste();
     else if (b === 'paciente') await paciente();
     else if (b === 'glosario') await glosario();
