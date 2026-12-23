@@ -402,7 +402,7 @@ export class Atlas {
   async reveal(id) {
     const part = this.parts.get(id); if (!part) return null;
     if (!this.layers[part.layer].visible) await this.setLayer(part.layer, true);
-    part.hidden = false; part.mesh.visible = true;
+    part.hidden = false; part.mesh.visible = !part.off;
     this.select(part); this.focusPart(part);
     return part;
   }

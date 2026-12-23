@@ -1,6 +1,10 @@
 {
  "topics": [
   {
+   "id": "lectura",
+   "name": "Lectura de imágenes"
+  },
+  {
    "id": "posicionamiento",
    "name": "Posicionamiento Rx"
   },
@@ -6261,6 +6265,816 @@
    ],
    "answer": 3,
    "explain": "Es la regla de la última persona. Acompañantes, estudiantes o personal de limpieza pueden quedar en el laberinto o detrás del equipo."
+  },
+  {
+   "id": "lec-rx-neumotorax",
+   "topic": "lectura",
+   "level": 1,
+   "q": "¿Qué hallazgo muestra esta radiografía de tórax?",
+   "image": "rx-neumotorax",
+   "options": [
+    "Derrame pleural",
+    "Neumonía lobar",
+    "Edema pulmonar",
+    "Neumotórax"
+   ],
+   "answer": 3,
+   "explain": "Radiografía de tórax: neumotórax espontáneo del lado izquierdo en un hombre joven. Buscá la línea fina de la pleura visceral separada de la pared y la ausencia de trama vascular por fuera de ella."
+  },
+  {
+   "id": "lec-rx-neumotorax-tension",
+   "topic": "lectura",
+   "level": 2,
+   "q": "En esta radiografía portátil, ¿qué hallazgo obliga a avisar de inmediato al médico?",
+   "image": "rx-neumotorax-tension",
+   "options": [
+    "Derrame pleural masivo",
+    "Atelectasia lobar",
+    "Neumotórax a tensión",
+    "Cardiomegalia"
+   ],
+   "answer": 2,
+   "explain": "Radiografía de tórax AP portátil (sentado): neumotórax a tensión (flecha). Hemitórax hiperclaro sin trama, con el mediastino empujado hacia el lado opuesto: es una urgencia, se avisa sin esperar el informe."
+  },
+  {
+   "id": "lec-rx-neumonia-lobar",
+   "topic": "lectura",
+   "level": 1,
+   "q": "¿Qué hallazgo muestra esta radiografía de tórax PA?",
+   "image": "rx-neumonia-lobar",
+   "options": [
+    "Neumotórax derecho",
+    "Consolidación del lóbulo superior derecho (neumonía lobar)",
+    "Derrame pleural derecho",
+    "Edema pulmonar bilateral"
+   ],
+   "answer": 1,
+   "explain": "Radiografía de tórax PA: neumonía lobar del lóbulo superior derecho; la condensación queda claramente delimitada hacia abajo por el límite lobar. Opacidad homogénea que respeta los límites del lóbulo y queda delimitada por la cisura."
+  },
+  {
+   "id": "lec-rx-derrame-pleural",
+   "topic": "lectura",
+   "level": 1,
+   "q": "¿Qué hallazgo muestra esta radiografía de tórax de pie?",
+   "image": "rx-derrame-pleural",
+   "options": [
+    "Derrame pleural",
+    "Neumotórax",
+    "Enfisema pulmonar",
+    "Neumoperitoneo"
+   ],
+   "answer": 0,
+   "explain": "Radiografía de tórax en bipedestación: derrame pleural; el líquido se sitúa bajo el pulmón, en la base del tórax. El líquido borra el seno costofrénico y forma una curva de concavidad superior (menisco). Por eso el tórax se hace de pie siempre que se puede."
+  },
+  {
+   "id": "lec-rx-edema-pulmonar",
+   "topic": "lectura",
+   "level": 2,
+   "q": "¿Qué patrón muestra esta radiografía de tórax?",
+   "image": "rx-edema-pulmonar",
+   "options": [
+    "Neumonía lobar",
+    "Neumotórax bilateral",
+    "Derrame pleural aislado",
+    "Edema pulmonar en alas de mariposa"
+   ],
+   "answer": 3,
+   "explain": "Radiografía de tórax AP: edema pulmonar en alas de mariposa por descompensación cardíaca, mujer de 64 años. Opacidades bilaterales y simétricas alrededor de los hilios, que respetan la periferia."
+  },
+  {
+   "id": "lec-rx-fx-escafoides",
+   "topic": "lectura",
+   "level": 2,
+   "q": "En esta radiografía de muñeca, ¿qué hueso está fracturado?",
+   "image": "rx-fx-escafoides",
+   "options": [
+    "Semilunar",
+    "Piramidal",
+    "Escafoides",
+    "Trapecio"
+   ],
+   "answer": 2,
+   "explain": "Radiografía de muñeca: fractura de escafoides. Si la sospecha clínica sigue y la primera placa es dudosa, se agrega la proyección específica de escafoides (PA con desviación cubital)."
+  },
+  {
+   "id": "lec-rx-fx-cadera",
+   "topic": "lectura",
+   "level": 1,
+   "q": "¿Qué hallazgo muestra esta radiografía?",
+   "image": "rx-fx-cadera",
+   "options": [
+    "Luxación de cadera",
+    "Fractura del cuello femoral",
+    "Fractura de la diáfisis femoral",
+    "Fractura de la rama pubiana"
+   ],
+   "answer": 1,
+   "explain": "Radiografía AP: fractura medial (intracapsular) del cuello femoral izquierdo en una mujer de 83 años. Mirá la interrupción de la cortical y el acortamiento del cuello. Con esta sospecha no se fuerza la rotación del miembro para posicionar."
+  },
+  {
+   "id": "lec-rx-fx-clavicula",
+   "topic": "lectura",
+   "level": 1,
+   "q": "¿En qué parte de la clavícula está la fractura?",
+   "image": "rx-fx-clavicula",
+   "options": [
+    "En el tercio medio",
+    "En el extremo esternal",
+    "En el extremo acromial",
+    "En la articulación acromioclavicular"
+   ],
+   "answer": 0,
+   "explain": "Radiografía de clavícula: fractura típica del tercio medio con pequeños fragmentos basculados. Es la localización más frecuente de las fracturas de clavícula."
+  },
+  {
+   "id": "lec-rx-lux-hombro-anterior",
+   "topic": "lectura",
+   "level": 1,
+   "q": "¿Qué hallazgo muestra esta radiografía de hombro?",
+   "image": "rx-lux-hombro-anterior",
+   "options": [
+    "Fractura de clavícula",
+    "Luxación acromioclavicular",
+    "Fractura de la escápula",
+    "Luxación anterior del hombro"
+   ],
+   "answer": 3,
+   "explain": "Radiografía AP de hombro izquierdo de un varón de 25 años: luxación del hombro (anterior, confirmada en la proyección en Y), antes de la reducción. La cabeza humeral pierde su relación con la glenoides y queda hacia medial e inferior, bajo la apófisis coracoides."
+  },
+  {
+   "id": "lec-rx-fx-tobillo",
+   "topic": "lectura",
+   "level": 2,
+   "q": "¿Qué hallazgo muestra esta radiografía de tobillo?",
+   "image": "rx-fx-tobillo",
+   "options": [
+    "Fractura del calcáneo",
+    "Fractura del astrágalo",
+    "Fractura de peroné con ensanchamiento de la mortaja",
+    "Tobillo normal"
+   ],
+   "answer": 2,
+   "explain": "Radiografía de tobillo: fractura de peroné con ensanchamiento de la articulación del tobillo. Además del trazo, se mira si el espacio de la mortaja deja de ser uniforme: indica lesión inestable."
+  },
+  {
+   "id": "lec-rx-fx-metacarpiano",
+   "topic": "lectura",
+   "level": 1,
+   "q": "¿Qué fractura muestra esta radiografía de mano?",
+   "image": "rx-fx-metacarpiano",
+   "options": [
+    "Fractura del escafoides",
+    "Fractura del quinto metacarpiano (del boxeador)",
+    "Fractura de la falange distal del pulgar",
+    "Fractura del primer metacarpiano"
+   ],
+   "answer": 1,
+   "explain": "Radiografía de mano: fractura del boxeador (quinto metacarpiano). Fractura del cuello del quinto metacarpiano con angulación de la cabeza hacia palmar."
+  },
+  {
+   "id": "lec-rx-obstruccion-intestinal",
+   "topic": "lectura",
+   "level": 2,
+   "q": "¿Qué muestra esta radiografía de abdomen de pie?",
+   "image": "rx-obstruccion-intestinal",
+   "options": [
+    "Niveles hidroaéreos por obstrucción intestinal",
+    "Neumoperitoneo",
+    "Abdomen normal",
+    "Litiasis renal bilateral"
+   ],
+   "answer": 0,
+   "explain": "Radiografía de abdomen en bipedestación que muestra una obstrucción intestinal. Asas dilatadas con niveles líquido-aire: solo se ven con rayo horizontal (de pie o en decúbito lateral)."
+  },
+  {
+   "id": "lec-rx-neumoperitoneo",
+   "topic": "lectura",
+   "level": 2,
+   "q": "¿Qué hallazgo muestra esta imagen?",
+   "image": "rx-neumoperitoneo",
+   "options": [
+    "Obstrucción intestinal",
+    "Derrame pleural",
+    "Neumotórax",
+    "Aire libre en la cavidad abdominal (neumoperitoneo)"
+   ],
+   "answer": 3,
+   "explain": "Neumoperitoneo con semiluna de aire sobre el hígado y signo de Rigler (aire dentro y fuera del intestino, que contrasta la pared intestinal). El aire libre indica perforación de víscera hueca: se avisa de inmediato."
+  },
+  {
+   "id": "lec-rx-cuerpo-extrano",
+   "topic": "lectura",
+   "level": 1,
+   "q": "¿Qué muestra esta radiografía de un niño?",
+   "image": "rx-cuerpo-extrano",
+   "options": [
+    "Electrodo de monitoreo sobre la piel",
+    "Calcificación ganglionar",
+    "Cuerpo extraño radiopaco (una moneda) en el esófago",
+    "Botón de la ropa fuera del paciente"
+   ],
+   "answer": 2,
+   "explain": "Radiografía de un niño de 10 años: moneda tragada, detenida en el esófago. Una imagen redonda, densa y de bordes netos proyectada sobre la línea media. Antes de disparar se retiran ropa y objetos para no confundir."
+  },
+  {
+   "id": "lec-rx-escoliosis",
+   "topic": "lectura",
+   "level": 1,
+   "q": "¿Qué alteración muestra esta radiografía de columna?",
+   "image": "rx-escoliosis",
+   "options": [
+    "Espondilolistesis",
+    "Escoliosis",
+    "Fractura por aplastamiento",
+    "Hiperlordosis"
+   ],
+   "answer": 1,
+   "explain": "Radiografía de columna lumbar en bipedestación con escoliosis en S. Curvatura lateral de la columna en el plano frontal. Los estudios de escoliosis se hacen de pie."
+  },
+  {
+   "id": "lec-rx-artrosis-rodilla",
+   "topic": "lectura",
+   "level": 1,
+   "q": "¿Qué muestra esta radiografía de rodilla?",
+   "image": "rx-artrosis-rodilla",
+   "options": [
+    "Artrosis",
+    "Fractura de la meseta tibial",
+    "Luxación de rótula",
+    "Rodilla normal"
+   ],
+   "answer": 0,
+   "explain": "Radiografía de rodilla izquierda: artrosis con osteofitos, pinzamiento de la interlínea articular (flecha) y esclerosis subcondral (flecha). Signos clásicos: pinzamiento del espacio articular, osteofitos y esclerosis subcondral."
+  },
+  {
+   "id": "lec-rx-marcapasos",
+   "topic": "lectura",
+   "level": 1,
+   "q": "¿Qué dispositivo se ve en esta radiografía de tórax?",
+   "image": "rx-marcapasos",
+   "options": [
+    "Tubo de drenaje pleural",
+    "Tubo endotraqueal",
+    "Sonda nasogástrica",
+    "Marcapasos con su electrodo"
+   ],
+   "answer": 3,
+   "explain": "Radiografía de tórax PA con marcapasos AAI: la punta del electrodo se proyecta sobre la aurícula derecha. Generador subcutáneo en la región pectoral y electrodo que llega al corazón por vía venosa. Importa además porque condiciona una eventual resonancia."
+  },
+  {
+   "id": "lec-rx-tubo-endotraqueal",
+   "topic": "lectura",
+   "level": 2,
+   "q": "¿Qué dispositivos se ven en esta radiografía de tórax?",
+   "image": "rx-tubo-endotraqueal",
+   "options": [
+    "Marcapasos y catéter venoso central",
+    "Dos tubos de drenaje pleural",
+    "Tubo endotraqueal y sonda nasogástrica",
+    "Catéter implantable con reservorio"
+   ],
+   "answer": 2,
+   "explain": "Radiografía de tórax con tubo endotraqueal y sonda nasogástrica, ambos en buena posición. En las placas de control en terapia se incluye todo el recorrido de los dispositivos, porque el estudio se pide justamente para ver su posición."
+  },
+  {
+   "id": "lec-rx-fx-costal",
+   "topic": "lectura",
+   "level": 2,
+   "q": "¿Qué hallazgo muestra esta radiografía de tórax?",
+   "image": "rx-fx-costal",
+   "options": [
+    "Neumonía",
+    "Fractura costal",
+    "Derrame pleural",
+    "Cardiomegalia"
+   ],
+   "answer": 1,
+   "explain": "Radiografía de tórax: fractura costal. Interrupción de la cortical de un arco costal. Siempre se busca además un neumotórax asociado."
+  },
+  {
+   "id": "lec-rx-senos-waters",
+   "topic": "lectura",
+   "level": 2,
+   "q": "¿Qué proyección de senos paranasales es esta?",
+   "image": "rx-senos-waters",
+   "options": [
+    "Waters (occipitomentoniana)",
+    "Caldwell (occipitofrontal)",
+    "Lateral de cráneo",
+    "Towne (anteroposterior axial)"
+   ],
+   "answer": 0,
+   "explain": "Radiografía de senos paranasales en proyección de Waters (occipitomentoniana): nivel hidroaéreo en el seno maxilar derecho, compatible con sinusitis maxilar derecha. En Waters los peñascos quedan proyectados por debajo de los senos maxilares, que se ven despejados."
+  },
+  {
+   "id": "lec-rx-hombro-ap-normal",
+   "topic": "lectura",
+   "level": 2,
+   "q": "Esta es una AP verdadera de hombro (Grashey). ¿Qué lo confirma en la imagen?",
+   "image": "rx-hombro-ap-normal",
+   "options": [
+    "La clavícula queda horizontal",
+    "El acromion tapa la cabeza humeral",
+    "La escápula se ve de perfil, en Y",
+    "El espacio glenohumeral se ve abierto, sin superposición"
+   ],
+   "answer": 3,
+   "explain": "Radiografía de hombro derecho en proyección anteroposterior glenoidea (Grashey) de un varón de 31 años: sin anomalías óseas ni de partes blandas. Al rotar al paciente hacia el lado a estudiar, el rayo queda tangente a la glenoides y la interlínea se abre."
+  },
+  {
+   "id": "lec-rx-codo-lat-normal",
+   "topic": "lectura",
+   "level": 1,
+   "q": "¿Qué proyección de codo es esta?",
+   "image": "rx-codo-lat-normal",
+   "options": [
+    "Anteroposterior en extensión",
+    "Oblicua externa",
+    "Lateral, con el codo flexionado",
+    "Axial"
+   ],
+   "answer": 2,
+   "explain": "Radiografía de codo izquierdo en proyección lateral de un varón de 31 años: anatomía normal, sin lesiones. En una lateral correcta los epicóndilos quedan superpuestos y el olécranon se ve de perfil."
+  },
+  {
+   "id": "lec-rx-muneca-lat-normal",
+   "topic": "lectura",
+   "level": 1,
+   "q": "¿Qué proyección de muñeca es esta?",
+   "image": "rx-muneca-lat-normal",
+   "options": [
+    "Posteroanterior",
+    "Lateral",
+    "Oblicua",
+    "Proyección de escafoides"
+   ],
+   "answer": 1,
+   "explain": "Radiografía de muñeca izquierda en proyección lateral de un varón de 31 años: anatomía normal, sin lesiones. En la lateral, el radio y el cúbito distales se superponen y el carpo se ve de perfil."
+  },
+  {
+   "id": "lec-rx-cervical-lat-normal",
+   "topic": "lectura",
+   "level": 1,
+   "q": "En una lateral de columna cervical como esta, ¿hasta dónde tiene que verse?",
+   "image": "rx-cervical-lat-normal",
+   "options": [
+    "Hasta la unión C7-T1",
+    "Hasta C5",
+    "Hasta C6",
+    "Alcanza con ver la odontoides"
+   ],
+   "answer": 0,
+   "explain": "Radiografía de columna cervical en proyección lateral de un varón de 20 años: columna cervical normal. Si los hombros tapan C7-T1 se tracciona de los brazos o se agrega la proyección del nadador."
+  },
+  {
+   "id": "lec-tc-hematoma-epidural",
+   "topic": "lectura",
+   "level": 2,
+   "q": "¿Qué muestra esta TC de cráneo?",
+   "image": "tc-hematoma-epidural",
+   "options": [
+    "Hematoma subdural",
+    "Infarto isquémico",
+    "Hemorragia subaracnoidea",
+    "Hematoma epidural"
+   ],
+   "answer": 3,
+   "explain": "TC de cráneo: gran hematoma epidural tras una caída, hiperdenso y de límite convexo hacia el parénquima, con efecto de masa e inicio de herniación subfalcina. Colección hiperdensa con forma de lente biconvexa pegada a la tabla interna."
+  },
+  {
+   "id": "lec-tc-hematoma-subdural",
+   "topic": "lectura",
+   "level": 2,
+   "q": "¿Qué muestra esta TC de cráneo?",
+   "image": "tc-hematoma-subdural",
+   "options": [
+    "Hematoma epidural",
+    "Hidrocefalia",
+    "Hematoma subdural con efecto de masa",
+    "Estudio normal"
+   ],
+   "answer": 2,
+   "explain": "TC de cráneo axial: gran hematoma subdural frontoparietal izquierdo con desviación de la línea media. Colección en semiluna que sigue la convexidad del hemisferio; mirá también la desviación de la línea media."
+  },
+  {
+   "id": "lec-tc-hsa",
+   "topic": "lectura",
+   "level": 2,
+   "q": "¿Qué muestra esta TC de cráneo sin contraste?",
+   "image": "tc-hsa",
+   "options": [
+    "Infarto isquémico",
+    "Hemorragia subaracnoidea",
+    "Hematoma epidural",
+    "Calcificaciones normales"
+   ],
+   "answer": 1,
+   "explain": "TC de cráneo: hemorragia subaracnoidea; la sangre se ve hiperdensa en las cisternas basales. La sangre aguda es hiperdensa y ocupa los espacios donde normalmente hay líquido cefalorraquídeo."
+  },
+  {
+   "id": "lec-tc-acv-isquemico",
+   "topic": "lectura",
+   "level": 2,
+   "q": "¿Qué muestra esta TC de cráneo?",
+   "image": "tc-acv-isquemico",
+   "options": [
+    "Infarto isquémico en el territorio de la arteria cerebral media",
+    "Hematoma subdural",
+    "Hemorragia subaracnoidea",
+    "Estudio normal"
+   ],
+   "answer": 0,
+   "explain": "TC de cráneo axial: infarto en el territorio de la arteria cerebral media derecha. El infarto establecido se ve hipodenso y respeta un territorio vascular."
+  },
+  {
+   "id": "lec-tc-tep",
+   "topic": "lectura",
+   "level": 2,
+   "q": "¿Qué muestra esta angio-TC de tórax?",
+   "image": "tc-tep",
+   "options": [
+    "Disección aórtica",
+    "Neumotórax",
+    "Neumonía",
+    "Tromboembolismo pulmonar"
+   ],
+   "answer": 3,
+   "explain": "Angio-TC de tórax: gran embolia pulmonar en la bifurcación de la arteria pulmonar (émbolo en silla de montar). El trombo se ve como un defecto de relleno oscuro dentro de la arteria pulmonar llena de contraste."
+  },
+  {
+   "id": "lec-tc-neumotorax",
+   "topic": "lectura",
+   "level": 1,
+   "q": "¿Qué muestra esta TC de tórax?",
+   "image": "tc-neumotorax",
+   "options": [
+    "Derrame pleural",
+    "Tromboembolismo pulmonar",
+    "Neumotórax",
+    "Consolidación pulmonar"
+   ],
+   "answer": 2,
+   "explain": "TC de tórax axial: neumotórax. Aire (negro, sin trama pulmonar) entre el pulmón y la pared torácica."
+  },
+  {
+   "id": "lec-tc-apendicitis",
+   "topic": "lectura",
+   "level": 2,
+   "q": "¿Qué muestra esta TC de abdomen?",
+   "image": "tc-apendicitis",
+   "options": [
+    "Litiasis ureteral",
+    "Apendicitis aguda",
+    "Aneurisma de aorta",
+    "Estudio normal"
+   ],
+   "answer": 1,
+   "explain": "TC de abdomen: apendicitis aguda (apéndice de 17,1 mm de diámetro). Apéndice engrosado, de diámetro aumentado."
+  },
+  {
+   "id": "lec-tc-litiasis-ureteral",
+   "topic": "lectura",
+   "level": 2,
+   "q": "¿Qué muestra esta TC de abdomen?",
+   "image": "tc-litiasis-ureteral",
+   "options": [
+    "Un cálculo en el uréter",
+    "Apendicitis aguda",
+    "Aneurisma de aorta abdominal",
+    "Quiste renal simple"
+   ],
+   "answer": 0,
+   "explain": "TC de abdomen: cálculo de 3 mm en el uréter. El cálculo se ve como un punto hiperdenso en el trayecto del uréter. Este estudio se hace sin contraste, justamente para no taparlo."
+  },
+  {
+   "id": "lec-tc-diseccion-aortica",
+   "topic": "lectura",
+   "level": 3,
+   "q": "¿Qué muestra esta TC de tórax con contraste?",
+   "image": "tc-diseccion-aortica",
+   "options": [
+    "Tromboembolismo pulmonar",
+    "Aneurisma sin disección",
+    "Neumotórax",
+    "Disección aórtica"
+   ],
+   "answer": 3,
+   "explain": "TC de tórax con contraste: disección aórtica tipo A. Una línea fina (colgajo intimal) divide la aorta en dos luces."
+  },
+  {
+   "id": "lec-tc-aneurisma-aorta",
+   "topic": "lectura",
+   "level": 2,
+   "q": "¿Qué muestra esta TC de abdomen?",
+   "image": "tc-aneurisma-aorta",
+   "options": [
+    "Apendicitis aguda",
+    "Litiasis ureteral",
+    "Aneurisma de aorta abdominal",
+    "Obstrucción intestinal"
+   ],
+   "answer": 2,
+   "explain": "TC de abdomen: aneurisma de aorta abdominal de 6,5 cm con luz de 3 cm. Aorta muy dilatada; la luz con contraste es más chica que el diámetro total porque hay trombo en la pared."
+  },
+  {
+   "id": "lec-tc-fx-vertebral",
+   "topic": "lectura",
+   "level": 1,
+   "q": "¿En qué plano está reconstruida esta TC de columna?",
+   "image": "tc-fx-vertebral",
+   "options": [
+    "Axial",
+    "Sagital",
+    "Coronal",
+    "Oblicuo"
+   ],
+   "answer": 1,
+   "explain": "TC, reconstrucción sagital: fractura de la 2.ª vértebra lumbar en un paciente con espondilitis anquilosante; afecta las tres columnas y es inestable. El plano sagital muestra la columna de perfil y es el mejor para ver la alineación y la altura de los cuerpos vertebrales."
+  },
+  {
+   "id": "lec-tc-artefacto-metal",
+   "topic": "lectura",
+   "level": 2,
+   "q": "¿Qué artefacto se ve en esta TC?",
+   "image": "tc-artefacto-metal",
+   "options": [
+    "Estrías por endurecimiento del haz debidas a metal",
+    "Artefacto de movimiento",
+    "Artefacto en anillo",
+    "Volumen parcial"
+   ],
+   "answer": 0,
+   "explain": "TC axial: artefactos de endurecimiento del haz (estrías) producidos por una prótesis de cadera. Bandas claras y oscuras que salen de una prótesis metálica. Se atenúan con algoritmos de reducción de artefacto metálico y subiendo el kV."
+  },
+  {
+   "id": "lec-tc-artefacto-movimiento",
+   "topic": "lectura",
+   "level": 1,
+   "q": "¿Por qué este estudio de TC no es valorable?",
+   "image": "tc-artefacto-movimiento",
+   "options": [
+    "Por endurecimiento del haz",
+    "Por falta de contraste",
+    "Por un detector descalibrado",
+    "Por artefacto de movimiento del paciente"
+   ],
+   "answer": 3,
+   "explain": "TC de cráneo con artefactos de movimiento; estudio no valorable. Contornos dobles y bandas. Se previene explicando, inmovilizando y acortando el tiempo de adquisición."
+  },
+  {
+   "id": "lec-tc-coronal-abdomen",
+   "topic": "lectura",
+   "level": 1,
+   "q": "¿En qué plano está esta imagen de TC?",
+   "image": "tc-coronal-abdomen",
+   "options": [
+    "Axial",
+    "Sagital",
+    "Coronal",
+    "Oblicuo"
+   ],
+   "answer": 2,
+   "explain": "TC de abdomen y pelvis con contraste, reconstrucción coronal (3 mm): anatomía normal en un varón de 21 años. El plano coronal divide el cuerpo en anterior y posterior: se ve al paciente de frente."
+  },
+  {
+   "id": "lec-rm-cerebro-t1-axial",
+   "topic": "lectura",
+   "level": 1,
+   "q": "¿Qué secuencia de RM es esta?",
+   "image": "rm-cerebro-t1-axial",
+   "options": [
+    "T2",
+    "T1",
+    "FLAIR",
+    "Difusión"
+   ],
+   "answer": 1,
+   "explain": "RM de cerebro, secuencia T1, plano axial. En T1 el líquido cefalorraquídeo se ve oscuro y la sustancia blanca más clara que la gris."
+  },
+  {
+   "id": "lec-rm-cerebro-t2-axial",
+   "topic": "lectura",
+   "level": 1,
+   "q": "¿Qué secuencia de RM es esta?",
+   "image": "rm-cerebro-t2-axial",
+   "options": [
+    "T2",
+    "T1",
+    "FLAIR",
+    "Densidad protónica con saturación grasa"
+   ],
+   "answer": 0,
+   "explain": "RM de cerebro, secuencia T2, plano axial. En T2 el líquido cefalorraquídeo se ve brillante."
+  },
+  {
+   "id": "lec-rm-cerebro-flair",
+   "topic": "lectura",
+   "level": 2,
+   "q": "¿Qué secuencia de RM es esta?",
+   "image": "rm-cerebro-flair",
+   "options": [
+    "T1",
+    "T2",
+    "Difusión",
+    "FLAIR"
+   ],
+   "answer": 3,
+   "explain": "RM de cerebro, secuencia FLAIR, plano axial. FLAIR tiene contraste tipo T2, pero con la señal del líquido cefalorraquídeo anulada (ventrículos oscuros)."
+  },
+  {
+   "id": "lec-rm-cerebro-sagital-t1",
+   "topic": "lectura",
+   "level": 1,
+   "q": "¿En qué plano está esta imagen de RM de cerebro?",
+   "image": "rm-cerebro-sagital-t1",
+   "options": [
+    "Axial",
+    "Coronal",
+    "Sagital",
+    "Oblicuo"
+   ],
+   "answer": 2,
+   "explain": "RM de cerebro, secuencia T1, plano sagital. El plano sagital divide en derecha e izquierda: se ve el perfil, con el cuerpo calloso y el tronco encefálico."
+  },
+  {
+   "id": "lec-rm-rotura-lca",
+   "topic": "lectura",
+   "level": 3,
+   "q": "¿Qué muestra esta RM de rodilla?",
+   "image": "rm-rotura-lca",
+   "options": [
+    "Rotura del tendón rotuliano",
+    "Rotura del ligamento cruzado anterior",
+    "Rodilla normal",
+    "Fractura de rótula"
+   ],
+   "answer": 1,
+   "explain": "RM de rodilla, densidad protónica: rotura del ligamento cruzado anterior. El ligamento pierde su trayecto continuo y tenso entre el fémur y la tibia."
+  },
+  {
+   "id": "lec-rm-cervical-sagital",
+   "topic": "lectura",
+   "level": 2,
+   "q": "¿Qué muestra esta RM de columna cervical?",
+   "image": "rm-cervical-sagital",
+   "options": [
+    "Hernia discal",
+    "Fractura vertebral",
+    "Estudio normal",
+    "Escoliosis"
+   ],
+   "answer": 0,
+   "explain": "RM de columna cervical: hernia discal entre la quinta y la sexta vértebra cervical. El disco sobresale hacia el canal y contacta la médula."
+  },
+  {
+   "id": "lec-rm-colangio",
+   "topic": "lectura",
+   "level": 2,
+   "q": "¿Qué estudio de RM es este?",
+   "image": "rm-colangio",
+   "options": [
+    "Angio-RM de aorta abdominal",
+    "Uro-RM",
+    "RM de columna lumbar",
+    "Colangiopancreatografía por RM (colangio-RM)"
+   ],
+   "answer": 3,
+   "explain": "Colangiopancreatografía por RM (MRCP) normal; se visualiza también el conducto accesorio (de Santorini). Secuencias muy potenciadas en T2: el líquido quieto (bilis, jugo pancreático) brilla y el resto queda oscuro. No lleva contraste."
+  },
+  {
+   "id": "lec-rm-lumbar-sagital-t2",
+   "topic": "lectura",
+   "level": 1,
+   "q": "En esta RM de columna lumbar, ¿qué indica que es una secuencia T2?",
+   "image": "rm-lumbar-sagital-t2",
+   "options": [
+    "La grasa se ve negra",
+    "El hueso cortical se ve brillante",
+    "El líquido cefalorraquídeo se ve brillante",
+    "Los discos se ven todos negros"
+   ],
+   "answer": 2,
+   "explain": "RM de columna lumbar, plano sagital, secuencia T2 TSE. En T2 el líquido del saco dural es hiperintenso; los discos bien hidratados también se ven claros."
+  },
+  {
+   "id": "lec-rm-cerebro-dwi-acv",
+   "topic": "lectura",
+   "level": 3,
+   "q": "¿Qué muestra este estudio de RM con difusión?",
+   "image": "rm-cerebro-dwi-acv",
+   "options": [
+    "Hematoma epidural",
+    "Infarto cerebral agudo",
+    "Estudio normal",
+    "Hidrocefalia"
+   ],
+   "answer": 1,
+   "explain": "RM de cerebro (montaje de 3 imágenes): infarto de la arteria cerebral anterior izquierda. Izquierda: DWI con hiperintensidad en el lóbulo frontal izquierdo; centro: mapa ADC hipointenso (restricción de la difusión); derecha: angio-RM TOF. El infarto agudo restringe la difusión: brilla en DWI y se ve oscuro en el mapa ADC."
+  },
+  {
+   "id": "lec-mamo-mlo",
+   "topic": "lectura",
+   "level": 1,
+   "q": "¿Qué proyección mamográfica es esta?",
+   "image": "mamo-mlo",
+   "options": [
+    "Oblicua mediolateral (MLO)",
+    "Craneocaudal (CC)",
+    "Lateral estricta",
+    "Compresión localizada"
+   ],
+   "answer": 0,
+   "explain": "Mamografía digital bilateral, proyección oblicua mediolateral (MLO), mujer de 40 años. En la MLO se ve el músculo pectoral como una banda oblicua en la parte superior de la imagen."
+  },
+  {
+   "id": "lec-mamo-cc",
+   "topic": "lectura",
+   "level": 1,
+   "q": "¿Qué proyección mamográfica es esta?",
+   "image": "mamo-cc",
+   "options": [
+    "Oblicua mediolateral (MLO)",
+    "Lateral estricta",
+    "Proyección axilar",
+    "Craneocaudal (CC)"
+   ],
+   "answer": 3,
+   "explain": "Mamografía digital, proyección craneocaudal (CC), mujer de 40 años. En la CC la mama se ve de arriba abajo, con el pezón de perfil y sin la banda oblicua del pectoral."
+  },
+  {
+   "id": "lec-eco-litiasis-vesicular",
+   "topic": "lectura",
+   "level": 1,
+   "q": "¿Qué muestra esta ecografía de vesícula?",
+   "image": "eco-litiasis-vesicular",
+   "options": [
+    "Vesícula normal",
+    "Quiste hepático",
+    "Litiasis vesicular",
+    "Hidronefrosis"
+   ],
+   "answer": 2,
+   "explain": "Ecografía de la vesícula biliar con litiasis (cálculo biliar). Imagen ecogénica dentro de la vesícula; lo típico del cálculo es la sombra acústica posterior."
+  },
+  {
+   "id": "lec-dexa-densitometria",
+   "topic": "lectura",
+   "level": 1,
+   "q": "¿Qué estudio es este?",
+   "image": "dexa-densitometria",
+   "options": [
+    "Centellograma óseo",
+    "Densitometría ósea (DEXA)",
+    "Radiografía panorámica",
+    "TC de columna"
+   ],
+   "answer": 1,
+   "explain": "Densitometría ósea (DEXA) del cuello femoral (A) y de la columna lumbar (B): T-scores de -4,2 y -4,3 en un varón de 53 años con enfermedad de Fabry. Se miden la columna lumbar y el fémur proximal con dos energías de rayos X y dosis muy baja."
+  },
+  {
+   "id": "lec-pet-tc",
+   "topic": "lectura",
+   "level": 1,
+   "q": "¿Qué modalidad muestra esta imagen?",
+   "image": "pet-tc",
+   "options": [
+    "PET/TC",
+    "RM funcional",
+    "Angiografía digital",
+    "Ecografía Doppler"
+   ],
+   "answer": 0,
+   "explain": "Imagen PET/TC: los mapas de color muestran la actividad metabólica superpuesta a la imagen de TC. Fusiona el mapa metabólico del PET (en color) con la anatomía de la TC."
+  },
+  {
+   "id": "lec-angiografia-dsa",
+   "topic": "lectura",
+   "level": 2,
+   "q": "¿Qué estudio muestra esta imagen?",
+   "image": "angiografia-dsa",
+   "options": [
+    "Urograma excretor",
+    "Colangiografía",
+    "TC con reconstrucción 3D",
+    "Angiografía selectiva con contraste"
+   ],
+   "answer": 3,
+   "explain": "Angiografía selectiva renal. El contraste se inyecta por un catéter colocado en la arteria y dibuja solo ese árbol vascular."
+  },
+  {
+   "id": "lec-fluoro-transito-baritado",
+   "topic": "lectura",
+   "level": 1,
+   "q": "¿Qué tipo de estudio es este?",
+   "image": "fluoro-transito-baritado",
+   "options": [
+    "Urograma excretor",
+    "Colangiografía",
+    "Estudio digestivo con contraste baritado",
+    "Mielografía"
+   ],
+   "answer": 2,
+   "explain": "Estudio con contraste baritado (serie gastrointestinal alta); las dos imágenes muestran el esófago opacificado con bario. Nota manuscrita en la placa: varón de 42 años con dificultad para tragar. El bario, radiopaco, moldea la luz del tubo digestivo."
   }
  ]
 }

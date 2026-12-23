@@ -10,7 +10,7 @@ export async function practiceHub(view, page, head, cat = 'todos') {
   const cases = cs?.cases || [], qs = qz?.questions || [], topics = qz?.topics || [];
   const list = cases.filter(c => cat === 'todos' || c.cat === cat);
   const done = cases.filter(c => S.cases[c.id]).length;
-  page(`${head('Entrenamiento', 'Práctica', 'Casos con imágenes reales y preguntas por tema. Todo queda guardado en tu teléfono.')}
+  page(`${head('Entrenamiento', 'Práctica', 'Casos paso a paso, lectura de imágenes reales y preguntas por tema. Todo queda guardado en tu teléfono.')}
     <section class="sec"><div class="grid c2">
       <a class="tile" href="#/practica/quiz/todo"><span class="tic">${ic('shuffle')}</span><b>Quiz mixto</b><span>10 preguntas, prioriza las que fallaste</span></a>
       <a class="tile amber" href="#/practica/examen"><span class="tic">${ic('timer')}</span><b>Simulacro de examen</b><span>Con tiempo, nota final y repaso</span></a>
@@ -153,6 +153,7 @@ export async function examView({ setTop, page, head }) {
       page(`<div class="sec-h" style="margin-bottom:10px"><p class="tiny muted">Pregunta ${k + 1} de ${set.length}</p><span class="badge" id="clock">${limit ? fmt(Math.max(0, left())) : 'Sin límite'}</span></div>
         <div class="bar"><i style="width:${ans.filter(a => a !== null).length / set.length * 100}%"></i></div>
         <h2 class="h-lg" style="margin:14px 0 6px;line-height:1.35">${esc(q.q)}</h2>
+        ${q.image && imgSync(q.image) ? `<div class="block"><button class="figure" data-view="${esc(q.image)}" data-blind="1"><img src="${esc(imgSync(q.image).file)}" alt="Imagen de la pregunta"><span class="zoom">${ic('maximize')}</span></button></div>` : ''}
         <div id="opts">${q.options.map((o, i) => `<button class="q-opt ${ans[k] === i ? 'picked' : ''}" data-i="${i}"><i>${L[i]}</i><span>${esc(o)}</span></button>`).join('')}</div>
         <div class="grid" style="grid-template-columns:1fr 1fr;margin-top:16px"><button class="btn ghost" id="pv" ${k ? '' : 'disabled'}>${ic('chevron-left')}Anterior</button>${k + 1 < set.length ? `<button class="btn" id="nx">Siguiente ${ic('arrow-right')}</button>` : `<button class="btn" id="fin">Entregar</button>`}</div>
         ${k + 1 < set.length ? `<p style="text-align:center;margin-top:14px"><button class="chip" id="fin">Entregar ahora</button></p>` : ''}`);

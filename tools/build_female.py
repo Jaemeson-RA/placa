@@ -20,8 +20,8 @@ BREAST = ["VH_F_mammary_gland_L", "VH_F_mammary_gland_R"]
 SKIP = re.compile(r"uterovesical_pouch|areolar_tubercles|ureteral_orifice")
 ORGAN_SCALE = np.array([0.92, 0.95, 0.82])
 PELVIC_SHIFT = np.array([0.0, 0.008, -0.015])   # la vejiga queda detrás de la sínfisis, como la del modelo base
-BUDGET = {"fat": 5000, "mammary_lobes": 9000, "main_lactiferous_ducts": 6000, "main_lactiferous_sinuses": 2500,
-          "suspensory_ligaments": 6000, "areola": 1500, "nipple": 1200, "broad_ligament": 6000}
+BUDGET = {"fat": 5000, "mammary_lobes": 30000, "main_lactiferous_ducts": 14000, "main_lactiferous_sinuses": 4000,
+          "suspensory_ligaments": 10000, "areola": 1500, "nipple": 1200, "broad_ligament": 6000}
 
 
 def load(name):

@@ -46,7 +46,7 @@ async function home() {
       <a class="tile amber" href="#/estudio/rx"><span class="tic">${ic('scan')}</span><b>Posiciones Rx</b><span>${pr ? pr.length : ''} incidencias con criterios</span></a>
       <a class="tile violet" href="#/estudio/tc"><span class="tic">${ic('rotate-3d')}</span><b>Tomografía</b><span>Protocolos, ventanas y contraste</span></a>
       <a class="tile ok" href="#/estudio/rm"><span class="tic">${ic('magnet')}</span><b>Resonancia</b><span>Secuencias, protocolos y seguridad</span></a>
-      <a class="tile bad" href="#/practica"><span class="tic">${ic('stethoscope')}</span><b>Casos prácticos</b><span>${ct} casos con imágenes reales</span></a>
+      <a class="tile bad" href="#/practica"><span class="tic">${ic('stethoscope')}</span><b>Casos prácticos</b><span>${ct} casos resueltos paso a paso</span></a>
       <a class="tile" href="#/practica/quiz/todo"><span class="tic">${ic('graduation-cap')}</span><b>Quiz rápido</b><span>10 preguntas al azar${quiz ? ` de ${quiz.questions.length}` : ''}</span></a>
     </div></section>
     ${day || todo ? `<section class="sec"><div class="sec-h"><h3 class="h-md">Para hoy</h3></div><div class="rows">
@@ -243,7 +243,7 @@ async function mamografia(tab = 'bases', id) {
   const group = (t, title) => { const l = projs.filter(p => p.type === t); return l.length ? `<p class="eyebrow" style="margin:16px 0 8px">${title}</p><div class="rows">${l.map(p => row(`#/estudio/mamografia/p/${p.id}`, `${p.abbr ? p.abbr + ' · ' : ''}${p.name}`, p.purpose, S.seen['mamo-' + p.id] ? '<i class="dot" title="Vista"></i>' : '<i class="dot off"></i>')).join('')}</div>` : ''; };
   const b = d.birads || {};
   const body = {
-    bases: () => `${d.intro ? `<div class="block">${prose(d.intro)}</div>` : ''}${(d.basics || []).map(mCard).join('')}`,
+    bases: () => `${d.intro ? `<div class="block">${prose(d.intro)}</div>` : ''}<div class="block"><a class="btn ghost block" href="#/atlas?sex=f&hide=HRA_fat_L,HRA_fat_R&s=HRA_mammary_lobes_L">${ic('bone')}Ver la anatomía de la mama en 3D</a></div>${(d.basics || []).map(mCard).join('')}`,
     proyecciones: () => group('basica', 'Básicas') + group('complementaria', 'Complementarias'),
     calidad: () => (d.quality || []).map(mCard).join(''),
     birads: () => `${b.note ? `<div class="block"><div class="note">${ic('info')}<span>${esc(b.note)}</span></div></div>` : ''}

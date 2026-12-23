@@ -194,7 +194,11 @@ export async function mountAtlas(view, params = {}) {
   if (mode !== 'free') a.clearHistory();
   if (mode !== 'free' && a.lmOn) await setMarks(false);
   lastMode = mode;
-  if (params.s) a.reveal(params.s);
+  // enlaces directos: ?sex=f cambia de modelo para esta visita, ?hide=id,id oculta piezas, ?s=id enfoca una
+  if (params.sex && params.sex !== a.sex) { await a.setSex(params.sex); index(); }
+  if (params.hide) for (const id of params.hide.split(',')) { const p = a.parts.get(id); if (p) { p.hidden = true; if (p.mesh) p.mesh.visible = false; } }
+  if (params.s) await a.reveal(params.s);
+  if (params.v) a.view(params.v);
 
   // ---- quiz de identificación
   if (mode === 'quiz') runQuiz(a, ui, hint, setX);
@@ -203,6 +207,7 @@ export async function mountAtlas(view, params = {}) {
 async function runQuiz(a, ui, hint, setX) {
   setX(false); a.setClip(null); a.showAll();
   const pools = { esqueleto: 'Huesos', ligamentos: 'Ligamentos', organos: 'Órganos', vasos: 'Corazón y vasos', musculos: 'Músculos', nervioso: 'Encéfalo' };
+  if (a.sex === 'f') pools.mujer = 'Órganos femeninos';
   let layer = 'esqueleto', n = 0, ok = 0;
   const baseName = p => p.name.replace(/\s+(derech[oa]|izquierd[oa])\b/i, '');
   async function next() {
