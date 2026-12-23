@@ -1,5 +1,5 @@
 import os, csv, collections, sys
-D = r"C:\Users\Jaeme\Documents\Script Claude\Perso\radio-app\model-src\bp3d\assets\BodyParts3D_data"
+D = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "model-src", "bp3d", "assets", "BodyParts3D_data")
 names = {}
 for r in csv.reader(open(os.path.join(D,"parts_list_e.txt"),encoding="utf-8"),delimiter="\t"):
     if len(r)>=2: names[r[0]] = r[1]
