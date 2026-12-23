@@ -1,0 +1,876 @@
+{
+ "id": "radioterapia",
+ "title": "Radioterapia: introducción",
+ "lead": "Cómo se usa la radiación para tratar: equipos, técnicas, el recorrido del paciente desde la simulación hasta la última sesión, y lo que hace el técnico en el búnker.",
+ "tabs": [
+  {
+   "id": "bases",
+   "name": "Bases",
+   "type": "cards",
+   "items": [
+    {
+     "title": "Qué es y qué busca",
+     "body": [
+      "La radioterapia usa radiación ionizante de alta energía para destruir células tumorales o impedir que se multipliquen. A diferencia del diagnóstico, acá la dosis alta es el objetivo: lo que se busca es entregarla en el tumor con precisión y cuidar lo que lo rodea.",
+      "Más de la mitad de los pacientes con cáncer reciben radioterapia en algún momento, sola o combinada con cirugía y tratamientos sistémicos."
+     ],
+     "bullets": [
+      "Curativa o radical: busca eliminar el tumor. Dosis altas, muchas sesiones.",
+      "Adyuvante: después de la cirugía, para tratar enfermedad microscópica que pudo quedar. Ejemplo típico: mama operada.",
+      "Neoadyuvante: antes de la cirugía, para reducir el tumor. Ejemplo típico: recto.",
+      "Concurrente: al mismo tiempo que la quimioterapia, que potencia el efecto.",
+      "Paliativa: alivia síntomas (dolor por metástasis óseas, sangrado, compresión). Pocas sesiones, dosis moderadas.",
+      "Profiláctica: trata una zona con riesgo alto de recaída aunque no haya enfermedad visible."
+     ]
+    },
+    {
+     "title": "Una especialización aparte",
+     "body": [
+      "En la Argentina el trabajo técnico en radioterapia es un campo propio. Requiere formación específica y habilitación individual ante la autoridad regulatoria (ARN) para operar aceleradores y fuentes, además de las licencias de la instalación.",
+      "Esta sección es una introducción: sirve para entender qué pasa en un servicio de radioterapia, para orientar a un paciente que te pregunta y para saber qué te espera si elegís ese camino."
+     ],
+     "bullets": [
+      "El equipo: médico radioterapeuta (radiooncólogo), físico médico, dosimetrista, técnicos en radioterapia y enfermería.",
+      "El médico indica y contornea; el físico planifica, calcula y controla los equipos; el técnico simula y trata al paciente cada día.",
+      "Los requisitos de formación y de permiso los fija la normativa vigente."
+     ]
+    },
+    {
+     "title": "Unidades y dosis",
+     "bullets": [
+      "La dosis absorbida se mide en gray (Gy): un joule por kilogramo. También se usa el centigray (cGy): 1 Gy son 100 cGy.",
+      "Una dosis curativa típica está en el orden de 50 a 70 Gy en total, miles de veces más que una tomografía.",
+      "Fracción: la dosis que se da en cada sesión. El fraccionamiento convencional es de 1,8 a 2 Gy por día, cinco días por semana, durante varias semanas.",
+      "Hipofraccionamiento: menos sesiones con más dosis por sesión. Hoy es habitual en mama y próstata.",
+      "Unidades monitor (UM): lo que cuenta el acelerador para entregar la dosis calculada. Es el número que se programa y se verifica en cada campo.",
+      "La dosis se prescribe a un volumen, con límites de dosis para cada órgano sano cercano."
+     ]
+    },
+    {
+     "title": "Radiobiología simple",
+     "body": [
+      "La radiación daña el ADN de las células, sobre todo por radicales libres que se forman en el agua. La célula que no puede reparar el daño muere cuando intenta dividirse. Las células sanas reparan mejor que las tumorales: en esa diferencia se apoya todo el tratamiento."
+     ],
+     "bullets": [
+      "Fraccionar la dosis da tiempo a los tejidos sanos para recuperarse entre sesiones.",
+      "Las 4 R del fraccionamiento:",
+      "Reparación: el tejido sano repara el daño subletal entre fracciones.",
+      "Redistribución: las células tumorales que sobrevivieron pasan a fases del ciclo más sensibles.",
+      "Repoblación: las células se multiplican durante el tratamiento. Por eso las interrupciones largas perjudican el resultado.",
+      "Reoxigenación: al achicarse el tumor, las zonas con poco oxígeno se oxigenan y se vuelven más sensibles.",
+      "Algunos autores agregan una quinta R: la radiosensibilidad propia de cada tejido.",
+      "Efectos agudos: aparecen durante el tratamiento o poco después, en tejidos que se renuevan rápido (piel, mucosas, médula ósea). Suelen ser reversibles.",
+      "Efectos tardíos: meses o años después (fibrosis, daño vascular). Dependen mucho de la dosis por fracción y pueden ser permanentes."
+     ]
+    },
+    {
+     "title": "El acelerador lineal",
+     "body": [
+      "Es el equipo estándar de la radioterapia externa. Acelera electrones con microondas dentro de una guía. Esos electrones pueden usarse directamente o hacerse chocar contra un blanco para producir rayos X de alta energía."
+     ],
+     "bullets": [
+      "Fotones (rayos X) de megavoltaje, habitualmente de 6 a 18 MV: penetran en profundidad y entregan el máximo de dosis algunos milímetros o centímetros por debajo de la piel. Se usan para la mayoría de los tumores.",
+      "Electrones, habitualmente de 4 a 20 MeV: entregan la dosis en los primeros centímetros y caen rápido. Se usan para lesiones superficiales (piel, cicatrices, refuerzos).",
+      "Gantry: el brazo que gira 360 grados alrededor del paciente.",
+      "Isocentro: el punto del espacio donde se cruzan los ejes de giro del gantry, del colimador y de la camilla. El tumor se ubica ahí.",
+      "Colimador multiláminas (MLC): decenas de pares de láminas de tungsteno que se mueven de forma independiente y dan al haz la forma del tumor.",
+      "Camilla de tratamiento: tablero rígido y plano, con movimientos precisos. Algunas corrigen también rotaciones.",
+      "Sistemas de imagen incorporados: panel de megavoltaje (imagen portal) y tubo de kilovoltaje con panel para radiografías y tomografía de haz cónico (CBCT).",
+      "El acelerador solo emite radiación cuando está disparando: apagado, no hay radiación en el búnker. A energías altas puede quedar una activación leve y breve de piezas del cabezal."
+     ]
+    },
+    {
+     "title": "Otros equipos",
+     "bullets": [
+      "Cobaltoterapia: usa una fuente de cobalto 60 que emite gamma de alrededor de 1,25 MeV. Fue el equipo estándar durante décadas. La fuente emite siempre, decae con un período de 5,3 años y hay que cambiarla. Hoy está siendo reemplazada por aceleradores.",
+      "Tomoterapia: un acelerador montado en un anillo, como un tomógrafo, que trata en forma helicoidal mientras la camilla avanza.",
+      "Gamma Knife: muchas fuentes de cobalto 60 que convergen en un punto. Exclusivo para radiocirugía de cráneo.",
+      "Aceleradores robóticos y equipos con resonancia incorporada: variantes para tratamientos de alta precisión.",
+      "Protones: partículas pesadas que entregan casi toda su dosis al final de su recorrido (pico de Bragg) y casi nada más allá. Útiles en pediatría y tumores cercanos a órganos críticos. Requieren instalaciones muy complejas.",
+      "Braquiterapia: fuentes radiactivas colocadas dentro o junto al tumor. Tiene su propia pestaña."
+     ]
+    },
+    {
+     "title": "Técnicas de tratamiento",
+     "bullets": [
+      "2D convencional: campos simples planificados sobre radiografías. Hoy queda para algunas paliaciones.",
+      "3D conformada (3D-CRT): se planifica sobre una tomografía y cada campo toma la forma del tumor con el MLC.",
+      "IMRT (intensidad modulada): además de la forma, se modula la intensidad dentro de cada campo. Permite envolver volúmenes cóncavos y proteger órganos vecinos.",
+      "VMAT (arcoterapia volumétrica modulada): IMRT entregada mientras el gantry gira en arco, con las láminas, la tasa de dosis y la velocidad cambiando a la vez. Sesiones más cortas.",
+      "IGRT (radioterapia guiada por imágenes): se toma una imagen en la sala antes de cada sesión y se corrige la posición. No es una técnica de entrega sino de verificación, y se combina con las anteriores.",
+      "SBRT o SABR (radioterapia estereotáctica corporal): dosis muy altas en una a cinco sesiones sobre lesiones pequeñas de pulmón, hígado, columna y otras. Exige inmovilización, control del movimiento e imagen en cada sesión.",
+      "Radiocirugía (SRS): lo mismo en el cráneo, por lo general en una sola sesión, con marco o máscara estereotáctica.",
+      "Irradiación corporal total, de piel total, intraoperatoria: técnicas especiales de centros de referencia."
+     ]
+    },
+    {
+     "title": "Volúmenes: GTV, CTV, PTV",
+     "body": [
+      "Son las siglas que vas a ver en cualquier plan. Los dibuja el médico sobre la tomografía de simulación, corte por corte."
+     ],
+     "bullets": [
+      "GTV (volumen tumoral macroscópico): el tumor que se ve o se palpa.",
+      "CTV (volumen blanco clínico): el GTV más la zona donde puede haber enfermedad microscópica que no se ve.",
+      "PTV (volumen blanco de planificación): el CTV más un margen geométrico que cubre las incertidumbres de posicionamiento y el movimiento de los órganos.",
+      "ITV: margen que cubre el movimiento interno, por ejemplo por la respiración.",
+      "Órganos de riesgo (OAR): tejidos sanos cercanos, con límites de dosis propios: médula espinal, pulmones, corazón, recto, vejiga, parótidas, cristalinos, entre otros.",
+      "El margen del PTV existe por las incertidumbres del posicionamiento diario: cuanto más reproducible sea el trabajo del técnico, menor puede ser ese margen y menos tejido sano se irradia.",
+      "Histograma dosis-volumen (HDV): el gráfico que resume cuánta dosis recibe cada volumen. Es la herramienta para evaluar un plan."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "flujo",
+   "name": "Flujo de trabajo",
+   "type": "studies",
+   "groups": [
+    {"id": "etapas", "name": "Etapas del tratamiento"},
+    {"id": "localizaciones", "name": "Posicionamiento por localización"}
+   ],
+   "items": [
+    {
+     "id": "rt-consulta",
+     "group": "etapas",
+     "name": "Consulta e indicación",
+     "aka": "Primera vez, evaluación inicial",
+     "purpose": "El médico radioterapeuta evalúa al paciente, decide si la radioterapia está indicada, con qué intención y con qué esquema.",
+     "steps": [
+      "Revisión de la historia, la anatomía patológica y las imágenes. Muchas decisiones se toman en un comité de tumores con cirugía y oncología clínica.",
+      "Definición de la intención (curativa o paliativa), la zona, la dosis total y el fraccionamiento.",
+      "Explicación al paciente y consentimiento informado.",
+      "Pedido de estudios que falten y de la preparación para la simulación.",
+      "Se pregunta por embarazo, marcapasos u otros dispositivos, radioterapia previa en la misma zona y enfermedades que aumentan la sensibilidad."
+     ],
+     "tip": "Radioterapia previa y dispositivos cardíacos son dos datos que, si ves que no figuran en la ficha, se preguntan de nuevo."
+    },
+    {
+     "id": "rt-simulacion",
+     "group": "etapas",
+     "name": "Simulación con TC",
+     "aka": "TC de simulación, TC de planificación",
+     "purpose": "Define la posición de tratamiento y obtiene la tomografía sobre la que se va a planificar. Todo lo que se decide acá se repite en cada sesión.",
+     "prep": [
+      "Según la localización: vejiga llena con un volumen de agua y un tiempo definidos, y recto vacío, en próstata y pelvis.",
+      "Ayuno de pocas horas si se usa contraste endovenoso o si se trata abdomen superior.",
+      "Retirar prótesis dentales, audífonos, peluca y aros en cabeza y cuello.",
+      "Explicar que va a quedar con marcas en la piel o pequeños tatuajes."
+     ],
+     "materials": [
+      "Tomógrafo con tablero plano de fibra de carbono, igual al de la camilla del acelerador. Idealmente de túnel amplio.",
+      "Sistema de láseres externos móviles en paredes y techo.",
+      "Inmovilizadores indexados a la camilla.",
+      "Marcadores radiopacos, fibra indeleble, material para tatuar.",
+      "Contraste endovenoso u oral si el médico lo indica."
+     ],
+     "steps": [
+      "Identificá al paciente con dos datos y tomá la foto de la cara para la ficha.",
+      "Acostalo en la posición elegida, cómoda y que pueda sostener todos los días. Lo que le molesta hoy no lo va a tolerar en la sesión veinte.",
+      "Colocá o fabricá el inmovilizador y anotá cada elemento: apoyacabeza, ángulo del plano, posición de los topes, índices de la camilla.",
+      "Alineá con los láseres: línea media recta, sin rotación de pelvis ni de hombros.",
+      "Colocá marcadores radiopacos en los puntos donde los láseres cruzan la piel o el inmovilizador, y sobre cicatrices si el médico lo pide.",
+      "Topograma y adquisición con cortes finos, por lo general de 2 a 3 mm, con respiración libre y suave. El rango incluye todo el volumen y los órganos de riesgo completos, con margen.",
+      "Según el caso: TC en 4D para ver el movimiento respiratorio (pulmón, hígado) o en inspiración profunda sostenida (mama izquierda).",
+      "Marcá la piel en los tres puntos de referencia, uno anterior y dos laterales, con tatuajes puntuales o con marcas cubiertas con cinta transparente.",
+      "Tomá fotos de la posición y completá la ficha de simulación con todos los detalles.",
+      "Enviá las imágenes al sistema de planificación."
+     ],
+     "images": [
+      "Topograma.",
+      "Serie axial de planificación, sin angular el gantry.",
+      "Series adicionales: con contraste, 4D, inspiración sostenida."
+     ],
+     "criteria": [
+      "Paciente derecho y simétrico.",
+      "Marcadores visibles en un mismo corte.",
+      "Volumen completo y contorno de piel entero dentro del campo de visión: si se corta la piel, no se puede calcular la dosis.",
+      "Sin artefactos de movimiento.",
+      "Ficha y fotos que permitan a otro técnico reproducir la posición sin haber estado."
+     ],
+     "errors": [
+      "Posición forzada que el paciente no puede repetir: buscá la comodidad antes de fijar.",
+      "Contorno corporal cortado por un campo de visión chico: usá el campo extendido.",
+      "Tablero curvo de diagnóstico: la posición no coincide con la del acelerador; se usa siempre tablero plano.",
+      "Ficha incompleta: cada elemento sin anotar es una diferencia posible en el tratamiento.",
+      "Preparación de vejiga distinta a la que va a hacer en el tratamiento: los órganos quedan en otro lugar."
+     ],
+     "aftercare": [
+      "Explicar cómo cuidar las marcas: no frotarlas ni borrarlas, y avisar si se desdibujan.",
+      "Informar la fecha estimada de inicio: entre la simulación y el tratamiento pasan varios días de planificación."
+     ],
+     "protection": [
+      "Es una tomografía: valen las mismas reglas de radioprotección que en TC."
+     ],
+     "tip": "La pregunta que guía toda la simulación es si esta posición se puede repetir igual treinta veces."
+    },
+    {
+     "id": "rt-inmovilizadores",
+     "group": "etapas",
+     "name": "Inmovilizadores",
+     "aka": "Sistemas de fijación y posicionamiento",
+     "purpose": "Ayudan a que el paciente adopte la misma posición en cada sesión y a que no se mueva durante la irradiación.",
+     "materials": [
+      "Máscara termoplástica: malla que se ablanda en agua caliente (alrededor de 70 grados), se moldea sobre la cara, o sobre cabeza y hombros, y al enfriarse queda rígida. Se fija al tablero con trabas. Para cabeza y cuello y cerebro.",
+      "Apoyacabezas de distintas alturas, identificados por letra o color.",
+      "Colchón de vacío: bolsa con esferas de poliestireno que se moldea alrededor del cuerpo y se vuelve rígida al sacarle el aire. Para tórax, abdomen, miembros y tratamientos estereotácticos.",
+      "Plano inclinado de mama: tabla con ángulo regulable y apoyos para brazos y muñecas, que deja el esternón horizontal y los brazos sobre la cabeza.",
+      "Soporte de brazos en ala (wing board): para tórax, con los brazos arriba.",
+      "Belly board: colchoneta con un hueco para el abdomen. El paciente va en prono y el intestino delgado cae fuera de la pelvis.",
+      "Apoyo de rodillas y fijador de pies: para pelvis y próstata, estabilizan la rotación de la pelvis y las piernas.",
+      "Mordillo o depresor de lengua: separa la lengua o el paladar del campo.",
+      "Compresor abdominal: limita el movimiento respiratorio en estereotaxia.",
+      "Bolus: lámina de material equivalente a tejido que se apoya sobre la piel para llevar la dosis a la superficie. No inmoviliza, pero forma parte del armado."
+     ],
+     "steps": [
+      "Elegí el sistema según la localización y el protocolo del servicio.",
+      "Para la máscara: paciente alineado, sin prótesis ni accesorios, con el apoyacabeza elegido. Explicale que la malla está tibia y que puede respirar con normalidad.",
+      "Estirá la malla de forma pareja, trabala y moldeá el puente de la nariz, el mentón y los hombros. Esperá a que enfríe antes de retirarla.",
+      "Rotulá cada inmovilizador con nombre, documento y fecha.",
+      "Anotá los índices de la camilla y todos los ajustes."
+     ],
+     "errors": [
+      "Máscara que queda floja porque el paciente adelgazó o se desinflamó: se avisa; puede requerir máscara y simulación nuevas.",
+      "Máscara que aprieta por edema o por los corticoides: tampoco se fuerza; se avisa.",
+      "Colchón de vacío que perdió aire: pierde la forma; se controla antes de cada sesión.",
+      "Usar el inmovilizador de otro paciente: por eso se rotulan y se verifica el nombre cada día."
+     ],
+     "tip": "Si un paciente tiene claustrofobia con la máscara, se le puede recortar la zona de los ojos o la boca si el médico y el físico lo aprueban. Decilo en la simulación, no el primer día de tratamiento."
+    },
+    {
+     "id": "rt-planificacion",
+     "group": "etapas",
+     "name": "Contorneo y planificación",
+     "aka": "Dosimetría clínica",
+     "purpose": "Sobre la TC de simulación se dibujan los volúmenes y se diseña la disposición de haces que entrega la dosis prescripta al blanco y respeta los órganos sanos.",
+     "steps": [
+      "Fusión de imágenes: la TC de simulación se registra con resonancia o PET cuando ayudan a ver el tumor.",
+      "Contorneo: el médico dibuja GTV, CTV y PTV. Los órganos de riesgo los dibujan el médico, el dosimetrista o herramientas automáticas que luego se revisan.",
+      "Prescripción: dosis total, dosis por fracción y límites para cada órgano.",
+      "Planificación: el físico o el dosimetrista eligen técnica, energía, número y ángulo de los haces o arcos. En IMRT y VMAT el sistema optimiza a partir de los objetivos de dosis.",
+      "Evaluación: distribución de dosis corte por corte e histograma dosis-volumen.",
+      "Aprobación por el médico y revisión independiente por un físico.",
+      "Transferencia del plan al sistema de registro y verificación del acelerador.",
+      "Preparación de las imágenes de referencia (radiografías reconstruidas digitalmente, DRR, y la propia TC) contra las que se va a comparar cada día."
+     ],
+     "tip": "Aunque el técnico no planifica, conviene mirar el plan antes del primer día: saber dónde está el blanco ayuda a entender qué error de posición importa más."
+    },
+    {
+     "id": "rt-control-calidad",
+     "group": "etapas",
+     "name": "Control de calidad",
+     "aka": "QA del equipo y del plan",
+     "purpose": "Verifica que el acelerador entrega lo que dice y que el plan de cada paciente se puede administrar tal como se calculó.",
+     "steps": [
+      "Controles diarios, antes del primer paciente, a cargo de los técnicos según el programa: calentamiento del equipo, constancia de la dosis de salida, coincidencia de láseres, indicador de distancia, enclavamientos de puerta, luces de aviso, cámaras, intercomunicador y botones de emergencia.",
+      "Controles mensuales y anuales más completos, a cargo de física médica.",
+      "Control de calidad específico del paciente en IMRT, VMAT y estereotaxia: el plan se irradia sobre un fantoma o un detector y se compara lo medido con lo calculado antes de tratar.",
+      "Control de los sistemas de imagen: que el isocentro de imagen coincida con el de tratamiento.",
+      "Todo se registra. Si un control diario queda fuera de tolerancia, no se trata y se avisa al físico."
+     ],
+     "errors": [
+      "Empezar a tratar sin el control diario: es la única barrera que detecta una falla de la máquina esa mañana.",
+      "Dar por bueno un valor fuera de tolerancia: la decisión de tratar o no es del físico."
+     ],
+     "tip": "El control diario parece rutina hasta el día en que detecta algo. Hacelo completo siempre."
+    },
+    {
+     "id": "rt-tratamiento-diario",
+     "group": "etapas",
+     "name": "Tratamiento diario",
+     "aka": "Sesión, fracción, aplicación",
+     "purpose": "Reproduce cada día la posición de la simulación, verifica con imágenes y entrega la fracción indicada.",
+     "prep": [
+      "El paciente cumple la preparación acordada (por ejemplo vejiga llena) y llega a horario.",
+      "Se cambia y deja descubierta la zona a tratar."
+     ],
+     "steps": [
+      "Llamá al paciente y verificá su identidad con dos datos y con la foto de la ficha. Abrí su plan en la consola, no el del paciente anterior.",
+      "Revisá la ficha: número de sesión, indicaciones nuevas del médico, si corresponde imagen ese día.",
+      "Armá la camilla con sus inmovilizadores en los índices anotados.",
+      "Posicionalo y alineá los tatuajes o las marcas con los láseres, moviendo al paciente y no solo la piel.",
+      "Aplicá los desplazamientos desde las marcas hasta el isocentro que indica el plan. Verificá la distancia fuente-superficie si el servicio lo usa.",
+      "Colocá accesorios: bolus, protecciones.",
+      "Girá el gantry con cuidado en la primera sesión para comprobar que no hay riesgo de colisión.",
+      "Avisale que vas a salir, que lo ves y lo escuchás, y que no se mueva. Salí último, verificando que no quede nadie más en la sala, y cerrá la puerta.",
+      "Imagen de verificación según el protocolo: comparala con la referencia, aplicá la corrección de camilla si está dentro de lo permitido y pedí revisión si la supera.",
+      "Verificá en la consola campo, energía y unidades monitor, y entregá el tratamiento mirando al paciente por las cámaras todo el tiempo.",
+      "Al terminar, bajá la camilla, ayudalo a levantarse y registrá la sesión.",
+      "Preguntale cómo está y derivá lo que corresponda."
+     ],
+     "images": [
+      "Imagen portal: radiografía con el propio haz de megavoltaje. Poco contraste, se ve hueso.",
+      "Par de radiografías ortogonales de kilovoltaje: mejor contraste óseo.",
+      "CBCT: tomografía de haz cónico en la sala. Muestra tejidos blandos y permite ver vejiga, recto y tumor.",
+      "Otras: superficie óptica, marcadores fiduciales implantados, ecografía."
+     ],
+     "criteria": [
+      "Coincidencia con la imagen de referencia dentro de la tolerancia del protocolo.",
+      "Misma preparación de órganos que en la simulación.",
+      "Paciente inmóvil durante toda la entrega.",
+      "Sesión registrada con todos sus datos."
+     ],
+     "errors": [
+      "Alinear moviendo la piel hacia el láser: la marca coincide pero el paciente está girado; se mueve el cuerpo entero.",
+      "Olvidar el bolus o un accesorio: la dosis en superficie cambia; se usa la lista de verificación.",
+      "Aplicar la corrección de camilla en sentido contrario: se confirma el signo y se repite la imagen si hay duda.",
+      "Tratar con una diferencia mayor a la tolerancia sin consultar: se llama al médico o al físico antes de irradiar."
+     ],
+     "aftercare": [
+      "Reforzar los cuidados de piel y de alimentación según la zona.",
+      "Control médico semanal durante el tratamiento."
+     ],
+     "protection": [
+      "Durante la irradiación solo el paciente está en el búnker.",
+      "Las imágenes de verificación agregan dosis: se hacen según el protocolo, ni más ni menos."
+     ],
+     "tip": "Entre dos técnicos, uno lee en voz alta y el otro verifica: la rutina de doble control atrapa los errores de cansancio."
+    },
+    {
+     "id": "rt-seguimiento",
+     "group": "etapas",
+     "name": "Fin de tratamiento y seguimiento",
+     "aka": "Alta y controles",
+     "purpose": "Cierra el tratamiento, deja constancia de lo administrado y organiza los controles posteriores.",
+     "steps": [
+      "Última sesión: se verifica que la dosis total registrada coincida con la prescripta.",
+      "El médico entrega un resumen del tratamiento: zona, dosis, fraccionamiento y fechas. Ese documento importa de por vida.",
+      "Explicación de que los efectos agudos pueden aumentar durante una o dos semanas después de terminar y luego ceden.",
+      "Los inmovilizadores se descartan o se guardan según el protocolo.",
+      "Controles médicos periódicos, con estudios por imágenes según el tumor."
+     ],
+     "aftercare": [
+      "Seguir con los cuidados de la piel hasta que se recupere.",
+      "Proteger del sol la zona tratada a largo plazo.",
+      "Consultar ante síntomas nuevos, sin esperar al control."
+     ],
+     "tip": "Si atendés en rayos o tomografía a un paciente que recibió radioterapia, anotá la zona y la fecha: cambia la interpretación de las imágenes."
+    },
+    {
+     "id": "rt-loc-cabeza-cuello",
+     "group": "localizaciones",
+     "name": "Cabeza y cuello",
+     "aka": "Cavidad oral, faringe, laringe, senos, cerebro",
+     "purpose": "Tratamientos de mucha precisión, cerca de médula, parótidas, ojos y tronco cerebral. La inmovilización con máscara es obligatoria.",
+     "prep": [
+      "Evaluación odontológica antes de empezar: las piezas en mal estado se tratan antes.",
+      "Retirar prótesis dentales removibles, aros y audífonos.",
+      "Barba afeitada el día de la máscara y durante el tratamiento, para que la máscara calce igual."
+     ],
+     "materials": [
+      "Máscara termoplástica de cabeza o de cabeza y hombros, apoyacabeza, mordillo si se indica, tirantes para descender los hombros."
+     ],
+     "steps": [
+      "Decúbito supino, cabeza alineada, mentón en la posición que pide el médico (neutro o extendido).",
+      "Hombros descendidos y simétricos.",
+      "Máscara moldeada y trabada. Marcas de referencia sobre la máscara, no sobre la piel de la cara.",
+      "Verificación diaria con imagen, comparando estructuras óseas y contorno del cuello."
+     ],
+     "errors": [
+      "Máscara floja por pérdida de peso a mitad de tratamiento: avisar; suele requerir nueva simulación.",
+      "Mentón en otra flexión: cambia la curvatura de la columna cervical; revisar el apoyacabeza."
+     ],
+     "aftercare": [
+      "Higiene bucal suave y frecuente, hidratación, alimentación blanda, sin alcohol ni tabaco."
+     ],
+     "tip": "Estos pacientes adelgazan durante el tratamiento: mirá todos los días cómo calza la máscara."
+    },
+    {
+     "id": "rt-loc-mama",
+     "group": "localizaciones",
+     "name": "Mama",
+     "aka": "Mama operada, pared torácica, áreas ganglionares",
+     "purpose": "Tratamiento adyuvante muy frecuente. El desafío es reproducir la posición de los brazos y cuidar corazón y pulmón.",
+     "materials": [
+      "Plano inclinado de mama con apoyabrazos, apoyo de rodillas. Alternativa: posición en prono con tabla específica.",
+      "Bolus en pared torácica si se indica."
+     ],
+     "steps": [
+      "Decúbito supino sobre el plano inclinado, con uno o los dos brazos sobre la cabeza apoyados en los soportes.",
+      "Cabeza derecha o girada hacia el lado contrario, según el protocolo; mentón fuera del campo.",
+      "Anotar ángulo del plano, posición de cada apoyo y del tope de glúteos.",
+      "Tatuajes en línea media y laterales.",
+      "En mama izquierda, inspiración profunda sostenida si el servicio la usa: al llenarse el pulmón, el corazón se aleja de la pared torácica. Se entrena a la paciente antes.",
+      "Verificación con imagen: pared costal, pulmón incluido y contorno de la mama."
+     ],
+     "errors": [
+      "Brazo en otra altura: cambia la forma de la mama y la posición de los ganglios; respetar los apoyos anotados.",
+      "Pliegue submamario o axilar que se cierra: aumenta la reacción de piel; se revisa la posición."
+     ],
+     "aftercare": [
+      "Cuidado de piel, sobre todo en axila y surco submamario. Corpiño de algodón sin aro o sin corpiño."
+     ],
+     "tip": "Preguntá por la movilidad del hombro en la simulación: si recién se operó y no llega arriba, hay que resolverlo antes."
+    },
+    {
+     "id": "rt-loc-torax",
+     "group": "localizaciones",
+     "name": "Tórax",
+     "aka": "Pulmón, esófago, mediastino",
+     "purpose": "El blanco se mueve con la respiración. La simulación y el tratamiento tienen que tener en cuenta ese movimiento.",
+     "materials": [
+      "Soporte de brazos en ala o colchón de vacío, apoyo de rodillas.",
+      "Sistemas de manejo respiratorio: TC 4D, compresión abdominal, apnea controlada o sincronización."
+     ],
+     "steps": [
+      "Decúbito supino con los brazos sobre la cabeza, para que los haces entren por los costados sin atravesarlos.",
+      "TC 4D o en distintas fases para medir cuánto se mueve el tumor.",
+      "Explicar que respire tranquilo y parejo.",
+      "Verificación diaria con CBCT en tratamientos estereotácticos."
+     ],
+     "errors": [
+      "Paciente que no tolera los brazos arriba: se busca otra posición en la simulación, no en el tratamiento.",
+      "Tos durante la entrega: se interrumpe el haz desde la consola y se retoma cuando cede."
+     ],
+     "aftercare": [
+      "Alimentación blanda si aparece dolor al tragar; avisar si hay tos nueva, fiebre o falta de aire."
+     ],
+     "tip": "Un paciente con tos o disnea necesita más tiempo y una cuña que lo deje cómodo: decilo en la simulación."
+    },
+    {
+     "id": "rt-loc-pelvis",
+     "group": "localizaciones",
+     "name": "Pelvis",
+     "aka": "Próstata, recto, cuello uterino, vejiga",
+     "purpose": "El llenado de la vejiga y del recto cambia la posición de los órganos. La preparación diaria es parte del tratamiento.",
+     "prep": [
+      "Protocolo de vejiga: vaciarla y tomar un volumen fijo de agua un tiempo antes, por ejemplo medio litro entre 30 y 60 minutos antes, según el servicio.",
+      "Recto vacío: evacuar antes de la sesión; dieta con menos gases; a veces microenema, por indicación.",
+      "La misma preparación en la simulación y en todas las sesiones."
+     ],
+     "materials": [
+      "Apoyo de rodillas y fijador de pies en supino; belly board en prono para recto y algunos casos ginecológicos."
+     ],
+     "steps": [
+      "Decúbito supino con rodillas y pies en sus apoyos indexados, manos sobre el pecho.",
+      "Alineación con tatuajes anterior y laterales, cuidando la rotación de la pelvis.",
+      "CBCT o marcadores fiduciales: se verifica hueso y además próstata, vejiga y recto.",
+      "Si la vejiga está vacía o el recto muy distendido respecto de la referencia, se baja al paciente, corrige la preparación y se repite."
+     ],
+     "errors": [
+      "Tratar con el recto lleno de gas que desplaza la próstata: se detecta en el CBCT; se pide que evacue.",
+      "Paciente que no aguanta la vejiga llena: se avisa al médico para ajustar el protocolo."
+     ],
+     "aftercare": [
+      "Hidratación, dieta con pocos residuos e irritantes si hay diarrea, avisar si hay ardor al orinar o sangrado."
+     ],
+     "tip": "Explicá el porqué de la vejiga llena: aleja el intestino del campo. El paciente que lo entiende lo cumple mejor."
+    },
+    {
+     "id": "rt-loc-paliativo",
+     "group": "localizaciones",
+     "name": "Tratamientos paliativos",
+     "aka": "Metástasis óseas, compresión medular, sangrado, cerebro",
+     "purpose": "Esquemas cortos, de una a diez sesiones, para aliviar síntomas rápido. La prioridad es la comodidad del paciente y la rapidez.",
+     "indications": [
+      "Dolor por metástasis óseas.",
+      "Compresión de la médula espinal: es una urgencia, se trata en horas.",
+      "Síndrome de vena cava superior, sangrado tumoral, metástasis cerebrales."
+     ],
+     "steps": [
+      "Analgesia previa coordinada con enfermería: el paciente tiene que tolerar la camilla rígida.",
+      "Posición lo más simple y cómoda posible, con apoyos y cuñas.",
+      "Traslados con ayuda y en bloque si hay riesgo de fractura o lesión medular.",
+      "Simulación y tratamiento a veces el mismo día.",
+      "Sesiones breves; verificación con imagen según el protocolo."
+     ],
+     "errors": [
+      "Movilizar sin cuidado a un paciente con metástasis vertebrales: riesgo de fractura y de daño neurológico.",
+      "Subestimar el dolor: un paciente dolorido se mueve durante la entrega."
+     ],
+     "aftercare": [
+      "Avisarle que el dolor óseo puede aumentar de forma transitoria en los primeros días y que el alivio suele llegar en una a varias semanas."
+     ],
+     "tip": "En paliativos lo técnico es simple y lo humano es todo: tiempo, abrigo, manos suaves y explicar cada movimiento."
+    }
+   ]
+  },
+  {
+   "id": "rol",
+   "name": "Rol del técnico",
+   "type": "cards",
+   "items": [
+    {
+     "title": "Identificación",
+     "body": [
+      "Tratar al paciente equivocado, o al paciente correcto con el plan de otro, es uno de los errores más graves posibles. Se previene con una rutina que no se saltea nunca, aunque lo conozcas desde hace cinco semanas."
+     ],
+     "bullets": [
+      "Dos identificadores: nombre completo y fecha de nacimiento o documento, dichos por el paciente.",
+      "Foto de la cara en la ficha y en la consola.",
+      "Foto del posicionamiento y de las marcas.",
+      "Inmovilizadores rotulados con nombre.",
+      "Cuidado con apellidos iguales o parecidos en la misma agenda: se señalan con una alerta.",
+      "El plan se abre en la consola con el paciente presente."
+     ]
+    },
+    {
+     "title": "Reproducibilidad",
+     "bullets": [
+      "El objetivo de cada día es dejar al paciente igual que en la simulación, al milímetro.",
+      "Seguir la ficha de posicionamiento al pie de la letra: no se improvisa ni se mejora por cuenta propia.",
+      "Mismos apoyos, misma ropa retirada, misma preparación de vejiga y recto, mismos brazos.",
+      "Alinear moviendo al paciente completo; la piel se desplaza y engaña, sobre todo en personas con sobrepeso o adultos mayores.",
+      "Si las marcas se están borrando, se repasan antes de que se pierdan. Si se perdieron, no se adivinan: se avisa.",
+      "Cambios en el paciente (adelgazó, se edematizó, no llega con el brazo) se informan: pueden requerir nueva simulación.",
+      "Toda corrección que se repite varios días en el mismo sentido se comunica al físico: es un error sistemático."
+     ]
+    },
+    {
+     "title": "Vigilancia desde la consola",
+     "bullets": [
+      "Durante la irradiación el paciente está solo en el búnker. Los técnicos lo ven por al menos dos cámaras y lo escuchan por el intercomunicador.",
+      "No se le saca la vista mientras el haz está encendido. No es momento de completar planillas ni de mirar el celular.",
+      "Antes de salir se acuerda una señal: levantar la mano o hablar si necesita algo.",
+      "Si se mueve, tose, se descompone o hace la señal: se interrumpe el haz desde la consola, se entra y se evalúa.",
+      "El equipo registra lo ya entregado; al retomar se completa lo que falta, verificando de nuevo la posición.",
+      "En la consola también se controla que la máquina entregue lo previsto: campo, energía, unidades monitor, movimiento del gantry y de las láminas."
+     ]
+    },
+    {
+     "title": "Registro",
+     "bullets": [
+      "Cada sesión queda registrada: fecha, número de fracción, campos entregados, unidades monitor, dosis acumulada, imágenes tomadas y correcciones aplicadas, y quién trató.",
+      "El sistema de registro y verificación impide tratar si los parámetros de la máquina no coinciden con el plan. No se anulan sus bloqueos sin autorización.",
+      "Interrupciones, sesiones incompletas y ausencias se anotan y se informan: afectan el resultado.",
+      "Lo que el paciente refiere y a quién se derivó también se anota.",
+      "Los incidentes y los casi incidentes se reportan. Un servicio seguro es uno donde se puede decir que algo salió mal."
+     ]
+    },
+    {
+     "title": "Detección de efectos y derivación",
+     "body": [
+      "El técnico es la persona del equipo que ve al paciente todos los días. Muchas veces es el primero en notar un cambio."
+     ],
+     "bullets": [
+      "Preguntá en cada sesión cómo se siente, con preguntas concretas según la zona: si traga bien, cómo está la piel, si tiene diarrea, si orina con ardor.",
+      "Mirá la piel de la zona al posicionar.",
+      "Observá el estado general: peso, ánimo, dolor, cómo camina, si viene solo.",
+      "Derivá al médico o a enfermería sin esperar al control semanal ante: piel abierta o húmeda, dolor que no cede, no poder comer ni tomar líquido, fiebre, sangrado, falta de aire, debilidad o pérdida de sensibilidad nuevas, vómitos, diarrea intensa.",
+      "El técnico no indica medicación ni cremas por su cuenta: refuerza las indicaciones del servicio y deriva.",
+      "Derivación a nutrición, psicología o servicio social cuando el servicio cuenta con ellos."
+     ]
+    },
+    {
+     "title": "Trato y acompañamiento",
+     "bullets": [
+      "El primer día se explica todo: que no duele, que no va a sentir nada, que la máquina gira y hace ruido, que va a estar solo pero visto y escuchado, cuánto dura.",
+      "El paciente de radioterapia no es radiactivo: puede abrazar a sus hijos, nietos y a una embarazada. Decilo, porque muchos no se animan a preguntar.",
+      "Cuidá el pudor: cubrí lo que no hace falta exponer y cerrá la puerta al cambiarse.",
+      "Respetá los horarios: son muchas semanas y la vida del paciente se organiza alrededor del turno.",
+      "Escuchá. Es un tratamiento largo, en un momento difícil, y el vínculo con los técnicos sostiene.",
+      "Las preguntas sobre pronóstico y resultados se derivan al médico."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "efectos",
+   "name": "Efectos y cuidados",
+   "type": "table",
+   "intro": "Los efectos agudos aparecen solo en la zona tratada, por lo general desde la segunda o tercera semana. Las indicaciones concretas (cremas, enjuagues, medicación) las da el servicio.",
+   "heads": ["Zona tratada", "Efectos agudos frecuentes", "Cuidados que se explican"],
+   "rows": [
+    ["Cualquiera", "Cansancio", "Descanso, actividad física suave, buena alimentación e hidratación"],
+    ["Piel del campo", "Enrojecimiento, picazón, sequedad, descamación", "Agua tibia y jabón neutro, secar sin frotar, ropa holgada de algodón, sin sol, sin perfumes ni cinta adhesiva"],
+    ["Piel: pliegues", "Descamación húmeda en axila, surco submamario, ingle, periné", "Mantener seco y ventilado; avisar apenas se abra la piel"],
+    ["Cerebro", "Caída del pelo en el campo, cansancio, cefalea, náuseas", "Avisar cefalea o vómitos; cuidar el cuero cabelludo; gorro o pañuelo al sol"],
+    ["Boca y garganta", "Mucositis, dolor al tragar, boca seca, cambios del gusto, saliva espesa", "Higiene bucal suave tras cada comida, enjuagues indicados, dieta blanda y tibia, sin alcohol, tabaco ni picantes"],
+    ["Cuello: laringe", "Disfonía, tos seca", "Reposo de la voz, hidratación, no fumar"],
+    ["Tórax", "Esofagitis con dolor al tragar, tos", "Comidas blandas y fraccionadas, ni muy calientes ni ácidas; avisar fiebre o falta de aire"],
+    ["Mama", "Reacción de piel, hinchazón y sensibilidad de la mama", "Cuidado de piel, corpiño de algodón sin aro, desodorante según indicación del servicio"],
+    ["Abdomen superior", "Náuseas, vómitos, falta de apetito", "Comidas chicas y frecuentes; medicación antiemética indicada antes de la sesión"],
+    ["Pelvis: intestino", "Diarrea, cólicos, gases, molestia rectal", "Dieta con pocas fibras, grasas y lácteos; mucha hidratación; avisar si hay sangre"],
+    ["Pelvis: vejiga", "Ardor y urgencia al orinar, orinar seguido", "Tomar líquido, evitar café, alcohol y picantes; avisar fiebre o sangre"],
+    ["Pelvis: genital", "Irritación de mucosa vaginal; piel perineal sensible", "Higiene suave, ropa interior de algodón; seguir las indicaciones del servicio sobre dilatadores"],
+    ["Hueso (paliativo)", "Aumento transitorio del dolor los primeros días", "Analgesia indicada; avisar si el dolor no cede o aparece debilidad"],
+    ["Campos grandes o con quimio", "Descenso de glóbulos blancos y plaquetas", "Controles de laboratorio; avisar fiebre, sangrados o hematomas"]
+   ]
+  },
+  {
+   "id": "seguridad",
+   "name": "Seguridad",
+   "type": "cards",
+   "items": [
+    {
+     "title": "El búnker",
+     "body": [
+      "La sala del acelerador está construida para que la radiación no salga. Las paredes son de hormigón de gran espesor, a veces con acero o plomo, calculadas por un especialista según la energía del equipo y lo que hay del otro lado."
+     ],
+     "bullets": [
+      "Barreras primarias: las paredes, el techo y el piso hacia donde puede apuntar el haz. Son las más gruesas.",
+      "Barreras secundarias: frenan la radiación dispersa y de fuga.",
+      "Laberinto: pasillo de entrada con codo, que evita que la radiación llegue directo a la puerta.",
+      "Puerta blindada, con protección adicional para neutrones en equipos de energías altas (por encima de 10 MV).",
+      "La consola de comando está fuera, con cámaras e intercomunicador.",
+      "Señalización de zona controlada y luces que indican equipo listo y haz encendido.",
+      "Monitor de radiación de área, obligatorio en salas con fuentes radiactivas (cobalto, braquiterapia)."
+     ]
+    },
+    {
+     "title": "Enclavamientos",
+     "bullets": [
+      "Un enclavamiento es un sistema que impide irradiar si no se cumple una condición de seguridad, o corta el haz si esa condición se pierde.",
+      "Puerta: si no está cerrada, el equipo no dispara. Si se abre durante la irradiación, el haz se corta.",
+      "Botones de parada de emergencia: en la consola, en las paredes del búnker y en la camilla. Cualquiera puede apretarlos.",
+      "Enclavamientos internos de la máquina: tasa de dosis, simetría del haz, posición de láminas y accesorios.",
+      "Sensores anticolisión en el cabezal y los paneles.",
+      "Llave de habilitación en la consola: se retira cuando el equipo queda sin operador.",
+      "Los enclavamientos no se puentean ni se anulan. Si uno falla o salta sin explicación, se deja de tratar y se llama al físico.",
+      "Su funcionamiento se prueba en el control diario."
+     ]
+    },
+    {
+     "title": "Última persona en salir",
+     "body": [
+      "Antes de cerrar la puerta, el técnico que sale último recorre con la vista toda la sala, incluido el laberinto y detrás del equipo. Recién entonces cierra."
+     ],
+     "bullets": [
+      "Muchos búnkeres tienen un pulsador de última persona dentro de la sala: hay que apretarlo y cerrar la puerta dentro de un tiempo limitado para que el equipo se habilite.",
+      "Los acompañantes, estudiantes, personal de limpieza y de mantenimiento son quienes más riesgo tienen de quedar adentro sin que nadie lo note.",
+      "Solo el paciente queda en la sala. Si un niño o un paciente confuso necesita compañía, se resuelve con sedación o anestesia y monitoreo por cámara, no con una persona adentro.",
+      "Si alguien queda adentro y el haz se enciende: apretar un botón de emergencia o abrir la puerta corta la irradiación."
+     ]
+    },
+    {
+     "title": "Errores que hay que prevenir",
+     "bullets": [
+      "Paciente equivocado o plan equivocado.",
+      "Lado equivocado: derecha por izquierda. Se verifica contra la historia, las imágenes y el propio paciente.",
+      "Sitio equivocado: una vértebra por otra, sobre todo en paliativos de columna.",
+      "Isocentro equivocado: desplazamientos desde las marcas aplicados mal, en otro sentido o no aplicados.",
+      "Fracción equivocada: una sesión de más, dos el mismo día sin indicación, o dosis por fracción distinta a la prescripta.",
+      "Accesorios: bolus olvidado, cuña o aplicador de electrones incorrecto.",
+      "Imagen de verificación comparada con la referencia de otra región o mal interpretada.",
+      "Cambio de plan a mitad de tratamiento que no llega a los técnicos.",
+      "Un error en radioterapia puede repetirse en todas las sesiones si nadie lo detecta: por eso el primer día es el control más importante."
+     ]
+    },
+    {
+     "title": "Doble chequeo y cultura de seguridad",
+     "bullets": [
+      "Dos técnicos por equipo: uno hace y el otro verifica de forma independiente.",
+      "Pausa antes de irradiar: paciente, sitio, lado, plan, número de sesión, accesorios.",
+      "Listas de verificación para el primer día y para cada sesión.",
+      "Revisión del plan por un segundo físico y revisión semanal de las fichas.",
+      "Imagen de verificación antes de la primera fracción y con la frecuencia del protocolo.",
+      "Dosimetría in vivo en los servicios que la usan.",
+      "Ante la duda, no se trata: se pregunta. Demorar una sesión unos minutos no tiene costo; un campo mal dado no se puede deshacer.",
+      "Reporte de incidentes sin castigo, para aprender de ellos."
+     ]
+    },
+    {
+     "title": "Dispositivos cardíacos",
+     "body": [
+      "Los marcapasos y los cardiodesfibriladores pueden fallar por la radiación: errores de programación, reinicios o daño permanente. El riesgo es mayor para los desfibriladores y con haces de energía alta, que producen neutrones."
+     ],
+     "bullets": [
+      "Se pregunta en la consulta y en la simulación. Si lo detectás vos, avisá.",
+      "El médico y el físico planifican para que el dispositivo quede fuera del haz directo y estiman la dosis que va a recibir. Se suele tomar como referencia un límite bajo, del orden de 2 Gy acumulados, según el fabricante y el protocolo.",
+      "Se prefieren energías de 6 a 10 MV.",
+      "Evaluación por cardiología antes, durante y después, con una frecuencia que depende del riesgo y de si el paciente depende del marcapasos.",
+      "Durante las sesiones: vigilancia por cámara, y en los casos de mayor riesgo, monitoreo de ECG u oximetría y carro de paro disponible.",
+      "No se coloca el dispositivo dentro del campo de las imágenes de verificación si se puede evitar."
+     ]
+    },
+    {
+     "title": "Embarazo",
+     "bullets": [
+      "A toda paciente en edad fértil se le pregunta por la posibilidad de embarazo antes de la simulación y antes de empezar, y se le indica evitar el embarazo durante el tratamiento.",
+      "Ante la duda, test de embarazo antes de irradiar.",
+      "Si una paciente embarazada necesita radioterapia, la decisión es de un equipo médico: se evalúa postergar, cambiar de tratamiento o tratar con blindajes especiales y estimación de la dosis fetal por el físico.",
+      "Si una paciente avisa un atraso a mitad de tratamiento: no se trata ese día y se informa al médico.",
+      "Trabajadora embarazada: declara el embarazo y se adecua su tarea según la normativa vigente. Fuera del búnker, con el equipo irradiando, la dosis es muy baja; la mayor restricción suele ser para braquiterapia y fuentes."
+     ]
+    },
+    {
+     "title": "Protección del personal",
+     "bullets": [
+      "Nadie del personal está en la sala durante la irradiación: la protección es el propio búnker.",
+      "Dosímetro personal durante toda la jornada.",
+      "Con aceleradores de energía alta, las piezas del cabezal quedan levemente activadas unos minutos: se evita demorarse junto al cabezal justo después de un tratamiento largo.",
+      "El riesgo físico cotidiano del técnico es otro: movilizar pacientes y manipular accesorios pesados. Mecánica corporal y ayuda de un compañero.",
+      "Atención a las colisiones: gantry, paneles de imagen y camilla se mueven cerca del paciente y del operador."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "braquiterapia",
+   "name": "Braquiterapia",
+   "type": "cards",
+   "items": [
+    {
+     "title": "Qué es",
+     "body": [
+      "Braqui significa corto: es radioterapia a corta distancia. Se coloca una fuente radiactiva sellada dentro del tumor o pegada a él. La dosis es muy alta junto a la fuente y cae muy rápido al alejarse, por la ley del cuadrado inverso."
+     ],
+     "bullets": [
+      "Ventaja: dosis muy alta en el tumor con poca dosis en los órganos vecinos.",
+      "Límite: solo sirve para tumores accesibles y de tamaño acotado.",
+      "Se usa sola o como refuerzo después de la radioterapia externa.",
+      "Las fuentes son selladas: el material radiactivo está encapsulado en metal. No contaminan mientras la cápsula esté íntegra."
+     ]
+    },
+    {
+     "title": "Formas de colocar la fuente",
+     "bullets": [
+      "Intracavitaria: dentro de una cavidad natural. Útero y vagina con tándem y ovoides o anillo; cilindro vaginal después de una histerectomía.",
+      "Intersticial: agujas o catéteres clavados dentro del tejido. Próstata, mama, cabeza y cuello, sarcomas.",
+      "Endoluminal: dentro de un conducto. Esófago, bronquio, vía biliar.",
+      "De contacto o superficial: aplicadores o moldes apoyados sobre la piel o el ojo (placas oftálmicas).",
+      "Implante temporario: la fuente está un tiempo y se retira.",
+      "Implante permanente: las fuentes quedan para siempre y decaen en el lugar. Ejemplo: semillas en próstata."
+     ]
+    },
+    {
+     "title": "Alta tasa y baja tasa",
+     "bullets": [
+      "Alta tasa de dosis (HDR): una sola fuente muy activa, casi siempre de iridio 192, entrega la dosis en minutos. Tratamiento ambulatorio, en pocas sesiones.",
+      "El iridio 192 tiene un período de unos 74 días: la fuente se cambia cada tres o cuatro meses.",
+      "Baja tasa de dosis (LDR): fuentes de poca actividad que entregan la dosis durante días (implantes temporarios con internación, hoy poco usados) o durante meses (semillas permanentes de yodo 125 u otros en próstata).",
+      "Tasa pulsada (PDR): pulsos cortos cada hora que imitan la baja tasa.",
+      "Hoy la mayoría de los servicios trabajan con alta tasa."
+     ]
+    },
+    {
+     "title": "El equipo de carga diferida",
+     "body": [
+      "En alta tasa nadie manipula la fuente. Primero se colocan los aplicadores vacíos en el paciente y se verifica su posición con imágenes. Recién después, con todo el personal fuera de la sala, el equipo envía la fuente. Eso es la carga diferida remota (afterloading)."
+     ],
+     "bullets": [
+      "La fuente está soldada a la punta de un cable y se guarda en un contenedor blindado dentro del equipo.",
+      "El equipo la envía por tubos de transferencia hasta cada canal del aplicador.",
+      "La fuente se detiene en posiciones programadas durante tiempos programados: posiciones y tiempos de permanencia definen la distribución de dosis.",
+      "Antes de la fuente real, el equipo pasa un cable de prueba sin actividad para comprobar que el camino está libre.",
+      "Al terminar, o ante cualquier falla, la fuente vuelve sola al contenedor.",
+      "La sala tiene blindaje, enclavamiento de puerta, monitor de radiación de área independiente, cámaras e intercomunicador, igual que un búnker."
+     ]
+    },
+    {
+     "title": "Una sesión de braquiterapia ginecológica",
+     "bullets": [
+      "1. Identificación, consentimiento y preparación: sonda vesical, sedación o anestesia según el caso.",
+      "2. El médico coloca el aplicador (tándem y ovoides o anillo, o cilindro) y lo fija con un taponamiento que además aleja vejiga y recto.",
+      "3. Imágenes con el aplicador colocado: TC o resonancia, o radiografías ortogonales. La paciente no se mueve desde acá.",
+      "4. Planificación: se reconstruye el aplicador, se contornean blanco y órganos, y el físico calcula posiciones y tiempos.",
+      "5. Conexión de los tubos de transferencia a cada canal, verificando el número de canal y la longitud. Doble chequeo.",
+      "6. Todos salen. Última persona, puerta cerrada, vigilancia por cámara.",
+      "7. Irradiación de unos minutos.",
+      "8. Al terminar, se entra con un monitor de radiación en la mano para confirmar que la fuente volvió al contenedor.",
+      "9. Desconexión, retiro del aplicador, control de la paciente y registro."
+     ]
+    },
+    {
+     "title": "Radioprotección",
+     "bullets": [
+      "En alta tasa la protección es la misma que en un acelerador: nadie en la sala con la fuente expuesta.",
+      "Monitor de área independiente del equipo y monitor portátil al entrar: no alcanza con que la consola diga que la fuente volvió.",
+      "Después de una sesión de alta tasa, la paciente no queda radiactiva: la fuente se fue con el equipo.",
+      "Con implantes permanentes de semillas, el paciente sí emite radiación de muy baja energía durante un tiempo. Recibe indicaciones escritas, por ejemplo no tener niños en la falda ni contacto estrecho prolongado con embarazadas durante las primeras semanas o meses, según el servicio.",
+      "Inventario de fuentes: cada fuente se registra al llegar, al usarse y al retirarse. Una semilla perdida es un incidente que se informa.",
+      "Las fuentes en desuso vuelven al proveedor o van a gestión de residuos radiactivos según la normativa vigente."
+     ]
+    },
+    {
+     "title": "Emergencia: la fuente no vuelve",
+     "body": [
+      "Es el incidente para el que todo servicio de alta tasa se entrena. El procedimiento está escrito, a la vista junto a la consola, y se practica con simulacros. Lo ejecuta personal entrenado y habilitado."
+     ],
+     "bullets": [
+      "Señales: alarma del equipo, monitor de área que sigue marcando, luz de fuente fuera.",
+      "Primero se intentan los comandos de retorno desde la consola y el botón de emergencia.",
+      "Si no vuelve, se entra el menor tiempo posible y se usa la manivela de retracción manual del equipo.",
+      "Si tampoco, se retira el aplicador con la fuente del paciente y se coloca en el contenedor de emergencia blindado que está en la sala, usando pinzas largas.",
+      "Se saca al paciente, se cierra la sala, se monitorea al paciente y al personal, y se avisa al responsable y a la autoridad regulatoria.",
+      "Se registran los tiempos para estimar las dosis."
+     ]
+    },
+    {
+     "title": "Rol del técnico en braquiterapia",
+     "bullets": [
+      "Preparar la sala, el equipo y los aplicadores esterilizados.",
+      "Controles diarios del equipo: enclavamientos, monitor de área, cámaras, alarmas, equipo de emergencia presente.",
+      "Asistir en la colocación y adquirir las imágenes de planificación.",
+      "Conectar los tubos de transferencia y verificarlos con otra persona.",
+      "Vigilar a la paciente durante la irradiación.",
+      "Monitorear al entrar, asistir en el retiro, registrar.",
+      "Acompañar: es un procedimiento íntimo e incómodo. Abrigo, privacidad y explicar cada paso hacen diferencia."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "errores",
+   "name": "Errores de posición",
+   "type": "artifacts",
+   "items": [
+    {
+     "name": "Rotación del paciente",
+     "look": "En la imagen de verificación el hueso no se superpone con la referencia aunque se desplace la camilla: una parte coincide y otra no.",
+     "cause": "Pelvis, hombros o cabeza girados. Los tatuajes pueden coincidir con los láseres igual, porque la piel se corrió.",
+     "fix": "Entrar y reposicionar al paciente completo. Una camilla que solo se traslada no corrige una rotación."
+    },
+    {
+     "name": "Desplazamiento al isocentro mal aplicado",
+     "look": "Diferencia grande y neta, de centímetros, en un solo eje.",
+     "cause": "Movimiento desde las marcas al isocentro aplicado en sentido contrario, con otro valor o no aplicado.",
+     "fix": "Volver a las marcas y rehacer el desplazamiento leyendo la ficha entre dos. No corregir a ciegas con la imagen una diferencia tan grande."
+    },
+    {
+     "name": "Vértebra equivocada",
+     "look": "La anatomía ósea coincide bien, pero un nivel más arriba o más abajo.",
+     "cause": "Las vértebras se parecen; se alineó sin contar desde una referencia segura.",
+     "fix": "Imagen con campo amplio que incluya una referencia inequívoca (sacro, última costilla, C2) y contar. Ante la duda, llamar al médico."
+    },
+    {
+     "name": "Vejiga o recto distintos a la simulación",
+     "look": "En el CBCT el hueso coincide, pero la próstata o el útero están desplazados; vejiga vacía o recto con gas.",
+     "cause": "Preparación no cumplida o distinta a la del día de la simulación.",
+     "fix": "Bajar al paciente, que evacue o que tome agua y espere, y repetir la imagen. Reforzar la explicación."
+    },
+    {
+     "name": "Máscara floja o apretada",
+     "look": "Espacio entre la máscara y la piel, o marcas de presión y dificultad para trabarla.",
+     "cause": "Pérdida de peso, reducción del tumor, edema, corticoides, barba o peinado distintos.",
+     "fix": "No forzar ni rellenar por cuenta propia. Avisar a médico y físico: puede hacer falta máscara y simulación nuevas."
+    },
+    {
+     "name": "Cambio de contorno corporal",
+     "look": "El contorno de piel del CBCT no coincide con el de la TC de planificación.",
+     "cause": "El paciente adelgazó o se edematizó, o el tumor cambió de tamaño.",
+     "fix": "Informar al físico y al médico: la dosis calculada puede haber cambiado y a veces hay que replanificar."
+    },
+    {
+     "name": "Brazos o mentón en otra posición",
+     "look": "Clavículas, hombros o mandíbula no coinciden con la referencia; pliegues de piel distintos.",
+     "cause": "Apoyos en otro índice, apoyacabeza de otra altura, paciente dolorido que se acomoda distinto.",
+     "fix": "Revisar cada ítem de la ficha y las fotos de la simulación. Preguntar si tiene dolor."
+    },
+    {
+     "name": "Movimiento durante la entrega",
+     "look": "Se ve por las cámaras: el paciente tose, se acomoda, baja un brazo o se duerme y se sobresalta.",
+     "cause": "Incomodidad, dolor, ansiedad, tos, sesión larga.",
+     "fix": "Interrumpir el haz, entrar, reposicionar, repetir la imagen si corresponde y completar. Buscar la causa para el día siguiente."
+    },
+    {
+     "name": "Bolus mal apoyado u olvidado",
+     "look": "Aire entre el bolus y la piel, bolus corrido o ausente.",
+     "cause": "Superficie irregular, apuro, falta de lista de verificación.",
+     "fix": "Apoyarlo sin espacios de aire y fijarlo; verificar los accesorios antes de salir. Si se trató sin bolus, se informa."
+    },
+    {
+     "name": "Marcas perdidas o repasadas mal",
+     "look": "Marcas borrosas, dobles o corridas; el paciente cuenta que se las repasó en su casa.",
+     "cause": "Baño, sudor, roce de la ropa; falta de tatuaje permanente.",
+     "fix": "No adivinar. Reubicar con imagen y con la ficha, y si no es posible, nueva simulación. Explicar otra vez el cuidado de las marcas."
+    },
+    {
+     "name": "Riesgo de colisión",
+     "look": "El gantry o un panel de imagen pasan muy cerca del codo, del inmovilizador o de la camilla.",
+     "cause": "Isocentro lateral, paciente grande, camilla girada, brazos abiertos.",
+     "fix": "Probar el giro completo a baja velocidad el primer día, mirando desde adentro. No anular los sensores anticolisión."
+    }
+   ]
+  }
+ ]
+}

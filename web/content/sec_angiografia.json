@@ -1,0 +1,1504 @@
+{
+ "id": "angiografia",
+ "title": "Angiografía y hemodinamia",
+ "lead": "La sala de hemodinamia: equipo, sustracción digital, materiales, procedimientos vasculares y no vasculares, y el rol de la técnica en un ambiente estéril y de dosis altas.",
+ "tabs": [
+  {
+   "id": "bases",
+   "name": "Bases",
+   "type": "cards",
+   "items": [
+    {
+     "title": "Qué es y para qué sirve",
+     "body": [
+      "La angiografía muestra la luz de los vasos al inyectar contraste dentro de ellos mientras se adquieren imágenes con rayos X en tiempo real. Hoy casi siempre es la puerta de entrada a un tratamiento en el mismo acto: se diagnostica y se trata por el mismo acceso.",
+      "El servicio se llama hemodinamia cuando el eje es el corazón, y angiografía o radiología intervencionista cuando se trabaja en vasos periféricos, neuro o vísceras. La sala y los principios son los mismos."
+     ],
+     "bullets": [
+      "Diagnóstico: ver estenosis, oclusiones, aneurismas, malformaciones, sangrados.",
+      "Terapéutico: dilatar, colocar stents, embolizar, extraer trombos, drenar.",
+      "Es un procedimiento invasivo: exige asepsia, monitoreo y consentimiento.",
+      "La técnica no punza ni cateteriza, pero maneja el equipo, la inyectora, la adquisición y el registro."
+     ]
+    },
+    {
+     "title": "La sala y el angiógrafo",
+     "body": [
+      "El angiógrafo es un arco en C con el tubo abajo de la mesa y el detector arriba. Gira alrededor del paciente para lograr oblicuas y angulaciones craneales o caudales sin moverlo."
+     ],
+     "bullets": [
+      "Arco monoplano: un solo tubo y un detector. Es lo habitual en cardiología y periférico.",
+      "Arco biplano: dos arcos (frontal y lateral) que adquieren a la vez. Se usa sobre todo en neuro y pediatría porque con una sola inyección se obtienen dos proyecciones y se ahorra contraste.",
+      "Detector plano: reemplazó al intensificador de imagen. No tiene distorsión geométrica, tiene mejor rango dinámico y distintos campos de visión (FOV).",
+      "Mesa flotante: tablero de fibra de carbono que se desliza en todas las direcciones, con comandos al costado. Soporta maniobras de reanimación.",
+      "Inyectora de contraste: bomba que entrega un volumen y un caudal programados. Puede sincronizarse con el disparo.",
+      "Polígrafo: registra ECG, presiones invasivas y saturación. Lo maneja un técnico o enfermero según el servicio.",
+      "Monitores en sala: imagen en vivo, referencia (road-map o última adquisición) y parámetros hemodinámicos.",
+      "Carro de paro con desfibrilador, oxígeno y aspiración siempre controlados antes de empezar."
+     ]
+    },
+    {
+     "title": "Fluoroscopía y adquisición",
+     "body": [
+      "Hay dos modos de trabajo. La fluoroscopía (radioscopía) usa dosis baja por imagen y sirve para navegar. La adquisición (cine o serie) usa una dosis por imagen varias veces mayor y es la que se guarda para diagnóstico."
+     ],
+     "bullets": [
+      "Fluoroscopía pulsada: el haz se emite en pulsos (por ejemplo 7,5 o 15 por segundo) en lugar de forma continua.",
+      "Cine coronario: habitualmente 15 cuadros por segundo, sin sustracción, porque el corazón se mueve.",
+      "Series con sustracción (DSA): 2 a 4 cuadros por segundo en la fase arterial y menos en la fase venosa, según el protocolo.",
+      "Se puede guardar la última fluoroscopía (fluoro store) en lugar de hacer una adquisición cuando alcanza para documentar.",
+      "El pedal lo pisa el médico operador; la técnica prepara el programa, el campo, los filtros y el retardo."
+     ]
+    },
+    {
+     "title": "Sustracción digital (DSA)",
+     "body": [
+      "En la angiografía por sustracción digital el equipo toma primero una imagen sin contraste, la máscara, y la resta de las imágenes siguientes que ya tienen contraste. Desaparecen hueso y partes blandas y queda solo el vaso opacificado.",
+      "La condición es que nada se mueva entre la máscara y las imágenes con contraste. Por eso se pide apnea y quietud, y por eso no se usa sustracción en las coronarias."
+     ],
+     "bullets": [
+      "Máscara: imagen previa a la llegada del contraste. Se puede elegir otra después (remasking).",
+      "Pixel shift: desplaza la máscara unos píxeles para corregir un movimiento pequeño.",
+      "Road-map: se guarda una imagen del vaso con contraste y se superpone a la fluoroscopía en vivo para navegar con guías y catéteres sin reinyectar.",
+      "Retardo: se puede demorar la inyección (para asegurar máscaras limpias) o demorar los rayos X (cuando el contraste tarda en llegar al territorio).",
+      "Posprocesado: ventaneo, landmark (dejar ver un poco de hueso de referencia), mediciones calibradas, selección de imágenes clave."
+     ]
+    },
+    {
+     "title": "Angiografía rotacional y 3D",
+     "body": [
+      "El arco gira unos 200 grados alrededor del paciente mientras se inyecta contraste de forma sostenida. Con esas proyecciones el equipo reconstruye un volumen 3D del árbol vascular. Con un protocolo de más duración se obtiene una TC de haz cónico (CBCT), parecida a una tomografía."
+     ],
+     "bullets": [
+      "Uso típico: aneurismas cerebrales, para elegir la proyección de trabajo que muestra mejor el cuello.",
+      "Antes de girar: hacé una prueba de colisión a baja velocidad, retirá soportes, cables y tubuladuras del recorrido.",
+      "El paciente centrado en el isocentro en frontal y en lateral.",
+      "Inyección más larga y con retardo de rayos X para que el vaso esté lleno durante todo el giro.",
+      "La reconstrucción y el posprocesado en la estación de trabajo suelen ser tarea de la técnica."
+     ]
+    },
+    {
+     "title": "Técnica de Seldinger",
+     "body": [
+      "Es la forma estándar de entrar a un vaso sin disecarlo. La realiza el médico; la técnica tiene que conocer los pasos para anticipar el material."
+     ],
+     "bullets": [
+      "1. Antisepsia, campos estériles y anestesia local en el sitio de punción.",
+      "2. Punción del vaso con aguja, hasta obtener reflujo de sangre.",
+      "3. Paso de una guía metálica por dentro de la aguja.",
+      "4. Retiro de la aguja dejando la guía en el vaso y comprimiendo.",
+      "5. Colocación del introductor con su dilatador sobre la guía.",
+      "6. Retiro de guía y dilatador: queda el introductor con válvula hemostática, por donde entran y salen los catéteres."
+     ]
+    },
+    {
+     "title": "Accesos vasculares",
+     "bullets": [
+      "Femoral: arteria femoral común, sobre la cabeza femoral, para poder comprimirla contra hueso. Vaso grande, admite introductores gruesos. Más riesgo de hematoma y reposo prolongado.",
+      "Radial: muñeca. Es el acceso preferido en coronariografía por menos sangrado y deambulación precoz. Antes se evalúa la circulación colateral de la mano (test de Allen o equivalente, según el servicio).",
+      "Braquial o humeral: alternativa cuando no hay otro acceso. Más riesgo de lesión del nervio mediano y de isquemia.",
+      "Venoso: femoral, yugular interna, subclavia o basílica según el procedimiento (cateterismo derecho, marcapasos, filtro de cava).",
+      "Percutáneo directo: punción transhepática o renal en el intervencionismo no vascular.",
+      "El acceso define cómo se ubica al paciente: brazo extendido en apoyabrazos para radial, ingle rasurada y expuesta para femoral."
+     ]
+    },
+    {
+     "title": "Materiales",
+     "body": [
+      "Todo el material es estéril y de un solo uso. Antes de abrir un envase se verifica medida, integridad y vencimiento, y se muestra al operador."
+     ],
+     "bullets": [
+      "Introductor: vaina corta con válvula y vía lateral. Su medida en French indica el catéter que deja pasar (diámetro interno).",
+      "French (Fr): unidad de calibre. 1 Fr equivale a un tercio de milímetro; un catéter 6 Fr mide 2 mm de diámetro externo.",
+      "Guías: se miden en pulgadas. 0,035 es la estándar para catéteres diagnósticos; 0,014 y 0,018 para angioplastia. Punta recta o en J, hidrofílicas o no.",
+      "Catéteres diagnósticos: pigtail (con orificios laterales, para cavidades y aorta), Judkins izquierdo y derecho, Amplatz, multipropósito, cobra, vertebral, Simmons.",
+      "Catéter guía: más rígido y de luz amplia, da soporte para pasar balones y stents.",
+      "Microcatéteres: para navegar vasos pequeños en neuro y embolizaciones.",
+      "Balones, stents, coils, partículas, filtros: material terapéutico con medidas en milímetros (diámetro por longitud).",
+      "Manifold o llave de tres vías, jeringa de contraste, insuflador con manómetro, solución heparinizada para lavado."
+     ]
+    },
+    {
+     "title": "Contraste e inyectora",
+     "body": [
+      "Se usa contraste yodado no iónico de baja osmolaridad o isoosmolar. En las coronarias se inyecta a mano con jeringa; en cavidades y vasos grandes se usa la inyectora."
+     ],
+     "bullets": [
+      "Caudal (ml/s): cuánto contraste entra por segundo. Tiene que ser parecido al flujo del vaso.",
+      "Volumen (ml): total por inyección. Volumen dividido caudal da la duración.",
+      "Límite de presión (PSI): protege al catéter. Cada catéter trae impresa su presión máxima; nunca se programa por encima.",
+      "Rampa o tiempo de subida: el caudal sube de forma progresiva para que el catéter no latiguee.",
+      "Valores orientativos: ventriculografía 10 a 15 ml/s con 30 a 40 ml; aortografía 15 a 20 ml/s con 30 a 40 ml; carótida común 5 a 8 ml/s; vertebral 3 a 4 ml/s. Siempre según el protocolo del servicio y lo que pida el operador.",
+      "Purgado: jeringa y tubuladura sin una sola burbuja. Una burbuja de aire en una coronaria o en una carótida es una embolia.",
+      "Contraste entibiado a temperatura corporal: baja la viscosidad.",
+      "CO2: gas que se usa como contraste negativo en pacientes con insuficiencia renal o alergia grave al yodo. Solo por debajo del diafragma: no se usa en arterias cerebrales, coronarias ni aorta torácica.",
+      "Anotá el volumen total de contraste al final: es un dato del informe."
+     ]
+    },
+    {
+     "title": "El rol de la técnica",
+     "body": [
+      "En hemodinamia la técnica puede circular por la sala o trabajar desde el comando. En los dos casos es quien conoce el equipo."
+     ],
+     "bullets": [
+      "Antes: encender y calibrar el equipo, cargar al paciente en el sistema con datos verificados, elegir el protocolo, controlar carro de paro, cargar y purgar la inyectora, preparar los elementos de radioprotección.",
+      "Con el paciente: identificarlo, revisar alergias, función renal y consentimiento, retirar objetos metálicos del campo, ubicarlo y conectarlo al monitoreo junto con enfermería.",
+      "Durante: mover mesa y arco si el operador lo pide, programar caudal y volumen, activar la inyectora, cuidar que no haya cables ni tubuladuras en el campo, indicar apnea, vigilar la dosis acumulada y avisar al llegar a los niveles de alerta.",
+      "Después: posprocesar, seleccionar imágenes clave, enviar al PACS, grabar el estudio, registrar dosis (PDA y kerma de referencia), tiempo de fluoroscopía y volumen de contraste.",
+      "Siempre: respetar el campo estéril. No se pasa entre el operador y la mesa de material, y no se toca nada cubierto con campos azules o verdes."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "proyecciones",
+   "name": "Proyecciones",
+   "type": "table",
+   "intro": "El nombre de la proyección indica dónde queda el detector: OAI es detector a la izquierda del paciente, craneal es detector hacia la cabeza. Los ángulos son orientativos y se ajustan a cada paciente.",
+   "heads": ["Proyección", "Ángulos habituales", "Qué muestra mejor"],
+   "rows": [
+    ["Coronaria izq.: OAD caudal", "OAD 20 a 30, caudal 20 a 30", "Tronco, circunfleja y ramos marginales, DA proximal"],
+    ["Coronaria izq.: OAD craneal", "OAD 10 a 30, craneal 30 a 40", "DA media y distal, origen de las diagonales"],
+    ["Coronaria izq.: AP craneal", "AP, craneal 35 a 40", "DA media y distal, separa diagonales y septales"],
+    ["Coronaria izq.: OAI craneal", "OAI 40 a 50, craneal 20 a 30", "DA media, diagonales, circunfleja distal"],
+    ["Coronaria izq.: OAI caudal (araña)", "OAI 40 a 50, caudal 25 a 40", "Tronco y bifurcación en DA y circunfleja"],
+    ["Coronaria izq.: AP caudal", "AP, caudal 25 a 30", "Tronco distal y circunfleja proximal"],
+    ["Coronaria izq.: lateral", "Lateral izquierda 90", "DA media y distal, puentes a la DA"],
+    ["Coronaria der.: OAI", "OAI 30 a 45", "Segmentos proximal y medio, forma de C"],
+    ["Coronaria der.: OAD", "OAD 30", "Segmento medio y ramos marginales agudos"],
+    ["Coronaria der.: craneal", "AP u OAI, craneal 25 a 30", "Cruz del corazón, descendente posterior y posterolateral"],
+    ["Ventriculografía OAD", "OAD 30", "Paredes anterior, apical e inferior; válvula mitral"],
+    ["Ventriculografía OAI", "OAI 45 a 60, craneal 20", "Septum, pared lateral y posterior"],
+    ["Arco aórtico", "OAI 30 a 45", "Abre el arco y el origen de los troncos supraaórticos"],
+    ["Carótida cervical", "AP, lateral y oblicuas", "Bifurcación carotídea sin superposición"],
+    ["Carótida interna: frente", "AP con peñascos en el tercio inferior de las órbitas", "Cerebral anterior y media, comunicante anterior"],
+    ["Carótida interna: perfil", "Lateral estricto", "Sifón carotídeo, pericallosa, fase venosa"],
+    ["Vertebral: frente (Towne)", "AP con angulación craneal 25 a 30", "Basilar, cerebrales posteriores, cerebelosas"],
+    ["Vertebral: perfil", "Lateral centrado atrás", "Vertebral, basilar, PICA"],
+    ["Oblicuas de trabajo (neuro)", "Según el 3D rotacional", "Cuello del aneurisma y vasos vecinos"],
+    ["Aorta abdominal", "AP; lateral para ver ostios", "Renales en AP; tronco celíaco y mesentérica en lateral"],
+    ["Arterias renales", "OAI 10 a 20 para los ostios", "Origen de ambas renales sin superponer la aorta"],
+    ["Bifurcación ilíaca", "Oblicua contralateral 20 a 30", "Separa ilíaca interna de externa"],
+    ["Bifurcación femoral", "Oblicua homolateral 20 a 30", "Separa femoral superficial de profunda"],
+    ["Muslo, rodilla y pierna", "AP con pies en leve rotación interna", "Femoral superficial, poplítea, trifurcación"],
+    ["Pie", "Lateral y AP", "Pedia, tibial posterior, arco plantar"]
+   ]
+  },
+  {
+   "id": "procedimientos",
+   "name": "Procedimientos",
+   "type": "studies",
+   "groups": [
+    {"id": "cardio", "name": "Cardiología"},
+    {"id": "neuro", "name": "Neuro"},
+    {"id": "periferico", "name": "Periférico y visceral"},
+    {"id": "novascular", "name": "Intervencionismo no vascular"}
+   ],
+   "items": [
+    {
+     "id": "angio-cinecoronariografia",
+     "group": "cardio",
+     "name": "Cinecoronariografía y ventriculografía",
+     "aka": "CCG, cateterismo cardíaco izquierdo",
+     "purpose": "Muestra la anatomía de las arterias coronarias y la función del ventrículo izquierdo. Es el estudio de referencia para decidir angioplastia o cirugía de revascularización.",
+     "indications": [
+      "Síndrome coronario agudo, con o sin elevación del ST.",
+      "Angina estable con pruebas funcionales positivas.",
+      "Evaluación previa a cirugía valvular.",
+      "Insuficiencia cardíaca de causa no aclarada."
+     ],
+     "contra": [
+      "No hay contraindicaciones absolutas en la urgencia; se valora riesgo y beneficio.",
+      "Precaución: insuficiencia renal, alergia al contraste, anticoagulación, sangrado activo, infección, falta de colaboración.",
+      "Embarazo: solo con indicación precisa y máxima protección."
+     ],
+     "prep": [
+      "Ayuno de sólidos de 4 a 6 horas según el servicio; medicación habitual con un sorbo de agua salvo indicación.",
+      "Laboratorio reciente: creatinina, hemograma, coagulación.",
+      "Consentimiento informado firmado.",
+      "Vía venosa periférica, en lo posible en el brazo contrario al acceso radial.",
+      "Rasurado de ambas ingles y de la muñeca según el acceso previsto.",
+      "Retirar prótesis dentales, joyas y objetos metálicos del tórax."
+     ],
+     "materials": [
+      "Introductor 5 o 6 Fr, radial o femoral.",
+      "Guía 0,035 con punta en J.",
+      "Catéteres Judkins izquierdo y derecho, o catéteres específicos para radial; pigtail para el ventrículo.",
+      "Manifold con transductor de presión, jeringa de contraste.",
+      "Inyectora cargada para la ventriculografía.",
+      "Heparina, nitroglicerina y verapamilo para el acceso radial, según el operador."
+     ],
+     "steps": [
+      "Identificá al paciente y cargá sus datos. Verificá alergias, creatinina y consentimiento.",
+      "Colocalo en decúbito supino, brazos al costado o brazo derecho en el apoyabrazos si el acceso es radial. Electrodos de ECG fuera del campo cardíaco.",
+      "Enfermería y el operador realizan antisepsia y colocan campos. Vos centrás el corazón con fluoroscopía breve y elegís el programa de coronarias.",
+      "El operador punza, coloca el introductor y avanza el catéter hasta la raíz aórtica.",
+      "Coronaria izquierda: se adquieren entre 4 y 6 proyecciones con inyección manual de 5 a 8 ml cada una.",
+      "Coronaria derecha: 2 o 3 proyecciones con 3 a 5 ml cada una.",
+      "En cada adquisición seguí al contraste con la mesa hasta ver el lecho distal y el eventual llenado por colaterales.",
+      "Ventriculografía: pigtail en el ventrículo, se conecta a la inyectora purgada. Programá caudal y volumen, pedí inspiración y activá cuando el operador lo indique.",
+      "Registro de presiones: ventrículo y retirada a la aorta para medir el gradiente.",
+      "Al terminar, registrá dosis, tiempo de fluoroscopía y contraste, y enviá el estudio."
+     ],
+     "images": [
+      "Coronaria izquierda: OAD caudal, OAD craneal o AP craneal, OAI craneal, OAI caudal (araña).",
+      "Coronaria derecha: OAI, OAD y craneal para la cruz.",
+      "Ventriculografía en OAD 30, y OAI si se pide.",
+      "Aortografía de raíz si hay sospecha de insuficiencia aórtica o puentes."
+     ],
+     "criteria": [
+      "Cada segmento coronario visto en al menos dos proyecciones ortogonales.",
+      "Sin superposición de ramas ni acortamiento del segmento de interés.",
+      "Adquisición lo bastante larga para ver el lavado y las colaterales.",
+      "Diafragma y columna fuera de la zona de interés cuando sea posible.",
+      "Ventrículo completo dentro del campo, en sístole y diástole, sin extrasístoles en el ciclo que se mide."
+     ],
+     "errors": [
+      "Cortar la adquisición antes de tiempo: mantené el cine hasta el lavado del contraste.",
+      "Electrodos o cables sobre el corazón: reubicalos antes de empezar.",
+      "Burbujas en la línea: purgá de nuevo antes de conectar, nunca se inyecta con aire a la vista.",
+      "Magnificación excesiva durante todo el estudio: usá el campo más grande que permita ver bien.",
+      "Ventriculografía con el pigtail tocando la pared: provoca extrasístoles; el operador lo reubica antes de inyectar."
+     ],
+     "aftercare": [
+      "Radial: pulsera compresiva de 2 a 4 horas con desinflado gradual, control de color, temperatura y sensibilidad de la mano.",
+      "Femoral: compresión manual de 10 a 20 minutos al retirar el introductor o dispositivo de cierre; vendaje compresivo y reposo en cama de 4 a 6 horas con la pierna extendida.",
+      "Control de pulsos distales, sitio de punción y signos vitales.",
+      "Hidratación oral o endovenosa para eliminar el contraste.",
+      "Explicale que avise ante sangrado, dolor, frialdad u hormigueo del miembro."
+     ],
+     "protection": [
+      "Las OAI con angulación craneal o caudal marcada son las que más dosis dan al operador y al paciente.",
+      "Cine a 15 cuadros por segundo o menos si el equipo lo permite.",
+      "Detector lo más cerca posible del tórax."
+     ],
+     "tip": "Tené siempre a mano el catéter siguiente y la inyectora ya purgada: en un síndrome coronario agudo cada minuto cuenta."
+    },
+    {
+     "id": "angio-angioplastia-coronaria",
+     "group": "cardio",
+     "name": "Angioplastia coronaria con stent",
+     "aka": "ATC, PCI, angioplastia transluminal coronaria",
+     "purpose": "Abre una arteria coronaria estrechada u ocluida con un balón y deja un stent para mantenerla permeable. En el infarto con elevación del ST se hace de urgencia.",
+     "indications": [
+      "Infarto agudo de miocardio: angioplastia primaria.",
+      "Síndrome coronario agudo sin elevación del ST con lesión culpable.",
+      "Angina estable con lesión significativa y anatomía favorable."
+     ],
+     "contra": [
+      "Imposibilidad de recibir antiagregación plaquetaria doble.",
+      "Sangrado activo grave.",
+      "Anatomía que se resuelve mejor con cirugía, a criterio del equipo médico."
+     ],
+     "prep": [
+      "Igual que la coronariografía. En la urgencia se prioriza el tiempo: datos mínimos, alergias y consentimiento.",
+      "Antiagregantes y anticoagulación indicados por el médico.",
+      "Parches de desfibrilación colocados fuera del campo en el infarto agudo."
+     ],
+     "materials": [
+      "Catéter guía 6 Fr.",
+      "Guía coronaria 0,014.",
+      "Balones de predilatación y de posdilatación (no complacientes).",
+      "Stents farmacoactivos de distintas medidas (diámetro por longitud en mm).",
+      "Insuflador con manómetro, conector en Y con válvula hemostática.",
+      "Opcionales: catéter de aspiración de trombos, ecografía intravascular (IVUS), guía de presión."
+     ],
+     "steps": [
+      "Se adquiere la proyección de trabajo que muestra la lesión sin acortamiento ni superposición. Guardala como referencia en el segundo monitor.",
+      "El operador canula la coronaria con el catéter guía y cruza la lesión con la guía 0,014.",
+      "Predilatación con balón: se infla con el insuflador a las atmósferas indicadas. Anotá medida del balón, presión y tiempo.",
+      "Posicionamiento del stent con inyecciones de prueba. Se adquiere una imagen con el stent en posición antes de liberarlo.",
+      "Liberación del stent inflando su balón. Control con contraste.",
+      "Posdilatación si hace falta y control final en dos proyecciones, con la guía retirada.",
+      "Alcanzá los materiales leyendo la medida en voz alta y mostrando el envase antes de abrirlo.",
+      "Registrá cada dispositivo implantado con su etiqueta en la planilla del procedimiento."
+     ],
+     "images": [
+      "Proyección de trabajo inicial.",
+      "Balón inflado y stent en posición.",
+      "Control final en dos proyecciones ortogonales, hasta el lecho distal."
+     ],
+     "criteria": [
+      "Lesión vista en toda su longitud, con borde proximal y distal.",
+      "Stent bien expandido, sin estenosis residual ni disección en los bordes.",
+      "Flujo distal normal en el control final."
+     ],
+     "errors": [
+      "Abrir un stent de medida equivocada: confirmá diámetro y longitud en voz alta antes de abrir.",
+      "Cambiar la proyección de trabajo sin avisar: el operador pierde la referencia.",
+      "No registrar las etiquetas: se pierde la trazabilidad del implante."
+     ],
+     "aftercare": [
+      "Hemostasia como en la coronariografía; si se usaron anticoagulantes el introductor femoral puede retirarse más tarde.",
+      "Monitoreo en unidad coronaria o sala de recuperación.",
+      "El paciente recibe la tarjeta del stent y la indicación de no suspender los antiagregantes."
+     ],
+     "protection": [
+      "Son procedimientos largos: revisá la dosis acumulada y avisá al operador al alcanzar los niveles de alerta.",
+      "Cambiar un poco la angulación durante el procedimiento reparte la dosis en piel."
+     ],
+     "tip": "Durante el inflado mirá el monitor de ECG: un cambio del ST o una arritmia se avisa en el momento."
+    },
+    {
+     "id": "angio-cateterismo-derecho",
+     "group": "cardio",
+     "name": "Cateterismo derecho",
+     "aka": "Swan-Ganz, cateterismo cardíaco derecho",
+     "purpose": "Mide presiones y saturaciones en cavidades derechas y arteria pulmonar, y calcula el gasto cardíaco. Usa poca o ninguna inyección de contraste.",
+     "indications": [
+      "Hipertensión pulmonar.",
+      "Evaluación previa a trasplante cardíaco o pulmonar.",
+      "Valvulopatías, cortocircuitos, insuficiencia cardíaca avanzada."
+     ],
+     "prep": [
+      "Ayuno según el servicio, consentimiento, vía periférica.",
+      "Calibración a cero del transductor de presión a la altura de la aurícula (línea media axilar)."
+     ],
+     "materials": [
+      "Introductor venoso 6 o 7 Fr: femoral, yugular o braquial.",
+      "Catéter con balón en la punta (Swan-Ganz) o multipropósito.",
+      "Transductores, jeringas para gasometría, equipo de termodilución."
+     ],
+     "steps": [
+      "Acceso venoso por técnica de Seldinger.",
+      "El catéter avanza con el balón inflado, seguido con fluoroscopía intermitente: aurícula derecha, ventrículo derecho, arteria pulmonar y posición de enclavamiento (cuña).",
+      "En cada cavidad se registra la curva de presión en el polígrafo y se toman muestras para saturación.",
+      "Medición del gasto cardíaco por termodilución o por método de Fick.",
+      "Tu tarea: fluoroscopía de baja dosis y campo colimado, guardar imágenes de la posición del catéter, y registrar las mediciones si manejás el polígrafo."
+     ],
+     "images": [
+      "Imágenes de fluoroscopía guardada con la posición del catéter.",
+      "Angiografía pulmonar solo si se indica."
+     ],
+     "errors": [
+      "Transductor mal nivelado: todas las presiones quedan desplazadas; se recalibra a cero.",
+      "Burbujas en la línea de presión: amortiguan la curva; se purga el sistema."
+     ],
+     "aftercare": [
+      "Compresión venosa breve, de unos 5 a 10 minutos, y reposo corto.",
+      "Control del sitio de punción."
+     ],
+     "protection": [
+      "Es un estudio de poca radiación si se usa fluoroscopía pulsada baja y no se hace cine."
+     ],
+     "tip": "Las arritmias al pasar por el ventrículo derecho son frecuentes y suelen ceder al avanzar el catéter; igual se avisan."
+    },
+    {
+     "id": "angio-electrofisiologia",
+     "group": "cardio",
+     "name": "Estudio electrofisiológico y ablación",
+     "aka": "EEF, ablación por radiofrecuencia o crioablación",
+     "purpose": "Estudia el sistema eléctrico del corazón con catéteres electrodo y trata arritmias destruyendo el foco o el circuito que las produce.",
+     "indications": [
+      "Taquicardias supraventriculares, aleteo y fibrilación auricular.",
+      "Taquicardia ventricular, síncope de causa no aclarada."
+     ],
+     "prep": [
+      "Ayuno, consentimiento, suspensión de antiarrítmicos según indicación del electrofisiólogo.",
+      "Parches de desfibrilación y parche de retorno para la radiofrecuencia."
+     ],
+     "materials": [
+      "Introductores venosos múltiples, catéteres multipolares, catéter de ablación.",
+      "Polígrafo de electrofisiología, estimulador, generador de radiofrecuencia.",
+      "Sistema de navegación 3D sin rayos X, cuando el centro lo tiene."
+     ],
+     "steps": [
+      "Accesos venosos femorales, a veces punción transeptal para llegar a la aurícula izquierda.",
+      "Ubicación de los catéteres con fluoroscopía en OAD y OAI.",
+      "Estimulación, registro y mapeo. Aplicación de energía en el sitio elegido.",
+      "Tu tarea: fluoroscopía con la cadencia de pulsos más baja disponible, colimación, y guardar las posiciones de los catéteres."
+     ],
+     "aftercare": [
+      "Compresión venosa y reposo de algunas horas.",
+      "Monitoreo del ritmo."
+     ],
+     "protection": [
+      "Procedimientos muy largos con mucho tiempo de fluoroscopía: usá 3 a 7,5 pulsos por segundo si el equipo lo permite.",
+      "Los sistemas de mapeo 3D reducen mucho el uso de rayos X."
+     ],
+     "tip": "En electrofisiología casi no hay cine: la dosis depende del tiempo de fluoroscopía, así que la cadencia de pulsos es tu principal herramienta."
+    },
+    {
+     "id": "angio-marcapasos",
+     "group": "cardio",
+     "name": "Implante de marcapasos y CDI",
+     "aka": "Marcapasos definitivo, cardiodesfibrilador implantable, resincronizador",
+     "purpose": "Coloca un generador bajo la piel y uno o más cables dentro de las cavidades cardíacas para estimular el corazón o tratar arritmias graves.",
+     "indications": [
+      "Bloqueo auriculoventricular, enfermedad del nódulo sinusal.",
+      "Prevención de muerte súbita (CDI).",
+      "Insuficiencia cardíaca con indicación de resincronización."
+     ],
+     "prep": [
+      "Ayuno, consentimiento, profilaxis antibiótica indicada por el médico.",
+      "Rasurado y antisepsia amplia de la región pectoral, por lo general izquierda.",
+      "Es una cirugía menor: asepsia de quirófano."
+     ],
+     "materials": [
+      "Generador y cables, introductores pelables, analizador de umbrales.",
+      "Instrumental quirúrgico, contraste para venografía si hace falta."
+     ],
+     "steps": [
+      "Paciente en decúbito supino, brazos al costado. Arco en AP sobre el tórax con espacio para que el operador trabaje en la zona pectoral.",
+      "Acceso por vena cefálica, axilar o subclavia. A veces se inyecta contraste por una vena del brazo para ver la anatomía venosa.",
+      "Avance de los cables con fluoroscopía hasta la orejuela derecha y el ventrículo derecho. Se usan AP, OAD y OAI para confirmar la posición.",
+      "Medición de umbrales, fijación de los cables, conexión del generador y cierre.",
+      "Guardá imágenes finales con la posición de los cables."
+     ],
+     "images": [
+      "Fluoroscopía guardada en AP y oblicuas con los cables en posición final.",
+      "Radiografía de tórax de frente y perfil posterior, para controlar cables y descartar neumotórax."
+     ],
+     "errors": [
+      "Arco que invade el campo quirúrgico: se cubre con funda estéril y se mueve con cuidado.",
+      "Fluoroscopía continua innecesaria: usá pulsos bajos y colimá al área de los cables."
+     ],
+     "aftercare": [
+      "Reposo con el brazo del lado del implante en movimiento limitado durante las primeras semanas, según indicación.",
+      "Control de la herida y radiografía de tórax de control.",
+      "El paciente recibe su credencial del dispositivo."
+     ],
+     "protection": [
+      "El operador trabaja pegado al tórax del paciente: cuidá la colimación y la cadencia de pulsos."
+     ],
+     "tip": "Anotá que el paciente tiene un dispositivo: importa para futuras resonancias y radioterapia."
+    },
+    {
+     "id": "angio-tavi",
+     "group": "cardio",
+     "name": "Implante valvular aórtico percutáneo",
+     "aka": "TAVI, TAVR",
+     "purpose": "Implanta una prótesis valvular aórtica por catéter, sin cirugía abierta, en pacientes con estenosis aórtica grave.",
+     "indications": [
+      "Estenosis aórtica grave sintomática, sobre todo en pacientes añosos o de riesgo quirúrgico elevado."
+     ],
+     "prep": [
+      "Planificación previa con angiotomografía: medidas del anillo, accesos femorales y ángulo de implante.",
+      "Equipo multidisciplinario, anestesia o sedación, marcapasos transitorio."
+     ],
+     "steps": [
+      "Acceso femoral con introductor de gran calibre y un segundo acceso para el pigtail.",
+      "Aortografía de raíz en la proyección en que las tres cúspides quedan alineadas en un mismo plano.",
+      "Posicionamiento y liberación de la prótesis, a veces con estimulación rápida para reducir el movimiento.",
+      "Control con aortografía para evaluar fuga y permeabilidad coronaria.",
+      "Tu tarea: cargar el ángulo de implante planificado, inyectora lista con el protocolo de aortografía, y adquisiciones sincronizadas con el operador."
+     ],
+     "aftercare": [
+      "Cierre del acceso con dispositivos de sutura percutánea, monitoreo por riesgo de bloqueo auriculoventricular."
+     ],
+     "protection": [
+      "Hay muchas personas en sala: verificá que todas tengan delantal y protector tiroideo antes de pisar el pedal."
+     ],
+     "tip": "La proyección de implante se calcula antes con la tomografía: tenela cargada en el equipo para no gastar contraste buscándola."
+    },
+    {
+     "id": "angio-cerebral",
+     "group": "neuro",
+     "name": "Angiografía cerebral de cuatro vasos",
+     "aka": "Panangiografía cerebral, angiografía digital cerebral",
+     "purpose": "Estudia la circulación arterial y venosa del cerebro cateterizando de forma selectiva ambas carótidas internas y ambas vertebrales.",
+     "indications": [
+      "Hemorragia subaracnoidea: búsqueda de aneurismas.",
+      "Malformaciones arteriovenosas y fístulas durales.",
+      "Estenosis, vasculitis, vasoespasmo.",
+      "Planificación y control de tratamientos endovasculares."
+     ],
+     "contra": [
+      "Precaución en insuficiencia renal, alergia al contraste y alteraciones de la coagulación.",
+      "El riesgo propio del estudio es el accidente cerebrovascular por embolia: purgado y lavado meticulosos."
+     ],
+     "prep": [
+      "Ayuno de 4 a 6 horas, laboratorio, consentimiento.",
+      "Evaluación neurológica basal anotada, para poder comparar después.",
+      "Retirar hebillas, aros, prótesis dentales, audífonos y todo lo metálico de cabeza y cuello.",
+      "Vía periférica. Sedación leve o anestesia general según el caso."
+     ],
+     "materials": [
+      "Introductor femoral 5 Fr o acceso radial.",
+      "Catéteres vertebral, Simmons o similares; guía hidrofílica 0,035.",
+      "Sistema de lavado continuo con solución heparinizada.",
+      "Inyectora o inyección manual según el vaso."
+     ],
+     "steps": [
+      "Paciente en decúbito supino con la cabeza en el cabezal, mentón algo flexionado, fijación con cinta o banda. Explicale que no tiene que moverse, tragar ni hablar durante las series.",
+      "Centrá la cabeza en el isocentro en frontal y lateral. Colimá a la calota.",
+      "El operador cateteriza cada vaso. Para cada uno programás caudal, volumen y retardo.",
+      "Carótida interna: frente con los peñascos proyectados en el tercio inferior de las órbitas, y perfil estricto. Con arco biplano se obtienen las dos con una sola inyección.",
+      "Vertebral: frente con angulación craneal tipo Towne y perfil centrado en la fosa posterior.",
+      "Cada serie con máscaras previas y adquisición hasta la fase venosa completa (senos durales).",
+      "Rotacional 3D si se encuentra un aneurisma u otra lesión.",
+      "Avisale antes de cada inyección que puede sentir calor en la cara o ver luces durante unos segundos."
+     ],
+     "images": [
+      "Carótida interna derecha e izquierda: frente y perfil, fases arterial, capilar y venosa.",
+      "Vertebral dominante o ambas: frente Towne y perfil.",
+      "Oblicuas y rotacional 3D según hallazgos.",
+      "Arco aórtico y carótidas cervicales si se indica."
+     ],
+     "criteria": [
+      "Sustracción limpia, sin bordes óseos por movimiento.",
+      "Perfil estricto: techos orbitarios y conductos auditivos superpuestos.",
+      "Serie completa hasta el drenaje venoso.",
+      "Todo el territorio dentro del campo: desde la base hasta el vértex."
+     ],
+     "errors": [
+      "El paciente traga o mueve la cabeza: repetí la explicación, fijá mejor, usá pixel shift o elegí otra máscara.",
+      "Inyección que empieza antes de las máscaras: programá retardo de inyección.",
+      "Serie cortada antes de la fase venosa: mantené la adquisición el tiempo del protocolo.",
+      "Objetos metálicos olvidados: revisá cabeza y cuello antes de cubrir con campos."
+     ],
+     "aftercare": [
+      "Hemostasia del acceso y reposo como en cualquier punción arterial.",
+      "Controles neurológicos seriados: conciencia, habla, fuerza, pupilas.",
+      "Hidratación. Avisar de inmediato ante cefalea intensa, debilidad o trastorno del habla."
+     ],
+     "protection": [
+      "El cristalino del paciente está cerca del campo: colimá y, en frontal, preferí el tubo por detrás (posteroanterior).",
+      "Las series son muchas: ajustá cuadros por segundo a lo necesario para cada fase."
+     ],
+     "tip": "Una burbuja en neuro es un accidente cerebrovascular: mirá la tubuladura completa cada vez que se conecta la inyectora."
+    },
+    {
+     "id": "angio-trombectomia",
+     "group": "neuro",
+     "name": "Trombectomía mecánica",
+     "aka": "Tratamiento endovascular del ACV isquémico",
+     "purpose": "Extrae el trombo que ocluye una arteria cerebral grande para restablecer el flujo. Es una urgencia en la que el resultado depende del tiempo.",
+     "indications": [
+      "Accidente cerebrovascular isquémico con oclusión de gran vaso (carótida interna, cerebral media, basilar) dentro de la ventana que define el equipo de neurología con las imágenes."
+     ],
+     "contra": [
+      "Hemorragia intracraneal en la imagen previa.",
+      "Infarto ya extenso establecido, a criterio médico."
+     ],
+     "prep": [
+      "El paciente llega desde tomografía o resonancia con el código de ACV activado: la sala tiene que estar lista antes.",
+      "Datos mínimos, alergias, peso. El consentimiento suele darlo un familiar.",
+      "Sin demoras por rasurado ni estudios que no cambien la conducta."
+     ],
+     "materials": [
+      "Introductor femoral 8 Fr o vaina larga, catéter guía con o sin balón.",
+      "Microcatéter y microguía, stent recuperador (stent retriever), catéter de aspiración y bomba.",
+      "Lavado continuo heparinizado."
+     ],
+     "steps": [
+      "Prepará la sala apenas se activa el código: equipo encendido, protocolo de neuro, inyectora purgada, material en mesa.",
+      "Posicionamiento rápido con la cabeza fija. Monitoreo y anestesia según el servicio.",
+      "Serie inicial del vaso afectado para confirmar el sitio de la oclusión.",
+      "El operador cruza el trombo, despliega el stent recuperador o aspira, y retira el trombo.",
+      "Serie de control tras cada pase. Se informa el grado de reperfusión (escala TICI).",
+      "Anotá los horarios clave: ingreso a sala, punción, primer pase y reperfusión."
+     ],
+     "images": [
+      "Serie diagnóstica frente y perfil del territorio ocluido.",
+      "Road-map para la navegación.",
+      "Series de control frente y perfil después de cada pase y al final."
+     ],
+     "errors": [
+      "Perder tiempo en detalles no esenciales: en ACV se prioriza llegar rápido a la punción.",
+      "No registrar los horarios: son indicadores de calidad del servicio."
+     ],
+     "aftercare": [
+      "Unidad de cuidados críticos o unidad de ACV, control neurológico y de la presión arterial.",
+      "Tomografía de control según protocolo."
+     ],
+     "protection": [
+      "Aun en la urgencia: colimación, pulsos bajos y delantal para todos los que entran."
+     ],
+     "tip": "Tené armado un kit de ACV con todo el material: evita buscar cajas con el paciente en la mesa."
+    },
+    {
+     "id": "angio-embolizacion-aneurisma",
+     "group": "neuro",
+     "name": "Embolización de aneurisma cerebral",
+     "aka": "Coiling, tratamiento endovascular de aneurismas",
+     "purpose": "Excluye un aneurisma de la circulación rellenándolo con espirales de platino (coils) o desviando el flujo con un stent, para evitar que sangre o vuelva a sangrar.",
+     "indications": [
+      "Aneurisma roto con hemorragia subaracnoidea.",
+      "Aneurisma no roto con indicación de tratamiento."
+     ],
+     "prep": [
+      "Anestesia general: el paciente no puede moverse.",
+      "Antiagregación previa si se planea usar stent o diversor de flujo.",
+      "Sonda vesical y monitoreo invasivo según el caso."
+     ],
+     "materials": [
+      "Catéter guía, microcatéter y microguía.",
+      "Coils de distintas formas, diámetros y longitudes, con su sistema de desprendimiento.",
+      "Balón de remodelado, stent o diversor de flujo según la técnica.",
+      "Heparina con control del tiempo de coagulación activado (TCA)."
+     ],
+     "steps": [
+      "Angiografía diagnóstica del vaso portador y rotacional 3D.",
+      "En la estación de trabajo se reconstruye el 3D, se miden cuello y saco, y se elige la proyección de trabajo. Ese ángulo se envía al arco.",
+      "Road-map en la proyección de trabajo, en lo posible biplano.",
+      "El operador coloca el microcatéter dentro del aneurisma y despliega los coils uno a uno. Cada coil se controla antes de desprenderlo.",
+      "Series de control intermedias y finales, incluyendo frente y perfil estándar para descartar oclusiones distales.",
+      "Registrá cada coil con su etiqueta, en orden."
+     ],
+     "images": [
+      "Series diagnósticas frente y perfil.",
+      "Rotacional 3D.",
+      "Proyecciones de trabajo antes, durante y después.",
+      "Control final frente y perfil de todo el territorio."
+     ],
+     "criteria": [
+      "Proyección de trabajo que separa el cuello del aneurisma del vaso portador.",
+      "Road-map nítido, sin movimiento.",
+      "Control final con todas las ramas permeables."
+     ],
+     "errors": [
+      "Mover la mesa con el road-map activo: se pierde la referencia; avisá antes de cualquier movimiento.",
+      "Rotacional con objetos en el recorrido: hacé siempre la prueba de colisión."
+     ],
+     "aftercare": [
+      "Terapia intensiva, control neurológico, manejo de la presión arterial.",
+      "Controles por imágenes a los meses, según el médico tratante."
+     ],
+     "protection": [
+      "Son de los procedimientos con más dosis en piel de cráneo: alternar levemente las proyecciones y colimar reduce el pico.",
+      "Si se superan los niveles de alerta, se registra y se informa para seguimiento (puede haber caída transitoria del pelo)."
+     ],
+     "tip": "Aprendé a hacer vos la reconstrucción 3D y a proponer la proyección de trabajo: ahorra tiempo y contraste."
+    },
+    {
+     "id": "angio-miembros-inferiores",
+     "group": "periferico",
+     "name": "Arteriografía de miembros inferiores",
+     "aka": "Angiografía periférica, aortoarteriografía de miembros inferiores",
+     "purpose": "Muestra el árbol arterial desde la aorta abdominal hasta los pies para localizar estenosis y oclusiones y planificar el tratamiento.",
+     "indications": [
+      "Claudicación intermitente limitante.",
+      "Isquemia crítica: dolor de reposo, úlceras, gangrena.",
+      "Isquemia aguda, trauma vascular.",
+      "Control de puentes y stents."
+     ],
+     "contra": [
+      "Precaución en insuficiencia renal: se puede usar CO2 o contraste diluido.",
+      "Infección en el sitio de punción, coagulopatía no corregida."
+     ],
+     "prep": [
+      "Ayuno, laboratorio, consentimiento, hidratación.",
+      "Rasurado de ambas ingles.",
+      "Marcado o palpación de pulsos distales antes de empezar, para comparar después.",
+      "Vaciar la vejiga: el estudio es largo y la vejiga llena de contraste molesta y tapa."
+     ],
+     "materials": [
+      "Introductor femoral 4 o 5 Fr.",
+      "Pigtail para la aorta, catéter para cruzar al lado contrario, guía 0,035.",
+      "Inyectora con contraste, a veces diluido para las series distales.",
+      "Filtros de compensación o cuñas entre las piernas."
+     ],
+     "steps": [
+      "Decúbito supino, pies primero hacia el arco según la sala, piernas juntas con leve rotación interna y pies fijados con cinta.",
+      "Colocá el filtro o la cuña entre las piernas para que el espacio sin tejido no queme la imagen.",
+      "Aortografía abdominal con pigtail a la altura de las renales.",
+      "Serie de pelvis con el pigtail sobre la bifurcación aórtica. Oblicuas si hace falta abrir las bifurcaciones ilíacas.",
+      "Series por estaciones (muslo, rodilla, pierna, pie) o adquisición con desplazamiento de mesa siguiendo el bolo (bolus chase), según el equipo.",
+      "Retardo de rayos X creciente hacia distal: el contraste tarda más en llegar, y más aún si hay oclusiones.",
+      "Pedile que no mueva los pies y avisale que va a sentir calor en las piernas.",
+      "Series selectivas de un solo miembro si las distales no se ven bien."
+     ],
+     "images": [
+      "Aorta abdominal AP.",
+      "Pelvis AP y oblicuas.",
+      "Muslos: femoral común, bifurcación, femoral superficial.",
+      "Rodillas: poplítea.",
+      "Piernas: tronco tibioperoneo, tibial anterior, tibial posterior y peronea.",
+      "Pies de perfil: pedia y arco plantar."
+     ],
+     "criteria": [
+      "Continuidad anatómica entre estaciones, con superposición de campos.",
+      "Vasos distales opacificados hasta el pie en el miembro enfermo.",
+      "Sustracción sin artefactos de movimiento.",
+      "Exposición pareja gracias a los filtros."
+     ],
+     "errors": [
+      "Movimiento de los pies por el calor del contraste: fijá con cinta, avisá antes y usá pixel shift.",
+      "Serie distal adquirida antes de que llegue el contraste: aumentá el retardo de rayos X o prolongá la serie.",
+      "Imagen quemada entre las piernas: colocá filtros de compensación.",
+      "Vejiga llena de contraste sobre las ilíacas: vaciado previo u oblicuas."
+     ],
+     "aftercare": [
+      "Compresión manual y reposo de 4 a 6 horas con la pierna extendida.",
+      "Control de pulsos distales, color y temperatura de ambos pies.",
+      "Hidratación."
+     ],
+     "protection": [
+      "Colimá al ancho de las piernas en cada estación.",
+      "En las piernas se puede bajar la cadencia a 1 o 2 cuadros por segundo."
+     ],
+     "tip": "Si un pie tarda mucho en opacificarse, prolongá la serie en lugar de cortar: en la isquemia crítica el vaso distal es justo lo que el cirujano necesita ver."
+    },
+    {
+     "id": "angio-aortografia",
+     "group": "periferico",
+     "name": "Aortografía",
+     "aka": "Aortograma torácico o abdominal",
+     "purpose": "Opacifica la aorta y el origen de sus ramas con una inyección de alto caudal por un catéter pigtail.",
+     "indications": [
+      "Aneurisma, disección, coartación, trauma aórtico.",
+      "Mapa previo a estudios selectivos viscerales o renales.",
+      "Control durante endoprótesis."
+     ],
+     "contra": [
+      "Precaución en insuficiencia renal y alergia al contraste.",
+      "Hoy la angiotomografía reemplaza a la mayoría de las aortografías diagnósticas."
+     ],
+     "prep": [
+      "Ayuno, laboratorio, consentimiento, hidratación."
+     ],
+     "materials": [
+      "Introductor 5 Fr, pigtail con orificios laterales, guía 0,035.",
+      "Inyectora: es obligatoria, a mano no se alcanza el caudal."
+     ],
+     "steps": [
+      "El operador ubica el pigtail en la aorta ascendente (torácica) o a la altura de D12-L1 (abdominal).",
+      "Conexión a la inyectora con técnica de menisco a menisco para no dejar aire. Verificá el reflujo.",
+      "Programá caudal alto (del orden de 15 a 20 ml/s), volumen de 30 a 40 ml y límite de presión acorde al catéter.",
+      "Torácica: OAI de 30 a 45 grados para desplegar el arco. Abdominal: AP, y lateral si interesan el tronco celíaco y las mesentéricas.",
+      "Pedí apnea, adquirí las máscaras y activá la inyección.",
+      "Cadencia alta al comienzo (3 a 6 cuadros por segundo) porque el flujo aórtico es rápido."
+     ],
+     "images": [
+      "Arco aórtico en OAI.",
+      "Aorta abdominal AP y lateral.",
+      "Series selectivas renales o viscerales si se indican."
+     ],
+     "criteria": [
+      "Aorta opacificada de forma densa y homogénea.",
+      "Origen de los troncos supraaórticos o de las arterias renales sin superposición.",
+      "Sin artefacto respiratorio ni de peristalsis."
+     ],
+     "errors": [
+      "Caudal insuficiente: el contraste se diluye; revisá el programa y el calibre del catéter.",
+      "Límite de presión por encima del que tolera el catéter: riesgo de rotura; leé siempre el valor impreso.",
+      "Usar un catéter de orificio terminal para alto caudal: produce efecto jet y retroceso; se usa pigtail."
+     ],
+     "aftercare": [
+      "Hemostasia y reposo según el acceso, hidratación."
+     ],
+     "protection": [
+      "Abdomen y tórax son regiones gruesas: colimá y evitá la magnificación."
+     ],
+     "tip": "Antes de activar, repetí en voz alta caudal, volumen y presión para que el operador confirme."
+    },
+    {
+     "id": "angio-angioplastia-periferica",
+     "group": "periferico",
+     "name": "Angioplastia periférica",
+     "aka": "ATP, angioplastia transluminal percutánea con o sin stent",
+     "purpose": "Dilata con balón una estenosis u oclusión de una arteria periférica, renal o carotídea, y coloca un stent si el resultado no es suficiente.",
+     "indications": [
+      "Claudicación limitante e isquemia crítica de miembros inferiores.",
+      "Estenosis de arteria renal, subclavia o carótida seleccionadas.",
+      "Estenosis de fístulas y puentes."
+     ],
+     "prep": [
+      "Como la arteriografía diagnóstica, más antiagregación indicada por el médico."
+     ],
+     "materials": [
+      "Introductor 6 Fr o vaina larga, guías 0,035, 0,018 o 0,014.",
+      "Balones simples o con fármaco, stents autoexpandibles o expandibles con balón.",
+      "Insuflador, heparina."
+     ],
+     "steps": [
+      "Serie diagnóstica y road-map del segmento a tratar.",
+      "Calibrá la medición con el catéter marcado o una regla radiopaca para elegir diámetro y longitud del balón.",
+      "El operador cruza la lesión con la guía y posiciona el balón sobre el road-map.",
+      "Inflado: anotá medida, atmósferas y tiempo. El paciente puede sentir dolor leve; un dolor intenso se avisa.",
+      "Serie de control. Stent si hay estenosis residual o disección que limita el flujo.",
+      "Serie final incluyendo el lecho distal, para descartar embolia."
+     ],
+     "images": [
+      "Diagnóstica inicial, road-map, balón inflado, control final con lecho distal."
+     ],
+     "errors": [
+      "Mover al paciente o la mesa con road-map activo: se rehace la máscara.",
+      "Medición sin calibrar: el balón queda chico o grande; calibrá con una referencia conocida."
+     ],
+     "aftercare": [
+      "Hemostasia, reposo, control de pulsos distales y antiagregación."
+     ],
+     "protection": [
+      "Usá road-map y fluoroscopía guardada para reducir adquisiciones."
+     ],
+     "tip": "Dejá visible en el monitor de referencia la serie diagnóstica: el operador compara antes y después sin reinyectar."
+    },
+    {
+     "id": "angio-evar",
+     "group": "periferico",
+     "name": "Endoprótesis de aorta",
+     "aka": "EVAR (abdominal), TEVAR (torácica)",
+     "purpose": "Excluye un aneurisma de aorta colocando por vía femoral una prótesis cubierta que se apoya en aorta sana por arriba y por abajo.",
+     "indications": [
+      "Aneurisma de aorta abdominal o torácica con diámetro o crecimiento que indican tratamiento.",
+      "Rotura contenida, disección complicada, trauma aórtico."
+     ],
+     "prep": [
+      "Planificación con angiotomografía: diámetros, longitudes, ángulo del cuello y accesos.",
+      "Anestesia, asepsia de quirófano, ambos accesos femorales preparados."
+     ],
+     "materials": [
+      "Endoprótesis modular, guías rígidas, pigtail centimetrado, balón de moldeado.",
+      "Inyectora, dispositivos de cierre percutáneo o instrumental quirúrgico."
+     ],
+     "steps": [
+      "Aortografía con pigtail centimetrado para marcar las arterias renales y las ilíacas internas.",
+      "Ajustá la angulación craneocaudal y oblicua del arco al ángulo del cuello, según la planificación, para ver las renales sin paralaje.",
+      "Marcá o dejá como referencia en pantalla el nivel de la renal más baja.",
+      "Liberación del cuerpo principal justo por debajo de las renales, con inyecciones de control. Luego las ramas ilíacas.",
+      "Balonado de las zonas de sello.",
+      "Aortografía final con serie larga para buscar fugas (endoleaks), que pueden aparecer tarde."
+     ],
+     "images": [
+      "Aortografía inicial, controles durante la liberación, aortografía final con fase tardía."
+     ],
+     "criteria": [
+      "Arterias renales e ilíacas internas permeables.",
+      "Sin fuga de contraste dentro del saco aneurismático."
+     ],
+     "errors": [
+      "Mover la mesa después de marcar las renales: la referencia deja de valer; se repite la inyección.",
+      "Serie final corta: no se ven las fugas tardías."
+     ],
+     "aftercare": [
+      "Control de accesos y pulsos distales, función renal, seguimiento con angiotomografía."
+     ],
+     "protection": [
+      "Abdomen grueso y procedimiento largo: colimación estricta y control de la dosis acumulada."
+     ],
+     "tip": "Desde que se marca la renal hasta que se libera la prótesis, nadie mueve la mesa ni el arco sin avisar."
+    },
+    {
+     "id": "angio-embolizaciones",
+     "group": "periferico",
+     "name": "Embolizaciones",
+     "aka": "Embolización uterina, de hemorragias, quimioembolización (TACE)",
+     "purpose": "Ocluye de forma selectiva un vaso para detener un sangrado, reducir un tumor o un mioma, o llevar quimioterapia directamente a un tumor hepático.",
+     "indications": [
+      "Hemorragia digestiva, traumática (pelvis, bazo, hígado), posparto o hemoptisis.",
+      "Miomas uterinos sintomáticos.",
+      "Hepatocarcinoma: quimioembolización.",
+      "Malformaciones vasculares, varicocele, embolización previa a cirugía."
+     ],
+     "contra": [
+      "Precaución: infección activa, insuficiencia renal, coagulopatía.",
+      "Embarazo en la embolización uterina."
+     ],
+     "prep": [
+      "Ayuno, laboratorio, consentimiento. En la hemorragia el paciente puede estar inestable: monitoreo y vías de buen calibre.",
+      "Analgesia planificada: la embolización uterina y la hepática duelen después.",
+      "Sonda vesical en procedimientos pélvicos, para que la vejiga con contraste no tape."
+     ],
+     "materials": [
+      "Catéteres selectivos (cobra, Simmons, Roberts) y microcatéter.",
+      "Agentes embolizantes: partículas, microesferas, coils, esponja de gelatina, adhesivos líquidos.",
+      "En quimioembolización: fármaco preparado por farmacia, con manejo de citostáticos."
+     ],
+     "steps": [
+      "Aortografía o serie selectiva para ubicar el vaso responsable.",
+      "Cateterismo superselectivo con microcatéter. Series con inyección manual o con caudal bajo en la inyectora.",
+      "En el sangrado se busca la extravasación: una mancha de contraste que persiste y crece cuando el vaso ya se lavó. Hacen falta series largas.",
+      "Embolización bajo fluoroscopía continua vigilando que no haya reflujo hacia otros vasos.",
+      "Serie de control final.",
+      "Tu tarea: series largas, cadencia adecuada, road-map y registro del material."
+     ],
+     "images": [
+      "Serie diagnóstica, serie superselectiva, control posembolización."
+     ],
+     "criteria": [
+      "Serie sin artefactos de peristalsis ni respiración.",
+      "Fase tardía incluida.",
+      "Vaso tratado ocluido y ramas vecinas permeables."
+     ],
+     "errors": [
+      "Peristalsis que simula o tapa un sangrado: el médico puede indicar un antiespasmódico; pedí apnea.",
+      "Serie corta: el sangrado lento se ve tarde.",
+      "Confundir gas intestinal mal sustraído con extravasación: revisá las imágenes sin sustracción."
+     ],
+     "aftercare": [
+      "Hemostasia y reposo. Control del dolor, náuseas y fiebre baja (síndrome posembolización).",
+      "Control de hemoglobina y signos vitales en hemorragias."
+     ],
+     "protection": [
+      "En mujeres jóvenes (embolización uterina) la dosis en pelvis importa: pulsos bajos, colimación y pocas series.",
+      "En quimioembolización, residuos y ropa con citostáticos se descartan según el protocolo."
+     ],
+     "tip": "Si no ves el sangrado, no cortes la serie antes de tiempo: muchos aparecen recién en la fase tardía."
+    },
+    {
+     "id": "angio-filtro-cava",
+     "group": "periferico",
+     "name": "Filtro de vena cava",
+     "aka": "Filtro de VCI",
+     "purpose": "Coloca un filtro en la vena cava inferior para atrapar trombos que vienen de las piernas y evitar una embolia pulmonar.",
+     "indications": [
+      "Trombosis venosa profunda o embolia pulmonar con contraindicación para anticoagular.",
+      "Embolia recurrente a pesar de anticoagulación correcta."
+     ],
+     "prep": [
+      "Laboratorio, consentimiento. Ecografía previa del acceso venoso si hay trombosis femoral."
+     ],
+     "materials": [
+      "Acceso venoso femoral o yugular, pigtail centimetrado, set del filtro con su vaina.",
+      "Inyectora para la cavografía."
+     ],
+     "steps": [
+      "Cavografía con pigtail: se mide el diámetro de la cava, se ubican las venas renales y se descartan trombos y variantes anatómicas.",
+      "Programá un caudal del orden de 15 ml/s con 30 ml, según protocolo, y pedí apnea.",
+      "El filtro se libera con el vértice justo por debajo de la vena renal más baja, referencia que suele caer cerca de L2-L3.",
+      "Imagen final que documenta posición e inclinación del filtro."
+     ],
+     "images": [
+      "Cavografía AP, imagen del filtro desplegado."
+     ],
+     "errors": [
+      "No identificar las venas renales: el filtro puede quedar alto; se repite la cavografía o se cateterizan de forma selectiva.",
+      "No medir la cava: una megacava necesita otro tipo de filtro."
+     ],
+     "aftercare": [
+      "Compresión venosa breve, reposo corto.",
+      "Si el filtro es recuperable, se registra para programar su retiro."
+     ],
+     "tip": "Dejá visible una referencia ósea (cuerpo vertebral) junto al nivel de las renales: ayuda al liberar el filtro."
+    },
+    {
+     "id": "angio-fistula-dialisis",
+     "group": "periferico",
+     "name": "Fistulografía y angioplastia de fístula de diálisis",
+     "aka": "Fistulografía, FAV",
+     "purpose": "Estudia y trata estenosis o trombosis de la fístula arteriovenosa o de la prótesis que el paciente usa para hemodiálisis.",
+     "indications": [
+      "Flujo insuficiente, presiones venosas altas en diálisis, sangrado prolongado tras retirar las agujas.",
+      "Edema del brazo, trombosis de la fístula."
+     ],
+     "prep": [
+      "No se punza ni se toma la presión en el brazo de la fístula fuera del procedimiento.",
+      "Coordinación con el turno de diálisis. Poco contraste: muchos conservan función renal residual."
+     ],
+     "materials": [
+      "Aguja o introductor corto 6 Fr en la propia fístula, guía 0,035 o 0,018, balones de alta presión."
+     ],
+     "steps": [
+      "Brazo extendido en abducción sobre un apoyabrazos, palma hacia arriba.",
+      "Punción directa de la vena de la fístula. Inyección manual de pocos mililitros por serie.",
+      "Series desde la anastomosis arterial hasta la vena cava superior, incluyendo las venas centrales.",
+      "Para ver la anastomosis se comprime la vena de salida o se infla un manguito durante la inyección.",
+      "Angioplastia con balón de alta presión en las estenosis. Suele doler: se avisa al paciente.",
+      "Serie de control completa."
+     ],
+     "images": [
+      "Anastomosis, vena de drenaje en antebrazo y brazo, venas axilar y subclavia, tronco braquiocefálico y cava superior."
+     ],
+     "errors": [
+      "No incluir las venas centrales: una estenosis central explica el edema del brazo.",
+      "Brazo mal apoyado que se mueve: fijalo con cinta."
+     ],
+     "aftercare": [
+      "Hemostasia con compresión suave que no ocluya la fístula, o punto de sutura.",
+      "Control del frémito (thrill) al terminar."
+     ],
+     "protection": [
+      "El brazo es delgado: colimá bien y bajá la cadencia; la mano del operador queda cerca del haz."
+     ],
+     "tip": "El brazo de la fístula se cuida siempre: ni vía, ni tensiómetro, ni vendaje circular ajustado."
+    },
+    {
+     "id": "angio-tips",
+     "group": "periferico",
+     "name": "TIPS",
+     "aka": "Derivación portosistémica intrahepática transyugular",
+     "purpose": "Crea dentro del hígado una comunicación entre una vena suprahepática y la vena porta con un stent, para bajar la presión portal.",
+     "indications": [
+      "Hemorragia por várices esofágicas que no responde a otros tratamientos.",
+      "Ascitis refractaria en la cirrosis."
+     ],
+     "prep": [
+      "Anestesia o sedación profunda, laboratorio completo, ecografía o tomografía previa del hígado."
+     ],
+     "steps": [
+      "Acceso por vena yugular interna derecha.",
+      "Cateterismo de una vena suprahepática y punción a través del hígado hacia la porta.",
+      "Medición de presiones antes y después, dilatación del trayecto y colocación del stent cubierto.",
+      "Portografía de control.",
+      "Tu tarea: fluoroscopía prolongada con pulsos bajos, series con sustracción en apnea y registro de dosis."
+     ],
+     "aftercare": [
+      "Terapia intensiva o intermedia, vigilancia de sangrado y de encefalopatía."
+     ],
+     "protection": [
+      "Es de los procedimientos con dosis más altas en abdomen: controlá el kerma acumulado y avisá los niveles de alerta."
+     ],
+     "tip": "Es poco frecuente y largo: repasá el protocolo y el material con el equipo antes de que entre el paciente."
+    },
+    {
+     "id": "angio-drenaje-biliar",
+     "group": "novascular",
+     "name": "Drenaje biliar percutáneo",
+     "aka": "Colangiografía transparietohepática (CTPH), drenaje biliar transhepático",
+     "purpose": "Opacifica la vía biliar por punción a través del hígado y deja un catéter que drena la bilis cuando hay una obstrucción.",
+     "indications": [
+      "Ictericia obstructiva por tumor o litiasis cuando no se puede resolver por endoscopía.",
+      "Colangitis, fugas biliares, lesiones quirúrgicas de la vía biliar."
+     ],
+     "contra": [
+      "Coagulopatía no corregida.",
+      "Ascitis abundante: se evalúa drenarla antes."
+     ],
+     "prep": [
+      "Ayuno, coagulación y plaquetas recientes, antibiótico profiláctico indicado por el médico.",
+      "Sedación y analgesia: es un procedimiento doloroso.",
+      "Consentimiento."
+     ],
+     "materials": [
+      "Aguja fina tipo Chiba 21 o 22 G, set de acceso coaxial, guías, dilatadores.",
+      "Catéter de drenaje biliar multiperforado con sistema de fijación (pigtail con hilo), bolsa colectora.",
+      "Contraste diluido, ecógrafo con funda estéril."
+     ],
+     "steps": [
+      "Decúbito supino, brazo derecho hacia arriba para liberar el flanco. Monitoreo.",
+      "Punción por la línea medio axilar derecha (lóbulo derecho) o por epigastrio (lóbulo izquierdo), guiada por ecografía o fluoroscopía.",
+      "Se inyecta contraste diluido mientras se retira la aguja hasta que se dibuja un conducto biliar: el contraste en la vía biliar fluye lento hacia el hilio y permanece.",
+      "Colangiografía: guardá imágenes en AP y oblicuas para mostrar el nivel de la obstrucción.",
+      "Paso de guía, dilatación del trayecto y colocación del catéter de drenaje, externo o interno-externo si la guía cruza la obstrucción.",
+      "Control con contraste a través del catéter y fijación a la piel."
+     ],
+     "images": [
+      "Colangiografía en AP y oblicuas, control final con el catéter en posición."
+     ],
+     "criteria": [
+      "Vía biliar intrahepática y nivel de la obstrucción documentados.",
+      "Orificios laterales del catéter dentro de la vía biliar y no en el parénquima."
+     ],
+     "errors": [
+      "Contraste demasiado concentrado: tapa los cálculos pequeños; se usa diluido.",
+      "Inyectar mucho volumen en una vía biliar infectada: riesgo de sepsis; se inyecta lo mínimo.",
+      "Confundir un vaso con un conducto: en el vaso el contraste se lava rápido."
+     ],
+     "aftercare": [
+      "Reposo en cama, control de signos vitales, dolor y fiebre.",
+      "Control del débito y del aspecto de la bilis; algo de sangre al principio es habitual.",
+      "Cuidado del catéter: no traccionar, curación del punto de entrada."
+     ],
+     "protection": [
+      "Las manos del operador trabajan cerca del haz: colimá y no pises fluoroscopía con las manos en el campo.",
+      "La punción guiada por ecografía reduce el tiempo de rayos X."
+     ],
+     "tip": "Tené listo el contraste diluido en jeringas rotuladas: en la mesa hay también anestesia y solución fisiológica, y no se pueden confundir."
+    },
+    {
+     "id": "angio-nefrostomia",
+     "group": "novascular",
+     "name": "Nefrostomía percutánea",
+     "aka": "Drenaje percutáneo de la vía urinaria",
+     "purpose": "Coloca un catéter en la pelvis renal a través de la piel del flanco para drenar la orina cuando el uréter está obstruido.",
+     "indications": [
+      "Uronefrosis obstructiva por cálculo o tumor, sobre todo con infección (pionefrosis).",
+      "Fístulas urinarias, acceso para tratamientos endourológicos."
+     ],
+     "contra": [
+      "Coagulopatía no corregida."
+     ],
+     "prep": [
+      "Ayuno, coagulación, antibiótico según indicación, consentimiento.",
+      "Sedación y analgesia."
+     ],
+     "materials": [
+      "Ecógrafo con funda estéril, aguja de punción, guías, dilatadores.",
+      "Catéter de nefrostomía pigtail 8 a 10 Fr con sistema de fijación, bolsa colectora, contraste diluido."
+     ],
+     "steps": [
+      "Decúbito prono o prono oblicuo, con una almohada bajo el abdomen. Cuidá la vía aérea y los puntos de apoyo.",
+      "Punción de un cáliz posterior, por lo general inferior, guiada por ecografía, por debajo de la duodécima costilla.",
+      "Sale orina; se toma muestra para cultivo y se inyecta poco contraste diluido para la pielografía.",
+      "Paso de guía bajo fluoroscopía, dilatación y colocación del catéter con el rulo en la pelvis renal.",
+      "Pielografía de control con poco volumen y fijación."
+     ],
+     "images": [
+      "Pielografía anterógrada, imagen final con el catéter en posición."
+     ],
+     "errors": [
+      "Distender una vía urinaria infectada con contraste: puede provocar sepsis; se inyecta solo lo necesario.",
+      "Paciente en prono mal acomodado: revisá apoyo de cara, hombros y rodillas."
+     ],
+     "aftercare": [
+      "Reposo, control de signos vitales y del débito urinario.",
+      "La orina puede salir con sangre las primeras horas; si persiste o hay coágulos se avisa.",
+      "Cuidado del catéter y de la bolsa."
+     ],
+     "protection": [
+      "Fluoroscopía breve y colimada: la mayor parte del acceso se hace con ecografía."
+     ],
+     "tip": "En prono el paciente no te ve: hablale y avisale cada paso."
+    },
+    {
+     "id": "angio-biopsias-drenajes",
+     "group": "novascular",
+     "name": "Biopsias y drenajes guiados",
+     "aka": "Punción biopsia percutánea, drenaje de colecciones",
+     "purpose": "Obtiene una muestra de tejido o evacua una colección (absceso, quiste, derrame) con una aguja o un catéter guiados por imágenes.",
+     "indications": [
+      "Nódulos o masas para diagnóstico histológico.",
+      "Abscesos abdominales o pélvicos, derrame pleural, colecciones posoperatorias."
+     ],
+     "contra": [
+      "Coagulopatía no corregida, falta de un trayecto seguro, paciente que no colabora."
+     ],
+     "prep": [
+      "Coagulación y plaquetas, suspensión de anticoagulantes según indicación médica.",
+      "Ayuno si se usa sedación, consentimiento.",
+      "Frascos rotulados antes de empezar: formol para histología, tubos estériles para cultivo."
+     ],
+     "materials": [
+      "Agujas finas o de corte (tru-cut) con sistema coaxial.",
+      "Catéteres de drenaje pigtail de 8 a 14 Fr, guías, bolsa colectora.",
+      "Guía por ecografía, tomografía o fluoroscopía según la lesión."
+     ],
+     "steps": [
+      "Posición según el trayecto más corto y seguro; el paciente tiene que poder mantenerla.",
+      "Imagen de planificación y marca en la piel.",
+      "Antisepsia, campos y anestesia local.",
+      "Avance de la aguja con controles de imagen. Con fluoroscopía se confirma la punta en dos proyecciones.",
+      "Toma de muestras, o paso de guía y catéter en los drenajes.",
+      "Rotulado de las muestras con nombre, documento y sitio, junto al paciente.",
+      "Imagen de control para descartar complicaciones (neumotórax, sangrado)."
+     ],
+     "images": [
+      "Imagen de planificación, aguja en la lesión, control final."
+     ],
+     "errors": [
+      "Muestras sin rotular o rotuladas después: error grave de identificación; se rotulan en el momento.",
+      "No hacer el control posterior en punciones torácicas: un neumotórax puede pasar inadvertido."
+     ],
+     "aftercare": [
+      "Reposo y observación de 2 a 4 horas o más según el órgano.",
+      "En biopsia pulmonar, radiografía de tórax de control.",
+      "En los drenajes, registro del débito y lavados según indicación."
+     ],
+     "protection": [
+      "Si la guía es por tomografía o fluoroscopía, el operador no deja las manos en el haz: se usan pinzas o portaagujas."
+     ],
+     "tip": "Confirmá con el médico qué frascos necesita antes de que empiece: buscar formol con la aguja ya colocada alarga todo."
+    }
+   ]
+  },
+  {
+   "id": "radioproteccion",
+   "name": "Radioprotección",
+   "type": "cards",
+   "items": [
+    {
+     "title": "Por qué acá las dosis son altas",
+     "body": [
+      "El intervencionismo es la práctica de radiología que más dosis puede dar a un paciente y al personal. Los procedimientos son largos, el haz apunta mucho tiempo a la misma zona de piel y el equipo trabaja con el operador al lado del paciente.",
+      "Es una de las pocas situaciones del diagnóstico por imágenes en que pueden aparecer efectos deterministas (reacciones tisulares) en la piel del paciente y en el cristalino del personal."
+     ],
+     "bullets": [
+      "La fuente de dosis para el personal es la radiación dispersa que sale del paciente.",
+      "La dispersa es mayor del lado del tubo que del lado del detector.",
+      "Todo lo que baja la dosis del paciente baja también la del personal."
+     ]
+    },
+    {
+     "title": "Indicadores de dosis del equipo",
+     "bullets": [
+      "Kerma en aire de referencia (Ka,r), en mGy o Gy: dosis acumulada en un punto fijo cercano a la piel del paciente. Sirve para estimar el riesgo de lesión cutánea.",
+      "Producto dosis-área o producto kerma-área (PDA, PKA), en Gy·cm2 o unidades equivalentes: dosis multiplicada por el tamaño del campo. Se relaciona con el riesgo estocástico y con la radiación dispersa.",
+      "Tiempo de fluoroscopía: es el indicador más pobre, porque no dice nada de la tasa de dosis ni de las adquisiciones.",
+      "Número de series y de imágenes adquiridas.",
+      "Los cuatro datos se anotan al terminar cada procedimiento, en el libro o sistema de registro y en el informe de dosis.",
+      "El kerma de referencia no es la dosis real en piel: cambia con la altura de la mesa, las angulaciones y la atenuación de la camilla, pero es la mejor alarma disponible."
+     ]
+    },
+    {
+     "title": "Lesiones en piel: umbrales y seguimiento",
+     "body": [
+      "La lesión por radiación en piel no aparece en el momento. Puede tardar días o semanas, y por eso el paciente y su médico tienen que estar avisados."
+     ],
+     "bullets": [
+      "Alrededor de 2 Gy en piel: eritema transitorio temprano. Es el umbral clásico que se enseña.",
+      "A dosis mayores, del orden de varios Gy: depilación temporal, eritema franco; más arriba, descamación y úlceras que aparecen semanas después.",
+      "Niveles de alerta: el servicio fija valores de kerma acumulado en los que se avisa al operador (por ejemplo a partir de 2 o 3 Gy y luego a intervalos).",
+      "Nivel de seguimiento: se cita con frecuencia un kerma de referencia de 5 Gy como dosis a partir de la cual se informa al paciente y se controla la piel a las 2 a 4 semanas. El valor exacto lo define el protocolo del servicio.",
+      "Zonas típicas: espalda en procedimientos cardíacos, cuero cabelludo en neuro.",
+      "Si el paciente tuvo otro procedimiento en la misma zona en las semanas previas, las dosis se suman."
+     ]
+    },
+    {
+     "title": "Técnica para bajar la dosis",
+     "bullets": [
+      "Fluoroscopía pulsada con la menor cadencia de pulsos que permita trabajar (por ejemplo 7,5 por segundo en lugar de 15 o 30).",
+      "Modo de fluoroscopía de dosis baja siempre que la imagen alcance.",
+      "Menos cuadros por segundo en las adquisiciones, y series lo más cortas posible.",
+      "Guardar fluoroscopía en lugar de adquirir cuando solo se documenta una posición.",
+      "Colimación: achica el campo, baja la dosis total, baja la dispersa y mejora el contraste.",
+      "Evitar la magnificación electrónica: un campo chico del detector obliga al equipo a subir la dosis.",
+      "Detector lo más cerca posible del paciente y tubo lo más lejos posible: subí la mesa.",
+      "Filtros en cuña y filtración adicional de cobre cuando el equipo los ofrece.",
+      "Evitar angulaciones extremas: el haz atraviesa más tejido, sube la dosis y aumenta la dispersa hacia el operador.",
+      "Variar levemente la proyección en procedimientos largos para no irradiar siempre el mismo sector de piel.",
+      "Sacar del campo los brazos del paciente y todo lo que no tenga que salir.",
+      "Usar last image hold y road-map en lugar de pisar el pedal para mirar."
+     ]
+    },
+    {
+     "title": "Blindajes de la sala",
+     "bullets": [
+      "Mampara suspendida del techo, de acrílico plomado: va entre el paciente y la cara del operador, apoyada lo más cerca posible del paciente. Protege cabeza, cristalino y cuello.",
+      "Faldones plomados bajo la mesa: cortan la dispersa que sale desde el tubo hacia las piernas y la pelvis del operador.",
+      "Pantallas móviles: para enfermería, anestesia y quien circule.",
+      "Los blindajes sirven solo si están colocados: revisá su posición cada vez que se mueve el arco.",
+      "Distancia: un paso atrás durante las adquisiciones reduce mucho la dosis. Quien no tiene que estar al lado de la mesa se aleja o sale.",
+      "Cuando se usa la inyectora, el operador puede alejarse o salir de la sala durante la serie."
+     ]
+    },
+    {
+     "title": "Protección personal",
+     "bullets": [
+      "Delantal plomado envolvente o de dos piezas (chaleco y pollera), equivalente a 0,25 a 0,5 mm de plomo según el modelo. Protege también la espalda, porque en sala uno gira.",
+      "Protector tiroideo siempre.",
+      "Anteojos plomados con protección lateral, bien ajustados a la cara.",
+      "Gorro y guantes atenuadores son opcionales; los guantes no autorizan a poner las manos en el haz directo.",
+      "Los delantales se cuelgan, no se doblan, y se controlan con fluoroscopía de forma periódica para detectar fisuras.",
+      "Embarazo: se declara al responsable de radioprotección; se evalúa el puesto y se agrega un dosímetro a la altura del abdomen, según la normativa vigente."
+     ]
+    },
+    {
+     "title": "Cristalino",
+     "body": [
+      "El cristalino es más sensible de lo que se creía. Las opacidades y cataratas por radiación se describen en personal de hemodinamia que trabajó años sin protección ocular."
+     ],
+     "bullets": [
+      "El umbral de dosis absorbida que se acepta hoy para opacidades es del orden de 0,5 Gy.",
+      "La recomendación internacional actual (ICRP) es un límite ocupacional de 20 mSv por año promediado en cinco años, sin superar 50 mSv en un año. El valor exigible es el de la normativa vigente.",
+      "La mampara de techo y los anteojos plomados son las dos barreras principales.",
+      "El ojo del lado del tubo (por lo general el izquierdo del operador) recibe más."
+     ]
+    },
+    {
+     "title": "Dosimetría personal",
+     "bullets": [
+      "Doble dosímetro: uno debajo del delantal, a la altura del tórax o la cintura, que estima la dosis efectiva; y otro por fuera, a la altura del cuello, que estima la dosis en cristalino y tiroides.",
+      "No se intercambian: cada uno va siempre en su lugar.",
+      "Dosímetro de anillo o de muñeca para quienes trabajan con las manos cerca del haz.",
+      "El dosímetro es personal, se usa en toda la jornada y se guarda fuera de la sala, lejos de la radiación, junto al de control.",
+      "Los informes mensuales se leen: un valor que sube es una señal para revisar la forma de trabajo."
+     ]
+    },
+    {
+     "title": "Lo que depende de la técnica",
+     "bullets": [
+      "Elegir el protocolo correcto para la región y el tamaño del paciente.",
+      "Proponer la cadencia más baja y recordarla cuando el procedimiento se alarga.",
+      "Colimar y pedir que se coloquen mampara y faldones.",
+      "Avisar en voz alta los niveles de alerta de kerma acumulado.",
+      "Verificar que nadie entre a la sala sin delantal y que la puerta esté cerrada.",
+      "Registrar la dosis de cada paciente y dejar constancia cuando se supera el nivel de seguimiento."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "seguridad",
+   "name": "Seguridad",
+   "type": "cards",
+   "items": [
+    {
+     "title": "Anamnesis antes de entrar",
+     "body": [
+      "Se repasa con el paciente o con su historia clínica antes de que suba a la mesa. Lo que no se preguntó a tiempo aparece como complicación."
+     ],
+     "bullets": [
+      "Identidad: nombre completo y documento o fecha de nacimiento, contra la pulsera y la orden.",
+      "Procedimiento y lado previstos.",
+      "Alergias: contraste yodado, látex, medicamentos, antisépticos. Reacción previa y cómo fue.",
+      "Función renal: creatinina y filtrado glomerular recientes. Diabetes, deshidratación, edad avanzada.",
+      "Anticoagulantes y antiagregantes: cuáles toma y cuándo fue la última dosis. Coagulación y plaquetas.",
+      "Metformina: se informa al médico; puede indicarse suspenderla alrededor del estudio según la función renal y el protocolo del servicio.",
+      "Posibilidad de embarazo.",
+      "Ayuno cumplido, prótesis retiradas, dispositivos implantados.",
+      "Hipertiroidismo: el contraste yodado puede descompensarlo; se avisa."
+     ]
+    },
+    {
+     "title": "Consentimiento informado",
+     "bullets": [
+      "Lo explica y lo obtiene el médico que realiza el procedimiento.",
+      "Tiene que estar firmado antes de la sedación.",
+      "La técnica verifica que esté en la historia; si falta, avisa antes de empezar.",
+      "En la urgencia con riesgo de vida puede firmarlo un familiar o dejarse constancia de la situación, según la normativa vigente.",
+      "Las dudas del paciente sobre riesgos y alternativas se derivan al médico."
+     ]
+    },
+    {
+     "title": "Pausa de seguridad",
+     "body": [
+      "Antes de la punción, todo el equipo se detiene unos segundos y confirma en voz alta. Es la misma lógica de la lista de verificación de cirugía segura."
+     ],
+     "bullets": [
+      "Paciente correcto, procedimiento correcto, lado correcto.",
+      "Alergias y función renal.",
+      "Anticoagulación y antibiótico si corresponde.",
+      "Material e implantes disponibles.",
+      "Imágenes previas a la vista."
+     ]
+    },
+    {
+     "title": "Monitoreo",
+     "bullets": [
+      "ECG continuo, con electrodos y cables fuera del campo de interés.",
+      "Presión arterial no invasiva o invasiva.",
+      "Oximetría de pulso; capnografía si hay sedación profunda.",
+      "El manguito de presión no va en el brazo del acceso radial ni en el de una fístula.",
+      "Cualquiera que vea un cambio en el monitor lo dice en voz alta: bradicardia, hipotensión, desaturación, arritmia.",
+      "Desfibrilador probado y carro de paro completo, con la ubicación conocida por todos."
+     ]
+    },
+    {
+     "title": "Sedación y confort",
+     "bullets": [
+      "La mayoría de los procedimientos se hacen con anestesia local y sedación consciente; neuro y procedimientos largos suelen requerir anestesia general.",
+      "La sedación la indica y controla un médico; el ayuno existe por el riesgo de aspiración.",
+      "Un paciente sedado puede moverse sin querer: fijaciones suaves y brazos sostenidos.",
+      "Protegé puntos de apoyo, cubrí al paciente para que no pierda calor y cuidá su pudor.",
+      "Explicá qué va a sentir: calor con el contraste, presión en el acceso. Un paciente avisado se mueve menos."
+     ]
+    },
+    {
+     "title": "Asepsia y campo estéril",
+     "bullets": [
+      "La sala funciona como un quirófano: ambo, gorro y barbijo para todos; camisolín y guantes estériles para quienes operan.",
+      "Rasurado con máquina, antisepsia de la piel y campos estériles amplios.",
+      "El arco y el detector se cubren con fundas estériles cuando pasan sobre el campo.",
+      "Quien circula no toca lo estéril y no pasa entre el operador y su mesa.",
+      "El material se abre sin tocar el interior y se presenta al operador o se deja caer sobre la mesa estéril.",
+      "Si algo se contamina, se dice y se cambia. No se disimula.",
+      "Puertas cerradas y el mínimo de circulación."
+     ]
+    },
+    {
+     "title": "Complicaciones del acceso",
+     "bullets": [
+      "Hematoma: tumefacción y dolor en el sitio de punción. Se trata con compresión; uno grande o que crece se avisa de inmediato.",
+      "Hematoma retroperitoneal: punción femoral alta. Dolor lumbar o abdominal, hipotensión y caída del hematocrito sin sangrado visible. Es grave.",
+      "Pseudoaneurisma: masa pulsátil y dolorosa con soplo, días después. Se confirma con ecografía Doppler.",
+      "Fístula arteriovenosa: comunicación entre arteria y vena en el sitio de punción.",
+      "Disección u oclusión arterial: miembro frío, pálido, con dolor y sin pulso.",
+      "Oclusión de la arteria radial: suele ser asintomática por la circulación colateral; se previene con hemostasia que no ocluya del todo.",
+      "Reacción vagal: bradicardia, hipotensión, sudor y náuseas, sobre todo al comprimir. Se avisa, se elevan las piernas y el médico indica el tratamiento.",
+      "Infección: rara si se respeta la asepsia."
+     ]
+    },
+    {
+     "title": "Complicaciones del contraste",
+     "bullets": [
+      "Reacción leve: náuseas, calor, urticaria limitada. Se detiene la inyección, se observa y se avisa.",
+      "Reacción moderada o grave: urticaria extensa, edema de cara o de glotis, broncoespasmo, hipotensión, shock. Se activa la emergencia; el médico indica el tratamiento y vos acercás carro de paro, oxígeno y medicación.",
+      "Lesión renal aguda asociada al contraste: sube la creatinina en los 2 o 3 días siguientes. Más riesgo con función renal baja, diabetes, deshidratación y volúmenes altos.",
+      "Prevención renal: hidratación, el menor volumen de contraste posible, contraste de baja osmolaridad o isoosmolar, y evitar estudios repetidos en pocos días.",
+      "Paciente con reacción previa: se informa siempre; el médico decide premedicación o alternativa (CO2, otro método).",
+      "Todo evento se registra en la historia."
+     ]
+    },
+    {
+     "title": "Cuidados después",
+     "bullets": [
+      "Hemostasia del acceso: compresión manual, dispositivo de cierre o pulsera radial.",
+      "Femoral: reposo en cama de 4 a 6 horas con la pierna extendida y la cabecera baja; no flexionar la cadera.",
+      "Radial: no cargar peso ni apoyar la muñeca por 24 a 48 horas.",
+      "Controles: sitio de punción, pulsos distales, color y temperatura del miembro, signos vitales.",
+      "Hidratación para eliminar el contraste.",
+      "Pautas de alarma: sangrado, bulto que crece, dolor intenso, miembro frío o dormido, fiebre.",
+      "Si sangra en su casa: comprimir fuerte sobre el sitio y concurrir a la guardia."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "artefactos",
+   "name": "Artefactos y errores",
+   "type": "artifacts",
+   "items": [
+    {
+     "name": "Movimiento del paciente en DSA",
+     "look": "Bordes óseos blancos y negros dobles, como un relieve, que se superponen a los vasos.",
+     "cause": "El paciente se movió entre la máscara y las imágenes con contraste, por dolor, calor del contraste o falta de explicación.",
+     "fix": "Explicá antes lo que va a sentir, fijá la región, usá pixel shift o elegí otra máscara. Si no alcanza, se repite la serie."
+    },
+    {
+     "name": "Error de registro (misregistration)",
+     "look": "Sustracción incompleta en toda la imagen o en una parte: se ven estructuras que deberían haber desaparecido.",
+     "cause": "La máscara y la imagen con contraste no coinciden: movimiento del paciente, de la mesa o del arco, o máscara tomada con el contraste ya presente.",
+     "fix": "Remasking con una imagen más cercana en el tiempo, pixel shift, y retardo de inyección para asegurar máscaras limpias."
+    },
+    {
+     "name": "Respiración",
+     "look": "Diafragma, costillas y bases pulmonares mal sustraídos; vasos abdominales borrosos.",
+     "cause": "El paciente respiró durante la serie o la apnea empezó después de la máscara.",
+     "fix": "Ensayá la apnea antes, indicala unos segundos antes de adquirir y mantenela toda la serie. En pacientes ventilados, apnea coordinada con anestesia."
+    },
+    {
+     "name": "Peristalsis y gas intestinal",
+     "look": "Manchas claras y oscuras cambiantes en el abdomen que pueden simular o tapar una extravasación.",
+     "cause": "El gas del intestino se desplaza entre la máscara y las imágenes siguientes.",
+     "fix": "Antiespasmódico por indicación médica (hioscina o glucagón), cadencia mayor para tener máscaras cercanas, y revisar las imágenes sin sustraer."
+    },
+    {
+     "name": "Latido cardíaco y pulsatilidad",
+     "look": "Bordes del corazón y de la aorta mal sustraídos, con halo pulsátil.",
+     "cause": "Movimiento cardíaco que la sustracción no puede corregir.",
+     "fix": "En coronarias no se usa sustracción. En tórax, cadencia alta y elección de máscara en la misma fase del ciclo."
+    },
+    {
+     "name": "Metal y objetos densos",
+     "look": "Zonas blancas o negras rígidas que no se sustraen bien: clips, coils, prótesis, electrodos, cables.",
+     "cause": "Objetos muy densos saturan el detector y cualquier movimiento mínimo deja un borde marcado.",
+     "fix": "Retirá lo que sea externo (cables, electrodos, joyas). Para lo implantado, cambiá la proyección para despejar el vaso."
+    },
+    {
+     "name": "Mala sincronización de la inyección",
+     "look": "Serie sin máscara limpia, o vaso pobremente opacificado, o serie que termina antes de que llegue el contraste.",
+     "cause": "Retardo mal elegido: la inyección empezó antes de las máscaras, o los rayos X empezaron demasiado temprano o se cortaron pronto.",
+     "fix": "Retardo de inyección de 1 a 2 segundos para las máscaras; retardo de rayos X en territorios distales; serie hasta la fase venosa."
+    },
+    {
+     "name": "Caudal o volumen inadecuados",
+     "look": "Vaso tenue y con contraste a rayas (flujo laminar), o reflujo masivo hacia la aorta y ramas no deseadas.",
+     "cause": "Caudal menor al flujo del vaso, o mucho mayor. Contraste demasiado diluido.",
+     "fix": "Ajustá caudal y volumen al vaso y al catéter según el protocolo; confirmá los valores con el operador antes de activar."
+    },
+    {
+     "name": "Burbujas de aire",
+     "look": "Defectos redondos, radiolúcidos y móviles dentro del vaso opacificado.",
+     "cause": "Purgado incompleto de jeringa, tubuladura o conexión.",
+     "fix": "Es un error de seguridad antes que de imagen. Purgá con la tubuladura en alto, golpeá para desprender burbujas y conectá menisco a menisco."
+    },
+    {
+     "name": "Campo quemado o saturado",
+     "look": "Zonas blancas sin información junto a zonas correctas: entre las piernas, borde del pulmón, alrededor del cráneo.",
+     "cause": "Radiación directa o poco atenuada llega al detector y el control automático no compensa.",
+     "fix": "Filtros en cuña del colimador, filtros de compensación entre las piernas y colimación al borde de la anatomía."
+    },
+    {
+     "name": "Superposición y acortamiento",
+     "look": "Dos vasos montados uno sobre otro, o un segmento que parece más corto de lo que es.",
+     "cause": "Proyección que no es perpendicular al eje del vaso.",
+     "fix": "Cambiar la angulación hasta desplegar el segmento; en neuro, elegir la proyección con ayuda del 3D rotacional."
+    },
+    {
+     "name": "Road-map desfasado",
+     "look": "La guía en vivo aparece fuera del vaso dibujado en la máscara.",
+     "cause": "Se movió el paciente, la mesa, el arco o cambió el campo de visión después de hacer el road-map.",
+     "fix": "Rehacé el road-map. Avisá siempre antes de mover la mesa o el arco."
+    },
+    {
+     "name": "Anatomía fuera de campo",
+     "look": "El territorio distal o la lesión quedan cortados en el borde de la imagen.",
+     "cause": "Centrado apurado, campo demasiado magnificado o mesa mal desplazada.",
+     "fix": "Verificá el centrado con un toque de fluoroscopía antes de inyectar y usá un campo más grande."
+    }
+   ]
+  }
+ ]
+}

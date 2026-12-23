@@ -1,0 +1,428 @@
+{
+ "topic": {
+  "id": "angiografia",
+  "name": "Angiografía"
+ },
+ "questions": [
+  {
+   "id": "angiografia-001",
+   "topic": "angiografia",
+   "level": 1,
+   "q": "En la angiografía por sustracción digital, ¿qué es la máscara?",
+   "options": [
+    "La imagen tomada antes de que llegue el contraste",
+    "La imagen con el mayor llenado de contraste del vaso",
+    "El filtro en cuña que se coloca dentro del colimador",
+    "La funda estéril que cubre el detector sobre el campo"
+   ],
+   "answer": 0,
+   "explain": "La máscara es la imagen sin contraste que el equipo resta de las siguientes. Así desaparecen hueso y partes blandas y queda solo el vaso."
+  },
+  {
+   "id": "angiografia-002",
+   "topic": "angiografia",
+   "level": 1,
+   "q": "¿Cuál es el orden correcto de la técnica de Seldinger?",
+   "options": [
+    "Guía, aguja de punción, catéter y por último el introductor",
+    "Aguja, guía, retiro de la aguja e introductor",
+    "Introductor, aguja, guía y retiro del dilatador al final",
+    "Aguja, introductor, guía, retiro de aguja"
+   ],
+   "answer": 1,
+   "explain": "Se punza con la aguja, se pasa la guía por dentro, se retira la aguja y sobre la guía se coloca el introductor con su dilatador."
+  },
+  {
+   "id": "angiografia-003",
+   "topic": "angiografia",
+   "level": 1,
+   "q": "Un catéter 6 French tiene un diámetro externo de:",
+   "options": [
+    "0,6 milímetros de diámetro",
+    "6 milímetros de diámetro",
+    "2 milímetros de diámetro",
+    "3 milímetros de diámetro"
+   ],
+   "answer": 2,
+   "explain": "Un French equivale a un tercio de milímetro. Seis French son 2 mm."
+  },
+  {
+   "id": "angiografia-004",
+   "topic": "angiografia",
+   "level": 1,
+   "q": "¿Para qué sirve el road-map?",
+   "options": [
+    "Para medir la dosis acumulada en la piel del paciente",
+    "Para reconstruir un volumen 3D del árbol vascular",
+    "Para corregir el movimiento desplazando la máscara",
+    "Para navegar sobre una imagen fija del vaso"
+   ],
+   "answer": 3,
+   "explain": "El road-map superpone una imagen del vaso con contraste a la fluoroscopía en vivo, y permite avanzar guías y catéteres sin reinyectar."
+  },
+  {
+   "id": "angiografia-005",
+   "topic": "angiografia",
+   "level": 2,
+   "q": "¿Por qué no se usa sustracción digital en la coronariografía?",
+   "options": [
+    "Porque el corazón late y la máscara no coincide",
+    "Porque las coronarias tienen un calibre demasiado grande",
+    "Porque el contraste yodado no se puede sustraer en el tórax",
+    "Porque el detector plano no admite sustracción a 15 cuadros"
+   ],
+   "answer": 0,
+   "explain": "La sustracción exige que nada se mueva entre la máscara y las imágenes con contraste. El latido lo impide, por eso se usa cine sin sustraer."
+  },
+  {
+   "id": "angiografia-006",
+   "topic": "angiografia",
+   "level": 2,
+   "q": "La ventaja principal del arco biplano en neurorradiología es:",
+   "options": [
+    "Elimina la necesidad de usar la inyectora de contraste",
+    "Obtiene dos proyecciones con una sola inyección",
+    "Reduce a la mitad el tiempo total de cada procedimiento",
+    "Permite trabajar sin blindajes en la sala"
+   ],
+   "answer": 1,
+   "explain": "Con dos arcos se adquieren frente y perfil a la vez. Se usa menos contraste y se gana información simultánea."
+  },
+  {
+   "id": "angiografia-007",
+   "topic": "angiografia",
+   "level": 2,
+   "q": "¿Qué proyección muestra mejor el tronco de la coronaria izquierda y su bifurcación (vista de araña)?",
+   "options": [
+    "OAD 30 con angulación craneal de 30 grados",
+    "Lateral izquierda estricta a 90 grados",
+    "OAI 45 con angulación caudal de 30 grados",
+    "AP con angulación craneal de 40 grados"
+   ],
+   "answer": 2,
+   "explain": "La OAI caudal despliega el tronco y la división en descendente anterior y circunfleja. Las craneales muestran la descendente anterior media y distal."
+  },
+  {
+   "id": "angiografia-008",
+   "topic": "angiografia",
+   "level": 2,
+   "q": "¿Qué catéter se usa para una aortografía con inyectora a alto caudal?",
+   "options": [
+    "Judkins derecho, con un único orificio en la punta",
+    "Microcatéter de neuro con su microguía de 0,014",
+    "Catéter guía coronario de 6 French de luz amplia",
+    "Pigtail de 5 French con orificios laterales"
+   ],
+   "answer": 3,
+   "explain": "El pigtail reparte el contraste por varios orificios laterales. Evita el efecto jet y el latigazo de un catéter de orificio terminal."
+  },
+  {
+   "id": "angiografia-009",
+   "topic": "angiografia",
+   "level": 1,
+   "q": "El acceso preferido hoy para una coronariografía programada es:",
+   "options": [
+    "Arteria radial, en la muñeca",
+    "Arteria femoral superficial izquierda",
+    "Arteria carótida común derecha",
+    "Vena yugular interna derecha"
+   ],
+   "answer": 0,
+   "explain": "El acceso radial tiene menos complicaciones hemorrágicas y permite levantarse enseguida. El femoral queda como alternativa."
+  },
+  {
+   "id": "angiografia-010",
+   "topic": "angiografia",
+   "level": 2,
+   "q": "El límite de presión (PSI) que se programa en la inyectora sirve para:",
+   "options": [
+    "Calcular el volumen total de contraste que recibió el paciente",
+    "No superar la presión máxima que tolera el catéter",
+    "Sincronizar el disparo de rayos X con la fase arterial",
+    "Mantener el contraste a la temperatura corporal"
+   ],
+   "answer": 1,
+   "explain": "Cada catéter trae impresa su presión máxima. Si se supera puede romperse, por eso el límite se programa por debajo de ese valor."
+  },
+  {
+   "id": "angiografia-011",
+   "topic": "angiografia",
+   "level": 3,
+   "q": "¿En qué territorio NO se puede usar CO2 como medio de contraste?",
+   "options": [
+    "Arterias de los miembros inferiores en un diabético",
+    "Vena cava inferior antes de colocar un filtro",
+    "Arterias cerebrales, coronarias y aorta torácica",
+    "Arterias renales con función renal reducida"
+   ],
+   "answer": 2,
+   "explain": "El CO2 se usa solo por debajo del diafragma. En circulación cerebral o coronaria el gas puede provocar isquemia."
+  },
+  {
+   "id": "angiografia-012",
+   "topic": "angiografia",
+   "level": 2,
+   "q": "Para el frente de una arteria vertebral se usa una proyección:",
+   "options": [
+    "Lateral estricta centrada en la silla turca del paciente",
+    "OAI 45 con angulación caudal de 30 grados",
+    "AP sin angulación, con los peñascos sobre las órbitas",
+    "AP con angulación craneal de 25 a 30 grados (Towne)"
+   ],
+   "answer": 3,
+   "explain": "La angulación tipo Towne despliega la basilar, las cerebrales posteriores y las cerebelosas sobre la fosa posterior."
+  },
+  {
+   "id": "angiografia-013",
+   "topic": "angiografia",
+   "level": 2,
+   "q": "El kerma en aire de referencia acumulado sirve sobre todo para estimar:",
+   "options": [
+    "El riesgo de lesión en la piel del paciente",
+    "La dosis efectiva anual del personal de la sala",
+    "El volumen de contraste que se inyectó en el estudio",
+    "La calidad de la sustracción digital obtenida"
+   ],
+   "answer": 0,
+   "explain": "Es la dosis acumulada en un punto cercano a la piel del paciente. Se usa como alarma de reacciones cutáneas; el PDA se relaciona más con el riesgo estocástico."
+  },
+  {
+   "id": "angiografia-014",
+   "topic": "angiografia",
+   "level": 2,
+   "q": "El umbral clásico de dosis en piel para un eritema transitorio es de alrededor de:",
+   "options": [
+    "20 mGy en una sola exposición",
+    "2 Gy en la piel irradiada",
+    "200 mGy acumulados en el año",
+    "20 Gy en una sola exposición"
+   ],
+   "answer": 1,
+   "explain": "A partir de unos 2 Gy en piel puede aparecer eritema transitorio. Por eso los servicios fijan niveles de alerta desde ese orden de dosis."
+  },
+  {
+   "id": "angiografia-015",
+   "topic": "angiografia",
+   "level": 2,
+   "q": "¿Qué efecto tiene usar magnificación electrónica (campo de visión chico) durante todo el procedimiento?",
+   "options": [
+    "Reduce la radiación dispersa que recibe el operador",
+    "No cambia la dosis, solo cambia el tamaño de la imagen",
+    "Aumenta la tasa de dosis en la piel del paciente",
+    "Mejora la sustracción y permite usar menos contraste"
+   ],
+   "answer": 2,
+   "explain": "Con campos chicos el equipo sube la tasa de dosis para mantener la calidad. Conviene el campo más grande que permita ver bien, con colimación."
+  },
+  {
+   "id": "angiografia-016",
+   "topic": "angiografia",
+   "level": 2,
+   "q": "¿Dónde se coloca la mampara plomada suspendida del techo?",
+   "options": [
+    "Detrás del operador, para cubrirle la espalda",
+    "Debajo de la mesa, junto al tubo de rayos X",
+    "Sobre el detector, para proteger al paciente",
+    "Entre el paciente y la cara del operador"
+   ],
+   "answer": 3,
+   "explain": "La mampara corta la radiación dispersa que sale del paciente hacia la cabeza y el cuello del operador. Los faldones cubren la parte de abajo de la mesa."
+  },
+  {
+   "id": "angiografia-017",
+   "topic": "angiografia",
+   "level": 2,
+   "q": "Cuando se usan dos dosímetros en hemodinamia, se colocan:",
+   "options": [
+    "Uno bajo el delantal y otro por fuera, a la altura del cuello",
+    "Los dos bajo el delantal, uno en el tórax y otro en la cintura",
+    "Uno en cada muñeca, por fuera de los guantes estériles",
+    "Uno en el delantal y otro guardado en la sala de comando"
+   ],
+   "answer": 0,
+   "explain": "El de abajo estima la dosis efectiva y el de afuera, a la altura del cuello, la dosis en cristalino y tiroides. No se intercambian."
+  },
+  {
+   "id": "angiografia-018",
+   "topic": "angiografia",
+   "level": 3,
+   "q": "¿Cuál de estos indicadores es el menos útil para estimar la dosis del paciente?",
+   "options": [
+    "El producto dosis-área acumulado del procedimiento",
+    "El tiempo total de fluoroscopía del estudio",
+    "El kerma en aire de referencia acumulado",
+    "El mapa de dosis en piel que calcula el equipo"
+   ],
+   "answer": 1,
+   "explain": "El tiempo no dice nada de la tasa de dosis, del tamaño del campo ni de las adquisiciones. Se registra, pero no alcanza."
+  },
+  {
+   "id": "angiografia-019",
+   "topic": "angiografia",
+   "level": 1,
+   "q": "Después de retirar un introductor femoral con compresión manual, el paciente tiene que:",
+   "options": [
+    "Caminar enseguida para activar la circulación de la pierna",
+    "Sentarse con la cadera flexionada durante seis horas",
+    "Reposar en cama varias horas con la pierna extendida",
+    "Mantener la pierna elevada y la rodilla flexionada"
+   ],
+   "answer": 2,
+   "explain": "El reposo en cama de 4 a 6 horas con la pierna extendida evita que el coágulo se desprenda. Flexionar la cadera favorece el sangrado."
+  },
+  {
+   "id": "angiografia-020",
+   "topic": "angiografia",
+   "level": 3,
+   "q": "Tras una punción femoral, el paciente tiene dolor lumbar, hipotensión y palidez, sin sangrado visible en la ingle. Hay que pensar en:",
+   "options": [
+    "Una reacción alérgica tardía al contraste yodado",
+    "Una oclusión asintomática de la arteria radial",
+    "Un pseudoaneurisma de la arteria femoral",
+    "Un hematoma retroperitoneal por punción alta"
+   ],
+   "answer": 3,
+   "explain": "Una punción alta puede sangrar hacia el retroperitoneo sin que se vea nada en la piel. Es una urgencia y se avisa de inmediato."
+  },
+  {
+   "id": "angiografia-021",
+   "topic": "angiografia",
+   "level": 2,
+   "q": "En una arteriografía de miembros inferiores, la serie de las piernas sale sin contraste en los vasos. Lo más probable es que:",
+   "options": [
+    "Faltó retardo de rayos X o la serie fue corta",
+    "El caudal de la inyectora fue demasiado alto",
+    "La máscara se tomó con una apnea demasiado larga",
+    "El campo de visión elegido fue demasiado grande"
+   ],
+   "answer": 0,
+   "explain": "El contraste tarda en llegar a distal, y más si hay oclusiones. Se aumenta el retardo de rayos X o se prolonga la serie."
+  },
+  {
+   "id": "angiografia-022",
+   "topic": "angiografia",
+   "level": 2,
+   "q": "Una serie abdominal con sustracción muestra manchas claras y oscuras que cambian de forma. La causa habitual es:",
+   "options": [
+    "Un límite de presión demasiado bajo en la inyectora",
+    "La peristalsis, que desplaza el gas intestinal",
+    "El uso de un catéter pigtail en lugar de uno recto",
+    "Una calibración incorrecta de la medición del vaso"
+   ],
+   "answer": 1,
+   "explain": "El gas se mueve entre la máscara y las imágenes siguientes. El médico puede indicar un antiespasmódico y conviene revisar las imágenes sin sustraer."
+  },
+  {
+   "id": "angiografia-023",
+   "topic": "angiografia",
+   "level": 2,
+   "q": "¿Para qué sirve el pixel shift?",
+   "options": [
+    "Para aumentar la cadencia de cuadros en la fase arterial",
+    "Para guardar la última imagen de fluoroscopía sin adquirir",
+    "Para corregir un movimiento leve en una serie DSA",
+    "Para reducir el tamaño del campo sin colimar"
+   ],
+   "answer": 2,
+   "explain": "Desplaza la máscara unos píxeles para que vuelva a coincidir con la imagen con contraste. Sirve para movimientos pequeños y rígidos."
+  },
+  {
+   "id": "angiografia-024",
+   "topic": "angiografia",
+   "level": 3,
+   "q": "Antes de una angiografía rotacional 3D, el paso de seguridad indispensable es:",
+   "options": [
+    "Retirar la mampara plomada y los faldones de la mesa",
+    "Bajar la mesa hasta acercar el tubo al paciente",
+    "Cambiar el catéter por un pigtail de mayor calibre",
+    "Hacer una prueba de giro lento, sin colisiones"
+   ],
+   "answer": 3,
+   "explain": "El arco gira rápido alrededor del paciente. Se prueba antes el recorrido para que no golpee soportes, tubuladuras, la mesa ni al paciente."
+  },
+  {
+   "id": "angiografia-025",
+   "topic": "angiografia",
+   "level": 2,
+   "q": "En un código de ACV para trombectomía mecánica, la prioridad de la técnica es:",
+   "options": [
+    "Tener la sala y el material listos antes de que llegue",
+    "Completar la anamnesis detallada con todos los antecedentes",
+    "Rasurar ambas ingles y marcar los pulsos distales",
+    "Esperar el resultado completo del laboratorio de rutina"
+   ],
+   "answer": 0,
+   "explain": "El resultado depende del tiempo hasta la reperfusión. Equipo encendido, protocolo cargado, inyectora purgada y material preparado antes del ingreso."
+  },
+  {
+   "id": "angiografia-026",
+   "topic": "angiografia",
+   "level": 2,
+   "q": "El filtro de vena cava inferior se libera habitualmente:",
+   "options": [
+    "En la aurícula derecha, sobre la válvula tricúspide",
+    "En la cava, por debajo de las venas renales",
+    "En la vena ilíaca común del lado de la trombosis",
+    "Por encima de las venas suprahepáticas"
+   ],
+   "answer": 1,
+   "explain": "Se ubica en la cava infrarrenal para atrapar trombos de las piernas sin comprometer el drenaje renal. Por eso la cavografía marca las venas renales."
+  },
+  {
+   "id": "angiografia-027",
+   "topic": "angiografia",
+   "level": 3,
+   "q": "En un drenaje biliar o una nefrostomía con sistema infectado, el contraste se inyecta:",
+   "options": [
+    "Con la inyectora, a alto caudal y con presión elevada",
+    "Concentrado y en abundancia para ver cálculos chicos",
+    "En poco volumen, diluido y sin distender el sistema",
+    "Solo al final, cuando el catéter ya quedó fijado"
+   ],
+   "answer": 2,
+   "explain": "Distender un sistema infectado puede pasar bacterias a la sangre y causar sepsis. El contraste diluido además no tapa los cálculos."
+  },
+  {
+   "id": "angiografia-028",
+   "topic": "angiografia",
+   "level": 1,
+   "q": "Un paciente toma metformina y va a recibir contraste intraarterial. ¿Qué hace la técnica?",
+   "options": [
+    "Le indica suspenderla por una semana completa",
+    "Le duplica la hidratación oral y sigue con el estudio",
+    "No hace nada, porque no tiene relación con el contraste",
+    "Informa al médico antes de comenzar el estudio"
+   ],
+   "answer": 3,
+   "explain": "La conducta depende de la función renal y del protocolo, y la decide el médico. A la técnica le corresponde detectarlo y avisar."
+  },
+  {
+   "id": "angiografia-029",
+   "topic": "angiografia",
+   "level": 2,
+   "q": "¿Cuál de estas medidas reduce la dosis del paciente y del operador al mismo tiempo?",
+   "options": [
+    "Bajar la cadencia de pulsos de la fluoroscopía",
+    "Alejar el detector del paciente para ganar espacio",
+    "Bajar la mesa para acercar el tubo a la espalda",
+    "Usar una OAI muy angulada durante todo el procedimiento"
+   ],
+   "answer": 0,
+   "explain": "Menos pulsos por segundo es menos radiación para todos. Alejar el detector, acercar el tubo o angular en exceso aumentan la dosis."
+  },
+  {
+   "id": "angiografia-030",
+   "topic": "angiografia",
+   "level": 3,
+   "q": "La recomendación internacional actual para el límite ocupacional de dosis en cristalino es:",
+   "options": [
+    "150 mSv por año, sin promediar entre años",
+    "20 mSv por año promediado en 5 años",
+    "500 mSv por año, igual que para la piel",
+    "1 mSv por año, igual que para el público"
+   ],
+   "answer": 1,
+   "explain": "La ICRP bajó la recomendación de 150 a 20 mSv por año promediado en cinco años, sin superar 50 en un año. Lo exigible es lo que fija la normativa vigente."
+  }
+ ]
+}

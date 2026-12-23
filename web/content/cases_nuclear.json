@@ -1,0 +1,148 @@
+{
+ "cases": [
+  {
+   "id": "nuclear-pet-glucemia",
+   "title": "PET-TC: la glucemia dio 240",
+   "cat": "paciente",
+   "level": 2,
+   "modality": "mn",
+   "image": null,
+   "context": "Un hombre de 64 años, diabético, llega a las 11 para un PET-TC con FDG por un linfoma. Dice que está en ayunas, pero cuenta que a las 9 se aplicó su insulina rápida y tomó un café con leche. La glucemia capilar da 240 mg/dl.",
+   "steps": [
+    {
+     "q": "¿Qué hacés con ese resultado?",
+     "options": [
+      "Avisás al médico del servicio antes de inyectar",
+      "Inyectás igual y lo anotás en la planilla del estudio",
+      "Le pedís que camine media hora para bajar la glucosa",
+      "Le indicás más insulina rápida y esperás una hora"
+     ],
+     "answer": 0,
+     "explain": "La glucemia supera el límite habitual y además no cumplió el ayuno. La conducta la decide el médico; por lo general se reprograma."
+    },
+    {
+     "q": "¿Por qué la insulina rápida reciente arruina el estudio?",
+     "options": [
+      "Porque bloquea la eliminación de la FDG por el riñón",
+      "Porque lleva la FDG al músculo y al corazón",
+      "Porque aumenta la captación de la grasa parda del cuello",
+      "Porque produce artefactos metálicos en la tomografía"
+     ],
+     "answer": 1,
+     "explain": "La insulina mete glucosa y FDG en músculo y grasa. Los tumores captan menos y el estudio pierde sensibilidad."
+    },
+    {
+     "q": "Se reprograma. ¿Qué indicación reforzás para el nuevo turno?",
+     "options": [
+      "Que venga con la vejiga llena y sin haber tomado agua",
+      "Que haga ejercicio intenso la tarde anterior al turno",
+      "Que cumpla el ayuno y la insulina según el médico",
+      "Que suspenda toda su medicación durante una semana"
+     ],
+     "answer": 2,
+     "explain": "Ayuno de 4 a 6 horas con agua sola, sin insulina rápida en las horas previas según la indicación médica, y sin ejercicio el día anterior."
+    }
+   ],
+   "takeaway": "En el PET con FDG la preparación es parte de la técnica: glucemia, ayuno, insulina y reposo deciden la calidad.",
+   "links": [
+    "#/estudio/s/nuclear"
+   ]
+  },
+  {
+   "id": "nuclear-oseo-mancha",
+   "title": "La mancha en la pelvis",
+   "cat": "tecnica",
+   "level": 1,
+   "modality": "mn",
+   "image": null,
+   "context": "Rastreo óseo de una mujer de 70 años en control por cáncer de mama. En la imagen anterior aparece un foco muy intenso y de bordes netos sobre el muslo derecho, por fuera del fémur. La paciente fue al baño apurada justo antes de pasar.",
+   "steps": [
+    {
+     "q": "¿Qué pensás primero ante ese foco?",
+     "options": [
+      "Una metástasis en las partes blandas del muslo",
+      "Una fractura por estrés del fémur derecho",
+      "Una falla de un fotomultiplicador del detector",
+      "Una contaminación con orina de la ropa o piel"
+     ],
+     "answer": 3,
+     "explain": "Un foco intenso, de bordes netos, fuera del hueso y después de ir al baño sugiere una gota de orina radiactiva."
+    },
+    {
+     "q": "¿Cómo lo confirmás?",
+     "options": [
+      "Quitás la prenda, limpiás y repetís la vista",
+      "Esperás 24 horas y repetís el rastreo completo",
+      "Cambiás el colimador por uno de alta energía",
+      "Le pedís una radiografía de fémur de frente y perfil"
+     ],
+     "answer": 0,
+     "explain": "Si el foco desaparece o cambia de lugar al retirar la ropa y lavar, era contaminación. Una vista lateral también muestra que está en la superficie."
+    },
+    {
+     "q": "La prenda manchada tiene actividad. ¿Qué hacés con ella?",
+     "options": [
+      "La tirás en el cesto común del baño de pacientes",
+      "La guardás en una bolsa rotulada para que decaiga",
+      "Se la devolvés puesta, porque la actividad es baja",
+      "La lavás en la pileta del cuarto de adquisición"
+     ],
+     "answer": 1,
+     "explain": "Se embolsa, se rotula y se deja decaer, o se entrega con indicaciones según el protocolo. El Tc-99m decae en pocos días."
+    }
+   ],
+   "takeaway": "Un foco que no respeta la anatomía se investiga antes de que el paciente se vaya: casi siempre es contaminación.",
+   "links": [
+    "#/estudio/s/nuclear"
+   ]
+  },
+  {
+   "id": "nuclear-inyectado-en-rayos",
+   "title": "Un paciente inyectado llega a rayos",
+   "cat": "seguridad",
+   "level": 2,
+   "modality": "mn",
+   "image": null,
+   "context": "Estás en la sala de rayos. Camilleros traen a una mujer internada para una radiografía de tórax. En la orden dice que hace una hora le inyectaron Tc-99m MDP para un centellograma óseo y que tiene sonda vesical con bolsa colectora.",
+   "steps": [
+    {
+     "q": "¿Cómo organizás la atención?",
+     "options": [
+      "La rechazás hasta el día siguiente por seguridad",
+      "La dejás esperando en el pasillo junto al público",
+      "La atendés sin demora, limitando la cercanía",
+      "Le ponés un delantal plomado para que no irradie"
+     ],
+     "answer": 2,
+     "explain": "No se le niega la atención. Se trabaja rápido, se conversa a distancia y no se la deja junto a embarazadas ni niños. Un delantal sobre la paciente no resuelve nada."
+    },
+    {
+     "q": "Al acomodarla ves que la bolsa colectora de orina pierde y gotea en el piso. ¿Qué hacés?",
+     "options": [
+      "Secás con un trapo de piso y seguís con el estudio",
+      "Baldeás la sala con mucha agua y abrís la puerta",
+      "Lo dejás así, porque el Tc-99m decae en pocas horas",
+      "Cubrís con papel absorbente, usás guantes y avisás"
+     ],
+     "answer": 3,
+     "explain": "La orina tiene actividad: es un derrame. Se evita que se extienda, se usan guantes y se avisa a medicina nuclear o al responsable de radioprotección para monitorear."
+    },
+    {
+     "q": "Una compañera embarazada se ofrece a ayudarte a pasarla de la camilla a la mesa. ¿Qué corresponde?",
+     "options": [
+      "Que no participe y ayude otra persona",
+      "Que ayude igual, con dos delantales plomados",
+      "Que ayude, pero solo sosteniendo la sonda vesical",
+      "Que ayude si se queda del lado de los pies"
+     ],
+     "answer": 0,
+     "explain": "La paciente es una fuente y además hay riesgo de contaminación. Lo razonable es que la embarazada se mantenga a distancia y la tarea la haga otro."
+    }
+   ],
+   "takeaway": "Un paciente inyectado se atiende siempre, pero con tiempo corto, distancia, guantes y aviso ante cualquier pérdida de orina.",
+   "links": [
+    "#/estudio/s/nuclear"
+   ]
+  }
+ ]
+}

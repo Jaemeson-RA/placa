@@ -2293,6 +2293,486 @@
    "links": [
     "#/estudio/s/pediatria"
    ]
+  },
+  {
+   "id": "angiografia-infarto-guardia",
+   "title": "Angioplastia primaria a las tres de la mañana",
+   "cat": "tecnica",
+   "level": 2,
+   "modality": "angio",
+   "image": null,
+   "context": "Te llaman de guardia: un hombre de 58 años con infarto con elevación del ST viene en camino desde la emergencia. El hemodinamista llega en diez minutos. Estás sola en la sala con la enfermera.",
+   "steps": [
+    {
+     "q": "¿Qué hacés mientras llega el paciente?",
+     "options": [
+      "Encendés el equipo, cargás el protocolo y purgás la inyectora",
+      "Esperás al médico para que te diga qué material quiere usar",
+      "Buscás estudios previos del paciente en el archivo del hospital",
+      "Preparás el informe de dosis con los datos del turno anterior"
+     ],
+     "answer": 0,
+     "explain": "En el infarto el tiempo hasta abrir la arteria es lo que cuenta. La sala, el equipo y la inyectora tienen que estar listos antes del ingreso."
+    },
+    {
+     "q": "El paciente está en la mesa. Antes de cubrirlo con campos, ¿qué verificás en el tórax?",
+     "options": [
+      "Que los parches de desfibrilación queden centrados sobre el corazón",
+      "Que electrodos, cables y parches queden fuera del campo cardíaco",
+      "Que tenga colocada una sonda vesical con bolsa colectora",
+      "Que el manguito de presión esté en el brazo del acceso radial"
+     ],
+     "answer": 1,
+     "explain": "Cables y parches sobre el corazón tapan las coronarias en todas las proyecciones. El manguito va en el brazo contrario al acceso."
+    },
+    {
+     "q": "Durante el inflado del balón ves en el monitor una arritmia ventricular sostenida. ¿Qué hacés?",
+     "options": [
+      "Seguís adquiriendo para documentar bien el evento completo",
+      "Apagás la fluoroscopía y esperás a que ceda por su cuenta",
+      "Lo decís en voz alta y acercás el desfibrilador",
+      "Salís de la sala a buscar a otro médico de guardia"
+     ],
+     "answer": 2,
+     "explain": "Cualquier cambio en el monitor se avisa en el momento. El equipo decide el tratamiento y vos tenés el desfibrilador y el carro de paro a mano."
+    }
+   ],
+   "takeaway": "En la urgencia coronaria tu aporte es anticipar: sala lista, campo despejado y ojos en el monitor.",
+   "links": [
+    "#/estudio/s/angiografia"
+   ]
+  },
+  {
+   "id": "angiografia-dsa-pies",
+   "title": "La serie de las piernas no sirve",
+   "cat": "tecnica",
+   "level": 2,
+   "modality": "angio",
+   "image": null,
+   "context": "Arteriografía de miembros inferiores en una mujer de 72 años, diabética, con una úlcera en el pie derecho. Las series de aorta y muslos salieron bien. En la serie de las piernas la imagen sustraída aparece con bordes óseos dobles y casi no se ven vasos.",
+   "steps": [
+    {
+     "q": "Los bordes óseos dobles en la imagen sustraída indican:",
+     "options": [
+      "Que el caudal de la inyectora fue excesivo para ese territorio",
+      "Que el contraste estaba demasiado diluido en la jeringa",
+      "Que falta colimación lateral a ambos lados de las piernas",
+      "Que la paciente movió las piernas después de la máscara"
+     ],
+     "answer": 3,
+     "explain": "El calor del contraste hace mover los pies. La máscara deja de coincidir y el hueso reaparece como un relieve."
+    },
+    {
+     "q": "¿Qué intentás primero para recuperar la serie sin reinyectar?",
+     "options": [
+      "Pixel shift o cambio de máscara",
+      "Subir el kilovoltaje y volver a adquirir toda la serie",
+      "Magnificar el campo sobre la pierna derecha solamente",
+      "Borrar la serie y pasar directamente a la del pie"
+     ],
+     "answer": 0,
+     "explain": "El posprocesado puede corregir un movimiento pequeño. Si no alcanza, se repite con la paciente avisada y los pies fijados."
+    },
+    {
+     "q": "Se repite la serie. Para que llegue contraste a las arterias de la pierna enferma conviene:",
+     "options": [
+      "Acortar la serie para que la paciente no se mueva tanto",
+      "Aumentar el retardo de rayos X y alargar la serie",
+      "Inyectar con la paciente en inspiración profunda sostenida",
+      "Quitar los filtros de compensación de entre las piernas"
+     ],
+     "answer": 1,
+     "explain": "Con oclusiones el contraste llega tarde y por colaterales. Hay que empezar a adquirir más tarde y sostener la serie hasta ver el pie."
+    }
+   ],
+   "takeaway": "En DSA periférica: avisá el calor, fijá los pies y dale tiempo al contraste para llegar a distal.",
+   "links": [
+    "#/estudio/s/angiografia"
+   ]
+  },
+  {
+   "id": "angiografia-dosis-alerta",
+   "title": "El contador de dosis pasa los 3 Gy",
+   "cat": "seguridad",
+   "level": 3,
+   "modality": "angio",
+   "image": null,
+   "context": "Embolización de un aneurisma cerebral que ya lleva tres horas. El equipo muestra un kerma de referencia acumulado de 3,2 Gy. El operador trabaja concentrado con magnificación máxima y la misma proyección desde hace una hora.",
+   "steps": [
+    {
+     "q": "¿Qué te corresponde hacer en ese momento?",
+     "options": [
+      "Anotarlo al final del procedimiento sin interrumpir a nadie",
+      "Detener el equipo hasta que la dosis acumulada se reinicie",
+      "Avisar al operador el valor de dosis acumulada",
+      "Pedirle al paciente que cambie de posición la cabeza"
+     ],
+     "answer": 2,
+     "explain": "La técnica avisa en voz alta los niveles de alerta. El operador decide cómo seguir, pero tiene que saberlo."
+    },
+    {
+     "q": "¿Qué podés proponer para bajar la dosis en piel de ahí en adelante?",
+     "options": [
+      "Alejar el detector y bajar la mesa para ganar espacio",
+      "Pasar de fluoroscopía pulsada a continua para ver mejor",
+      "Quitar la filtración adicional de cobre del haz",
+      "Colimar, bajar pulsos y variar algo la proyección"
+     ],
+     "answer": 3,
+     "explain": "Colimar y bajar la cadencia reducen la dosis; cambiar unos grados la proyección reparte la dosis en otra zona de piel."
+    },
+    {
+     "q": "El procedimiento termina con 5,4 Gy de kerma de referencia. ¿Qué corresponde?",
+     "options": [
+      "Registrarlo e informar para seguimiento de la piel",
+      "Nada especial, porque no hubo lesión visible al terminar",
+      "Repetir una serie de control para confirmar el valor",
+      "Borrar el informe de dosis para no alarmar al paciente"
+     ],
+     "answer": 0,
+     "explain": "Las lesiones aparecen días o semanas después. Se registra, se informa al paciente y a su médico, y se controla la zona según el protocolo del servicio."
+    }
+   ],
+   "takeaway": "La dosis acumulada se vigila durante el procedimiento, se avisa a tiempo y se registra siempre.",
+   "links": [
+    "#/estudio/s/angiografia"
+   ]
+  },
+  {
+   "id": "angiografia-ingle-recuperacion",
+   "title": "El bulto en la ingle",
+   "cat": "paciente",
+   "level": 1,
+   "modality": "angio",
+   "image": null,
+   "context": "Terminó una arteriografía por acceso femoral derecho. Mientras ordenás la sala, el paciente, que espera en la camilla de recuperación, te llama: se sentó para acomodarse y ahora le duele la ingle. Ves un bulto que crece debajo del vendaje.",
+   "steps": [
+    {
+     "q": "¿Qué hacés primero?",
+     "options": [
+      "Le aflojás el vendaje para que no le apriete la pierna",
+      "Comprimís sobre el sitio de punción y pedís ayuda",
+      "Le pedís que camine despacio hasta la sala de enfermería",
+      "Le ponés hielo y volvés en unos diez minutos a mirarlo"
+     ],
+     "answer": 1,
+     "explain": "Un hematoma que crece es sangrado activo. Se lo acuesta, se comprime con firmeza sobre la arteria y se avisa a enfermería y al médico."
+    },
+    {
+     "q": "Mientras llega el médico, el paciente se pone pálido, sudoroso y con pulso lento. Esto sugiere:",
+     "options": [
+      "Una reacción tardía y leve al contraste yodado",
+      "Una crisis de ansiedad sin relación con la punción",
+      "Una reacción vagal o una pérdida de sangre importante",
+      "Un efecto normal de la anestesia local en la ingle"
+     ],
+     "answer": 2,
+     "explain": "Bradicardia, sudor e hipotensión pueden ser vagales o por sangrado. En los dos casos se avisa urgente y se controlan los signos vitales."
+    },
+    {
+     "q": "Controlado el sangrado, ¿qué indicación le reforzás?",
+     "options": [
+      "Que flexione la cadera cada tanto para que no se entumezca",
+      "Que tome mucha agua y se levante al baño por su cuenta",
+      "Que se siente en la cama apenas se sienta mejor",
+      "Que mantenga la pierna extendida y avise si moja o duele"
+     ],
+     "answer": 3,
+     "explain": "El reposo con la pierna extendida es parte de la hemostasia. Sentarse o flexionar la cadera puede reabrir la punción."
+    }
+   ],
+   "takeaway": "El procedimiento no termina cuando se apaga el equipo: el sitio de punción se cuida hasta que el paciente se va.",
+   "links": [
+    "#/estudio/s/angiografia"
+   ]
+  },
+  {
+   "id": "nuclear-pet-glucemia",
+   "title": "PET-TC: la glucemia dio 240",
+   "cat": "paciente",
+   "level": 2,
+   "modality": "mn",
+   "image": null,
+   "context": "Un hombre de 64 años, diabético, llega a las 11 para un PET-TC con FDG por un linfoma. Dice que está en ayunas, pero cuenta que a las 9 se aplicó su insulina rápida y tomó un café con leche. La glucemia capilar da 240 mg/dl.",
+   "steps": [
+    {
+     "q": "¿Qué hacés con ese resultado?",
+     "options": [
+      "Avisás al médico del servicio antes de inyectar",
+      "Inyectás igual y lo anotás en la planilla del estudio",
+      "Le pedís que camine media hora para bajar la glucosa",
+      "Le indicás más insulina rápida y esperás una hora"
+     ],
+     "answer": 0,
+     "explain": "La glucemia supera el límite habitual y además no cumplió el ayuno. La conducta la decide el médico; por lo general se reprograma."
+    },
+    {
+     "q": "¿Por qué la insulina rápida reciente arruina el estudio?",
+     "options": [
+      "Porque bloquea la eliminación de la FDG por el riñón",
+      "Porque lleva la FDG al músculo y al corazón",
+      "Porque aumenta la captación de la grasa parda del cuello",
+      "Porque produce artefactos metálicos en la tomografía"
+     ],
+     "answer": 1,
+     "explain": "La insulina mete glucosa y FDG en músculo y grasa. Los tumores captan menos y el estudio pierde sensibilidad."
+    },
+    {
+     "q": "Se reprograma. ¿Qué indicación reforzás para el nuevo turno?",
+     "options": [
+      "Que venga con la vejiga llena y sin haber tomado agua",
+      "Que haga ejercicio intenso la tarde anterior al turno",
+      "Que venga con ayuno real y la insulina según el médico",
+      "Que suspenda toda su medicación durante una semana"
+     ],
+     "answer": 2,
+     "explain": "Ayuno de 4 a 6 horas con agua sola, sin insulina rápida en las horas previas según la indicación médica, y sin ejercicio el día anterior."
+    }
+   ],
+   "takeaway": "En el PET con FDG la preparación es parte de la técnica: glucemia, ayuno, insulina y reposo deciden la calidad.",
+   "links": [
+    "#/estudio/s/nuclear"
+   ]
+  },
+  {
+   "id": "nuclear-oseo-mancha",
+   "title": "La mancha en la pelvis",
+   "cat": "tecnica",
+   "level": 1,
+   "modality": "mn",
+   "image": null,
+   "context": "Rastreo óseo de una mujer de 70 años en control por cáncer de mama. En la imagen anterior aparece un foco muy intenso y de bordes netos sobre el muslo derecho, por fuera del fémur. La paciente fue al baño apurada justo antes de pasar.",
+   "steps": [
+    {
+     "q": "¿Qué pensás primero ante ese foco?",
+     "options": [
+      "Una metástasis en las partes blandas del muslo",
+      "Una fractura por estrés del fémur derecho",
+      "Una falla de un fotomultiplicador del detector",
+      "Una contaminación con orina en la ropa o la piel"
+     ],
+     "answer": 3,
+     "explain": "Un foco intenso, de bordes netos, fuera del hueso y después de ir al baño sugiere una gota de orina radiactiva."
+    },
+    {
+     "q": "¿Cómo lo confirmás?",
+     "options": [
+      "Quitás la prenda, limpiás la piel y repetís la vista",
+      "Esperás 24 horas y repetís el rastreo completo",
+      "Cambiás el colimador por uno de alta energía",
+      "Le pedís una radiografía de fémur de frente y perfil"
+     ],
+     "answer": 0,
+     "explain": "Si el foco desaparece o cambia de lugar al retirar la ropa y lavar, era contaminación. Una vista lateral también muestra que está en la superficie."
+    },
+    {
+     "q": "La prenda manchada tiene actividad. ¿Qué hacés con ella?",
+     "options": [
+      "La tirás en el cesto común del baño de pacientes",
+      "La guardás en una bolsa rotulada para que decaiga",
+      "Se la devolvés puesta, porque la actividad es baja",
+      "La lavás en la pileta del cuarto de adquisición"
+     ],
+     "answer": 1,
+     "explain": "Se embolsa, se rotula y se deja decaer, o se entrega con indicaciones según el protocolo. El Tc-99m decae en pocos días."
+    }
+   ],
+   "takeaway": "Un foco que no respeta la anatomía se investiga antes de que el paciente se vaya: casi siempre es contaminación.",
+   "links": [
+    "#/estudio/s/nuclear"
+   ]
+  },
+  {
+   "id": "nuclear-inyectado-en-rayos",
+   "title": "Un paciente inyectado llega a rayos",
+   "cat": "seguridad",
+   "level": 2,
+   "modality": "mn",
+   "image": null,
+   "context": "Estás en la sala de rayos. Camilleros traen a una mujer internada para una radiografía de tórax. En la orden dice que hace una hora le inyectaron Tc-99m MDP para un centellograma óseo y que tiene sonda vesical con bolsa colectora.",
+   "steps": [
+    {
+     "q": "¿Cómo organizás la atención?",
+     "options": [
+      "La rechazás hasta el día siguiente por seguridad",
+      "La dejás esperando en el pasillo junto al público",
+      "La atendés sin demora, con el menor tiempo de cercanía",
+      "Le ponés un delantal plomado para que no irradie"
+     ],
+     "answer": 2,
+     "explain": "No se le niega la atención. Se trabaja rápido, se conversa a distancia y no se la deja junto a embarazadas ni niños. Un delantal sobre la paciente no resuelve nada."
+    },
+    {
+     "q": "Al acomodarla ves que la bolsa colectora de orina pierde y gotea en el piso. ¿Qué hacés?",
+     "options": [
+      "Secás con un trapo de piso y seguís con el estudio",
+      "Baldeás la sala con mucha agua y abrís la puerta",
+      "Lo dejás así, porque el Tc-99m decae en pocas horas",
+      "Cubrís con papel absorbente, usás guantes y avisás"
+     ],
+     "answer": 3,
+     "explain": "La orina tiene actividad: es un derrame. Se evita que se extienda, se usan guantes y se avisa a medicina nuclear o al responsable de radioprotección para monitorear."
+    },
+    {
+     "q": "Una compañera embarazada se ofrece a ayudarte a pasarla de la camilla a la mesa. ¿Qué corresponde?",
+     "options": [
+      "Que no participe y ayude otra persona",
+      "Que ayude igual, con dos delantales plomados",
+      "Que ayude, pero solo sosteniendo la sonda vesical",
+      "Que ayude si se queda del lado de los pies"
+     ],
+     "answer": 0,
+     "explain": "La paciente es una fuente y además hay riesgo de contaminación. Lo razonable es que la embarazada se mantenga a distancia y la tarea la haga otro."
+    }
+   ],
+   "takeaway": "Un paciente inyectado se atiende siempre, pero con tiempo corto, distancia, guantes y aviso ante cualquier pérdida de orina.",
+   "links": [
+    "#/estudio/s/nuclear"
+   ]
+  },
+  {
+   "id": "radioterapia-mascara-floja",
+   "title": "La máscara ya no calza",
+   "cat": "tecnica",
+   "level": 2,
+   "modality": "rt",
+   "image": null,
+   "context": "Un hombre de 61 años con un tumor de orofaringe va por la sesión 18 de 33. Al colocarle la máscara termoplástica notás que entran dos dedos entre la malla y el cuello. Cuenta que casi no puede comer y que bajó varios kilos.",
+   "steps": [
+    {
+     "q": "¿Qué hacés con la máscara floja?",
+     "options": [
+      "Avisás al médico y al físico antes de tratar",
+      "Rellenás el hueco con gasas y tratás como siempre",
+      "Apretás más las trabas hasta que quede firme",
+      "Tratás igual, porque los tatuajes siguen coincidiendo"
+     ],
+     "answer": 0,
+     "explain": "Si cambió el contorno, la inmovilización ya no es confiable y la dosis calculada puede haber cambiado. Puede requerir máscara, simulación y plan nuevos."
+    },
+    {
+     "q": "El paciente no puede tragar por el dolor. ¿Qué te corresponde a vos?",
+     "options": [
+      "Indicarle un analgésico y un enjuague que conocés",
+      "Derivarlo hoy mismo al médico o a enfermería",
+      "Decirle que es normal y que espere al control semanal",
+      "Sugerirle que suspenda las sesiones unos días"
+     ],
+     "answer": 1,
+     "explain": "No poder comer ni hidratarse es una pauta de alarma. El técnico no indica medicación: detecta y deriva sin esperar."
+    },
+    {
+     "q": "¿Por qué importa evitar una interrupción larga del tratamiento?",
+     "options": [
+      "Porque la máscara se deforma si no se usa a diario",
+      "Porque el acelerador pierde la calibración del plan",
+      "Porque las células tumorales se repueblan",
+      "Porque los tatuajes se borran en pocos días"
+     ],
+     "answer": 2,
+     "explain": "La repoblación es una de las 4 R: el tumor sigue multiplicándose durante las pausas. Por eso se sostiene al paciente para que pueda continuar."
+    }
+   ],
+   "takeaway": "El técnico ve al paciente todos los días: un cambio de peso o de contorno se informa antes de irradiar.",
+   "links": [
+    "#/estudio/s/radioterapia"
+   ]
+  },
+  {
+   "id": "radioterapia-dos-gomez",
+   "title": "Dos pacientes con el mismo apellido",
+   "cat": "seguridad",
+   "level": 2,
+   "modality": "rt",
+   "image": null,
+   "context": "Es una mañana con atraso. En la agenda hay dos pacientes de apellido Gómez con media hora de diferencia: uno trata la pelvis y el otro una vértebra dorsal. Tu compañero llama a Gómez y pasa un señor que se acuesta en la camilla.",
+   "steps": [
+    {
+     "q": "Antes de posicionarlo, ¿qué verificás?",
+     "options": [
+      "Que el apellido que dijo coincida con el de la agenda",
+      "Que reconozca la sala y recuerde en qué máquina trata",
+      "Que traiga la orden médica original con sello y firma",
+      "Nombre completo y fecha de nacimiento, y la foto de la ficha"
+     ],
+     "answer": 3,
+     "explain": "Se usan dos identificadores dichos por el paciente y la foto. El apellido solo no alcanza, y menos con un homónimo en la agenda."
+    },
+    {
+     "q": "Al abrir el plan en la consola ves que la foto no es la del señor que está en la camilla. ¿Qué hacés?",
+     "options": [
+      "Frenás todo y volvés a identificar al paciente",
+      "Seguís, porque la foto puede estar desactualizada",
+      "Posicionás y dejás que la imagen de verificación decida",
+      "Cambiás la foto de la ficha por una nueva de hoy"
+     ],
+     "answer": 0,
+     "explain": "Una discrepancia de identidad detiene el proceso. No se sigue hasta que paciente, ficha y plan coincidan sin dudas."
+    },
+    {
+     "q": "Se aclara la confusión sin que nadie haya sido irradiado. ¿Qué corresponde después?",
+     "options": [
+      "No decir nada, porque finalmente no pasó nada grave",
+      "Reportarlo y marcar una alerta de homónimos",
+      "Cambiarle el turno a uno de los dos para otra semana",
+      "Pedirle al paciente que la próxima vez avise él mismo"
+     ],
+     "answer": 1,
+     "explain": "Un casi incidente se reporta para que el servicio aprenda. La alerta de nombres parecidos en agenda y ficha evita que se repita."
+    }
+   ],
+   "takeaway": "Dos identificadores y la foto en cada sesión, sin excepción, aunque haya apuro y aunque conozcas al paciente.",
+   "links": [
+    "#/estudio/s/radioterapia"
+   ]
+  },
+  {
+   "id": "radioterapia-prostata-cbct",
+   "title": "El CBCT muestra el recto lleno de gas",
+   "cat": "tecnica",
+   "level": 3,
+   "modality": "rt",
+   "image": null,
+   "context": "Sesión 9 de un tratamiento de próstata con VMAT. El paciente está bien alineado con los tatuajes. En el CBCT el hueso coincide con la referencia, pero el recto está muy distendido por gas y empuja la próstata hacia adelante. La vejiga está casi vacía.",
+   "steps": [
+    {
+     "q": "¿Qué decisión tomás?",
+     "options": [
+      "Tratás, porque la coincidencia ósea es lo que cuenta",
+      "Corrés la camilla hasta alinear el recto con la referencia",
+      "No tratás así: lo bajás para que corrija la preparación",
+      "Repetís el CBCT tres veces hasta que el gas se mueva"
+     ],
+     "answer": 2,
+     "explain": "La próstata se mueve con el recto y la vejiga. Con el hueso alineado pero los órganos desplazados, el blanco puede quedar fuera y el recto recibir más dosis."
+    },
+    {
+     "q": "¿Qué le pedís al paciente antes de volver a intentarlo?",
+     "options": [
+      "Que camine rápido diez minutos por el pasillo",
+      "Que tome un café para estimular el intestino",
+      "Que vuelva mañana sin haber tomado líquido",
+      "Que evacue gases y tome el agua del protocolo"
+     ],
+     "answer": 3,
+     "explain": "Recto vacío y vejiga llena, como en la simulación. Después se espera el tiempo indicado y se repite la imagen."
+    },
+    {
+     "q": "El problema se repite tres días seguidos. ¿Qué hacés?",
+     "options": [
+      "Lo informás al médico para ajustar dieta y preparación",
+      "Agrandás por tu cuenta la tolerancia de la imagen",
+      "Dejás de hacer CBCT para no demorar la agenda",
+      "Le indicás un laxante que usan otros pacientes"
+     ],
+     "answer": 0,
+     "explain": "Un problema que se repite necesita una solución de fondo: dieta, indicación médica o revisión del plan. El técnico informa; no cambia tolerancias ni indica medicación."
+    }
+   ],
+   "takeaway": "En pelvis no alcanza con alinear hueso: la preparación de vejiga y recto es parte de la posición.",
+   "links": [
+    "#/estudio/s/radioterapia"
+   ]
   }
  ]
 }

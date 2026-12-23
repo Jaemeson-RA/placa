@@ -1,0 +1,1230 @@
+{
+ "id": "nuclear",
+ "title": "Medicina nuclear y PET-TC",
+ "lead": "Imágenes de emisión: el paciente recibe un radiofármaco y el equipo detecta la radiación que sale de su cuerpo para mostrar cómo funcionan los órganos.",
+ "tabs": [
+  {
+   "id": "bases",
+   "name": "Bases",
+   "type": "cards",
+   "items": [
+    {
+     "title": "En qué se diferencia de la radiología",
+     "body": [
+      "En radiología el equipo emite la radiación y la imagen se forma con lo que atraviesa al paciente: es una imagen de transmisión y muestra sobre todo anatomía. En medicina nuclear la fuente es el propio paciente, que recibió un radiofármaco: es una imagen de emisión y muestra función.",
+      "Un centellograma no dice cómo es un órgano sino qué hace: cuánto capta, cuánto fluye, cuánto elimina. Por eso puede detectar una alteración antes de que cambie la forma."
+     ],
+     "bullets": [
+      "La gammacámara y el PET no emiten radiación: solo detectan.",
+      "La dosis del paciente depende de la actividad administrada y del radiofármaco, no del número de imágenes.",
+      "Menor resolución espacial que la TC o la RM, pero muy alta sensibilidad para procesos funcionales.",
+      "Los equipos híbridos (SPECT-TC, PET-TC) suman la anatomía de la tomografía; esa parte sí agrega dosis por rayos X.",
+      "El paciente sigue emitiendo radiación al salir del servicio: la radioprotección se extiende a su entorno."
+     ]
+    },
+    {
+     "title": "Una especialización aparte",
+     "body": [
+      "En la Argentina la medicina nuclear es un campo con formación y habilitación propias. Trabajar con material radiactivo requiere capacitación específica y permisos individuales otorgados por la autoridad regulatoria nuclear (ARN), además de la licencia de la instalación.",
+      "Esta sección es una introducción para la técnica radióloga: entender qué se hace, por qué las preparaciones son tan estrictas y cómo cuidarse cuando un paciente inyectado llega a rayos, tomografía o internación."
+     ],
+     "bullets": [
+      "Quién fracciona, administra y adquiere lo define la normativa vigente y la organización de cada servicio.",
+      "En PET-TC la parte de tomografía usa los mismos principios que ya conocés de TC.",
+      "Si te interesa el área, consultá los requisitos actuales de formación y de permiso individual."
+     ]
+    },
+    {
+     "title": "Radionúclidos y radiofármacos",
+     "body": [
+      "Un radionúclido es un átomo inestable que emite radiación al desintegrarse. Un radiofármaco es la unión de un radionúclido con una molécula que lo lleva al órgano de interés. La molécula decide adónde va; el radionúclido permite verlo."
+     ],
+     "bullets": [
+      "Tc-99m (tecnecio 99 metaestable): el más usado. Emite gamma de 140 keV, ideal para la gammacámara, con período de 6 horas.",
+      "El mismo Tc-99m unido a distintas moléculas estudia distintos órganos: con difosfonatos va al hueso, con MIBI al miocardio, con MAG3 al riñón, con macroagregados al pulmón.",
+      "Pertecnetato: Tc-99m tal como sale del generador. Lo captan tiroides, glándulas salivales y mucosa gástrica.",
+      "Diagnóstico: emisores gamma puros o de positrones.",
+      "Terapia: emisores beta (I-131, Lu-177) o alfa, que depositan su energía a muy corta distancia dentro del tejido.",
+      "Teragnosis: usar la misma molécula con un radionúclido para ver y con otro para tratar."
+     ]
+    },
+    {
+     "title": "El generador de molibdeno-tecnecio",
+     "body": [
+      "El Tc-99m dura muy poco para transportarlo. Por eso llega al servicio como su padre, el Mo-99, que tiene un período de 66 horas y decae a Tc-99m dentro de una columna blindada: el generador."
+     ],
+     "bullets": [
+      "Elución: se pasa solución fisiológica estéril por la columna y arrastra el Tc-99m como pertecnetato hacia un vial al vacío. Se dice que se ordeña el generador.",
+      "Tras una elución, el Tc-99m vuelve a acumularse; el máximo se alcanza cerca de las 23 a 24 horas.",
+      "Un generador se usa alrededor de una a dos semanas, con actividad cada vez menor.",
+      "Controles del eluido: actividad en el activímetro, pasaje de Mo-99 y pureza, según el programa de calidad.",
+      "Con el eluido se marcan los kits fríos (viales con la molécula liofilizada) para preparar cada radiofármaco."
+     ]
+    },
+    {
+     "title": "Período y actividad",
+     "bullets": [
+      "Actividad: número de desintegraciones por segundo. Unidad del Sistema Internacional: becquerel (Bq), una desintegración por segundo.",
+      "En la práctica se usan megabecquerel (MBq) y gigabecquerel (GBq), y sigue muy presente el curie: 1 mCi equivale a 37 MBq.",
+      "Período de semidesintegración físico: tiempo en que la actividad cae a la mitad. Es fijo para cada radionúclido.",
+      "Período biológico: tiempo en que el organismo elimina la mitad. El período efectivo combina los dos y siempre es menor que cualquiera de ellos.",
+      "Regla práctica: después de 10 períodos queda menos de una milésima de la actividad inicial.",
+      "La actividad se calcula para la hora de la inyección: lo que se mide a las 8 no es lo que hay a las 11.",
+      "Cada dosis se mide en el activímetro antes de administrarla y se registra con hora."
+     ]
+    },
+    {
+     "title": "La gammacámara",
+     "body": [
+      "Es el detector de la medicina nuclear convencional. Convierte los fotones gamma que salen del paciente en una imagen de dónde está el radiofármaco."
+     ],
+     "bullets": [
+      "Colimador: placa de plomo con miles de orificios. Deja pasar solo los fotones que llegan en la dirección correcta. Sin colimador no hay imagen.",
+      "Tipos: de baja energía (Tc-99m), media (Ga-67, In-111) y alta energía (I-131); de orificios paralelos o pinhole para órganos chicos como la tiroides.",
+      "Cristal de centelleo de yoduro de sodio: transforma cada fotón gamma en un destello de luz.",
+      "Tubos fotomultiplicadores: convierten la luz en señal eléctrica y permiten ubicar el destello.",
+      "Analizador de energía: acepta solo los fotones dentro de una ventana alrededor del fotopico (por ejemplo 140 keV más o menos 10 por ciento) y descarta la radiación dispersa.",
+      "El detector va lo más cerca posible del paciente: la resolución empeora con la distancia.",
+      "Controles de calidad diarios: uniformidad y verificación del fotopico."
+     ]
+    },
+    {
+     "title": "Planar, SPECT y SPECT-TC",
+     "bullets": [
+      "Imagen planar estática: una vista fija (anterior, posterior, oblicuas) durante un tiempo o un número de cuentas.",
+      "Rastreo de cuerpo entero: la camilla o los detectores se desplazan y se obtiene una imagen anterior y otra posterior.",
+      "Estudio dinámico: muchas imágenes cortas seguidas para ver cómo llega y cómo se elimina el trazador; de ahí salen las curvas actividad-tiempo.",
+      "Estudio gatillado: sincronizado con el ECG para ver el movimiento del corazón.",
+      "SPECT: los detectores giran alrededor del paciente y se reconstruyen cortes, como en una tomografía. Mejora el contraste y la localización.",
+      "SPECT-TC: agrega una tomografía de baja dosis para corregir la atenuación y ubicar los hallazgos en la anatomía.",
+      "En todos los casos el paciente tiene que quedarse quieto varios minutos: explicarlo y acomodarlo bien es parte de la técnica."
+     ]
+    },
+    {
+     "title": "PET y PET-TC",
+     "body": [
+      "La tomografía por emisión de positrones usa radionúclidos que emiten un positrón. El positrón recorre apenas milímetros, se encuentra con un electrón y ambos se aniquilan: aparecen dos fotones de 511 keV que salen en direcciones opuestas."
+     ],
+     "bullets": [
+      "Detección por coincidencia: el anillo de detectores registra los dos fotones casi al mismo tiempo y traza la línea donde ocurrió la aniquilación. No hace falta colimador.",
+      "Mayor sensibilidad y resolución que el SPECT.",
+      "F-18: período de unos 110 minutos. Se produce en un ciclotrón y se distribuye el mismo día.",
+      "FDG (fluorodesoxiglucosa): análogo de la glucosa. Entra a la célula y queda atrapado; marca el consumo de glucosa.",
+      "La TC del equipo híbrido sirve para corregir la atenuación y para localizar; puede hacerse de baja dosis o diagnóstica con contraste.",
+      "SUV (valor de captación estandarizado): relaciona la actividad medida en una lesión con la actividad inyectada y el peso del paciente. Es un número semicuantitativo que permite comparar estudios.",
+      "Para que el SUV sea confiable hay que registrar bien peso, talla, glucemia, actividad, hora de inyección y actividad residual en la jeringa, y tener los relojes sincronizados."
+     ]
+    },
+    {
+     "title": "Cuarto caliente y activímetro",
+     "bullets": [
+      "Cuarto caliente o radiofarmacia: lugar donde se recibe, guarda, prepara y fracciona el material radiactivo. Acceso restringido y señalizado.",
+      "Se trabaja detrás de un blindaje de plomo con visor plomado (castillo o mampara en L), sobre bandejas con papel absorbente.",
+      "Activímetro o calibrador de dosis: cámara de ionización tipo pozo donde se mide la actividad de cada vial y de cada jeringa antes de inyectar.",
+      "Contenedores plomados para viales, protectores de jeringa de plomo o tungsteno, pinzas largas.",
+      "Depósito de residuos para decaimiento y monitor de contaminación de superficies.",
+      "Sala de inyección y sala de espera caliente: los pacientes inyectados esperan separados del público.",
+      "Baño exclusivo para pacientes inyectados."
+     ]
+    },
+    {
+     "title": "Qué hace el técnico en el servicio",
+     "bullets": [
+      "Verifica identidad, indicación, preparación cumplida y posibilidad de embarazo o lactancia.",
+      "Explica el estudio: tiempos de espera, duración, que no duele y que tiene que quedarse quieto.",
+      "Prepara el equipo: colimador correcto, ventana de energía, protocolo.",
+      "Posiciona, adquiere y controla la calidad de las imágenes antes de que el paciente se vaya.",
+      "Procesa: reconstrucciones, regiones de interés, curvas.",
+      "Aplica radioprotección en cada paso y entrega las indicaciones para después del estudio.",
+      "La preparación y la administración del radiofármaco las hace el personal habilitado para eso según la normativa vigente."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "radiofarmacos",
+   "name": "Radiofármacos",
+   "type": "table",
+   "intro": "Los más usados. Períodos y energías redondeados.",
+   "heads": ["Radionúclido", "Período y emisión", "Uso principal"],
+   "rows": [
+    ["Tc-99m", "6 h; gamma 140 keV", "La mayoría de los centellogramas: hueso, corazón, riñón, pulmón, tiroides"],
+    ["Mo-99", "66 h; padre del Tc-99m", "Generador; no se administra"],
+    ["I-131", "8 días; beta y gamma 364 keV", "Terapia de hipertiroidismo y cáncer de tiroides; captación y rastreos"],
+    ["I-123", "13 h; gamma 159 keV", "Tiroides diagnóstica, MIBG, DaTscan"],
+    ["Ga-67", "78 h; gamma de varias energías", "Infección e inflamación, linfomas (uso en descenso)"],
+    ["Ga-68", "68 min; positrones", "PET con PSMA y con análogos de somatostatina; sale de un generador"],
+    ["Tl-201", "73 h; rayos X de 70 a 80 keV", "Perfusión y viabilidad miocárdica (uso en descenso)"],
+    ["In-111", "2,8 días; gamma 171 y 245 keV", "Leucocitos marcados, octreótido"],
+    ["F-18", "110 min; positrones", "PET con FDG y otros trazadores fluorados"],
+    ["Lu-177", "6,7 días; beta y gamma", "Terapia de tumores neuroendocrinos y de próstata"],
+    ["Ra-223", "11 días; alfa", "Terapia de metástasis óseas de próstata"]
+   ]
+  },
+  {
+   "id": "estudios",
+   "name": "Estudios",
+   "type": "studies",
+   "groups": [
+    {"id": "oseo", "name": "Óseo"},
+    {"id": "cardio", "name": "Cardiología"},
+    {"id": "endocrino", "name": "Endocrino"},
+    {"id": "nefro", "name": "Nefrourología"},
+    {"id": "pulmon", "name": "Pulmón"},
+    {"id": "digestivo", "name": "Digestivo"},
+    {"id": "pet", "name": "Oncología PET"},
+    {"id": "otros", "name": "Otros"}
+   ],
+   "items": [
+    {
+     "id": "mn-centellograma-oseo",
+     "group": "oseo",
+     "name": "Centellograma óseo",
+     "aka": "Gammagrafía ósea, rastreo óseo corporal total, Tc-99m MDP",
+     "purpose": "Muestra la actividad de formación de hueso en todo el esqueleto. Es muy sensible para detectar lesiones antes de que se vean en la radiografía.",
+     "indications": [
+      "Búsqueda de metástasis óseas (mama, próstata, pulmón).",
+      "Fracturas ocultas o por estrés.",
+      "Osteomielitis, aflojamiento o infección de prótesis.",
+      "Enfermedad de Paget, dolor óseo sin causa clara."
+     ],
+     "contra": [
+      "Embarazo: solo con indicación precisa.",
+      "Lactancia: interrupción breve según protocolo."
+     ],
+     "prep": [
+      "No requiere ayuno.",
+      "Buena hidratación antes y después de la inyección.",
+      "Retirar objetos metálicos antes de la imagen: cinturón, monedas, llaves, collares.",
+      "Avisar si hubo fracturas, cirugías o golpes recientes: captan y pueden confundir."
+     ],
+     "materials": [
+      "Tc-99m unido a un difosfonato (MDP o HDP), endovenoso. Actividad habitual en adultos del orden de 740 a 925 MBq (20 a 25 mCi), según protocolo.",
+      "Gammacámara con colimador de baja energía y alta resolución."
+     ],
+     "steps": [
+      "Inyección endovenosa. Se anota hora, actividad y sitio de inyección.",
+      "Espera de 2 a 4 horas para que el trazador se fije al hueso y se lave de las partes blandas. En ese tiempo el paciente toma líquido y orina seguido.",
+      "Justo antes de la imagen el paciente vacía la vejiga, cuidando no manchar la ropa ni la piel con orina.",
+      "Decúbito supino en la camilla, brazos al costado, pies en leve rotación interna y sujetos, cabeza derecha.",
+      "Rastreo de cuerpo entero anterior y posterior, con el detector lo más cerca posible.",
+      "Vistas estáticas adicionales o SPECT-TC de la zona dudosa.",
+      "Revisá las imágenes antes de despedirlo: todo el esqueleto incluido, sin movimiento y sin manchas de orina."
+     ],
+     "images": [
+      "Rastreo corporal total anterior y posterior.",
+      "Estáticas localizadas: laterales de cráneo, oblicuas de tórax, pelvis con vejiga vacía.",
+      "SPECT o SPECT-TC de columna o de la zona de interés."
+     ],
+     "criteria": [
+      "Esqueleto completo, de cráneo a pies, con los brazos dentro del campo.",
+      "Columna recta y simétrica; se distinguen los cuerpos vertebrales y las costillas.",
+      "Riñones apenas visibles y vejiga con poca actividad.",
+      "Sin actividad importante en partes blandas."
+     ],
+     "errors": [
+      "Vejiga llena que tapa el sacro y el pubis: hacelo orinar y repetí la vista de pelvis.",
+      "Mancha de orina en la ropa o la piel: quitá la prenda, lavá la piel y repetí.",
+      "Extravasación en el sitio de inyección: anotalo siempre; puede marcar un ganglio axilar.",
+      "Imagen demasiado temprana: mucho fondo en partes blandas; respetá la espera."
+     ],
+     "aftercare": [
+      "Seguir tomando líquido y orinar seguido durante el resto del día.",
+      "Tirar la cadena dos veces y lavarse bien las manos.",
+      "Por unas horas, evitar el contacto prolongado y cercano con embarazadas y niños pequeños."
+     ],
+     "protection": [
+      "La vejiga es el órgano que más dosis recibe: hidratación y micción frecuente la reducen."
+     ],
+     "tip": "Preguntá de qué lado le inyectaron y si hubo dolor: un punto caliente en el codo o la mano suele ser el sitio de inyección y no una lesión."
+    },
+    {
+     "id": "mn-oseo-tres-fases",
+     "group": "oseo",
+     "name": "Centellograma óseo en tres fases",
+     "aka": "Óseo trifásico",
+     "purpose": "Agrega al estudio óseo dos fases tempranas que muestran el flujo sanguíneo y la inflamación de las partes blandas de una zona.",
+     "indications": [
+      "Sospecha de osteomielitis frente a celulitis.",
+      "Prótesis dolorosa, síndrome de dolor regional complejo, fractura por estrés."
+     ],
+     "prep": [
+      "Igual que el óseo convencional.",
+      "El paciente se posiciona antes de inyectar: la inyección se hace con la zona ya bajo el detector."
+     ],
+     "steps": [
+      "Ubicá la zona de interés bajo la cámara, con el lado sano incluido para comparar.",
+      "Vía endovenosa en un sitio alejado de la zona a estudiar.",
+      "Fase 1, flujo: adquisición dinámica desde el momento de la inyección en bolo, imágenes de 2 a 3 segundos durante un minuto.",
+      "Fase 2, pool sanguíneo o tisular: imagen estática dentro de los primeros 5 a 10 minutos.",
+      "Fase 3, tardía u ósea: a las 2 a 4 horas, con rastreo o vistas localizadas.",
+      "A veces se agrega una cuarta fase a las 24 horas."
+     ],
+     "images": [
+      "Dinámica de flujo, estática de pool, tardías localizadas y de cuerpo entero."
+     ],
+     "errors": [
+      "Empezar a adquirir tarde: se pierde la fase de flujo, que no se puede repetir sin reinyectar.",
+      "Inyectar en el miembro que se estudia: la actividad del sitio de inyección contamina la imagen."
+     ],
+     "tip": "Coordiná con quien inyecta una señal clara de inicio: la adquisición arranca junto con el bolo."
+    },
+    {
+     "id": "mn-perfusion-miocardica",
+     "group": "cardio",
+     "name": "Perfusión miocárdica",
+     "aka": "SPECT cardíaco, cámara gamma con esfuerzo y reposo, Tc-99m MIBI",
+     "purpose": "Compara la llegada de sangre al músculo cardíaco en esfuerzo y en reposo para detectar isquemia o infarto.",
+     "indications": [
+      "Sospecha de enfermedad coronaria, dolor de pecho.",
+      "Evaluación de una estenosis conocida o después de una angioplastia o de un bypass.",
+      "Estratificación de riesgo antes de una cirugía."
+     ],
+     "contra": [
+      "Para el esfuerzo: síndrome coronario agudo inestable, arritmias graves, estenosis aórtica grave sintomática.",
+      "Para dipiridamol o adenosina: asma o broncoespasmo activo, bloqueo auriculoventricular avanzado, hipotensión.",
+      "Embarazo."
+     ],
+     "prep": [
+      "Ayuno de unas 4 horas.",
+      "Sin café, té, mate, chocolate ni gaseosas cola desde 12 a 24 horas antes: la cafeína bloquea el efecto del dipiridamol y la adenosina.",
+      "Suspender ciertos medicamentos (betabloqueantes, nitratos, teofilina) solo si lo indicó el médico.",
+      "Ropa cómoda y calzado para caminar o pedalear.",
+      "Según el servicio, traer una colación con grasa para después de la inyección, que ayuda a limpiar el hígado y la vesícula."
+     ],
+     "materials": [
+      "Tc-99m sestamibi (MIBI) o tetrofosmina. Menos usado: Tl-201.",
+      "Cinta o bicicleta ergométrica, ECG de 12 derivaciones, tensiómetro, carro de paro.",
+      "Gammacámara de uno o dos detectores, con sincronización al ECG."
+     ],
+     "steps": [
+      "Se coloca una vía venosa y los electrodos.",
+      "Esfuerzo: ergometría progresiva controlada por un médico. El radiofármaco se inyecta en el pico de esfuerzo y el paciente sigue uno o dos minutos más.",
+      "Si no puede hacer ejercicio: estrés farmacológico con dipiridamol, adenosina o dobutamina.",
+      "Espera de 30 a 60 minutos antes de la imagen, según el protocolo.",
+      "Adquisición SPECT: decúbito supino, brazo izquierdo o ambos brazos sobre la cabeza, sin moverse durante 15 a 20 minutos, respirando normal.",
+      "Estudio gatillado con ECG para obtener motilidad y fracción de eyección.",
+      "La fase de reposo se hace con otra inyección el mismo día (protocolo de un día) u otro día (protocolo de dos días).",
+      "Antes de retirarlo, mirá las imágenes crudas en modo cine para detectar movimiento o actividad abdominal pegada al corazón."
+     ],
+     "images": [
+      "SPECT de esfuerzo y SPECT de reposo.",
+      "Cortes en eje corto, eje largo vertical y eje largo horizontal.",
+      "Mapa polar y datos del gatillado."
+     ],
+     "criteria": [
+      "Corazón dentro del campo en todas las proyecciones.",
+      "Sin movimiento del paciente en el cine de imágenes crudas.",
+      "Sin actividad hepática o intestinal intensa junto a la pared inferior.",
+      "Misma posición en esfuerzo y en reposo."
+     ],
+     "errors": [
+      "Paciente que tomó café o mate: se avisa al médico antes del estrés farmacológico; suele reprogramarse.",
+      "Movimiento durante la adquisición: simula defectos; se repite.",
+      "Brazos en distinta posición entre las dos fases: cambia la atenuación.",
+      "Actividad intestinal pegada al corazón: esperar, dar líquido o alimento y repetir."
+     ],
+     "aftercare": [
+      "Hidratación.",
+      "Retomar la medicación según indicación médica."
+     ],
+     "protection": [
+      "El paciente está inyectado durante la ergometría: el personal mantiene distancia cuando no necesita estar al lado."
+     ],
+     "tip": "Preguntá por la cafeína con ejemplos concretos: mucha gente no cuenta el mate, el té ni el chocolate."
+    },
+    {
+     "id": "mn-ventriculograma",
+     "group": "cardio",
+     "name": "Ventriculograma radioisotópico",
+     "aka": "MUGA, ventriculografía en equilibrio",
+     "purpose": "Mide la fracción de eyección del ventrículo izquierdo de forma precisa y reproducible, marcando los glóbulos rojos del paciente.",
+     "indications": [
+      "Control de la función cardíaca antes y durante quimioterapia cardiotóxica.",
+      "Insuficiencia cardíaca, cuando la ecografía no es concluyente."
+     ],
+     "contra": [
+      "Arritmias muy irregulares: el gatillado falla."
+     ],
+     "prep": [
+      "No requiere ayuno."
+     ],
+     "materials": [
+      "Glóbulos rojos marcados con Tc-99m (marcación in vivo, in vitro o mixta).",
+      "Gammacámara con sincronización al ECG."
+     ],
+     "steps": [
+      "Marcación de los glóbulos rojos según la técnica del servicio.",
+      "Electrodos con buena señal de onda R.",
+      "Decúbito supino. Vista principal en OAI de unos 45 grados, la que mejor separa los dos ventrículos, con leve inclinación caudal.",
+      "Adquisición gatillada: cada ciclo cardíaco se divide en 16 a 32 intervalos y se suman cientos de latidos.",
+      "Vistas anterior y lateral izquierda complementarias.",
+      "Procesado: regiones de interés en fin de diástole y fin de sístole, y cálculo de la fracción de eyección."
+     ],
+     "images": [
+      "OAI de mejor separación septal, anterior y lateral izquierda."
+     ],
+     "criteria": [
+      "Septum bien definido entre los ventrículos.",
+      "Pocos latidos rechazados."
+     ],
+     "errors": [
+      "Mala separación de los ventrículos: ajustá la oblicuidad antes de adquirir.",
+      "Señal de ECG pobre: reubicá los electrodos."
+     ],
+     "tip": "En los controles sucesivos repetí exactamente la misma técnica: lo que importa es comparar el valor con el anterior."
+    },
+    {
+     "id": "mn-tiroides",
+     "group": "endocrino",
+     "name": "Centellograma y captación de tiroides",
+     "aka": "Gammagrafía tiroidea, curva de captación de yodo",
+     "purpose": "Muestra la forma y la función de la glándula tiroides y mide qué porcentaje del yodo administrado capta.",
+     "indications": [
+      "Hipertiroidismo: diferenciar enfermedad de Graves, nódulo tóxico, bocio multinodular y tiroiditis.",
+      "Nódulo tiroideo con TSH baja.",
+      "Cálculo de la dosis terapéutica de I-131.",
+      "Tejido tiroideo ectópico."
+     ],
+     "contra": [
+      "Embarazo.",
+      "Lactancia: con yodo radiactivo se suspende; con Tc-99m, interrupción breve según protocolo."
+     ],
+     "prep": [
+      "Suspender hormona tiroidea y antitiroideos el tiempo que indique el médico (de días a varias semanas según el fármaco).",
+      "Sin contraste yodado en las semanas previas; avisar si se hizo una tomografía con contraste.",
+      "Avisar si toma amiodarona, que tiene mucho yodo y lo libera durante meses.",
+      "Evitar antisépticos yodados, suplementos con yodo y algas en los días previos.",
+      "Ayuno de unas horas para la cápsula o solución de yodo."
+     ],
+     "materials": [
+      "Centellograma: Tc-99m pertecnetato endovenoso, o I-123 o I-131 por boca.",
+      "Captación: I-131 en actividad muy baja, o I-123, y sonda de captación con un fantoma de cuello.",
+      "Colimador pinhole o de orificios paralelos."
+     ],
+     "steps": [
+      "Con pertecnetato: imagen a los 15 a 20 minutos de la inyección.",
+      "Decúbito supino con el cuello en hiperextensión, almohada bajo los hombros.",
+      "Vista anterior con el detector cerca del cuello; oblicuas si hace falta.",
+      "Marcá con una fuente puntual la horquilla esternal y los nódulos palpables indicados por el médico.",
+      "Captación: el paciente toma el yodo y vuelve para las mediciones, por lo general temprana (2 a 6 horas) y a las 24 horas.",
+      "En cada medición se cuenta el cuello, el muslo como fondo y el estándar en el fantoma, a la misma distancia."
+     ],
+     "images": [
+      "Anterior de cuello, con y sin marcadores; oblicuas anteriores."
+     ],
+     "criteria": [
+      "Ambos lóbulos e istmo dentro del campo.",
+      "Glándulas salivales visibles como referencia en el estudio con pertecnetato.",
+      "Sin movimiento ni deglución durante la adquisición."
+     ],
+     "errors": [
+      "Paciente con contraste yodado reciente: la glándula no capta; se detecta en la anamnesis y se reprograma.",
+      "Actividad en el esófago por saliva: darle agua y repetir.",
+      "Distancia distinta entre el cuello y el estándar: el porcentaje de captación sale mal."
+     ],
+     "aftercare": [
+      "Retomar la medicación según el médico.",
+      "Hidratación."
+     ],
+     "tip": "La pregunta por el yodo es la más importante de la anamnesis: tomografías, amiodarona, vitaminas, antisépticos."
+    },
+    {
+     "id": "mn-paratiroides",
+     "group": "endocrino",
+     "name": "Centellograma de paratiroides",
+     "aka": "MIBI de paratiroides, doble fase",
+     "purpose": "Localiza una glándula paratiroides que funciona de más (adenoma) antes de la cirugía.",
+     "indications": [
+      "Hiperparatiroidismo primario con indicación quirúrgica.",
+      "Hiperparatiroidismo persistente o recurrente después de una cirugía."
+     ],
+     "prep": [
+      "No requiere ayuno.",
+      "Traer ecografía de cuello y laboratorio (calcio, PTH)."
+     ],
+     "materials": [
+      "Tc-99m sestamibi endovenoso.",
+      "Gammacámara con colimador pinhole o paralelo; SPECT-TC si está disponible."
+     ],
+     "steps": [
+      "Inyección endovenosa.",
+      "Imagen temprana a los 10 a 15 minutos: cuello y tórax superior, porque puede haber glándulas ectópicas en el mediastino.",
+      "Imagen tardía a las 2 a 3 horas, en la misma posición.",
+      "El MIBI se lava más rápido de la tiroides que del adenoma: lo que persiste en la tardía es sospechoso.",
+      "SPECT-TC para ubicar el foco en profundidad.",
+      "Alternativa: técnica de sustracción con un segundo trazador tiroideo."
+     ],
+     "images": [
+      "Anterior de cuello y mediastino, temprana y tardía; SPECT-TC."
+     ],
+     "criteria": [
+      "Campo desde las glándulas salivales hasta la base del corazón.",
+      "Misma posición en las dos fases."
+     ],
+     "errors": [
+      "Campo limitado al cuello: se pierde un adenoma mediastinal.",
+      "Paciente que se mueve entre fases: no se pueden comparar."
+     ],
+     "tip": "Usá la misma almohada y la misma extensión del cuello en la temprana y en la tardía."
+    },
+    {
+     "id": "mn-radiorrenograma",
+     "group": "nefro",
+     "name": "Radiorrenograma",
+     "aka": "Renograma isotópico con MAG3 o DTPA, con o sin furosemida",
+     "purpose": "Estudia de forma dinámica cómo cada riñón recibe sangre, concentra el trazador y lo elimina, y calcula la función relativa de cada uno.",
+     "indications": [
+      "Dilatación de la vía urinaria: diferenciar obstrucción de dilatación sin obstrucción.",
+      "Función renal por separado antes de una cirugía.",
+      "Control del riñón trasplantado.",
+      "Hipertensión renovascular (prueba con captopril)."
+     ],
+     "contra": [
+      "Embarazo: solo con indicación precisa."
+     ],
+     "prep": [
+      "Buena hidratación: tomar agua antes del estudio según la indicación (del orden de medio litro en adultos).",
+      "Orinar justo antes de empezar.",
+      "No requiere ayuno.",
+      "En la prueba con captopril, suspensión de ciertos antihipertensivos según el médico."
+     ],
+     "materials": [
+      "Tc-99m MAG3 (secreción tubular, mejor imagen con función reducida) o Tc-99m DTPA (filtrado glomerular).",
+      "Furosemida endovenosa si se evalúa obstrucción.",
+      "Gammacámara con el detector por detrás del paciente."
+     ],
+     "steps": [
+      "Paciente en decúbito supino o sentado con la espalda contra el detector. Riñones y vejiga dentro del campo.",
+      "En el trasplante renal el detector va por delante, sobre la fosa ilíaca.",
+      "Vía endovenosa segura. La adquisición dinámica empieza junto con la inyección en bolo.",
+      "Fase de flujo: imágenes de 1 a 2 segundos durante el primer minuto. Luego imágenes de 10 a 30 segundos hasta completar 20 a 30 minutos.",
+      "Furosemida en el momento que marca el protocolo si la pelvis renal retiene.",
+      "Al final, imagen después de orinar y de estar de pie.",
+      "Procesado: regiones de interés en cada riñón y en el fondo, curvas actividad-tiempo y función relativa."
+     ],
+     "images": [
+      "Serie dinámica posterior, curvas renográficas, imagen posmiccional."
+     ],
+     "criteria": [
+      "Bolo compacto, sin extravasación.",
+      "Paciente inmóvil toda la serie.",
+      "Curvas con sus tres fases: vascular, de concentración y de eliminación."
+     ],
+     "errors": [
+      "Paciente deshidratado: curvas aplanadas que simulan obstrucción.",
+      "Extravasación de la dosis: invalida la cuantificación.",
+      "Vejiga llena: frena el drenaje; por eso orina antes y se toma la imagen posmiccional.",
+      "Movimiento: las regiones de interés quedan fuera del riñón."
+     ],
+     "aftercare": [
+      "Tomar líquido y orinar seguido el resto del día."
+     ],
+     "tip": "Con chicos, la clave es la inmovilización amable y que hayan tomado líquido: explicale a la familia antes de pasar."
+    },
+    {
+     "id": "mn-dmsa",
+     "group": "nefro",
+     "name": "Centellograma renal con DMSA",
+     "aka": "Gammagrafía renal cortical",
+     "purpose": "Muestra la corteza renal funcionante. Sirve para ver cicatrices y medir cuánto aporta cada riñón.",
+     "indications": [
+      "Secuelas de pielonefritis, sobre todo en niños con infecciones urinarias repetidas.",
+      "Función renal relativa.",
+      "Riñón ectópico o en herradura."
+     ],
+     "prep": [
+      "No requiere ayuno. Buena hidratación.",
+      "En niños pequeños, coordinar el horario con el sueño o la alimentación para que se queden quietos."
+     ],
+     "materials": [
+      "Tc-99m DMSA endovenoso, actividad ajustada al peso en pediatría.",
+      "Colimador de alta resolución o pinhole."
+     ],
+     "steps": [
+      "Inyección endovenosa.",
+      "Espera de 2 a 4 horas: el trazador se fija en las células del túbulo proximal.",
+      "Vaciar la vejiga antes de la imagen.",
+      "Decúbito supino con el detector por detrás, o prono.",
+      "Vistas posterior y oblicuas posteriores derecha e izquierda; SPECT si se indica.",
+      "Procesado: regiones de interés y porcentaje de función de cada riñón."
+     ],
+     "images": [
+      "Posterior, oblicua posterior derecha e izquierda."
+     ],
+     "criteria": [
+      "Contorno renal nítido, sin movimiento.",
+      "Muchas cuentas por imagen para ver defectos pequeños."
+     ],
+     "errors": [
+      "Niño que se mueve: imagen borrosa que simula o esconde una cicatriz; inmovilizar y repetir.",
+      "Estudio hecho durante la infección aguda: no distingue lesión aguda de cicatriz; el momento lo indica el médico."
+     ],
+     "tip": "Es un estudio estático y tardío, distinto del renograma: no confundas el turno ni el radiofármaco."
+    },
+    {
+     "id": "mn-vq-pulmonar",
+     "group": "pulmon",
+     "name": "Centellograma pulmonar de ventilación y perfusión",
+     "aka": "V/Q, centellograma V/Q",
+     "purpose": "Compara por dónde entra el aire y por dónde llega la sangre a los pulmones. La embolia pulmonar deja zonas ventiladas pero sin perfusión.",
+     "indications": [
+      "Sospecha de tromboembolismo pulmonar, sobre todo cuando no se puede hacer angiotomografía (alergia al contraste, insuficiencia renal, embarazo).",
+      "Hipertensión pulmonar tromboembólica crónica.",
+      "Cálculo de la función pulmonar por regiones antes de una cirugía."
+     ],
+     "contra": [
+      "Precaución en hipertensión pulmonar grave y en cortocircuito de derecha a izquierda: se reduce el número de partículas."
+     ],
+     "prep": [
+      "No requiere ayuno.",
+      "Radiografía de tórax reciente (del mismo día o del día anterior) para interpretar.",
+      "En embarazo se reduce la actividad y a veces se hace solo la perfusión."
+     ],
+     "materials": [
+      "Perfusión: macroagregados de albúmina marcados con Tc-99m (MAA), endovenosos.",
+      "Ventilación: aerosol ultrafino de carbono marcado (Technegas), aerosol de DTPA o gases, según lo que tenga el servicio.",
+      "Gammacámara; SPECT si está disponible."
+     ],
+     "steps": [
+      "Ventilación: el paciente inhala el aerosol por una boquilla con la nariz tapada. Se le enseña antes cómo respirar.",
+      "Imágenes de ventilación en varias proyecciones.",
+      "Perfusión: agitá suave la jeringa para resuspender las partículas. Se inyecta lento, con el paciente acostado y respirando hondo.",
+      "No se aspira sangre dentro de la jeringa: se forman grumos que dan puntos calientes.",
+      "Imágenes de perfusión en las mismas proyecciones, enseguida.",
+      "Proyecciones habituales: anterior, posterior, laterales y oblicuas posteriores y anteriores."
+     ],
+     "images": [
+      "Ventilación y perfusión en 6 u 8 proyecciones iguales, o SPECT de ambas."
+     ],
+     "criteria": [
+      "Mismas proyecciones y misma posición en las dos fases.",
+      "Pulmones completos dentro del campo.",
+      "Sin puntos calientes de grumos."
+     ],
+     "errors": [
+      "Inyectar con el paciente sentado: las partículas van a las bases por gravedad; se inyecta acostado.",
+      "Grumos por aspirar sangre o no agitar: focos calientes que arruinan la imagen.",
+      "Aerosol depositado en la tráquea y los bronquios grandes: mala técnica de inhalación; se entrena antes."
+     ],
+     "aftercare": [
+      "Sin cuidados especiales. Hidratación."
+     ],
+     "protection": [
+      "La ventilación puede contaminar el aire y las superficies: sala con extracción, boquilla descartable y bolsa para los residuos."
+     ],
+     "tip": "El patrón típico de embolia es la discordancia: defecto en la perfusión con ventilación conservada."
+    },
+    {
+     "id": "mn-vaciamiento-gastrico",
+     "group": "digestivo",
+     "name": "Vaciamiento gástrico",
+     "aka": "Tránsito gástrico isotópico",
+     "purpose": "Mide cuánto tarda el estómago en vaciar una comida marcada. Es el estudio de referencia para la gastroparesia.",
+     "indications": [
+      "Náuseas, vómitos y saciedad precoz, sobre todo en diabéticos.",
+      "Síntomas después de cirugía gástrica.",
+      "Sospecha de vaciamiento acelerado (dumping)."
+     ],
+     "contra": [
+      "Alergia al huevo si se usa la comida estándar: se cambia el alimento.",
+      "Embarazo."
+     ],
+     "prep": [
+      "Ayuno desde la noche anterior (al menos 4 a 6 horas).",
+      "Suspender, si el médico lo autoriza, los medicamentos que cambian la motilidad (procinéticos, opioides, anticolinérgicos) unas 48 horas antes.",
+      "No fumar esa mañana.",
+      "Diabéticos: medir la glucemia antes; una glucemia muy alta enlentece el vaciamiento. La insulina se ajusta con la comida según indicación."
+     ],
+     "materials": [
+      "Comida sólida estandarizada (por lo general huevo cocido con pan y mermelada) marcada con Tc-99m sulfuro coloide u otro coloide.",
+      "Gammacámara de uno o dos detectores."
+     ],
+     "steps": [
+      "El paciente come la comida completa en no más de 10 minutos. Se anota la hora de fin y cuánto comió.",
+      "Imagen inmediata (tiempo cero) de pie o acostado, anterior y posterior, de un minuto.",
+      "Se repite a la hora, a las 2 y a las 4 horas, siempre en la misma posición.",
+      "Entre imágenes espera sentado, sin comer, sin fumar y sin hacer ejercicio.",
+      "Procesado: región de interés en el estómago en cada tiempo, media geométrica de anterior y posterior, corrección por decaimiento y porcentaje de retención."
+     ],
+     "images": [
+      "Anterior y posterior a 0, 1, 2 y 4 horas."
+     ],
+     "criteria": [
+      "Comida ingerida completa.",
+      "Mismos tiempos y misma posición en cada imagen."
+     ],
+     "errors": [
+      "Paciente que vomita parte de la comida: se anota; el estudio puede no ser válido.",
+      "Estudio cortado a las 2 horas: se pierden muchos casos de retención tardía.",
+      "No corregir por decaimiento: a las 4 horas el Tc-99m ya perdió más de un tercio de su actividad."
+     ],
+     "tip": "Avisale al dar el turno que el estudio ocupa toda la mañana: muchos llegan pensando que son veinte minutos."
+    },
+    {
+     "id": "mn-hida",
+     "group": "digestivo",
+     "name": "Centellograma hepatobiliar",
+     "aka": "HIDA, colecentellografía",
+     "purpose": "Sigue el recorrido de la bilis desde el hígado hasta el intestino. Si la vesícula no se llena, el conducto cístico está obstruido.",
+     "indications": [
+      "Sospecha de colecistitis aguda con ecografía dudosa.",
+      "Fuga biliar después de una cirugía.",
+      "Atresia de vías biliares en el lactante.",
+      "Función de la vesícula (fracción de eyección)."
+     ],
+     "prep": [
+      "Ayuno de 4 a 6 horas. Si comió hace poco, la vesícula está contraída y no se llena.",
+      "Un ayuno de más de 24 horas también puede impedir el llenado: se avisa al médico.",
+      "Suspender opioides unas horas antes según indicación: contraen el esfínter de Oddi.",
+      "Preguntar por cirugías biliares previas."
+     ],
+     "materials": [
+      "Tc-99m unido a un derivado del ácido iminodiacético (mebrofenina o similar), endovenoso.",
+      "Según el caso: morfina o un estímulo de contracción vesicular, por indicación médica."
+     ],
+     "steps": [
+      "Decúbito supino con el detector por delante, hígado e intestino dentro del campo.",
+      "Adquisición dinámica desde la inyección, durante 60 minutos.",
+      "Secuencia normal: hígado en los primeros minutos, vía biliar y vesícula antes de los 30 a 60 minutos, intestino después.",
+      "Si la vesícula no aparece a los 60 minutos: imágenes tardías hasta 3 o 4 horas, o administración de morfina por el médico y 30 minutos más.",
+      "Vistas lateral derecha y oblicua para separar vesícula de duodeno.",
+      "Si se busca una fuga, imágenes tardías y en distintas posiciones."
+     ],
+     "images": [
+      "Dinámica anterior de 60 minutos, lateral derecha, tardías si hace falta."
+     ],
+     "criteria": [
+      "Hígado completo y parte del abdomen en el campo.",
+      "Paciente inmóvil."
+     ],
+     "errors": [
+      "Paciente sin ayuno: falso positivo de colecistitis; confirmá la hora de la última comida.",
+      "Confundir el duodeno con la vesícula: se aclara con la vista lateral derecha, donde la vesícula queda adelante."
+     ],
+     "tip": "Anotá la hora exacta de la última comida y de la última dosis de analgésicos opioides: cambian la interpretación."
+    },
+    {
+     "id": "mn-sangrado-digestivo",
+     "group": "digestivo",
+     "name": "Sangrado digestivo y divertículo de Meckel",
+     "aka": "Glóbulos rojos marcados; centellograma con pertecnetato",
+     "purpose": "Detecta y ubica un sangrado digestivo activo, incluso intermitente y de bajo caudal. El estudio de Meckel busca mucosa gástrica fuera de lugar.",
+     "indications": [
+      "Hemorragia digestiva baja sin causa hallada por endoscopía.",
+      "Selección del paciente y del territorio antes de una angiografía.",
+      "Sangrado digestivo en niños: divertículo de Meckel."
+     ],
+     "prep": [
+      "Sangrado: sin preparación; no tiene que haber bario en el intestino.",
+      "Meckel: ayuno de 4 a 6 horas; a veces el médico indica un bloqueante de la secreción ácida antes."
+     ],
+     "materials": [
+      "Sangrado: glóbulos rojos del paciente marcados con Tc-99m.",
+      "Meckel: Tc-99m pertecnetato endovenoso."
+     ],
+     "steps": [
+      "Decúbito supino, detector anterior sobre abdomen y pelvis.",
+      "Fase de flujo y luego adquisición dinámica continua, de 60 a 90 minutos, con imágenes de un minuto o menos.",
+      "Se revisa en modo cine: el foco de sangrado aparece, aumenta y se mueve siguiendo el intestino.",
+      "Si es negativo, se pueden repetir imágenes hasta 24 horas porque los glóbulos siguen marcados.",
+      "Vistas laterales para separar recto de vejiga.",
+      "Meckel: dinámica de 30 a 60 minutos; el foco aparece al mismo tiempo que el estómago y no se mueve."
+     ],
+     "images": [
+      "Dinámica anterior de abdomen, laterales de pelvis, tardías."
+     ],
+     "errors": [
+      "Imágenes estáticas espaciadas en lugar de dinámica: no se puede seguir el movimiento y se ubica mal el origen.",
+      "Tecnecio libre por mala marcación: aparece el estómago y confunde; la tiroides visible lo delata.",
+      "Confundir vejiga o actividad del pene con sangrado rectal: vista lateral y micción."
+     ],
+     "tip": "Si el paciente tiene que ir después a angiografía, avisá el resultado de inmediato: el sangrado es intermitente y la ventana es corta."
+    },
+    {
+     "id": "mn-ganglio-centinela",
+     "group": "otros",
+     "name": "Ganglio centinela",
+     "aka": "Linfocentellografía, linfografía radioisotópica",
+     "purpose": "Marca el primer ganglio que recibe el drenaje linfático de un tumor, para que el cirujano lo encuentre y lo extraiga sin vaciar toda la cadena.",
+     "indications": [
+      "Cáncer de mama.",
+      "Melanoma.",
+      "Otros tumores según el centro: vulva, pene, cabeza y cuello, cuello uterino."
+     ],
+     "contra": [
+      "El embarazo no lo contraindica de forma absoluta; se decide caso por caso con actividad mínima."
+     ],
+     "prep": [
+      "Sin ayuno para el centellograma; el ayuno es por la cirugía.",
+      "Coordinación con quirófano: se inyecta el mismo día o la tarde anterior."
+     ],
+     "materials": [
+      "Coloide marcado con Tc-99m (nanocoloide de albúmina u otro, según disponibilidad), en volumen pequeño.",
+      "Fuente puntual o lápiz para marcar, marcador de piel indeleble.",
+      "Sonda gamma portátil en quirófano."
+     ],
+     "steps": [
+      "Un médico realiza la inyección: intradérmica o subdérmica periareolar, o alrededor del tumor en mama; intradérmica alrededor de la cicatriz en melanoma.",
+      "Masaje suave de la zona para favorecer el drenaje.",
+      "Imágenes dinámicas o estáticas tempranas y a los 30 a 120 minutos, en anterior y lateral u oblicua.",
+      "En mama, brazo en abducción, en la posición que tendrá en la cirugía.",
+      "Se dibuja el contorno corporal con una fuente o con una fuente plana de transmisión, para tener referencias.",
+      "Marcación en la piel del punto que proyecta el ganglio, en la posición quirúrgica.",
+      "SPECT-TC si la localización es difícil."
+     ],
+     "images": [
+      "Anterior y lateral u oblicua con contorno corporal; SPECT-TC opcional."
+     ],
+     "errors": [
+      "El sitio de inyección, muy intenso, tapa un ganglio cercano: cambiar la proyección o cubrir el sitio con plomo.",
+      "Marcar la piel con el brazo en otra posición: la marca no coincide en quirófano.",
+      "Piel contaminada con una gota del trazador: simula un ganglio; limpiar y repetir."
+     ],
+     "aftercare": [
+      "El paciente va a cirugía con las imágenes y la marca."
+     ],
+     "protection": [
+      "La actividad es muy baja: la dosis para el equipo de quirófano y de anatomía patológica es mínima."
+     ],
+     "tip": "Entregá las imágenes rotuladas con lado, proyección y hora: el cirujano las mira en quirófano sin vos al lado."
+    },
+    {
+     "id": "mn-pet-fdg",
+     "group": "pet",
+     "name": "PET-TC con FDG",
+     "aka": "PET con F-18 fluorodesoxiglucosa, PET oncológico",
+     "purpose": "Muestra en todo el cuerpo los tejidos que consumen mucha glucosa. Sirve para estadificar tumores, evaluar la respuesta al tratamiento y buscar recaídas.",
+     "indications": [
+      "Linfomas, cáncer de pulmón, colorrectal, mama, cabeza y cuello, melanoma, esófago y otros.",
+      "Nódulo pulmonar solitario.",
+      "Búsqueda de tumor primario desconocido.",
+      "Fiebre de origen desconocido, vasculitis, infección de prótesis; viabilidad miocárdica; epilepsia y demencias."
+     ],
+     "contra": [
+      "Embarazo: solo con indicación precisa.",
+      "Glucemia por encima del límite del servicio: se reprograma o se consulta.",
+      "Lactancia: se limita el contacto estrecho con el bebé por unas horas, según protocolo."
+     ],
+     "prep": [
+      "Ayuno de al menos 4 a 6 horas. Solo agua, sin azúcar ni saborizantes. Sin chicles ni caramelos.",
+      "Sueros con dextrosa y nutrición parenteral suspendidos en ese lapso, por indicación médica.",
+      "Dieta baja en hidratos de carbono el día anterior, si el servicio lo pide.",
+      "Sin ejercicio intenso en las 24 horas previas: el músculo capta FDG.",
+      "Diabéticos: turno según su esquema. No aplicarse insulina rápida en las 4 horas previas, porque lleva la FDG al músculo. Las indicaciones sobre medicación las da el médico.",
+      "Venir abrigado y evitar el frío antes y durante la espera, para no activar la grasa parda.",
+      "Traer estudios previos y avisar fechas de quimioterapia, radioterapia y cirugías recientes.",
+      "Buena hidratación con agua."
+     ],
+     "materials": [
+      "F-18 FDG endovenosa, con actividad calculada por peso según el equipo (del orden de 2 a 5 MBq por kilo).",
+      "Glucómetro, balanza y tallímetro.",
+      "Sala de captación individual, tranquila y templada.",
+      "PET-TC; contraste oral o endovenoso si se hace TC diagnóstica."
+     ],
+     "steps": [
+      "Verificá identidad, ayuno, medicación y posibilidad de embarazo. Pesá y medí al paciente en el servicio.",
+      "Medí la glucemia capilar. Por lo general se acepta por debajo de 150 a 200 mg/dl según el protocolo.",
+      "Se coloca una vía venosa y se inyecta la FDG, con lavado de solución fisiológica. Se registran actividad, hora exacta, sitio y residuo de la jeringa.",
+      "Fase de captación: unos 60 minutos acostado o reclinado, abrigado, en penumbra, sin hablar, sin leer, sin usar el celular y sin masticar.",
+      "Durante la espera toma agua. Justo antes de la adquisición vacía la vejiga.",
+      "Posición: decúbito supino, brazos sobre la cabeza (al costado si el estudio es de cabeza y cuello).",
+      "Topograma y TC desde la base del cráneo hasta el tercio medio de los muslos, con respiración suave. Cuerpo entero hasta los pies en melanoma y otros casos.",
+      "Adquisición del PET en el mismo rango, sin moverse, de 15 a 25 minutos según el equipo.",
+      "Revisá que no haya movimiento ni desalineación entre PET y TC antes de retirarlo."
+     ],
+     "images": [
+      "TC de baja dosis o diagnóstica.",
+      "PET con y sin corrección de atenuación.",
+      "Imágenes de fusión en los tres planos y proyección de máxima intensidad."
+     ],
+     "criteria": [
+      "Tiempo de captación igual al de estudios anteriores del mismo paciente (alrededor de 60 minutos).",
+      "PET y TC alineados.",
+      "Poca captación en músculos y en grasa parda.",
+      "Vejiga con poca actividad.",
+      "Datos completos para el SUV: peso, talla, glucemia, actividad neta y horas."
+     ],
+     "errors": [
+      "Paciente que comió o tomó algo con azúcar: captación difusa en músculo y corazón; se reprograma.",
+      "Hablar o mascar durante la captación: captación en laringe y músculos de la masticación.",
+      "Frío en la sala de espera: grasa parda en cuello y regiones supraclaviculares.",
+      "Extravasación de la dosis: el SUV queda subestimado; se anota siempre.",
+      "Relojes desincronizados entre el activímetro y el equipo: error de cálculo del SUV."
+     ],
+     "aftercare": [
+      "Tomar abundante líquido y orinar seguido.",
+      "Durante unas 6 a 12 horas, evitar el contacto cercano y prolongado con embarazadas y niños pequeños.",
+      "Puede comer y retomar su medicación al terminar."
+     ],
+     "protection": [
+      "Los fotones de 511 keV atraviesan los delantales plomados comunes: no sirven como protección. Acá protegen la distancia, el tiempo y los blindajes gruesos.",
+      "Dar las explicaciones antes de inyectar, no después.",
+      "El paciente camina solo hasta el equipo siempre que pueda; se lo guía a distancia."
+     ],
+     "tip": "Todo lo que hay que conversar con el paciente se conversa antes de la inyección: después conviene que esté callado, quieto y lejos."
+    },
+    {
+     "id": "mn-pet-otros",
+     "group": "pet",
+     "name": "PET con PSMA y otros trazadores",
+     "aka": "Ga-68 o F-18 PSMA, Ga-68 DOTATATE, F-18 colina, F-DOPA, amiloide",
+     "purpose": "Trazadores de PET que no dependen de la glucosa sino de un receptor o de una vía metabólica propia de cada tumor u órgano.",
+     "indications": [
+      "PSMA: cáncer de próstata, en la estadificación de riesgo alto y cuando sube el PSA después del tratamiento.",
+      "Análogos de somatostatina (DOTATATE, DOTATOC): tumores neuroendocrinos.",
+      "Colina: próstata y paratiroides. F-DOPA: tumores neuroendocrinos y parkinsonismos.",
+      "Trazadores de amiloide: estudio de demencias."
+     ],
+     "prep": [
+      "Por lo general no requieren ayuno ni control de glucemia.",
+      "Buena hidratación.",
+      "Con análogos de somatostatina, el médico coordina el estudio con la medicación de depósito."
+     ],
+     "steps": [
+      "Inyección endovenosa y espera de 45 a 90 minutos según el trazador.",
+      "Vaciado de vejiga antes de la adquisición: muchos de estos trazadores se eliminan por orina y la vejiga llena tapa la pelvis.",
+      "Adquisición PET-TC similar a la de FDG."
+     ],
+     "errors": [
+      "Aplicar la preparación de FDG a todos los PET: cada trazador tiene la suya.",
+      "Vejiga llena en un PET de próstata: esconde la región que más interesa."
+     ],
+     "protection": [
+      "El Ga-68 tiene un período de 68 minutos: los horarios tienen que cumplirse con precisión."
+     ],
+     "tip": "Mirá siempre en la orden qué trazador es: la preparación que le explicás al paciente depende de eso."
+    },
+    {
+     "id": "mn-cerebro",
+     "group": "otros",
+     "name": "SPECT cerebral",
+     "aka": "SPECT de perfusión cerebral, DaTscan",
+     "purpose": "El SPECT de perfusión muestra el flujo sanguíneo regional del cerebro. El DaTscan muestra los transportadores de dopamina en los núcleos de la base.",
+     "indications": [
+      "Perfusión: demencias, foco epiléptico, enfermedad cerebrovascular, apoyo al diagnóstico de muerte encefálica según el protocolo vigente.",
+      "DaTscan: diferenciar enfermedad de Parkinson y otros parkinsonismos del temblor esencial."
+     ],
+     "prep": [
+      "Evitar café, alcohol, tabaco y otros estimulantes ese día.",
+      "DaTscan: bloqueo de la tiroides con yodo estable indicado por el médico, y revisión de fármacos que interfieren."
+     ],
+     "materials": [
+      "Perfusión: Tc-99m HMPAO o Tc-99m ECD.",
+      "DaTscan: I-123 ioflupano.",
+      "Gammacámara de dos o tres detectores con colimador de alta resolución, cabezal."
+     ],
+     "steps": [
+      "Se coloca la vía venosa 10 a 15 minutos antes, con el paciente en una sala tranquila, con luz tenue, sin ruido.",
+      "Inyección en esas mismas condiciones, sin hablarle. El trazador de perfusión se fija en el primer minuto y refleja lo que el cerebro hacía en ese momento.",
+      "Imagen entre 30 y 90 minutos después (perfusión) o a las 3 a 6 horas (DaTscan).",
+      "Cabeza en el cabezal, fijada con banda, detectores con el radio de giro más chico posible.",
+      "SPECT de unos 20 a 30 minutos sin moverse."
+     ],
+     "images": [
+      "SPECT con cortes transversales, coronales y sagitales orientados según la línea orbitomeatal o la línea de las comisuras."
+     ],
+     "errors": [
+      "Inyectar con el paciente hablando o con luz y ruido: aparecen áreas activadas que no son patología.",
+      "Movimiento de la cabeza: imagen borrosa; fijar bien y, si hace falta, sedación indicada por el médico después de la inyección.",
+      "Detectores lejos de la cabeza por los hombros: se pierde resolución."
+     ],
+     "tip": "Lo que define este estudio pasa en el momento de la inyección: prepará el ambiente con tiempo."
+    },
+    {
+     "id": "mn-terapias",
+     "group": "otros",
+     "name": "Terapias con radionúclidos",
+     "aka": "I-131, Lu-177 DOTATATE, Lu-177 PSMA, Ra-223",
+     "purpose": "Usan emisores beta o alfa que se concentran en el tejido enfermo y lo irradian desde adentro. No son estudios de imagen, pero generan pacientes con actividad alta.",
+     "indications": [
+      "I-131: hipertiroidismo y cáncer diferenciado de tiroides después de la cirugía.",
+      "Lu-177 DOTATATE: tumores neuroendocrinos.",
+      "Lu-177 PSMA y Ra-223: cáncer de próstata avanzado."
+     ],
+     "contra": [
+      "Embarazo y lactancia: contraindicación absoluta. Se confirma la ausencia de embarazo antes de administrar.",
+      "Después del I-131 se indica evitar el embarazo durante varios meses, según el médico."
+     ],
+     "prep": [
+      "I-131: dieta baja en yodo y TSH elevada (por suspensión de hormona o por TSH recombinante), según el médico.",
+      "Lu-177: laboratorio previo, protección renal con aminoácidos en el caso de DOTATATE."
+     ],
+     "steps": [
+      "Las realiza personal médico y técnico habilitado, en instalaciones autorizadas.",
+      "Actividades bajas de I-131 se dan de forma ambulatoria con indicaciones escritas.",
+      "Actividades altas requieren internación en una habitación individual blindada con baño propio, hasta que la tasa de dosis baje al nivel que fija la normativa.",
+      "A los pocos días se hace un rastreo de cuerpo entero para ver la distribución."
+     ],
+     "aftercare": [
+      "Indicaciones escritas por algunos días: distancia de otras personas, dormir solo, no compartir utensilios, hidratación.",
+      "Higiene del baño: orinar sentado, tirar la cadena dos veces, lavado de manos.",
+      "Evitar el contacto con embarazadas y niños durante el tiempo indicado."
+     ],
+     "protection": [
+      "Orina, saliva y sudor del paciente tienen actividad: todo lo que toca puede contaminarse.",
+      "Si un paciente en tratamiento necesita una radiografía o una TC urgente, se coordina con el responsable de radioprotección: tiempo mínimo, distancia, guantes y control de contaminación después."
+     ],
+     "tip": "Si llega a rayos un paciente con tratamiento reciente de I-131 o Lu-177, no lo atiendas como a uno más: avisá y pedí instrucciones."
+    }
+   ]
+  },
+  {
+   "id": "preparaciones",
+   "name": "Preparaciones",
+   "type": "table",
+   "intro": "Resumen para dar turnos. Los tiempos varían según el protocolo del servicio.",
+   "heads": ["Estudio", "Preparación", "Espera hasta la imagen"],
+   "rows": [
+    ["Óseo", "Sin ayuno; hidratación; vejiga vacía", "2 a 4 horas"],
+    ["Óseo tres fases", "Igual; se inyecta bajo la cámara", "Inmediata, 5 min y 2 a 4 h"],
+    ["Perfusión miocárdica", "Ayuno 4 h; sin cafeína 12 a 24 h; medicación según médico", "30 a 60 minutos"],
+    ["Ventriculograma", "Sin preparación", "Tras marcar los glóbulos rojos"],
+    ["Tiroides con Tc-99m", "Sin yodo ni contraste previos; medicación según médico", "15 a 20 minutos"],
+    ["Captación de yodo", "Igual; ayuno de unas horas", "2 a 6 h y 24 h"],
+    ["Paratiroides", "Sin preparación", "10 a 15 min y 2 a 3 h"],
+    ["Radiorrenograma", "Hidratación; orinar antes", "Inmediata, dinámica 20 a 30 min"],
+    ["DMSA", "Hidratación", "2 a 4 horas"],
+    ["V/Q pulmonar", "Sin ayuno; Rx de tórax reciente", "Inmediata"],
+    ["Vaciamiento gástrico", "Ayuno nocturno; sin procinéticos ni opioides; glucemia", "0, 1, 2 y 4 horas"],
+    ["HIDA", "Ayuno 4 a 6 h (no más de 24 h); sin opioides", "Inmediata, dinámica 60 min"],
+    ["Sangrado digestivo", "Sin preparación; sin bario", "Inmediata, 60 a 90 min"],
+    ["Meckel", "Ayuno 4 a 6 h", "Inmediata, 30 a 60 min"],
+    ["Ganglio centinela", "La de la cirugía", "Hasta 2 h; marca en piel"],
+    ["PET-TC con FDG", "Ayuno 4 a 6 h; glucemia; sin ejercicio 24 h; abrigo; reposo", "Unos 60 minutos"],
+    ["PET con PSMA", "Sin ayuno; hidratación; vejiga vacía", "45 a 90 minutos"],
+    ["SPECT cerebral", "Sin estimulantes; inyección en ambiente tranquilo", "30 a 90 minutos"],
+    ["DaTscan", "Bloqueo tiroideo; revisar fármacos", "3 a 6 horas"]
+   ]
+  },
+  {
+   "id": "radioproteccion",
+   "name": "Radioprotección",
+   "type": "cards",
+   "items": [
+    {
+     "title": "Fuentes abiertas",
+     "body": [
+      "Un tubo de rayos X es una fuente que se apaga. Un radiofármaco es una fuente abierta: un líquido, un gas o un polvo radiactivo que puede derramarse, salpicar, evaporarse o entrar al cuerpo. Mientras no decaiga, emite.",
+      "Por eso en medicina nuclear hay dos riesgos y no uno: la irradiación externa y la contaminación."
+     ],
+     "bullets": [
+      "En zonas controladas no se come, no se bebe, no se fuma y no se aplica maquillaje.",
+      "Guantes descartables y guardapolvo siempre que se manipula material o pacientes inyectados.",
+      "Superficies lisas, lavables, cubiertas con papel absorbente de base impermeable.",
+      "Todo el material radiactivo se rotula con radionúclido, actividad, fecha y hora."
+     ]
+    },
+    {
+     "title": "Contaminación e irradiación",
+     "bullets": [
+      "Irradiación externa: la radiación llega desde una fuente que está fuera del cuerpo. Termina cuando te alejás o cuando hay un blindaje.",
+      "Contaminación: el material radiactivo está donde no debería. Externa si está sobre la piel, la ropa o una superficie; interna si entró al cuerpo por boca, nariz o una herida.",
+      "Una persona irradiada no queda radiactiva. Una persona o un objeto contaminado sí llevan la fuente con ellos y la pueden esparcir.",
+      "El delantal plomado no protege de la contaminación: protegen los guantes, la ropa de trabajo y la higiene.",
+      "La contaminación se detecta con un monitor de superficies, no con el dosímetro personal."
+     ]
+    },
+    {
+     "title": "Tiempo, distancia y blindaje",
+     "bullets": [
+      "Tiempo: planificá antes de tocar la fuente. Explicaciones, vía venosa y posicionamiento se ensayan o se hacen antes de inyectar.",
+      "Distancia: la tasa de dosis cae con el cuadrado de la distancia. Dos pasos atrás valen más que cualquier delantal. Las pinzas largas alejan los dedos.",
+      "Blindaje: plomo o tungsteno para los emisores gamma. Para Tc-99m (140 keV) alcanza con espesores finos; para 511 keV del PET se necesitan blindajes mucho más gruesos.",
+      "El delantal plomado sirve parcialmente con Tc-99m y casi nada con F-18 o I-131.",
+      "Emisores beta puros: se blindan primero con plástico o acrílico, porque en el plomo generan radiación de frenado."
+     ]
+    },
+    {
+     "title": "Jeringas y viales",
+     "bullets": [
+      "Protector de jeringa de plomo o tungsteno con visor, tanto al fraccionar como al inyectar.",
+      "Viales siempre dentro de su contenedor plomado.",
+      "Las jeringas se transportan en un portajeringas blindado, nunca en la mano ni en el bolsillo.",
+      "No se reencapucha la aguja con la mano: riesgo de pinchazo con sangre y con material radiactivo.",
+      "Las manos son lo que más dosis recibe: dosímetro de anillo, con el detector hacia la palma, en quienes preparan e inyectan.",
+      "Vía venosa probada con solución fisiológica antes de conectar la dosis, para evitar extravasaciones."
+     ]
+    },
+    {
+     "title": "Monitoreo de superficies y de personas",
+     "bullets": [
+      "Con el monitor de contaminación se controlan mesadas, piso, picaportes, teléfonos y equipos al terminar la jornada y después de cualquier incidente.",
+      "Manos, ropa y calzado se monitorean al salir de la zona controlada.",
+      "La prueba de frotis (pasar un papel por la superficie y medirlo) detecta contaminación removible.",
+      "Los resultados se registran.",
+      "Dosímetro personal de cuerpo entero para todos, de anillo para quienes manipulan.",
+      "Quien trabaja con yodo radiactivo en actividades altas tiene controles de tiroides según el programa del servicio."
+     ]
+    },
+    {
+     "title": "Residuos y decaimiento",
+     "body": [
+      "Casi todos los residuos de medicina nuclear diagnóstica tienen período corto. La estrategia es guardarlos blindados hasta que la actividad sea despreciable y recién entonces eliminarlos por la vía que corresponde."
+     ],
+     "bullets": [
+      "Se separan por radionúclido o por período: no se mezcla Tc-99m con I-131.",
+      "Recipientes blindados, con bolsa, rotulados con radionúclido y fecha de cierre.",
+      "Regla práctica: esperar alrededor de 10 períodos. Para Tc-99m son unos 3 días; para I-131, unos 80 días; para F-18, un día.",
+      "Antes de eliminar se mide: tiene que estar a nivel de fondo según los criterios de la normativa vigente.",
+      "Se quitan o tachan los símbolos de material radiactivo antes de pasar el residuo al circuito común o patogénico.",
+      "Agujas y jeringas van a descartadores rígidos que también decaen blindados.",
+      "Los generadores agotados vuelven al proveedor.",
+      "Todo queda registrado."
+     ]
+    },
+    {
+     "title": "El paciente como fuente",
+     "bullets": [
+      "Después de la inyección, el paciente emite radiación durante horas o días según el radiofármaco.",
+      "Espera en la sala caliente, separado del público, de acompañantes embarazadas y de niños.",
+      "Usa el baño destinado a pacientes inyectados.",
+      "Orina, y en menor medida saliva, sudor y materia fecal, contienen actividad: pañales, sondas y bolsas colectoras se manejan con guantes y como residuo radiactivo.",
+      "Se conversa a distancia y se lo asiste de cerca solo el tiempo necesario. Nunca se le niega ayuda por estar inyectado.",
+      "Si después va a otro servicio (rayos, ecografía, laboratorio), conviene coordinar para que ese estudio se haga antes de la inyección o avisar que está inyectado.",
+      "Las muestras de sangre y orina tomadas después de la inyección son levemente radiactivas.",
+      "Un paciente con Tc-99m puede activar detectores de radiación en aeropuertos y fronteras durante algunos días: se le da una constancia si viaja."
+     ]
+    },
+    {
+     "title": "Embarazo y lactancia",
+     "bullets": [
+      "A toda mujer en edad fértil se le pregunta por embarazo y lactancia antes de administrar. Hay carteles en la sala de espera.",
+      "Embarazo confirmado o posible: se avisa al médico. Se evalúa postergar, cambiar de método o reducir la actividad. Las terapias están contraindicadas.",
+      "Lactancia: muchos radiofármacos pasan a la leche. La interrupción depende del radiofármaco.",
+      "Con la mayoría de los compuestos de Tc-99m la interrupción es de unas horas (de 4 a 24 según el compuesto y el protocolo); la leche de ese período se descarta.",
+      "Con F-18 FDG casi no pasa a la leche, pero el bebé recibiría radiación por la cercanía: se indica que otra persona le dé la mamadera durante unas horas.",
+      "Con I-131 la lactancia se suspende de forma definitiva para ese hijo, y se interrumpe semanas antes de la terapia.",
+      "Con Ga-67 la interrupción es de semanas.",
+      "Se puede extraer y guardar leche antes del estudio.",
+      "Trabajadora embarazada: declara el embarazo y se adecua su tarea según la normativa vigente."
+     ]
+    },
+    {
+     "title": "Derrames",
+     "body": [
+      "Un derrame se maneja con calma y con un orden. Lo primero es que no se extienda; la limpieza viene después."
+     ],
+     "bullets": [
+      "1. Avisá a los presentes y al responsable de radioprotección. Que nadie pise la zona.",
+      "2. Guantes dobles y cubrecalzado.",
+      "3. Cubrí el líquido con papel absorbente para que no se extienda.",
+      "4. Delimitá el área y marcá el borde.",
+      "5. Limpiá desde afuera hacia el centro, con papel y solución descontaminante, sin frotar hacia los lados.",
+      "6. Todo el material usado va a una bolsa de residuos radiactivos.",
+      "7. Monitoreá la superficie. Repetí hasta llegar al nivel de fondo o al límite fijado.",
+      "8. Si queda contaminación fija, se cubre, se señaliza y se deja decaer.",
+      "9. Monitoreá manos, ropa y calzado de todos los involucrados.",
+      "10. Registrá el incidente.",
+      "Piel contaminada: lavado con agua tibia y jabón neutro, suave, sin cepillar fuerte ni irritar la piel, y nuevo monitoreo.",
+      "Ropa contaminada: se retira, se embolsa y se deja decaer.",
+      "Vómito u orina de un paciente inyectado se tratan igual que un derrame."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "artefactos",
+   "name": "Artefactos y errores",
+   "type": "artifacts",
+   "items": [
+    {
+     "name": "Extravasación de la dosis",
+     "look": "Foco muy intenso en el sitio de inyección, a veces con ganglios axilares del mismo lado; el resto del estudio con pocas cuentas.",
+     "cause": "Parte del radiofármaco quedó fuera de la vena.",
+     "fix": "Probar la vía con solución fisiológica antes de inyectar. Anotar siempre el sitio. Sacar el brazo del campo o cubrirlo. En PET el SUV pierde validez y hay que dejarlo escrito."
+    },
+    {
+     "name": "Contaminación con orina",
+     "look": "Mancha intensa y de bordes netos sobre pelvis, muslos o manos, que no respeta la anatomía y cambia de lugar entre vistas.",
+     "cause": "Gotas de orina radiactiva en piel, ropa interior, pañal o camilla.",
+     "fix": "Quitar la prenda, lavar la piel y repetir la vista. Una proyección lateral demuestra que está en la superficie."
+    },
+    {
+     "name": "Movimiento del paciente",
+     "look": "Bordes borrosos o dobles en planar; en SPECT, defectos falsos y órganos deformados.",
+     "cause": "Adquisiciones largas, dolor, posición incómoda, falta de explicación.",
+     "fix": "Posición cómoda con apoyos y sujeción, explicar la duración, revisar el cine de imágenes crudas antes de despedirlo y repetir si hace falta."
+    },
+    {
+     "name": "Atenuación mamaria",
+     "look": "Menor actividad aparente en la pared anterior o anterolateral del ventrículo izquierdo en un SPECT cardíaco.",
+     "cause": "El tejido mamario absorbe fotones antes de que lleguen al detector.",
+     "fix": "Misma posición de la mama en esfuerzo y en reposo, estudio gatillado para ver si la pared se mueve bien, corrección de atenuación con TC o adquisición en prono."
+    },
+    {
+     "name": "Atenuación diafragmática",
+     "look": "Menor actividad aparente en la pared inferior del ventrículo izquierdo, más frecuente en varones.",
+     "cause": "El diafragma y el contenido abdominal atenúan los fotones de la cara inferior.",
+     "fix": "Adquisición adicional en decúbito prono, corrección de atenuación y análisis del gatillado."
+    },
+    {
+     "name": "Actividad vecina al órgano",
+     "look": "Hígado, vesícula o intestino muy captantes pegados al corazón, que tapan o deforman la pared inferior.",
+     "cause": "Eliminación hepatobiliar normal del radiofármaco.",
+     "fix": "Esperar más tiempo, dar líquido o una colación con grasa según el protocolo y repetir."
+    },
+    {
+     "name": "Metal en la corrección de atenuación del PET-TC",
+     "look": "Foco de captación aparente junto a una prótesis, un marcapasos, un reservorio o amalgamas, que desaparece o se atenúa en las imágenes sin corrección.",
+     "cause": "El metal produce artefacto en la TC y el equipo sobrecorrige la atenuación en esa zona.",
+     "fix": "Revisar siempre las imágenes sin corrección de atenuación. Usar reducción de artefacto metálico en la TC. Retirar todo metal externo."
+    },
+    {
+     "name": "Desalineación entre PET y TC",
+     "look": "Lesión que aparece desplazada respecto de la anatomía; banda fría curva sobre la cúpula del hígado.",
+     "cause": "La TC se toma en un instante de la respiración y el PET promedia varios minutos; o el paciente se movió entre las dos.",
+     "fix": "Respiración suave o espiración normal durante la TC, pedirle que no se mueva entre adquisiciones, repetir el segmento si hace falta."
+    },
+    {
+     "name": "Grasa parda",
+     "look": "Captación simétrica de FDG en cuello, regiones supraclaviculares, axilas y a los lados de la columna, sobre tejido con densidad de grasa en la TC.",
+     "cause": "El frío o la ansiedad activan la grasa parda, más en jóvenes, mujeres y personas delgadas.",
+     "fix": "Paciente abrigado desde antes de llegar, sala templada, manta durante la captación. La medicación preventiva la decide el médico."
+    },
+    {
+     "name": "Hiperglucemia e insulina",
+     "look": "Poca captación en los tumores y en el cerebro; con insulina reciente, captación difusa e intensa en músculos y corazón.",
+     "cause": "La glucosa alta compite con la FDG; la insulina la lleva al músculo y a la grasa.",
+     "fix": "Controlar la glucemia antes de inyectar, respetar ayuno y horarios de insulina, reprogramar si está por encima del límite del servicio."
+    },
+    {
+     "name": "Captación muscular en el PET",
+     "look": "Músculos del cuello, de la masticación, laringe, antebrazos o piernas con captación lineal y simétrica.",
+     "cause": "Ejercicio en las 24 horas previas; hablar, mascar, usar el celular o estar tenso durante la captación.",
+     "fix": "Reposo real durante la captación, sin hablar ni mascar, y reforzar las indicaciones al dar el turno."
+    },
+    {
+     "name": "Tecnecio libre",
+     "look": "Tiroides, glándulas salivales y estómago visibles en un estudio donde no deberían verse.",
+     "cause": "Marcación deficiente del radiofármaco: queda pertecnetato sin unir.",
+     "fix": "Control de calidad del radiofármaco antes de administrar. Si ya ocurrió, se informa y se evalúa repetir."
+    },
+    {
+     "name": "Objetos que atenúan",
+     "look": "Defecto frío de forma geométrica: hebilla, monedas, medalla, prótesis mamaria, marcapasos.",
+     "cause": "Un objeto denso entre el órgano y el detector absorbe los fotones.",
+     "fix": "Retirar todo lo metálico antes de la imagen y anotar los implantes que no se pueden retirar."
+    },
+    {
+     "name": "Vejiga llena",
+     "look": "Vejiga muy intensa que tapa sacro, pubis y cabezas femorales, con artefacto en estrella en SPECT.",
+     "cause": "El radiofármaco se elimina por orina y el paciente no orinó antes de la imagen.",
+     "fix": "Micción justo antes de adquirir; empezar el rastreo por la pelvis; vistas adicionales posmiccionales."
+    },
+    {
+     "name": "Colimador o ventana de energía equivocados",
+     "look": "Imagen muy borrosa, con poco contraste; con I-131 y colimador de baja energía, artefacto en estrella por penetración de los septos.",
+     "cause": "Colimador que no corresponde a la energía del radionúclido, o ventana centrada en otro fotopico.",
+     "fix": "Verificar colimador y fotopico al cargar el protocolo, sobre todo cuando se cambia de radionúclido en el día."
+    },
+    {
+     "name": "Falla de un fotomultiplicador",
+     "look": "Defecto frío redondeado que aparece siempre en el mismo lugar del detector, en todos los pacientes.",
+     "cause": "Un tubo fotomultiplicador dejó de funcionar o está desajustado.",
+     "fix": "Se detecta en el control diario de uniformidad. No se usa ese detector hasta que el servicio técnico lo repare."
+    }
+   ]
+  }
+ ]
+}

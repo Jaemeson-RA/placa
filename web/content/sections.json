@@ -24,6 +24,21 @@
    "id": "pediatria",
    "title": "Radiología pediátrica",
    "sub": "Inmovilización, técnica y estudios por edad"
+  },
+  {
+   "id": "angiografia",
+   "title": "Angiografía y hemodinamia",
+   "sub": "Sala, sustracción digital, procedimientos y dosis"
+  },
+  {
+   "id": "nuclear",
+   "title": "Medicina nuclear y PET-TC",
+   "sub": "Radiofármacos, gammacámara, SPECT y PET-TC"
+  },
+  {
+   "id": "radioterapia",
+   "title": "Radioterapia: introducción",
+   "sub": "Equipos, simulación, tratamiento y cuidados"
   }
  ]
 }

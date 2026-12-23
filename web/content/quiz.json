@@ -59,6 +59,18 @@
   {
    "id": "pediatria",
    "name": "Pediatría"
+  },
+  {
+   "id": "angiografia",
+   "name": "Angiografía"
+  },
+  {
+   "id": "nuclear",
+   "name": "Medicina nuclear"
+  },
+  {
+   "id": "radioterapia",
+   "name": "Radioterapia"
   }
  ],
  "questions": [
@@ -5199,6 +5211,1056 @@
    ],
    "answer": 3,
    "explain": "El recién nacido pierde calor muy rápido. Se prepara todo antes y se usa un receptor tibio y cubierto."
+  },
+  {
+   "id": "angiografia-001",
+   "topic": "angiografia",
+   "level": 1,
+   "q": "En la angiografía por sustracción digital, ¿qué es la máscara?",
+   "options": [
+    "La imagen tomada antes de que llegue el contraste",
+    "La imagen con el mayor llenado de contraste del vaso",
+    "El filtro en cuña que se coloca dentro del colimador",
+    "La funda estéril que cubre el detector sobre el campo"
+   ],
+   "answer": 0,
+   "explain": "La máscara es la imagen sin contraste que el equipo resta de las siguientes. Así desaparecen hueso y partes blandas y queda solo el vaso."
+  },
+  {
+   "id": "angiografia-002",
+   "topic": "angiografia",
+   "level": 1,
+   "q": "¿Cuál es el orden correcto de la técnica de Seldinger?",
+   "options": [
+    "Guía, aguja de punción, catéter y por último el introductor",
+    "Aguja, guía, retiro de aguja, introductor",
+    "Introductor, aguja, guía y retiro del dilatador al final",
+    "Aguja, introductor, guía, retiro de aguja"
+   ],
+   "answer": 1,
+   "explain": "Se punza con la aguja, se pasa la guía por dentro, se retira la aguja y sobre la guía se coloca el introductor con su dilatador."
+  },
+  {
+   "id": "angiografia-003",
+   "topic": "angiografia",
+   "level": 1,
+   "q": "Un catéter 6 French tiene un diámetro externo de:",
+   "options": [
+    "0,6 milímetros de diámetro",
+    "6 milímetros de diámetro",
+    "2 milímetros",
+    "3 milímetros de diámetro"
+   ],
+   "answer": 2,
+   "explain": "Un French equivale a un tercio de milímetro. Seis French son 2 mm."
+  },
+  {
+   "id": "angiografia-004",
+   "topic": "angiografia",
+   "level": 1,
+   "q": "¿Para qué sirve el road-map?",
+   "options": [
+    "Para medir la dosis acumulada en la piel del paciente",
+    "Para reconstruir un volumen 3D del árbol vascular",
+    "Para corregir el movimiento desplazando la máscara",
+    "Para navegar sobre una imagen fija del vaso"
+   ],
+   "answer": 3,
+   "explain": "El road-map superpone una imagen del vaso con contraste a la fluoroscopía en vivo, y permite avanzar guías y catéteres sin reinyectar."
+  },
+  {
+   "id": "angiografia-005",
+   "topic": "angiografia",
+   "level": 2,
+   "q": "¿Por qué no se usa sustracción digital en la coronariografía?",
+   "options": [
+    "Porque el corazón se mueve todo el tiempo",
+    "Porque las coronarias tienen un calibre demasiado grande",
+    "Porque el contraste yodado no se puede sustraer en el tórax",
+    "Porque el detector plano no admite sustracción a 15 cuadros"
+   ],
+   "answer": 0,
+   "explain": "La sustracción exige que nada se mueva entre la máscara y las imágenes con contraste. El latido lo impide, por eso se usa cine sin sustraer."
+  },
+  {
+   "id": "angiografia-006",
+   "topic": "angiografia",
+   "level": 2,
+   "q": "La ventaja principal del arco biplano en neurorradiología es:",
+   "options": [
+    "Elimina la necesidad de usar la inyectora de contraste",
+    "Dos proyecciones con una sola inyección",
+    "Reduce a la mitad el tiempo total de cada procedimiento",
+    "Permite trabajar sin blindajes en la sala"
+   ],
+   "answer": 1,
+   "explain": "Con dos arcos se adquieren frente y perfil a la vez. Se usa menos contraste y se gana información simultánea."
+  },
+  {
+   "id": "angiografia-007",
+   "topic": "angiografia",
+   "level": 2,
+   "q": "¿Qué proyección muestra mejor el tronco de la coronaria izquierda y su bifurcación (vista de araña)?",
+   "options": [
+    "OAD 30 con angulación craneal de 30 grados",
+    "Lateral izquierda estricta a 90 grados",
+    "OAI con angulación caudal",
+    "AP con angulación craneal de 40 grados"
+   ],
+   "answer": 2,
+   "explain": "La OAI caudal despliega el tronco y la división en descendente anterior y circunfleja. Las craneales muestran la descendente anterior media y distal."
+  },
+  {
+   "id": "angiografia-008",
+   "topic": "angiografia",
+   "level": 2,
+   "q": "¿Qué catéter se usa para una aortografía con inyectora a alto caudal?",
+   "options": [
+    "Judkins derecho, con un único orificio en la punta",
+    "Microcatéter de neuro con su microguía de 0,014",
+    "Catéter guía coronario de 6 French de luz amplia",
+    "Pigtail con orificios laterales"
+   ],
+   "answer": 3,
+   "explain": "El pigtail reparte el contraste por varios orificios laterales. Evita el efecto jet y el latigazo de un catéter de orificio terminal."
+  },
+  {
+   "id": "angiografia-009",
+   "topic": "angiografia",
+   "level": 1,
+   "q": "El acceso preferido hoy para una coronariografía programada es:",
+   "options": [
+    "Arteria radial",
+    "Arteria femoral superficial izquierda",
+    "Arteria carótida común derecha",
+    "Vena yugular interna derecha"
+   ],
+   "answer": 0,
+   "explain": "El acceso radial tiene menos complicaciones hemorrágicas y permite levantarse enseguida. El femoral queda como alternativa."
+  },
+  {
+   "id": "angiografia-010",
+   "topic": "angiografia",
+   "level": 2,
+   "q": "El límite de presión (PSI) que se programa en la inyectora sirve para:",
+   "options": [
+    "Calcular el volumen total de contraste que recibió el paciente",
+    "No superar la presión máxima del catéter",
+    "Sincronizar el disparo de rayos X con la fase arterial",
+    "Mantener el contraste a la temperatura corporal"
+   ],
+   "answer": 1,
+   "explain": "Cada catéter trae impresa su presión máxima. Si se supera puede romperse, por eso el límite se programa por debajo de ese valor."
+  },
+  {
+   "id": "angiografia-011",
+   "topic": "angiografia",
+   "level": 3,
+   "q": "¿En qué territorio NO se puede usar CO2 como medio de contraste?",
+   "options": [
+    "Arterias de los miembros inferiores en un diabético",
+    "Vena cava inferior antes de colocar un filtro",
+    "Arterias cerebrales y coronarias",
+    "Arterias renales con función renal reducida"
+   ],
+   "answer": 2,
+   "explain": "El CO2 se usa solo por debajo del diafragma. En circulación cerebral o coronaria el gas puede provocar isquemia."
+  },
+  {
+   "id": "angiografia-012",
+   "topic": "angiografia",
+   "level": 2,
+   "q": "Para el frente de una arteria vertebral se usa una proyección:",
+   "options": [
+    "Lateral estricta centrada en la silla turca del paciente",
+    "OAI 45 con angulación caudal de 30 grados",
+    "AP sin angulación, con los peñascos sobre las órbitas",
+    "AP con angulación craneal tipo Towne"
+   ],
+   "answer": 3,
+   "explain": "La angulación tipo Towne despliega la basilar, las cerebrales posteriores y las cerebelosas sobre la fosa posterior."
+  },
+  {
+   "id": "angiografia-013",
+   "topic": "angiografia",
+   "level": 2,
+   "q": "El kerma en aire de referencia acumulado sirve sobre todo para estimar:",
+   "options": [
+    "El riesgo de lesión en la piel",
+    "La dosis efectiva anual del personal de la sala",
+    "El volumen de contraste que se inyectó en el estudio",
+    "La calidad de la sustracción digital obtenida"
+   ],
+   "answer": 0,
+   "explain": "Es la dosis acumulada en un punto cercano a la piel del paciente. Se usa como alarma de reacciones cutáneas; el PDA se relaciona más con el riesgo estocástico."
+  },
+  {
+   "id": "angiografia-014",
+   "topic": "angiografia",
+   "level": 2,
+   "q": "El umbral clásico de dosis en piel para un eritema transitorio es de alrededor de:",
+   "options": [
+    "20 mGy en una sola exposición",
+    "2 Gy",
+    "200 mGy acumulados en el año",
+    "20 Gy en una sola exposición"
+   ],
+   "answer": 1,
+   "explain": "A partir de unos 2 Gy en piel puede aparecer eritema transitorio. Por eso los servicios fijan niveles de alerta desde ese orden de dosis."
+  },
+  {
+   "id": "angiografia-015",
+   "topic": "angiografia",
+   "level": 2,
+   "q": "¿Qué efecto tiene usar magnificación electrónica (campo de visión chico) durante todo el procedimiento?",
+   "options": [
+    "Reduce la radiación dispersa que recibe el operador",
+    "No cambia la dosis, solo cambia el tamaño de la imagen",
+    "Aumenta la tasa de dosis en piel",
+    "Mejora la sustracción y permite usar menos contraste"
+   ],
+   "answer": 2,
+   "explain": "Con campos chicos el equipo sube la tasa de dosis para mantener la calidad. Conviene el campo más grande que permita ver bien, con colimación."
+  },
+  {
+   "id": "angiografia-016",
+   "topic": "angiografia",
+   "level": 2,
+   "q": "¿Dónde se coloca la mampara plomada suspendida del techo?",
+   "options": [
+    "Detrás del operador, para cubrirle la espalda",
+    "Debajo de la mesa, junto al tubo de rayos X",
+    "Sobre el detector, para proteger al paciente",
+    "Entre el paciente y la cara del operador"
+   ],
+   "answer": 3,
+   "explain": "La mampara corta la radiación dispersa que sale del paciente hacia la cabeza y el cuello del operador. Los faldones cubren la parte de abajo de la mesa."
+  },
+  {
+   "id": "angiografia-017",
+   "topic": "angiografia",
+   "level": 2,
+   "q": "Cuando se usan dos dosímetros en hemodinamia, se colocan:",
+   "options": [
+    "Uno bajo el delantal y otro fuera, en el cuello",
+    "Los dos bajo el delantal, uno en el tórax y otro en la cintura",
+    "Uno en cada muñeca, por fuera de los guantes estériles",
+    "Uno en el delantal y otro guardado en la sala de comando"
+   ],
+   "answer": 0,
+   "explain": "El de abajo estima la dosis efectiva y el de afuera, a la altura del cuello, la dosis en cristalino y tiroides. No se intercambian."
+  },
+  {
+   "id": "angiografia-018",
+   "topic": "angiografia",
+   "level": 3,
+   "q": "¿Cuál de estos indicadores es el menos útil para estimar la dosis del paciente?",
+   "options": [
+    "El producto dosis-área acumulado del procedimiento",
+    "El tiempo de fluoroscopía",
+    "El kerma en aire de referencia acumulado",
+    "El mapa de dosis en piel que calcula el equipo"
+   ],
+   "answer": 1,
+   "explain": "El tiempo no dice nada de la tasa de dosis, del tamaño del campo ni de las adquisiciones. Se registra, pero no alcanza."
+  },
+  {
+   "id": "angiografia-019",
+   "topic": "angiografia",
+   "level": 1,
+   "q": "Después de retirar un introductor femoral con compresión manual, el paciente tiene que:",
+   "options": [
+    "Caminar enseguida para activar la circulación de la pierna",
+    "Sentarse con la cadera flexionada durante seis horas",
+    "Reposar con la pierna extendida",
+    "Mantener la pierna elevada y la rodilla flexionada"
+   ],
+   "answer": 2,
+   "explain": "El reposo en cama de 4 a 6 horas con la pierna extendida evita que el coágulo se desprenda. Flexionar la cadera favorece el sangrado."
+  },
+  {
+   "id": "angiografia-020",
+   "topic": "angiografia",
+   "level": 3,
+   "q": "Tras una punción femoral, el paciente tiene dolor lumbar, hipotensión y palidez, sin sangrado visible en la ingle. Hay que pensar en:",
+   "options": [
+    "Una reacción alérgica tardía al contraste yodado",
+    "Una oclusión asintomática de la arteria radial",
+    "Un pseudoaneurisma de la arteria femoral",
+    "Un hematoma retroperitoneal"
+   ],
+   "answer": 3,
+   "explain": "Una punción alta puede sangrar hacia el retroperitoneo sin que se vea nada en la piel. Es una urgencia y se avisa de inmediato."
+  },
+  {
+   "id": "angiografia-021",
+   "topic": "angiografia",
+   "level": 2,
+   "q": "En una arteriografía de miembros inferiores, la serie de las piernas sale sin contraste en los vasos. Lo más probable es que:",
+   "options": [
+    "Faltó retardo de rayos X",
+    "El caudal de la inyectora fue demasiado alto",
+    "La máscara se tomó con una apnea demasiado larga",
+    "El campo de visión elegido fue demasiado grande"
+   ],
+   "answer": 0,
+   "explain": "El contraste tarda en llegar a distal, y más si hay oclusiones. Se aumenta el retardo de rayos X o se prolonga la serie."
+  },
+  {
+   "id": "angiografia-022",
+   "topic": "angiografia",
+   "level": 2,
+   "q": "Una serie abdominal con sustracción muestra manchas claras y oscuras que cambian de forma. La causa habitual es:",
+   "options": [
+    "Un límite de presión demasiado bajo en la inyectora",
+    "La peristalsis con gas intestinal",
+    "El uso de un catéter pigtail en lugar de uno recto",
+    "Una calibración incorrecta de la medición del vaso"
+   ],
+   "answer": 1,
+   "explain": "El gas se mueve entre la máscara y las imágenes siguientes. El médico puede indicar un antiespasmódico y conviene revisar las imágenes sin sustraer."
+  },
+  {
+   "id": "angiografia-023",
+   "topic": "angiografia",
+   "level": 2,
+   "q": "¿Para qué sirve el pixel shift?",
+   "options": [
+    "Para aumentar la cadencia de cuadros en la fase arterial",
+    "Para guardar la última imagen de fluoroscopía sin adquirir",
+    "Para corregir un movimiento leve en DSA",
+    "Para reducir el tamaño del campo sin colimar"
+   ],
+   "answer": 2,
+   "explain": "Desplaza la máscara unos píxeles para que vuelva a coincidir con la imagen con contraste. Sirve para movimientos pequeños y rígidos."
+  },
+  {
+   "id": "angiografia-024",
+   "topic": "angiografia",
+   "level": 3,
+   "q": "Antes de una angiografía rotacional 3D, el paso de seguridad indispensable es:",
+   "options": [
+    "Retirar la mampara plomada y los faldones de la mesa",
+    "Bajar la mesa hasta acercar el tubo al paciente",
+    "Cambiar el catéter por un pigtail de mayor calibre",
+    "Hacer una prueba de giro sin colisión"
+   ],
+   "answer": 3,
+   "explain": "El arco gira rápido alrededor del paciente. Se prueba antes el recorrido para que no golpee soportes, tubuladuras, la mesa ni al paciente."
+  },
+  {
+   "id": "angiografia-025",
+   "topic": "angiografia",
+   "level": 2,
+   "q": "En un código de ACV para trombectomía mecánica, la prioridad de la técnica es:",
+   "options": [
+    "Tener la sala lista antes de que llegue",
+    "Completar la anamnesis detallada con todos los antecedentes",
+    "Rasurar ambas ingles y marcar los pulsos distales",
+    "Esperar el resultado completo del laboratorio de rutina"
+   ],
+   "answer": 0,
+   "explain": "El resultado depende del tiempo hasta la reperfusión. Equipo encendido, protocolo cargado, inyectora purgada y material preparado antes del ingreso."
+  },
+  {
+   "id": "angiografia-026",
+   "topic": "angiografia",
+   "level": 2,
+   "q": "El filtro de vena cava inferior se libera habitualmente:",
+   "options": [
+    "En la aurícula derecha, sobre la válvula tricúspide",
+    "Por debajo de las venas renales",
+    "En la vena ilíaca común del lado de la trombosis",
+    "Por encima de las venas suprahepáticas"
+   ],
+   "answer": 1,
+   "explain": "Se ubica en la cava infrarrenal para atrapar trombos de las piernas sin comprometer el drenaje renal. Por eso la cavografía marca las venas renales."
+  },
+  {
+   "id": "angiografia-027",
+   "topic": "angiografia",
+   "level": 3,
+   "q": "En un drenaje biliar o una nefrostomía con sistema infectado, el contraste se inyecta:",
+   "options": [
+    "Con la inyectora, a alto caudal y con presión elevada",
+    "Concentrado y en abundancia para ver cálculos chicos",
+    "En poco volumen y diluido",
+    "Solo al final, cuando el catéter ya quedó fijado"
+   ],
+   "answer": 2,
+   "explain": "Distender un sistema infectado puede pasar bacterias a la sangre y causar sepsis. El contraste diluido además no tapa los cálculos."
+  },
+  {
+   "id": "angiografia-028",
+   "topic": "angiografia",
+   "level": 1,
+   "q": "Un paciente toma metformina y va a recibir contraste intraarterial. ¿Qué hace la técnica?",
+   "options": [
+    "Le indica suspenderla por una semana completa",
+    "Le duplica la hidratación oral y sigue con el estudio",
+    "No hace nada, porque no tiene relación con el contraste",
+    "Informa al médico antes del estudio"
+   ],
+   "answer": 3,
+   "explain": "La conducta depende de la función renal y del protocolo, y la decide el médico. A la técnica le corresponde detectarlo y avisar."
+  },
+  {
+   "id": "angiografia-029",
+   "topic": "angiografia",
+   "level": 2,
+   "q": "¿Cuál de estas medidas reduce la dosis del paciente y del operador al mismo tiempo?",
+   "options": [
+    "Bajar la cadencia de pulsos",
+    "Alejar el detector del paciente para ganar espacio",
+    "Bajar la mesa para acercar el tubo a la espalda",
+    "Usar una OAI muy angulada durante todo el procedimiento"
+   ],
+   "answer": 0,
+   "explain": "Menos pulsos por segundo es menos radiación para todos. Alejar el detector, acercar el tubo o angular en exceso aumentan la dosis."
+  },
+  {
+   "id": "angiografia-030",
+   "topic": "angiografia",
+   "level": 3,
+   "q": "La recomendación internacional actual para el límite ocupacional de dosis en cristalino es:",
+   "options": [
+    "150 mSv por año, sin promediar entre años",
+    "20 mSv por año promediado en 5 años",
+    "500 mSv por año, igual que para la piel",
+    "1 mSv por año, igual que para el público"
+   ],
+   "answer": 1,
+   "explain": "La ICRP bajó la recomendación de 150 a 20 mSv por año promediado en cinco años, sin superar 50 en un año. Lo exigible es lo que fija la normativa vigente."
+  },
+  {
+   "id": "nuclear-001",
+   "topic": "nuclear",
+   "level": 1,
+   "q": "¿Cuál es la diferencia de base entre un centellograma y una radiografía?",
+   "options": [
+    "En el centellograma la radiación sale del paciente",
+    "En el centellograma no se usa radiación ionizante alguna",
+    "En la radiografía la imagen muestra función y no anatomía",
+    "En la radiografía el paciente queda emitiendo unas horas"
+   ],
+   "answer": 0,
+   "explain": "La medicina nuclear es imagen de emisión: el paciente recibe el radiofármaco y el equipo solo detecta. La radiografía es imagen de transmisión."
+  },
+  {
+   "id": "nuclear-002",
+   "topic": "nuclear",
+   "level": 1,
+   "q": "El período de semidesintegración físico del Tc-99m es de alrededor de:",
+   "options": [
+    "110 minutos, igual que el flúor 18 del PET",
+    "6 horas",
+    "66 horas, igual que el molibdeno del generador",
+    "8 días"
+   ],
+   "answer": 1,
+   "explain": "El Tc-99m tiene un período de 6 horas y emite gamma de 140 keV. El Mo-99 tiene 66 horas, el F-18 unos 110 minutos y el I-131 unos 8 días."
+  },
+  {
+   "id": "nuclear-003",
+   "topic": "nuclear",
+   "level": 1,
+   "q": "¿A cuántos megabecquerel equivale 1 milicurie?",
+   "options": [
+    "3,7 megabecquerel por cada milicurie",
+    "100 megabecquerel por cada milicurie",
+    "37 MBq",
+    "370 megabecquerel por cada milicurie"
+   ],
+   "answer": 2,
+   "explain": "1 mCi son 37 MBq. Una dosis de 20 mCi equivale a 740 MBq."
+  },
+  {
+   "id": "nuclear-004",
+   "topic": "nuclear",
+   "level": 2,
+   "q": "¿Qué función cumple el colimador de la gammacámara?",
+   "options": [
+    "Transforma cada fotón gamma en un destello de luz",
+    "Convierte la luz del cristal en una señal eléctrica",
+    "Mide la actividad de la jeringa antes de inyectarla",
+    "Deja pasar solo los fotones con la dirección correcta"
+   ],
+   "answer": 3,
+   "explain": "El colimador es una placa de plomo con orificios que selecciona la dirección de los fotones. El cristal centellea y los fotomultiplicadores convierten la luz."
+  },
+  {
+   "id": "nuclear-005",
+   "topic": "nuclear",
+   "level": 2,
+   "q": "En el PET, ¿qué detecta el anillo de detectores?",
+   "options": [
+    "Dos fotones de 511 keV en coincidencia",
+    "Un fotón gamma de 140 keV a través de un colimador",
+    "Los positrones que salen directamente del paciente",
+    "Partículas beta que atraviesan toda la camilla"
+   ],
+   "answer": 0,
+   "explain": "El positrón se aniquila con un electrón y salen dos fotones de 511 keV en sentidos opuestos. El equipo los registra en coincidencia, sin colimador."
+  },
+  {
+   "id": "nuclear-006",
+   "topic": "nuclear",
+   "level": 2,
+   "q": "¿Qué se obtiene al eluir un generador de molibdeno-tecnecio?",
+   "options": [
+    "Molibdeno 99 disuelto en solución fisiológica estéril",
+    "Tc-99m como pertecnetato",
+    "Un radiofármaco ya marcado y listo para estudiar hueso",
+    "Flúor 18 producido dentro de la columna blindada"
+   ],
+   "answer": 1,
+   "explain": "La solución fisiológica arrastra el Tc-99m en forma de pertecnetato. Con ese eluido se marcan después los distintos kits."
+  },
+  {
+   "id": "nuclear-007",
+   "topic": "nuclear",
+   "level": 1,
+   "q": "¿Con qué instrumento se mide la actividad de una jeringa antes de administrarla?",
+   "options": [
+    "Con el dosímetro personal de anillo del operador",
+    "Con el monitor portátil de contaminación superficial",
+    "Con el activímetro",
+    "Con la sonda de captación tiroidea y su fantoma"
+   ],
+   "answer": 2,
+   "explain": "El activímetro o calibrador de dosis es una cámara de ionización tipo pozo. Cada dosis se mide y se registra con su hora."
+  },
+  {
+   "id": "nuclear-008",
+   "topic": "nuclear",
+   "level": 1,
+   "q": "En un centellograma óseo con Tc-99m MDP, las imágenes tardías se adquieren:",
+   "options": [
+    "Durante el primer minuto después de la inyección",
+    "A los 15 a 20 minutos de la inyección",
+    "Al día siguiente, a las 24 horas de la inyección",
+    "Entre 2 y 4 horas después"
+   ],
+   "answer": 3,
+   "explain": "El difosfonato necesita ese tiempo para fijarse al hueso y lavarse de las partes blandas. Mientras tanto el paciente se hidrata y orina."
+  },
+  {
+   "id": "nuclear-009",
+   "topic": "nuclear",
+   "level": 2,
+   "q": "¿Por qué se le pide al paciente que orine justo antes del rastreo óseo?",
+   "options": [
+    "Porque la vejiga llena tapa la pelvis",
+    "Porque así el trazador se fija más rápido al hueso",
+    "Porque la orina atenúa los fotones de la columna lumbar",
+    "Porque disminuye el riesgo de reacción alérgica tardía"
+   ],
+   "answer": 0,
+   "explain": "El trazador se elimina por orina. La vejiga llena esconde sacro y pubis, y además vaciarla reduce la dosis en la pared vesical."
+  },
+  {
+   "id": "nuclear-010",
+   "topic": "nuclear",
+   "level": 2,
+   "q": "Antes de una perfusión miocárdica con dipiridamol, el paciente no debe consumir:",
+   "options": [
+    "Agua sin gas durante las dos horas previas al estudio",
+    "Café, té, mate ni chocolate",
+    "Alimentos con grasa durante la semana anterior",
+    "Sal ni alimentos con sodio desde el día anterior"
+   ],
+   "answer": 1,
+   "explain": "La cafeína y otras xantinas bloquean el efecto vasodilatador del dipiridamol y la adenosina. El estudio puede dar un falso negativo."
+  },
+  {
+   "id": "nuclear-011",
+   "topic": "nuclear",
+   "level": 2,
+   "q": "En la perfusión miocárdica con ejercicio, el radiofármaco se inyecta:",
+   "options": [
+    "Antes de empezar a caminar, con el paciente en reposo",
+    "Diez minutos después de terminar la ergometría",
+    "En el pico del esfuerzo",
+    "Apenas aparece el primer cambio en la frecuencia"
+   ],
+   "answer": 2,
+   "explain": "Se inyecta en el máximo esfuerzo y el paciente sigue uno o dos minutos más, para que el trazador se distribuya según el flujo de ese momento."
+  },
+  {
+   "id": "nuclear-012",
+   "topic": "nuclear",
+   "level": 3,
+   "q": "Un SPECT cardíaco muestra menor actividad en la pared inferior de un varón, con motilidad normal en el gatillado. Lo más probable es:",
+   "options": [
+    "Una contaminación de la piel del tórax con orina",
+    "Una extravasación de la dosis en el pliegue del codo",
+    "Un fotomultiplicador con falla en uno de los detectores",
+    "Una atenuación por el diafragma"
+   ],
+   "answer": 3,
+   "explain": "El diafragma atenúa la cara inferior. Que la pared se mueva y engrose bien apoya el artefacto; una adquisición en prono ayuda a confirmarlo."
+  },
+  {
+   "id": "nuclear-013",
+   "topic": "nuclear",
+   "level": 2,
+   "q": "Un paciente viene para un centellograma de tiroides y cuenta que hace diez días le hicieron una TC con contraste. ¿Qué hacés?",
+   "options": [
+    "Avisás al médico antes de administrar nada",
+    "Le das más agua y seguís con el estudio normalmente",
+    "Duplicás el tiempo de adquisición de la imagen",
+    "Le hacés el estudio con un colimador de alta energía"
+   ],
+   "answer": 0,
+   "explain": "El yodo del contraste satura la glándula durante semanas y la captación sale falsamente baja. Por lo general se reprograma."
+  },
+  {
+   "id": "nuclear-014",
+   "topic": "nuclear",
+   "level": 2,
+   "q": "En el centellograma de paratiroides con MIBI en doble fase, el adenoma se reconoce porque:",
+   "options": [
+    "Aparece solamente en la fase de flujo del primer minuto",
+    "Retiene el trazador en la imagen tardía",
+    "No capta nada, ni en la temprana ni en la tardía",
+    "Se lava antes que la tiroides en la imagen tardía"
+   ],
+   "answer": 1,
+   "explain": "La tiroides lava el MIBI más rápido que el adenoma. Lo que persiste a las 2 o 3 horas es sospechoso."
+  },
+  {
+   "id": "nuclear-015",
+   "topic": "nuclear",
+   "level": 2,
+   "q": "¿Qué diferencia al DMSA del radiorrenograma con MAG3?",
+   "options": [
+    "El DMSA es dinámico y se adquiere desde la inyección",
+    "El DMSA no usa tecnecio sino yodo 131 por boca",
+    "El DMSA es estático y muestra la corteza renal",
+    "El DMSA se hace con furosemida para ver el drenaje"
+   ],
+   "answer": 2,
+   "explain": "El DMSA se fija a la corteza y se adquiere a las 2 a 4 horas: sirve para cicatrices y función relativa. El MAG3 es dinámico y estudia excreción y drenaje."
+  },
+  {
+   "id": "nuclear-016",
+   "topic": "nuclear",
+   "level": 2,
+   "q": "Al inyectar macroagregados de albúmina para la perfusión pulmonar, el paciente tiene que estar:",
+   "options": [
+    "Sentado y en apnea después de una espiración forzada",
+    "De pie, con los brazos elevados sobre la cabeza",
+    "En decúbito prono, con una almohada bajo el abdomen",
+    "Acostado boca arriba y respirando hondo"
+   ],
+   "answer": 3,
+   "explain": "Acostado, las partículas se reparten de forma más pareja entre vértices y bases. Sentado, la gravedad las lleva a las bases."
+  },
+  {
+   "id": "nuclear-017",
+   "topic": "nuclear",
+   "level": 3,
+   "q": "El patrón típico de tromboembolismo pulmonar en un estudio V/Q es:",
+   "options": [
+    "Defecto de perfusión con ventilación normal",
+    "Defecto de ventilación con perfusión normal en esa zona",
+    "Defectos iguales y coincidentes en las dos fases",
+    "Captación aumentada en ambas bases pulmonares"
+   ],
+   "answer": 0,
+   "explain": "El émbolo tapa la arteria pero el aire sigue entrando: hay discordancia. Los defectos coincidentes sugieren enfermedad del parénquima o de la vía aérea."
+  },
+  {
+   "id": "nuclear-018",
+   "topic": "nuclear",
+   "level": 2,
+   "q": "En un HIDA, la vesícula no se ve a los 60 minutos en un paciente que desayunó hace una hora. Lo más probable es:",
+   "options": [
+    "Una fuga biliar hacia la cavidad abdominal",
+    "Un falso positivo por falta de ayuno",
+    "Una obstrucción completa del colédoco distal",
+    "Un error en la ventana de energía del equipo"
+   ],
+   "answer": 1,
+   "explain": "Después de comer la vesícula está contraída y no se llena. Por eso se exige ayuno de 4 a 6 horas y se pregunta la hora de la última comida."
+  },
+  {
+   "id": "nuclear-019",
+   "topic": "nuclear",
+   "level": 1,
+   "q": "Para un PET-TC con FDG, el paciente tiene que llegar con:",
+   "options": [
+    "Un desayuno liviano con frutas y jugo natural",
+    "La vejiga llena y sin haber tomado agua",
+    "Ayuno de 4 a 6 horas, solo con agua",
+    "Una hora de caminata rápida antes del turno"
+   ],
+   "answer": 2,
+   "explain": "El ayuno baja la insulina y la glucosa, que compiten con la FDG. Se permite agua sola. El ejercicio previo está desaconsejado."
+  },
+  {
+   "id": "nuclear-020",
+   "topic": "nuclear",
+   "level": 2,
+   "q": "Durante los 60 minutos de captación de la FDG, el paciente debe:",
+   "options": [
+    "Caminar por el pasillo para distribuir bien el trazador",
+    "Leer o usar el celular para no ponerse ansioso",
+    "Conversar con su acompañante en la sala de espera",
+    "Estar en reposo, abrigado y sin hablar"
+   ],
+   "answer": 3,
+   "explain": "Cualquier actividad muscular capta FDG: hablar marca la laringe, mascar los maseteros. El frío activa la grasa parda."
+  },
+  {
+   "id": "nuclear-021",
+   "topic": "nuclear",
+   "level": 3,
+   "q": "En un PET-TC aparece un foco de captación junto a una prótesis de cadera. Para saber si es un artefacto se revisan:",
+   "options": [
+    "Las imágenes sin corrección de atenuación",
+    "Las imágenes de TC con ventana de pulmón solamente",
+    "Los valores de glucemia medidos antes de inyectar",
+    "Los registros de temperatura de la sala de captación"
+   ],
+   "answer": 0,
+   "explain": "El metal altera la TC y el equipo sobrecorrige. Si el foco no está en las imágenes sin corrección, es un artefacto."
+  },
+  {
+   "id": "nuclear-022",
+   "topic": "nuclear",
+   "level": 2,
+   "q": "¿Por qué el delantal plomado común no sirve como protección frente a un paciente de PET?",
+   "options": [
+    "Porque el flúor 18 solo emite partículas alfa de alta energía",
+    "Porque los fotones de 511 keV lo atraviesan",
+    "Porque el paciente de PET no emite radiación al exterior",
+    "Porque el plomo se vuelve radiactivo con los positrones"
+   ],
+   "answer": 1,
+   "explain": "El delantal está pensado para rayos X de baja energía. A 511 keV atenúa muy poco: protegen la distancia, el tiempo y los blindajes gruesos."
+  },
+  {
+   "id": "nuclear-023",
+   "topic": "nuclear",
+   "level": 2,
+   "q": "Se derrama una jeringa con Tc-99m sobre la mesada. Lo primero es:",
+   "options": [
+    "Lavar la mesada con abundante agua corriente",
+    "Salir del servicio y volver cuando haya decaído",
+    "Avisar y cubrir con papel absorbente",
+    "Pasar el monitor por toda la sala de espera"
+   ],
+   "answer": 2,
+   "explain": "Primero se avisa y se evita que se extienda. Después se limpia de afuera hacia adentro, se monitorea y se registra."
+  },
+  {
+   "id": "nuclear-024",
+   "topic": "nuclear",
+   "level": 2,
+   "q": "¿Cuál es la conducta con la lactancia cuando una paciente recibe I-131?",
+   "options": [
+    "Puede seguir amamantando sin ninguna interrupción",
+    "Se interrumpe solamente durante unas cuatro horas",
+    "Se descarta la leche de las primeras 24 horas",
+    "Se suspende de forma definitiva para ese hijo"
+   ],
+   "answer": 3,
+   "explain": "El I-131 pasa a la leche en cantidad y tiene un período de 8 días. Dañaría la tiroides del bebé, por eso la suspensión es definitiva."
+  },
+  {
+   "id": "nuclear-025",
+   "topic": "nuclear",
+   "level": 1,
+   "q": "¿Qué diferencia hay entre irradiación y contaminación?",
+   "options": [
+    "En la contaminación el material está sobre o dentro de uno",
+    "La irradiación solo ocurre con las fuentes abiertas líquidas",
+    "La contaminación se evita usando un delantal plomado",
+    "La irradiación deja a la persona emitiendo por varios días"
+   ],
+   "answer": 0,
+   "explain": "Irradiarse es recibir radiación de una fuente externa y termina al alejarse. Contaminarse es llevar el material radiactivo en la piel, la ropa o adentro del cuerpo."
+  },
+  {
+   "id": "radioterapia-001",
+   "topic": "radioterapia",
+   "level": 1,
+   "q": "La radioterapia que se indica después de una cirugía para tratar enfermedad microscópica residual se llama:",
+   "options": [
+    "Adyuvante",
+    "Neoadyuvante, porque se da antes del acto quirúrgico",
+    "Paliativa, porque solo busca aliviar los síntomas",
+    "Profiláctica de todo el cuerpo"
+   ],
+   "answer": 0,
+   "explain": "Adyuvante es la que sigue a la cirugía. Neoadyuvante es la que se da antes para reducir el tumor."
+  },
+  {
+   "id": "radioterapia-002",
+   "topic": "radioterapia",
+   "level": 1,
+   "q": "¿En qué unidad se expresa la dosis absorbida que se prescribe en radioterapia?",
+   "options": [
+    "Sievert (Sv), con sus factores de ponderación",
+    "Gray (Gy)",
+    "Becquerel (Bq), por la actividad de la fuente",
+    "Kilovoltio pico (kVp)"
+   ],
+   "answer": 1,
+   "explain": "El gray es energía absorbida por kilogramo de tejido. El sievert se usa en radioprotección y el becquerel mide actividad."
+  },
+  {
+   "id": "radioterapia-003",
+   "topic": "radioterapia",
+   "level": 2,
+   "q": "¿Cuáles son las 4 R clásicas del fraccionamiento?",
+   "options": [
+    "Registro, revisión, reproducibilidad y radioprotección",
+    "Rotación, reposo, recuperación y radiosensibilidad",
+    "Reparación, redistribución, repoblación y reoxigenación",
+    "Reducción, resección, reconstrucción y rehabilitación"
+   ],
+   "answer": 2,
+   "explain": "Son los procesos biológicos que ocurren entre fracciones y que explican por qué dividir la dosis favorece al tejido sano."
+  },
+  {
+   "id": "radioterapia-004",
+   "topic": "radioterapia",
+   "level": 2,
+   "q": "¿Para qué se usan los haces de electrones del acelerador lineal?",
+   "options": [
+    "Para tumores profundos de la pelvis y del abdomen",
+    "Para obtener la tomografía de haz cónico de verificación",
+    "Para la radiocirugía de lesiones cerebrales pequeñas",
+    "Para lesiones superficiales"
+   ],
+   "answer": 3,
+   "explain": "Los electrones depositan la dosis en los primeros centímetros y caen rápido. Para la profundidad se usan fotones de megavoltaje."
+  },
+  {
+   "id": "radioterapia-005",
+   "topic": "radioterapia",
+   "level": 2,
+   "q": "¿Qué función tiene el colimador multiláminas (MLC)?",
+   "options": [
+    "Dar al haz la forma del volumen a tratar",
+    "Medir la dosis que recibe la piel del paciente",
+    "Sostener la cabeza del paciente durante la sesión",
+    "Producir los rayos X a partir de los electrones"
+   ],
+   "answer": 0,
+   "explain": "Las láminas de tungsteno se mueven de forma independiente para conformar el campo y, en IMRT y VMAT, modular la intensidad."
+  },
+  {
+   "id": "radioterapia-006",
+   "topic": "radioterapia",
+   "level": 2,
+   "q": "En la planificación, el PTV es:",
+   "options": [
+    "El tumor visible o palpable, sin ningún margen agregado",
+    "El CTV más un margen por incertidumbres de posición",
+    "El conjunto de los órganos sanos que hay que proteger",
+    "El volumen de piel marcado con los tres tatuajes"
+   ],
+   "answer": 1,
+   "explain": "El PTV agrega al CTV un margen geométrico por errores de posicionamiento y movimiento. El GTV es el tumor visible."
+  },
+  {
+   "id": "radioterapia-007",
+   "topic": "radioterapia",
+   "level": 3,
+   "q": "¿Qué diferencia a la IGRT de la IMRT?",
+   "options": [
+    "La IGRT usa electrones y la IMRT usa solo fotones",
+    "La IGRT se hace con cobalto y la IMRT con acelerador",
+    "La IGRT verifica la posición con imágenes en la sala",
+    "La IGRT entrega toda la dosis en una única sesión"
+   ],
+   "answer": 2,
+   "explain": "IGRT es guía por imágenes antes o durante la sesión. IMRT es una forma de entregar la dosis modulando la intensidad. Se usan juntas."
+  },
+  {
+   "id": "radioterapia-008",
+   "topic": "radioterapia",
+   "level": 1,
+   "q": "La TC de simulación se hace sobre un tablero:",
+   "options": [
+    "Curvo y acolchado, para que el paciente esté cómodo",
+    "Inclinado 15 grados con la cabeza más baja",
+    "De cualquier tipo, porque después se corrige en el plan",
+    "Plano, igual al del equipo de tratamiento"
+   ],
+   "answer": 3,
+   "explain": "La posición de la simulación tiene que ser idéntica a la del tratamiento. Un tablero curvo cambia la forma de la columna y de los tejidos."
+  },
+  {
+   "id": "radioterapia-009",
+   "topic": "radioterapia",
+   "level": 1,
+   "q": "¿Para qué sirven los tatuajes o marcas que se hacen en la simulación?",
+   "options": [
+    "Para alinear al paciente con los láseres cada día",
+    "Para indicar el borde exacto del tumor sobre la piel",
+    "Para medir la dosis que recibe la piel en cada sesión",
+    "Para señalar por dónde no puede pasar el haz"
+   ],
+   "answer": 0,
+   "explain": "Son puntos de referencia que se hacen coincidir con los láseres de la sala. No marcan el tumor."
+  },
+  {
+   "id": "radioterapia-010",
+   "topic": "radioterapia",
+   "level": 2,
+   "q": "El belly board se usa para:",
+   "options": [
+    "Elevar los brazos sobre la cabeza en tratamientos de mama",
+    "Alejar el intestino delgado de la pelvis, en prono",
+    "Fijar la cabeza y los hombros con una malla moldeada",
+    "Limitar la respiración con compresión del abdomen"
+   ],
+   "answer": 1,
+   "explain": "El paciente se acuesta boca abajo y el abdomen cae en el hueco del tablero. El intestino delgado sale del campo pélvico."
+  },
+  {
+   "id": "radioterapia-011",
+   "topic": "radioterapia",
+   "level": 2,
+   "q": "En un tratamiento de próstata se pide vejiga llena para:",
+   "options": [
+    "Que la próstata se vea mejor en la imagen portal",
+    "Que el paciente esté más quieto durante la sesión",
+    "Alejar intestino y parte de la vejiga del campo",
+    "Reducir el volumen total de la glándula prostática"
+   ],
+   "answer": 2,
+   "explain": "La vejiga llena desplaza el intestino delgado hacia arriba y saca parte de su propia pared de la zona de dosis alta. Tiene que repetirse igual cada día."
+  },
+  {
+   "id": "radioterapia-012",
+   "topic": "radioterapia",
+   "level": 2,
+   "q": "¿Qué imagen de verificación permite ver tejidos blandos como la vejiga y el recto antes de la sesión?",
+   "options": [
+    "La imagen portal con el haz de megavoltaje",
+    "El par de radiografías ortogonales de kilovoltaje",
+    "La fotografía de posicionamiento de la ficha",
+    "La tomografía de haz cónico (CBCT)"
+   ],
+   "answer": 3,
+   "explain": "El CBCT es una tomografía hecha en la sala de tratamiento. Las radiografías planas muestran sobre todo hueso."
+  },
+  {
+   "id": "radioterapia-013",
+   "topic": "radioterapia",
+   "level": 1,
+   "q": "Un paciente que recibe radioterapia externa pregunta si puede abrazar a su nieta. ¿Qué le respondés?",
+   "options": [
+    "Que sí, porque no queda radiactivo",
+    "Que espere dos horas después de cada sesión",
+    "Que no, hasta terminar todo el tratamiento",
+    "Que sí, pero solo con un delantal plomado"
+   ],
+   "answer": 0,
+   "explain": "La radiación externa actúa mientras el haz está encendido. El paciente no emite nada al salir del búnker."
+  },
+  {
+   "id": "radioterapia-014",
+   "topic": "radioterapia",
+   "level": 2,
+   "q": "Durante la irradiación ves por la cámara que el paciente levanta la mano. ¿Qué hacés?",
+   "options": [
+    "Esperás a que termine el campo y después entrás",
+    "Interrumpís el haz y entrás a ver qué necesita",
+    "Le pedís por el intercomunicador que aguante",
+    "Abrís la puerta sin tocar la consola de comando"
+   ],
+   "answer": 1,
+   "explain": "La señal acordada significa que necesita ayuda. Se corta el haz desde la consola, se entra, y después se completa lo que falta verificando la posición."
+  },
+  {
+   "id": "radioterapia-015",
+   "topic": "radioterapia",
+   "level": 2,
+   "q": "¿Qué cuidado de la piel se le explica a un paciente en tratamiento?",
+   "options": [
+    "Tomar sol sobre la zona para que la piel se fortalezca",
+    "Frotar con una toalla áspera para sacar la piel seca",
+    "Agua tibia, jabón neutro y secar sin frotar",
+    "Aplicar perfume o alcohol para mantenerla desinfectada"
+   ],
+   "answer": 2,
+   "explain": "La piel irradiada es frágil. Se lava suave, se seca a toques, se evita el sol, el roce y los productos irritantes, y no se borran las marcas."
+  },
+  {
+   "id": "radioterapia-016",
+   "topic": "radioterapia",
+   "level": 2,
+   "q": "¿Qué es un enclavamiento de puerta en un búnker?",
+   "options": [
+    "Una traba mecánica que impide al paciente salir solo",
+    "Un blindaje de plomo adicional contra los neutrones",
+    "Una alarma sonora que avisa el final de cada campo",
+    "Un sistema que corta el haz si la puerta se abre"
+   ],
+   "answer": 3,
+   "explain": "Con la puerta abierta el equipo no dispara, y si se abre durante la irradiación el haz se interrumpe. No se anula nunca."
+  },
+  {
+   "id": "radioterapia-017",
+   "topic": "radioterapia",
+   "level": 3,
+   "q": "Un paciente que va a tratarse el tórax tiene un cardiodesfibrilador implantado. ¿Qué corresponde?",
+   "options": [
+    "Avisar para que se planifique y se controle el dispositivo",
+    "Tratar normalmente, porque la radiación no lo afecta",
+    "Cubrir el dispositivo con un delantal plomado común",
+    "Suspender la radioterapia de forma definitiva"
+   ],
+   "answer": 0,
+   "explain": "La radiación puede alterar o dañar estos dispositivos. Se planifica para dejarlo fuera del haz, se estima la dosis y cardiología lo controla."
+  },
+  {
+   "id": "radioterapia-018",
+   "topic": "radioterapia",
+   "level": 3,
+   "q": "Al alinear a un paciente, los tatuajes coinciden con los láseres pero la imagen de verificación muestra la pelvis girada. La causa más probable es:",
+   "options": [
+    "Una falla en la calibración del panel de imagen",
+    "Que la piel se desplazó sobre un cuerpo rotado",
+    "Que el plan se hizo sobre otra tomografía",
+    "Un error en el número de unidades monitor"
+   ],
+   "answer": 1,
+   "explain": "La piel es móvil y puede llevarse al láser sin que el esqueleto esté derecho. Hay que reposicionar el cuerpo entero, no correr la camilla."
+  },
+  {
+   "id": "radioterapia-019",
+   "topic": "radioterapia",
+   "level": 2,
+   "q": "En braquiterapia de alta tasa (HDR) con iridio 192, después de la sesión la paciente:",
+   "options": [
+    "Debe quedar internada y aislada durante tres días",
+    "Emite radiación por unos 74 días, hasta que decaiga",
+    "No queda radiactiva, porque la fuente se retira",
+    "Tiene que juntar su orina en un recipiente blindado"
+   ],
+   "answer": 2,
+   "explain": "La fuente vuelve al equipo al terminar. Distinto es el implante permanente de semillas, donde las fuentes quedan en el paciente."
+  },
+  {
+   "id": "radioterapia-020",
+   "topic": "radioterapia",
+   "level": 2,
+   "q": "Antes de cerrar la puerta del búnker para irradiar, el técnico que sale último tiene que:",
+   "options": [
+    "Apagar los láseres y las cámaras de la sala",
+    "Dejar el delantal plomado sobre el paciente",
+    "Retirar la llave de habilitación de la consola",
+    "Comprobar que solo quede el paciente adentro"
+   ],
+   "answer": 3,
+   "explain": "Es la regla de la última persona. Acompañantes, estudiantes o personal de limpieza pueden quedar en el laberinto o detrás del equipo."
   }
  ]
 }
