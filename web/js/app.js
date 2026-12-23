@@ -2,7 +2,7 @@ import { esc, ic, $, $$, norm, S, save, streak, data, images, imgSync, figure, b
 import { openViewer } from './viewer.js';
 import { mountAtlas } from './atlasview.js';
 import { slicesList, slicesView } from './slices.js';
-import { practiceHub, caseView, quizView, examView } from './practice.js';
+import { practiceHub, caseView, quizView, examView, qualityHub, qualityQuiz } from './practice.js';
 import { toolsHub, toolView } from './tools.js';
 
 const view = $('#view'), top = $('#top'), nav = $('#nav');
@@ -335,19 +335,20 @@ async function glosario() {
 // ===================== MÁS
 async function creditos() {
   setTop('Créditos', true);
-  const im = Object.values(await images());
+  const im = Object.values(await images()).filter(i => !i.qc);
   const vols = (await data('../vol/index'))?.volumes || [];
   page(`${head('Más', 'Créditos y licencias')}
     <section class="sec"><div class="card"><h3 class="h-md">Modelo anatómico 3D</h3><p class="small muted" style="margin-top:6px">BodyParts3D, © The Database Center for Life Science, bajo licencia CC Atribución-CompartirIgual 2.1 Japón. Las mallas fueron simplificadas y agrupadas por capas para esta aplicación; la versión derivada se comparte bajo la misma licencia.</p><p class="small muted" style="margin-top:8px">Capa de ligamentos y articulaciones: Z-Anatomy (Gauthier Kervyn y colaboradores, a partir de BodyParts3D), bajo licencia CC Atribución-CompartirIgual 4.0. Las mallas fueron alineadas con el modelo y simplificadas; la versión derivada se comparte bajo la misma licencia. <a href="https://github.com/Z-Anatomy/Models-of-human-anatomy" target="_blank" rel="noopener">Fuente</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener">Licencia</a></p><p class="small muted" style="margin-top:6px">Órganos femeninos (modelo «Mujer»): HuBMAP CCF 3D Reference Object Library, Visible Human Female (Human Reference Atlas, HuBMAP Consortium), bajo licencia CC Atribución 4.0. Las mallas fueron alineadas con el modelo base y simplificadas; su ubicación es aproximada. <a href="https://github.com/hubmapconsortium/ccf-3d-reference-object-library" target="_blank" rel="noopener">Fuente</a> · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="noopener">Licencia</a></p><p class="small" style="margin-top:6px"><a href="https://creativecommons.org/licenses/by-sa/2.1/jp/deed.es" target="_blank" rel="noopener">Ver la licencia</a></p></div></section>
     ${vols.length ? `<section class="sec"><div class="sec-h"><h3 class="h-md">Estudios del visor de cortes (${vols.length})</h3></div><div class="rows">${vols.map(v => `<a class="row" href="${esc(v.source)}" target="_blank" rel="noopener"><span class="rt"><b>${esc(v.title)}</b><span>${esc(v.credit || '')} · ${esc(v.license || '')}</span><span>${esc(v.citation || '')}</span></span></a>`).join('')}</div><p class="tiny muted" style="margin-top:8px">Estudios anonimizados y reducidos para el teléfono. Sirven para estudiar anatomía y ventanas, no para diagnóstico.</p></section>` : ''}
     <section class="sec"><div class="sec-h"><h3 class="h-md">Imágenes (${im.length})</h3><span class="tiny muted">Wikimedia Commons</span></div><div class="rows">${im.map(i => `<a class="row" href="${esc(i.source)}" target="_blank" rel="noopener"><img class="thumb" src="${esc(i.file)}" alt="" loading="lazy"><span class="rt"><b>${esc(i.title || i.id)}</b><span>${esc(i.author || '')} · ${esc(i.license || '')}</span></span></a>`).join('')}</div></section>
+    <section class="sec"><p class="small muted">Las radiografías con defectos del control de calidad se generaron para Placa a partir de las radiografías normales de esta lista: el defecto técnico está simulado digitalmente, con fines didácticos.</p></section>
     <section class="sec"><p class="small muted">Tipografía Inter (SIL OFL). Íconos Lucide (ISC). Motor 3D three.js (MIT).</p></section>`);
 }
 async function galeria(mod = 'todas') {
   setTop('Imágenes', true);
   const im = Object.values(await images());
   const mods = { todas: 'Todas', rx: 'Rx', tc: 'TC', rm: 'RM', mamo: 'Mamografía', eco: 'Ecografía', fluoro: 'Fluoroscopía' };
-  const l = im.filter(i => i.modality !== 'equipo' && (mod === 'todas' || i.modality === mod));
+  const l = im.filter(i => i.modality !== 'equipo' && !i.qc && (mod === 'todas' || i.modality === mod));
   page(`${head('Más', 'Banco de imágenes', 'Tocá una imagen para ampliarla, invertirla o ajustar brillo y contraste.')}<div style="margin-top:12px">${chips(Object.entries(mods), mod)}</div>
     <div class="grid c2">${l.map(i => `<button class="figure" data-view="${esc(i.id)}"><img src="${esc(i.file)}" alt="${esc(i.finding)}" loading="lazy" style="aspect-ratio:1;object-fit:cover"><span style="position:absolute;left:0;right:0;bottom:0;padding:18px 8px 7px;background:linear-gradient(transparent,#000d);color:#fff;font-size:11.5px;text-align:left;line-height:1.3">${esc((i.finding || '').slice(0, 70))}</span></button>`).join('')}</div>`);
   view.onclick = e => { const c = e.target.closest('[data-chip]'); if (c) galeria(c.dataset.chip); };
@@ -400,6 +401,7 @@ async function route() {
     else if (b === 'examen') { await examView({ setTop, page, head }); }
     else if (b === 'caso') { await caseView(c, { setTop, page }); }
     else if (b === 'quiz') { await quizView(c, { setTop, page }); }
+    else if (b === 'calidad') { c === 'quiz' ? await qualityQuiz({ setTop, page }) : await qualityHub({ setTop, page, head }); }
     else if (b === '3d') { setTop('Quiz 3D', true); await mountAtlas(view, { mode: 'quiz' }); }
   }
   else if (a === 'mas') {

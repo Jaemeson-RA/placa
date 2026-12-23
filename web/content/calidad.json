@@ -1,0 +1,370 @@
+{
+ "defects": [
+  {
+   "id": "ruido",
+   "name": "Subexposición: imagen con ruido",
+   "what": "Llegaron pocos fotones al detector. La imagen queda granulada (moteado cuántico) y se pierde el detalle fino y el contraste en las zonas densas. El procesado no lo recupera.",
+   "fix": "Se repite con más mAs (o más kV si la región es gruesa). Revisá el índice de exposición, la cámara del exposímetro elegida y que el centrado sea correcto."
+  },
+  {
+   "id": "quemada",
+   "name": "Sobreexposición: zonas saturadas",
+   "what": "Llegó tanta radiación que el detector se saturó en las partes finas: quedan negras y sin información, y la ventana no las recupera. En digital la sobreexposición leve no se nota en la imagen, solo en el índice de exposición y en la dosis.",
+   "fix": "Se repite bajando el mAs. Ajustá la técnica al espesor real de la región y controlá el índice de exposición en cada placa."
+  },
+  {
+   "id": "movimiento",
+   "name": "Borrosidad por movimiento",
+   "what": "Los bordes del hueso y la trama se ven dobles o desdibujados en toda la imagen. El paciente se movió o respiró durante la exposición.",
+   "fix": "Se repite con el menor tiempo de exposición posible (más mA, menos tiempo), buena inmovilización e instrucciones claras. Ensayá la apnea antes de disparar."
+  },
+  {
+   "id": "corte",
+   "name": "Anatomía cortada",
+   "what": "Falta parte de la región que la proyección debe incluir. Lo que no está en la imagen no se puede informar.",
+   "fix": "Se repite corrigiendo el centrado y la colimación. Colimar ajustado es correcto; cortar anatomía de interés no."
+  },
+  {
+   "id": "artefacto",
+   "name": "Artefacto por un objeto externo",
+   "what": "Un objeto denso del paciente quedó dentro del campo y se superpone a la anatomía. Puede tapar o simular una lesión.",
+   "fix": "Se repite después de retirar el objeto. Antes de posicionar, preguntá y mirá: collares, aros, anillos, relojes, cierres, monedas, broches y trenzas."
+  },
+  {
+   "id": "doble",
+   "name": "Doble exposición",
+   "what": "Hay dos imágenes superpuestas en el mismo receptor. Pasa con chasis de radiografía computada que se exponen dos veces sin leerse entre una y otra.",
+   "fix": "Se repite con un chasis borrado. Ordená los chasis usados y los limpios en lugares distintos y leé cada uno apenas lo exponés."
+  },
+  {
+   "id": "grilla",
+   "name": "Corte de grilla",
+   "what": "Un lado de la imagen pierde densidad y contraste de forma progresiva. La grilla absorbió parte del haz primario porque el tubo estaba descentrado, angulado contra las láminas o fuera de la distancia focal.",
+   "fix": "Se repite alineando el rayo central con el centro de la grilla, sin angular en contra de las láminas y a la distancia que indica la grilla."
+  }
+ ],
+ "items": [
+  {
+   "id": "rx-torax-pa-normal",
+   "part": "Tórax PA",
+   "ok": true,
+   "text": "Entran los vértices y los dos senos costofrénicos, no hay objetos superpuestos, los bordes del corazón y del diafragma son nítidos y la trama vascular se sigue hasta la periferia."
+  },
+  {
+   "id": "rx-torax-lat-normal",
+   "part": "Tórax lateral",
+   "ok": true,
+   "text": "Entra todo el tórax, desde los vértices hasta los senos costofrénicos posteriores, con el esternón y la columna en el campo, bordes nítidos y sin objetos superpuestos."
+  },
+  {
+   "id": "rx-mano-pa-normal",
+   "part": "Mano PA",
+   "ok": true,
+   "text": "Entra toda la mano, desde la punta de los dedos hasta el radio y el cúbito distales, con los dedos separados, el trabeculado óseo visible y sin anillos ni reloj."
+  },
+  {
+   "id": "rx-muneca-pa-normal",
+   "part": "Muñeca PA",
+   "ok": true,
+   "text": "Se ven los huesos del carpo, los metacarpianos proximales y el radio y el cúbito distales, con trabeculado nítido y partes blandas visibles."
+  },
+  {
+   "id": "rx-muneca-lat-normal",
+   "part": "Muñeca lateral",
+   "ok": true,
+   "text": "El radio y el cúbito se superponen, el carpo queda alineado con ellos y el trabeculado se ve nítido."
+  },
+  {
+   "id": "rx-codo-ap-normal",
+   "part": "Codo AP",
+   "ok": true,
+   "text": "La articulación queda en el centro, con húmero distal y antebrazo proximal incluidos, bordes nítidos y exposición pareja."
+  },
+  {
+   "id": "rx-codo-lat-normal",
+   "part": "Codo lateral",
+   "ok": true,
+   "text": "El codo está flexionado a 90°, con la articulación en el centro, bordes óseos nítidos y partes blandas visibles."
+  },
+  {
+   "id": "rx-hombro-ap-normal",
+   "part": "Hombro AP",
+   "ok": true,
+   "text": "Entran la cabeza humeral, la glenoides, el acromion y la clavícula lateral, con trabeculado visible y sin borrosidad."
+  },
+  {
+   "id": "rx-rodilla-ap-normal",
+   "part": "Rodilla AP",
+   "ok": true,
+   "text": "La interlínea articular queda en el centro y abierta, con fémur distal y tibia proximal incluidos y trabeculado nítido."
+  },
+  {
+   "id": "rx-rodilla-lat-normal",
+   "part": "Rodilla lateral",
+   "ok": true,
+   "text": "La articulación queda en el centro, con la rótula de perfil, bordes nítidos y partes blandas visibles."
+  },
+  {
+   "id": "rx-tobillo-ap-normal",
+   "part": "Tobillo AP",
+   "ok": true,
+   "text": "Entran los dos maléolos y el astrágalo, con la articulación en el centro y el trabeculado bien definido."
+  },
+  {
+   "id": "rx-tobillo-lat-normal",
+   "part": "Tobillo lateral",
+   "ok": true,
+   "text": "Entran la tibia y el peroné distales, el astrágalo y el calcáneo, con bordes nítidos."
+  },
+  {
+   "id": "rx-pie-normal",
+   "part": "Pie dorsoplantar",
+   "ok": true,
+   "text": "Entra todo el pie, desde los dedos hasta el tarso, y los dedos conservan detalle sin verse quemados."
+  },
+  {
+   "id": "rx-pelvis-ap-normal",
+   "part": "Pelvis AP",
+   "ok": true,
+   "text": "Entran las dos crestas ilíacas, las dos caderas y los fémures proximales, sin cierres, botones ni objetos en los bolsillos."
+  },
+  {
+   "id": "rx-cervical-lat-normal",
+   "part": "Columna cervical lateral",
+   "ok": true,
+   "text": "Se ven las siete vértebras cervicales hasta la unión con la primera dorsal, sin aros ni cadenas y con los cuerpos vertebrales nítidos."
+  },
+  {
+   "id": "cal-torax-pa-ruido",
+   "base": "rx-torax-pa-normal",
+   "part": "Tórax PA",
+   "ok": false,
+   "defect": "ruido",
+   "text": "La trama pulmonar se pierde en el granulado y detrás del corazón no se distingue nada."
+  },
+  {
+   "id": "cal-torax-pa-quemada",
+   "base": "rx-torax-pa-normal",
+   "part": "Tórax PA",
+   "ok": false,
+   "defect": "quemada",
+   "text": "Los pulmones quedaron negros: se perdió la trama vascular periférica, justo donde hay que buscar un neumotórax o un nódulo."
+  },
+  {
+   "id": "cal-torax-pa-movimiento",
+   "base": "rx-torax-pa-normal",
+   "part": "Tórax PA",
+   "ok": false,
+   "defect": "movimiento",
+   "text": "El diafragma, el borde del corazón y las costillas se ven dobles: el paciente respiró durante el disparo."
+  },
+  {
+   "id": "cal-torax-pa-corte-bases",
+   "base": "rx-torax-pa-normal",
+   "part": "Tórax PA",
+   "ok": false,
+   "defect": "corte",
+   "text": "Faltan los dos senos costofrénicos. Sin ellos no se puede descartar un derrame pleural."
+  },
+  {
+   "id": "cal-torax-pa-corte-vertices",
+   "base": "rx-torax-pa-normal",
+   "part": "Tórax PA",
+   "ok": false,
+   "defect": "corte",
+   "text": "Faltan los vértices pulmonares, una zona donde asientan lesiones que solo se ven ahí."
+  },
+  {
+   "id": "cal-torax-pa-artefacto",
+   "base": "rx-torax-pa-normal",
+   "part": "Tórax PA",
+   "ok": false,
+   "defect": "artefacto",
+   "text": "Una cadena con dije se superpone al mediastino superior y a los vértices."
+  },
+  {
+   "id": "cal-torax-pa-doble",
+   "base": "rx-torax-pa-normal",
+   "part": "Tórax PA",
+   "ok": false,
+   "defect": "doble",
+   "text": "Sobre el tórax se ve una segunda imagen, la de una mano: el chasis se expuso dos veces."
+  },
+  {
+   "id": "cal-torax-pa-grilla",
+   "base": "rx-torax-pa-normal",
+   "part": "Tórax PA",
+   "ok": false,
+   "defect": "grilla",
+   "text": "Un hemitórax se ve mucho más pálido y sin contraste que el otro, sin que haya una causa anatómica."
+  },
+  {
+   "id": "cal-torax-lat-movimiento",
+   "base": "rx-torax-lat-normal",
+   "part": "Tórax lateral",
+   "ok": false,
+   "defect": "movimiento",
+   "text": "Los cuerpos vertebrales y el diafragma perdieron nitidez en toda la imagen."
+  },
+  {
+   "id": "cal-torax-lat-corte-bases",
+   "base": "rx-torax-lat-normal",
+   "part": "Tórax lateral",
+   "ok": false,
+   "defect": "corte",
+   "text": "Faltan los senos costofrénicos posteriores, el lugar donde primero se junta el líquido pleural."
+  },
+  {
+   "id": "cal-torax-lat-ruido",
+   "base": "rx-torax-lat-normal",
+   "part": "Tórax lateral",
+   "ok": false,
+   "defect": "ruido",
+   "text": "El perfil atraviesa más espesor que el frente: con la misma técnica queda corto y granulado."
+  },
+  {
+   "id": "cal-mano-pa-artefacto",
+   "base": "rx-mano-pa-normal",
+   "part": "Mano PA",
+   "ok": false,
+   "defect": "artefacto",
+   "text": "Un anillo tapa parte de una falange y un reloj se superpone al carpo."
+  },
+  {
+   "id": "cal-mano-pa-quemada",
+   "base": "rx-mano-pa-normal",
+   "part": "Mano PA",
+   "ok": false,
+   "defect": "quemada",
+   "text": "Las falanges distales y las partes blandas desaparecieron: no se puede valorar una fractura de penacho ni un cuerpo extraño."
+  },
+  {
+   "id": "cal-mano-pa-corte-dedos",
+   "base": "rx-mano-pa-normal",
+   "part": "Mano PA",
+   "ok": false,
+   "defect": "corte",
+   "text": "Faltan las puntas de los dedos: las falanges distales quedaron fuera del campo."
+  },
+  {
+   "id": "cal-mano-pa-movimiento",
+   "base": "rx-mano-pa-normal",
+   "part": "Mano PA",
+   "ok": false,
+   "defect": "movimiento",
+   "text": "El trabeculado se borró y las corticales se ven dobles: la mano no estaba apoyada ni sujeta."
+  },
+  {
+   "id": "cal-muneca-pa-movimiento",
+   "base": "rx-muneca-pa-normal",
+   "part": "Muñeca PA",
+   "ok": false,
+   "defect": "movimiento",
+   "text": "Los huesos del carpo perdieron sus bordes. Una fractura fina de escafoides sería invisible."
+  },
+  {
+   "id": "cal-rodilla-ap-ruido",
+   "base": "rx-rodilla-ap-normal",
+   "part": "Rodilla AP",
+   "ok": false,
+   "defect": "ruido",
+   "text": "El trabeculado del fémur y de la tibia desaparece en el granulado."
+  },
+  {
+   "id": "cal-rodilla-lat-quemada",
+   "base": "rx-rodilla-lat-normal",
+   "part": "Rodilla lateral",
+   "ok": false,
+   "defect": "quemada",
+   "text": "La rótula y las partes blandas anteriores quedaron negras: no se puede valorar un derrame articular."
+  },
+  {
+   "id": "cal-rodilla-ap-grilla",
+   "base": "rx-rodilla-ap-normal",
+   "part": "Rodilla AP",
+   "ok": false,
+   "defect": "grilla",
+   "text": "Un lado de la rodilla se ve lavado y sin contraste: el tubo no estaba centrado con la grilla."
+  },
+  {
+   "id": "cal-tobillo-ap-movimiento",
+   "base": "rx-tobillo-ap-normal",
+   "part": "Tobillo AP",
+   "ok": false,
+   "defect": "movimiento",
+   "text": "Los maléolos y el astrágalo se ven con doble contorno."
+  },
+  {
+   "id": "cal-hombro-ap-ruido",
+   "base": "rx-hombro-ap-normal",
+   "part": "Hombro AP",
+   "ok": false,
+   "defect": "ruido",
+   "text": "El hombro es una región gruesa: con técnica corta el trabeculado de la cabeza humeral se pierde en el ruido."
+  },
+  {
+   "id": "cal-hombro-ap-movimiento",
+   "base": "rx-hombro-ap-normal",
+   "part": "Hombro AP",
+   "ok": false,
+   "defect": "movimiento",
+   "text": "El contorno de la cabeza humeral y de la clavícula está desdibujado."
+  },
+  {
+   "id": "cal-pie-quemada",
+   "base": "rx-pie-normal",
+   "part": "Pie dorsoplantar",
+   "ok": false,
+   "defect": "quemada",
+   "text": "Los dedos desaparecieron. El pie tiene espesores muy distintos: la técnica del tarso satura el antepié."
+  },
+  {
+   "id": "cal-pelvis-ap-artefacto",
+   "base": "rx-pelvis-ap-normal",
+   "part": "Pelvis AP",
+   "ok": false,
+   "defect": "artefacto",
+   "text": "El cierre y el botón del pantalón se proyectan sobre la pelvis, y hay monedas en un bolsillo."
+  },
+  {
+   "id": "cal-pelvis-ap-corte-lateral",
+   "base": "rx-pelvis-ap-normal",
+   "part": "Pelvis AP",
+   "ok": false,
+   "defect": "corte",
+   "text": "Una de las caderas quedó cortada en el borde: falta el trocánter mayor de ese lado."
+  },
+  {
+   "id": "cal-pelvis-ap-doble",
+   "base": "rx-pelvis-ap-normal",
+   "part": "Pelvis AP",
+   "ok": false,
+   "defect": "doble",
+   "text": "Hay una segunda imagen superpuesta a la pelvis: el chasis ya estaba expuesto."
+  },
+  {
+   "id": "cal-cervical-lat-artefacto",
+   "base": "rx-cervical-lat-normal",
+   "part": "Columna cervical lateral",
+   "ok": false,
+   "defect": "artefacto",
+   "text": "Un aro se proyecta sobre las primeras vértebras y una cadena cruza la base del cuello."
+  },
+  {
+   "id": "cal-cervical-lat-corte-c7",
+   "base": "rx-cervical-lat-normal",
+   "part": "Columna cervical lateral",
+   "ok": false,
+   "defect": "corte",
+   "text": "No entra la unión cervicodorsal: faltan las últimas vértebras cervicales, donde se esconden lesiones graves."
+  },
+  {
+   "id": "cal-codo-lat-quemada",
+   "base": "rx-codo-lat-normal",
+   "part": "Codo lateral",
+   "ok": false,
+   "defect": "quemada",
+   "text": "Las partes blandas quedaron negras: no se pueden ver las almohadillas grasas, que son el signo indirecto de fractura."
+  }
+ ]
+}

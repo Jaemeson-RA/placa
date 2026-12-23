@@ -1,6 +1,1163 @@
 {
  "cases": [
   {
+   "id": "lec-torax-disnea-trauma",
+   "title": "Tórax portátil con falta de aire que empeora",
+   "cat": "lectura",
+   "level": 2,
+   "modality": "rx",
+   "image": "rx-neumotorax-tension",
+   "context": "Varón de 28 años en la guardia después de un accidente de moto. Está cada vez más disneico y taquicárdico. Te piden un tórax portátil sentado y esta es la imagen que aparece en el monitor.",
+   "steps": [
+    {
+     "q": "¿Qué es lo primero que te llama la atención?",
+     "options": [
+      "Una opacidad blanca homogénea que borra el diafragma",
+      "Un hemitórax muy negro, sin trama vascular",
+      "Una semiluna de aire por debajo de los diafragmas",
+      "Opacidades bilaterales alrededor de los hilios"
+     ],
+     "answer": 1,
+     "explain": "Un hemitórax hiperlúcido y sin vasos, con el pulmón retraído hacia el hilio, es la imagen del neumotórax. El aire en la pleura no tiene trama: por eso se ve negro uniforme."
+    },
+    {
+     "q": "¿Qué dato de la imagen sugiere que el neumotórax está a tensión?",
+     "options": [
+      "El mediastino desplazado hacia el lado contrario",
+      "Las clavículas asimétricas respecto de las espinosas",
+      "Las escápulas proyectadas sobre los campos pulmonares",
+      "El corazón agrandado por la proyección anteroposterior"
+     ],
+     "answer": 0,
+     "explain": "Cuando el aire queda atrapado a presión empuja el mediastino hacia el lado sano y aplana o invierte el diafragma del lado afectado. Es una urgencia: compromete el retorno venoso."
+    },
+    {
+     "q": "¿Qué hacés con esta imagen?",
+     "options": [
+      "La enviás al sistema y seguís con el pedido siguiente",
+      "Repetís la placa en espiración antes de decir algo",
+      "Pedís un perfil para confirmar y después avisás",
+      "Avisás de inmediato al médico a cargo del paciente"
+     ],
+     "answer": 3,
+     "explain": "No te corresponde diagnosticar, pero sí reconocer un hallazgo crítico y comunicarlo en el momento. Con el paciente inestable no se suman proyecciones ni se espera el informe."
+    }
+   ],
+   "takeaway": "Hemitórax negro sin trama y mediastino corrido: avisá ya. Reconocer el hallazgo crítico es parte de tu trabajo.",
+   "links": [
+    {
+     "href": "#/atlas?p=torax-pa",
+     "label": "Ver el tórax PA en el atlas"
+    },
+    {
+     "href": "#/estudio/paciente",
+     "label": "Repasar atención del paciente"
+    }
+   ]
+  },
+  {
+   "id": "lec-abdomen-en-tabla",
+   "title": "Dolor abdominal brusco y un tórax de pie",
+   "cat": "lectura",
+   "level": 2,
+   "modality": "rx",
+   "image": "rx-neumoperitoneo",
+   "context": "Varón de 61 años con dolor abdominal de comienzo brusco y abdomen duro a la palpación. El pedido dice «tórax de pie, incluir diafragmas».",
+   "steps": [
+    {
+     "q": "¿Qué se ve por debajo de los diafragmas?",
+     "options": [
+      "Una semiluna de aire entre el diafragma y el hígado",
+      "Un nivel hidroaéreo ancho dentro de la cámara gástrica",
+      "Una opacidad que borra los dos senos costofrénicos",
+      "Calcificaciones redondeadas en el hipocondrio derecho"
+     ],
+     "answer": 0,
+     "explain": "El aire libre en la cavidad abdominal sube y se junta bajo las cúpulas diafragmáticas como una semiluna negra. Del lado derecho se distingue bien porque queda sobre el hígado, que es denso."
+    },
+    {
+     "q": "¿Por qué se pide de pie y con rayo horizontal?",
+     "options": [
+      "Porque de pie el diafragma baja y se ve más pulmón",
+      "Porque así se reduce la dosis en el abdomen",
+      "Porque el aire libre sube al punto más alto",
+      "Porque de pie se borran los pliegues de la piel"
+     ],
+     "answer": 2,
+     "explain": "El aire se desplaza hacia arriba. Con el paciente erguido y el rayo horizontal queda tangente a la interfase aire-diafragma. Conviene dejarlo erguido unos minutos antes de disparar para que el aire termine de subir."
+    },
+    {
+     "q": "Si el paciente no puede ponerse de pie ni sentarse, ¿qué alternativa usás?",
+     "options": [
+      "Abdomen en decúbito supino con rayo vertical",
+      "Decúbito lateral derecho con rayo vertical",
+      "Abdomen en decúbito prono con rayo vertical",
+      "Decúbito lateral izquierdo con rayo horizontal"
+     ],
+     "answer": 3,
+     "explain": "Acostado sobre el lado izquierdo, el aire libre sube y se ubica entre el hígado y la pared abdominal, lejos del gas del estómago. Siempre con rayo horizontal: con rayo vertical no se forma la interfase."
+    }
+   ],
+   "takeaway": "Para buscar aire libre: paciente erguido o en decúbito lateral izquierdo, unos minutos de espera y rayo horizontal.",
+   "links": [
+    {
+     "href": "#/atlas?p=torax-pa",
+     "label": "Ver el tórax PA en el atlas"
+    },
+    {
+     "href": "#/estudio/paciente",
+     "label": "Repasar atención del paciente"
+    }
+   ]
+  },
+  {
+   "id": "lec-caida-pierna-acortada",
+   "title": "Caída en casa y una pierna acortada",
+   "cat": "lectura",
+   "level": 2,
+   "modality": "rx",
+   "image": "rx-fx-cadera",
+   "context": "Mujer de 83 años que se cayó de su propia altura. Llega en camilla con dolor en la ingle izquierda y la pierna izquierda acortada y rotada hacia afuera. Hiciste esta pelvis AP.",
+   "steps": [
+    {
+     "q": "¿Qué muestra la pelvis del lado que duele?",
+     "options": [
+      "Una separación de la sínfisis del pubis",
+      "La cabeza femoral fuera del acetábulo",
+      "Una interrupción de la cortical del cuello femoral",
+      "Un trazo que cruza el ala ilíaca izquierda"
+     ],
+     "answer": 2,
+     "explain": "El cuello femoral izquierdo pierde su contorno continuo y se ve acortado respecto del derecho. Comparar siempre los dos lados es la forma más rápida de encontrar una fractura de cadera."
+    },
+    {
+     "q": "Para la AP de pelvis se rotan los pies 15° hacia adentro. ¿Qué hacés con la pierna lesionada?",
+     "options": [
+      "La rotás igual, sujetándola con una cinta",
+      "No la forzás: la dejás como está",
+      "La rotás hacia afuera para compensar",
+      "La flexionás para aliviar el dolor"
+     ],
+     "answer": 1,
+     "explain": "Ante sospecha de fractura no se moviliza ni se rota el miembro afectado: se puede desplazar la fractura y dañar los vasos que nutren la cabeza femoral. Rotás solo el lado sano."
+    },
+    {
+     "q": "¿Qué proyección lateral de la cadera corresponde?",
+     "options": [
+      "Axial «en rana», con las dos caderas en abducción",
+      "Lateral de pie, cargando el peso sobre el lado sano",
+      "Oblicua de pelvis, girando a la paciente en bloque",
+      "Axiolateral con rayo horizontal, elevando la pierna sana"
+     ],
+     "answer": 3,
+     "explain": "La axiolateral (Danelius-Miller) se hace sin mover la pierna lesionada: se eleva la sana, el receptor va apoyado en el flanco y el rayo es horizontal, perpendicular al cuello femoral."
+    }
+   ],
+   "takeaway": "Cadera con sospecha de fractura: no se rota ni se abduce. AP tal como llega y axiolateral con rayo horizontal.",
+   "links": [
+    {
+     "href": "#/estudio/paciente",
+     "label": "Repasar atención del paciente"
+    }
+   ]
+  },
+  {
+   "id": "lec-caida-mano-extendida",
+   "title": "Caída sobre la mano extendida",
+   "cat": "lectura",
+   "level": 2,
+   "modality": "rx",
+   "image": "rx-fx-escafoides",
+   "context": "Varón de 24 años que se cayó de la patineta y apoyó la palma. Tiene dolor al presionar la tabaquera anatómica. Esta es una de las proyecciones de la muñeca.",
+   "steps": [
+    {
+     "q": "¿Dónde está el hallazgo?",
+     "options": [
+      "En la base del quinto metacarpiano",
+      "En la estiloides del cúbito",
+      "En el hueso escafoides",
+      "En la diáfisis distal del radio"
+     ],
+     "answer": 2,
+     "explain": "Se ve una línea radiolúcida que cruza la cintura del escafoides, el hueso del carpo del lado radial que articula con el radio. Es la fractura más frecuente del carpo."
+    },
+    {
+     "q": "¿Qué proyección complementaria muestra mejor ese hueso?",
+     "options": [
+      "PA con desviación cubital de la mano",
+      "PA con desviación radial de la mano",
+      "Lateral estricta con el pulgar hacia arriba",
+      "AP con el antebrazo en supinación completa"
+     ],
+     "answer": 0,
+     "explain": "La desviación cubital despliega el escafoides, que en posición neutra se ve acortado sobre sí mismo. Suele sumarse una angulación del rayo de 15 a 20° hacia el codo."
+    },
+    {
+     "q": "Si las primeras placas de un paciente así salen normales, ¿qué conviene saber?",
+     "options": [
+      "Que una placa normal descarta la fractura",
+      "Que hay que repetirlas con más kV",
+      "Que la fractura puede no verse al principio",
+      "Que hay que hacer la muñeca contralateral"
+     ],
+     "answer": 2,
+     "explain": "Una fractura de escafoides sin desplazamiento puede ser invisible los primeros días. Por eso el médico suele inmovilizar y pedir un control a los 10 a 14 días, o una resonancia. No lo decidís vos, pero explica por qué vuelve el paciente."
+    }
+   ],
+   "takeaway": "Dolor en la tabaquera anatómica: serie de escafoides con desviación cubital. Una placa inicial normal no lo descarta.",
+   "links": [
+    {
+     "href": "#/estudio/paciente",
+     "label": "Repasar atención del paciente"
+    }
+   ]
+  },
+  {
+   "id": "lec-hombro-rugby",
+   "title": "Hombro bloqueado después de un tackle",
+   "cat": "lectura",
+   "level": 2,
+   "modality": "rx",
+   "image": "rx-lux-hombro-anterior",
+   "context": "Varón de 25 años, jugador de rugby. Llega sosteniéndose el brazo izquierdo con la otra mano y no puede moverlo. Hiciste esta AP de hombro sin cambiarle la posición.",
+   "steps": [
+    {
+     "q": "¿Qué relación hay entre la cabeza del húmero y la glenoides?",
+     "options": [
+      "La cabeza está fracturada en varios fragmentos",
+      "La cabeza está centrada, con el espacio conservado",
+      "La cabeza quedó por encima del acromion",
+      "La cabeza quedó por dentro y por debajo de la glenoides"
+     ],
+     "answer": 3,
+     "explain": "La cabeza humeral perdió el contacto con la cavidad glenoidea y se proyecta medial e inferior, debajo de la apófisis coracoides. Es la posición habitual de la luxación anterior."
+    },
+    {
+     "q": "Hace falta una segunda proyección. ¿Cuál podés hacer sin mover el brazo?",
+     "options": [
+      "AP con rotación externa del húmero",
+      "AP con rotación interna del húmero",
+      "Y escapular, girando al paciente entero",
+      "Axial superoinferior, con abducción de 90°"
+     ],
+     "answer": 2,
+     "explain": "En la Y escapular gira el cuerpo del paciente, no el brazo. Las rotaciones y la abducción están contraindicadas con una luxación o una fractura sin reducir."
+    },
+    {
+     "q": "En la Y escapular, ¿dónde se ve la cabeza si la luxación es anterior?",
+     "options": [
+      "Por delante de la glenoides, bajo la coracoides",
+      "Por detrás de la glenoides, bajo el acromion",
+      "Superpuesta al centro de la Y",
+      "Por encima de la espina de la escápula"
+     ],
+     "answer": 0,
+     "explain": "El centro de la Y es la glenoides. En la luxación anterior la cabeza se va hacia la rama de la coracoides; en la posterior, mucho menos frecuente, hacia la del acromion. Después de la reducción se repite el par."
+    }
+   ],
+   "takeaway": "Hombro traumático: dos proyecciones a 90° sin mover el brazo. AP más Y escapular, girando al paciente.",
+   "links": [
+    {
+     "href": "#/estudio/paciente",
+     "label": "Repasar atención del paciente"
+    }
+   ]
+  },
+  {
+   "id": "lec-nene-trago-algo",
+   "title": "Un nene que tragó algo",
+   "cat": "lectura",
+   "level": 1,
+   "modality": "ped",
+   "image": "rx-cuerpo-extrano",
+   "context": "Nene de 10 años. La madre cuenta que estaba jugando con algo en la boca y de golpe empezó a babear y a quejarse al tragar. Respira bien. Esta es la placa de frente.",
+   "steps": [
+    {
+     "q": "¿Qué se ve?",
+     "options": [
+      "Una opacidad en el pulmón derecho, de bordes difusos",
+      "Una imagen redonda, de densidad metálica, en la línea media",
+      "Un nivel hidroaéreo por detrás de la silueta del corazón",
+      "Un ensanchamiento del mediastino superior"
+     ],
+     "answer": 1,
+     "explain": "Un disco de densidad metálica proyectado en la línea media, a la altura del esófago superior. Es la zona donde más se detienen los cuerpos extraños: el estrechamiento cricofaríngeo."
+    },
+    {
+     "q": "De frente se ve como un disco entero. ¿Qué indica eso?",
+     "options": [
+      "Que probablemente está en el esófago",
+      "Que probablemente está en la tráquea",
+      "Que ya pasó al estómago",
+      "Que es un artefacto sobre la ropa"
+     ],
+     "answer": 0,
+     "explain": "En el esófago una moneda se acomoda en el plano coronal: de frente se ve la cara y de perfil el canto. En la tráquea suele pasar lo contrario, por la abertura posterior de los anillos. El perfil lo confirma."
+    },
+    {
+     "q": "¿Qué detalle de la imagen tenés que mirar y avisar enseguida?",
+     "options": [
+      "Si el disco mide más de dos centímetros",
+      "Si el disco está del lado derecho o del izquierdo",
+      "Si el disco tiene doble contorno, como un halo",
+      "Si el disco se superpone a una vértebra"
+     ],
+     "answer": 2,
+     "explain": "El doble contorno de frente y el escalón de perfil identifican una pila botón. Quema la pared del esófago en pocas horas y es una urgencia: se avisa al médico en el momento."
+    }
+   ],
+   "takeaway": "Cuerpo extraño en un chico: frente y perfil, desde la nasofaringe hasta el abdomen. Doble contorno significa pila botón.",
+   "links": [
+    "#/estudio/s/pediatria"
+   ]
+  },
+  {
+   "id": "lec-control-de-tubo",
+   "title": "Control después de intubar",
+   "cat": "lectura",
+   "level": 2,
+   "modality": "rx",
+   "image": "rx-tubo-endotraqueal",
+   "context": "Paciente recién intubado en terapia intensiva. Te piden un tórax portátil para controlar el tubo endotraqueal y la sonda nasogástrica.",
+   "steps": [
+    {
+     "q": "¿Dónde tiene que quedar la punta del tubo endotraqueal?",
+     "options": [
+      "Apoyada sobre la carina",
+      "Dentro del bronquio principal derecho",
+      "En la tráquea, unos centímetros sobre la carina",
+      "A la altura de las cuerdas vocales"
+     ],
+     "answer": 2,
+     "explain": "La punta debe quedar en la tráquea, entre 3 y 5 cm por encima de la carina. Si avanza de más suele entrar al bronquio derecho y deja el pulmón izquierdo sin ventilar."
+    },
+    {
+     "q": "¿Qué recorrido confirma que la sonda nasogástrica está bien ubicada?",
+     "options": [
+      "Sigue el borde derecho del corazón hasta la base",
+      "Se desvía hacia uno de los bronquios principales",
+      "Queda enrollada a la altura del cuello",
+      "Baja por la línea media y cruza el diafragma"
+     ],
+     "answer": 3,
+     "explain": "La sonda tiene que bajar por la línea media, pasar por detrás de la carina sin seguir a ningún bronquio, cruzar el diafragma y terminar en el estómago. Por eso la placa debe incluir el abdomen superior."
+    },
+    {
+     "q": "¿Cómo tiene que estar la cabeza del paciente al disparar?",
+     "options": [
+      "En flexión, con el mentón contra el pecho",
+      "En posición neutra, sin flexión ni extensión",
+      "En extensión, para despejar la vía aérea",
+      "Girada hacia el lado del respirador"
+     ],
+     "answer": 1,
+     "explain": "La punta del tubo se mueve con el cuello: baja unos 2 cm con la flexión y sube con la extensión. Con la cabeza neutra la medición es confiable. Sacá del campo cables y tubuladuras que puedan confundirse con el tubo."
+    }
+   ],
+   "takeaway": "Tórax de control: cabeza neutra, cables fuera del campo, incluir desde la vía aérea hasta el abdomen superior.",
+   "links": [
+    {
+     "href": "#/atlas?p=torax-pa",
+     "label": "Ver el tórax PA en el atlas"
+    },
+    "#/estudio/s/quirofano"
+   ]
+  },
+  {
+   "id": "lec-base-que-no-se-ve",
+   "title": "Falta de aire y una base que no se ve",
+   "cat": "lectura",
+   "level": 1,
+   "modality": "rx",
+   "image": "rx-derrame-pleural",
+   "context": "Mujer de 70 años con falta de aire que fue aumentando en las últimas semanas. Tórax de frente, de pie.",
+   "steps": [
+    {
+     "q": "¿Qué muestra la base del tórax?",
+     "options": [
+      "Una opacidad homogénea que borra el diafragma",
+      "Un pulmón negro, sin trama vascular",
+      "Una cavidad de pared fina con un nivel adentro",
+      "Varios nódulos redondos de tamaño parecido"
+     ],
+     "answer": 0,
+     "explain": "El líquido pleural tiene densidad de agua: se ve blanco homogéneo, ocupa la parte más baja del tórax y borra el diafragma y el seno costofrénico porque queda en contacto con ellos."
+    },
+    {
+     "q": "¿Qué proyección confirma que es líquido libre?",
+     "options": [
+      "Lordótica apical, con el rayo hacia la cabeza",
+      "Oblicua anterior derecha a 45°",
+      "PA en espiración forzada",
+      "Decúbito lateral con rayo horizontal"
+     ],
+     "answer": 3,
+     "explain": "Con el paciente acostado sobre el lado afectado y el rayo horizontal, el líquido libre se corre y forma una banda a lo largo de la pared costal. Detecta cantidades chicas que de pie no se ven."
+    },
+    {
+     "q": "Si este estudio se hiciera con equipo portátil y la paciente acostada, ¿cómo se vería el líquido?",
+     "options": [
+      "Igual que de pie, con el mismo borde curvo",
+      "Como un nivel horizontal en la mitad del tórax",
+      "Como un velo que aumenta la densidad del hemitórax",
+      "No se vería, porque el líquido se reabsorbe"
+     ],
+     "answer": 2,
+     "explain": "Acostado, el líquido se reparte por detrás del pulmón y solo se ve un velo gris difuso, sin borde neto, con los vasos todavía visibles a través. Por eso hay que anotar siempre la posición en que se hizo la placa."
+    }
+   ],
+   "takeaway": "El líquido va a la parte más baja. Posición y dirección del rayo cambian por completo cómo se ve un derrame: anotalas.",
+   "links": [
+    {
+     "href": "#/atlas?p=torax-pa",
+     "label": "Ver el tórax PA en el atlas"
+    }
+   ]
+  },
+  {
+   "id": "lec-abdomen-distendido",
+   "title": "Abdomen distendido y vómitos",
+   "cat": "lectura",
+   "level": 2,
+   "modality": "rx",
+   "image": "rx-obstruccion-intestinal",
+   "context": "Varón de 58 años, operado del abdomen hace años. Tiene distensión, vómitos y no elimina gases desde ayer. Esta es la placa de abdomen de pie.",
+   "steps": [
+    {
+     "q": "¿Qué se ve en las asas intestinales?",
+     "options": [
+      "Asas colapsadas, sin gas en su interior",
+      "Asas dilatadas con niveles hidroaéreos",
+      "Gas solamente en la ampolla rectal",
+      "Calcificaciones en el trayecto de los uréteres"
+     ],
+     "answer": 1,
+     "explain": "Las asas se ven dilatadas y con varios niveles hidroaéreos a distintas alturas: gas arriba, líquido abajo y una línea horizontal entre los dos."
+    },
+    {
+     "q": "¿Qué condición técnica hace falta para que aparezcan esos niveles?",
+     "options": [
+      "Que el rayo sea horizontal",
+      "Que el paciente esté en espiración",
+      "Que se use foco fino y bajo kV",
+      "Que la placa se haga sin grilla"
+     ],
+     "answer": 0,
+     "explain": "Un nivel solo se forma si el rayo es paralelo a la superficie del líquido. De pie o en decúbito lateral, siempre con rayo horizontal. Acostado y con rayo vertical se ve la dilatación pero no los niveles."
+    },
+    {
+     "q": "¿Qué incluye habitualmente la serie de abdomen agudo?",
+     "options": [
+      "Abdomen de pie y dos oblicuas",
+      "Abdomen acostado y perfil de columna lumbar",
+      "Abdomen de pie y pelvis de frente",
+      "Abdomen acostado, abdomen de pie y tórax de pie"
+     ],
+     "answer": 3,
+     "explain": "El abdomen acostado muestra la distribución del gas, el de pie los niveles, y el tórax de pie el aire libre bajo el diafragma y la patología torácica que puede dar dolor abdominal. El abdomen de pie debe incluir los diafragmas."
+    }
+   ],
+   "takeaway": "Niveles hidroaéreos y aire libre solo se ven con rayo horizontal. En el abdomen de pie, incluí los diafragmas.",
+   "links": [
+    {
+     "href": "#/estudio/paciente",
+     "label": "Repasar atención del paciente"
+    }
+   ]
+  },
+  {
+   "id": "lec-golpe-intervalo-lucido",
+   "title": "Golpe en la cabeza y un rato de lucidez",
+   "cat": "lectura",
+   "level": 2,
+   "modality": "tc",
+   "image": "tc-hematoma-epidural",
+   "context": "Varón de 19 años que se cayó de la bicicleta sin casco. Llegó hablando normalmente y en la última media hora se puso somnoliento. TC de cráneo sin contraste; el montaje muestra cortes axiales y reconstrucciones.",
+   "steps": [
+    {
+     "q": "¿Qué forma tiene la colección que se ve pegada al hueso?",
+     "options": [
+      "De semiluna, siguiendo toda la convexidad",
+      "De estrella, ocupando las cisternas de la base",
+      "De lente biconvexa, blanca",
+      "De cuña oscura, en un territorio arterial"
+     ],
+     "answer": 2,
+     "explain": "Una colección hiperdensa con forma de lente, que abomba hacia el cerebro, es el aspecto del hematoma epidural. La semiluna corresponde al subdural, que se extiende más porque no lo frenan las suturas."
+    },
+    {
+     "q": "¿Por qué este estudio se hace sin contraste?",
+     "options": [
+      "Porque la sangre aguda ya se ve blanca por sí sola",
+      "Porque el contraste no atraviesa el hueso del cráneo",
+      "Porque el contraste aumenta mucho la dosis de radiación",
+      "Porque en trauma el contraste está contraindicado"
+     ],
+     "answer": 0,
+     "explain": "La sangre reciente es espontáneamente hiperdensa, entre 50 y 80 UH. El contraste no suma y puede confundir, porque los vasos realzados también se ven blancos."
+    },
+    {
+     "q": "Además de la ventana de cerebro, ¿qué tenés que entregar?",
+     "options": [
+      "Una segunda adquisición con contraste",
+      "Reconstrucción con filtro y ventana ósea",
+      "Reconstrucción con ventana de pulmón",
+      "Una serie adicional en decúbito prono"
+     ],
+     "answer": 1,
+     "explain": "El hematoma epidural suele acompañarse de una fractura. El filtro óseo y su ventana la muestran sin irradiar de nuevo: son reconstrucciones de los mismos datos. Y con un paciente que se deteriora, avisás mientras termina el estudio."
+    }
+   ],
+   "takeaway": "TC de cráneo por trauma: sin contraste, ventana de cerebro y ventana ósea. Ante sangre con efecto de masa, avisá sin esperar.",
+   "links": [
+    {
+     "href": "#/estudio/tc",
+     "label": "Repasar tomografía"
+    }
+   ]
+  },
+  {
+   "id": "lec-peor-cefalea",
+   "title": "La peor cefalea de su vida",
+   "cat": "lectura",
+   "level": 2,
+   "modality": "tc",
+   "image": "tc-hsa",
+   "context": "Mujer de 47 años con una cefalea brusca, «como un estallido», seguida de vómitos y rigidez de nuca. TC de cráneo sin contraste.",
+   "steps": [
+    {
+     "q": "¿Qué tienen de anormal las cisternas de la base?",
+     "options": [
+      "Se ven más negras y más amplias de lo normal",
+      "Se ven blancas, cuando deberían verse oscuras",
+      "Tienen burbujas de aire en su interior",
+      "Están ocupadas por calcificaciones groseras"
+     ],
+     "answer": 1,
+     "explain": "El líquido cefalorraquídeo normal es oscuro. Acá las cisternas y los surcos se ven hiperdensos, dibujando una estrella en la base: es sangre mezclada con el líquido, es decir, una hemorragia subaracnoidea."
+    },
+    {
+     "q": "¿Qué estudio suele pedir el médico a continuación, en el mismo equipo?",
+     "options": [
+      "TC de cráneo con ventana ósea",
+      "TC de senos paranasales",
+      "TC de columna cervical",
+      "Angio-TC de las arterias cerebrales"
+     ],
+     "answer": 3,
+     "explain": "La causa más frecuente de una hemorragia subaracnoidea espontánea es la rotura de un aneurisma. El angio-TC lo busca. Conviene anticiparse: acceso venoso de buen calibre, inyectora cargada y datos de función renal y alergias."
+    },
+    {
+     "q": "¿En qué momento adquirís ese angio-TC?",
+     "options": [
+      "En fase arterial, con seguimiento del bolo",
+      "En fase portal, a los 70 segundos",
+      "En fase tardía, a los 5 minutos",
+      "Antes de inyectar, como serie única"
+     ],
+     "answer": 0,
+     "explain": "Se necesita el máximo de contraste en las arterias y poco en las venas. El seguimiento del bolo dispara la adquisición cuando el contraste llega a la arteria de referencia; cortes finos para poder reconstruir en 3D."
+    }
+   ],
+   "takeaway": "En TC sin contraste la sangre aguda es blanca. Si aparece en las cisternas, prepará el angio-TC antes de que te lo pidan.",
+   "links": [
+    {
+     "href": "#/estudio/tc",
+     "label": "Repasar tomografía"
+    },
+    {
+     "href": "#/estudio/contraste",
+     "label": "Repasar medios de contraste"
+    }
+   ]
+  },
+  {
+   "id": "lec-disnea-despues-del-vuelo",
+   "title": "Falta de aire después de un vuelo largo",
+   "cat": "lectura",
+   "level": 3,
+   "modality": "tc",
+   "image": "tc-tep",
+   "context": "Mujer de 52 años con falta de aire brusca y dolor torácico dos días después de un vuelo de catorce horas. Angio-TC de tórax.",
+   "steps": [
+    {
+     "q": "¿Qué se ve dentro de las arterias pulmonares?",
+     "options": [
+      "Un realce más intenso que el de la aorta",
+      "Burbujas de aire en la parte más alta",
+      "Zonas oscuras rodeadas de contraste",
+      "Calcificaciones en toda la pared"
+     ],
+     "answer": 2,
+     "explain": "Las arterias opacificadas se ven blancas. Un defecto de relleno oscuro en su interior, rodeado de contraste, es un trombo. Acá ocupa la bifurcación de la arteria pulmonar."
+    },
+    {
+     "q": "¿Qué es lo más importante de la técnica para que el estudio sea diagnóstico?",
+     "options": [
+      "Una fase portal con flujo lento de inyección",
+      "El máximo de contraste en la arteria pulmonar",
+      "Contraste oral una hora antes del estudio",
+      "Cortes gruesos para reducir el ruido"
+     ],
+     "answer": 1,
+     "explain": "La región de interés del seguimiento del bolo va en el tronco de la pulmonar, con flujo alto (4 a 5 ml/s), acceso antecubital de buen calibre y bolo de solución fisiológica detrás. Si la arteria queda poco opacificada, los trombos chicos no se ven."
+    },
+    {
+     "q": "¿Qué indicación respiratoria le das?",
+     "options": [
+      "Que tome todo el aire que pueda y haga fuerza",
+      "Que respire rápido y superficial durante el barrido",
+      "Que largue todo el aire y aguante",
+      "Que tome aire suave y aguante sin hacer fuerza"
+     ],
+     "answer": 3,
+     "explain": "Una inspiración profunda con esfuerzo (Valsalva) hace entrar de golpe sangre sin contraste desde la vena cava inferior y diluye el bolo justo en la arteria pulmonar. Inspiración tranquila y apnea sin pujar."
+    }
+   ],
+   "takeaway": "En el angio-TC pulmonar, la calidad depende del momento del disparo y de una apnea suave, sin Valsalva.",
+   "links": [
+    {
+     "href": "#/estudio/tc",
+     "label": "Repasar tomografía"
+    },
+    {
+     "href": "#/estudio/contraste",
+     "label": "Repasar medios de contraste"
+    }
+   ]
+  },
+  {
+   "id": "lec-craneo-no-valorable",
+   "title": "Un cráneo que no se puede informar",
+   "cat": "lectura",
+   "level": 1,
+   "modality": "tc",
+   "image": "tc-artefacto-movimiento",
+   "context": "Varón de 78 años, confuso, que no entiende las indicaciones. Hiciste la TC de cráneo que pidió la guardia y este es uno de los cortes.",
+   "steps": [
+    {
+     "q": "¿Qué problema tiene la imagen?",
+     "options": [
+      "Ruido excesivo por falta de mAs",
+      "Estrías por un objeto metálico",
+      "Anillos concéntricos por un detector fallado",
+      "Bandas y dobles contornos por movimiento"
+     ],
+     "answer": 3,
+     "explain": "Las bandas que cruzan el corte y el contorno del cráneo duplicado son típicos del movimiento durante la adquisición. El ruido se ve como un granulado parejo y los anillos son círculos centrados en el isocentro."
+    },
+    {
+     "q": "¿Qué hacés antes de repetir?",
+     "options": [
+      "Subís el kV y el mAs para compensar",
+      "Fijás la cabeza y acortás el tiempo de barrido",
+      "Cambiás el filtro de reconstrucción por uno más suave",
+      "Agregás contraste para mejorar la definición"
+     ],
+     "answer": 1,
+     "explain": "El movimiento no se corrige con más dosis ni con otro filtro. Sirven la inmovilización (cintas, cuñas), una rotación más rápida o un pitch mayor, y alguien que lo acompañe y lo tranquilice. Repetir solo el segmento dañado."
+    },
+    {
+     "q": "Repetís y vuelve a moverse. ¿Cómo seguís?",
+     "options": [
+      "Repetís las veces que haga falta hasta lograrlo",
+      "Entregás el estudio sin aclarar nada",
+      "Avisás al médico para que decida cómo seguir",
+      "Le das vos un sedante suave y esperás"
+     ],
+     "answer": 2,
+     "explain": "Cada repetición suma dosis sin beneficio si nada cambió. La sedación es una decisión y una indicación médica. Te corresponde avisar, dejar registrado por qué el estudio es limitado y cuántas adquisiciones se hicieron."
+    }
+   ],
+   "takeaway": "El movimiento se previene: explicar, inmovilizar y barrer rápido. Más dosis no lo arregla.",
+   "links": [
+    {
+     "href": "#/estudio/tc",
+     "label": "Repasar tomografía"
+    },
+    {
+     "href": "#/estudio/paciente",
+     "label": "Repasar atención del paciente"
+    }
+   ]
+  },
+  {
+   "id": "lec-colico-de-madrugada",
+   "title": "Cólico renal de madrugada",
+   "cat": "lectura",
+   "level": 2,
+   "modality": "tc",
+   "image": "tc-litiasis-ureteral",
+   "context": "Varón de 35 años con dolor lumbar izquierdo intenso que baja hacia la ingle, y sangre en la orina. Piden una TC por sospecha de cálculo.",
+   "steps": [
+    {
+     "q": "¿Con qué protocolo se hace este estudio?",
+     "options": [
+      "Sin contraste oral ni endovenoso",
+      "Con contraste endovenoso en fase portal",
+      "Con contraste oral positivo y endovenoso",
+      "Con contraste endovenoso en fase arterial"
+     ],
+     "answer": 0,
+     "explain": "Casi todos los cálculos urinarios son hiperdensos y se ven sin contraste. El contraste eliminado por el riñón es igual de blanco y los taparía. Además el protocolo admite baja dosis, importante en pacientes jóvenes que repiten cólicos."
+    },
+    {
+     "q": "¿Qué señala la flecha en este corte?",
+     "options": [
+      "Una burbuja de gas dentro del colon",
+      "Un ganglio aumentado de tamaño",
+      "Un punto hiperdenso en el trayecto del uréter",
+      "Una calcificación de la pared de la aorta"
+     ],
+     "answer": 2,
+     "explain": "Un foco pequeño y muy denso en el recorrido del uréter, por delante del músculo psoas. El cálculo mide pocos milímetros: por eso se necesitan cortes finos y reconstrucciones coronales."
+    },
+    {
+     "q": "¿Qué cobertura tiene que tener el barrido?",
+     "options": [
+      "Desde las cúpulas diafragmáticas hasta las crestas ilíacas",
+      "Desde el polo superior de los riñones hasta la sínfisis del pubis",
+      "Desde las crestas ilíacas hasta los trocánteres menores",
+      "Desde los vértices pulmonares hasta las crestas ilíacas"
+     ],
+     "answer": 1,
+     "explain": "Hay que cubrir todo el aparato urinario: riñones, uréteres completos y vejiga. Muchos cálculos se detienen en la unión del uréter con la vejiga; si el barrido termina antes, se pierden."
+    }
+   ],
+   "takeaway": "TC por cólico renal: sin contraste, baja dosis, de riñones a pubis, cortes finos y coronales.",
+   "links": [
+    {
+     "href": "#/estudio/tc",
+     "label": "Repasar tomografía"
+    }
+   ]
+  },
+  {
+   "id": "lec-pierna-debil-dos-horas",
+   "title": "Una pierna débil desde hace dos horas",
+   "cat": "lectura",
+   "level": 3,
+   "modality": "rm",
+   "image": "rm-cerebro-dwi-acv",
+   "context": "Varón de 66 años con pérdida de fuerza brusca en la pierna derecha, de dos horas de evolución. RM de cerebro con protocolo de ACV. El montaje muestra tres imágenes del mismo paciente.",
+   "steps": [
+    {
+     "q": "En la imagen de la izquierda, una secuencia de difusión, ¿qué se ve?",
+     "options": [
+      "Un área negra, de bordes netos, en el cerebelo",
+      "Un área brillante en un lóbulo frontal",
+      "Un anillo que realza alrededor de una lesión",
+      "Los dos ventrículos laterales muy dilatados"
+     ],
+     "answer": 1,
+     "explain": "En difusión (DWI) el tejido con isquemia aguda se ve hiperintenso: el agua queda atrapada dentro de las células hinchadas y deja de moverse libremente."
+    },
+    {
+     "q": "En el mapa ADC del centro, esa misma zona se ve oscura. ¿Qué significa?",
+     "options": [
+      "Que la restricción de la difusión es real",
+      "Que la lesión es antigua y ya cicatrizó",
+      "Que hubo un error en el valor b elegido",
+      "Que el paciente se movió entre las secuencias"
+     ],
+     "answer": 0,
+     "explain": "Brillante en DWI y oscuro en ADC es restricción verdadera. Si se viera brillante en las dos, sería efecto T2 (brillo por transparencia) y no isquemia aguda. Por eso siempre se envían juntos DWI y mapa ADC."
+    },
+    {
+     "q": "¿Por qué la difusión va primera en el protocolo de ACV?",
+     "options": [
+      "Porque es la secuencia de mayor resolución espacial",
+      "Porque necesita que el contraste todavía no haya llegado",
+      "Porque es la única que no produce ruido acústico",
+      "Porque es rápida y muestra la isquemia desde los primeros minutos"
+     ],
+     "answer": 3,
+     "explain": "Dura menos de un minuto y es la secuencia más sensible para el infarto agudo. Si el paciente se agita y hay que cortar el estudio, lo más importante ya está adquirido."
+    }
+   ],
+   "takeaway": "Protocolo de ACV: difusión primero, y siempre con su mapa ADC. Brillante en DWI y oscuro en ADC es isquemia aguda.",
+   "links": [
+    {
+     "href": "#/estudio/rm",
+     "label": "Repasar resonancia"
+    }
+   ]
+  },
+  {
+   "id": "lec-fiebre-y-tos",
+   "title": "Fiebre y tos de cuatro días",
+   "cat": "lectura",
+   "level": 1,
+   "modality": "rx",
+   "image": "rx-neumonia-lobar",
+   "context": "Mujer de 44 años con fiebre, tos con expectoración y dolor al respirar del lado derecho. Tórax PA.",
+   "steps": [
+    {
+     "q": "¿Qué muestra el campo pulmonar superior derecho?",
+     "options": [
+      "Un área negra, sin trama vascular",
+      "Varias líneas finas paralelas a la pleura",
+      "Una opacidad con límite inferior bien neto",
+      "Un nódulo único y pequeño, bien redondo"
+     ],
+     "answer": 2,
+     "explain": "Una opacidad densa que ocupa el campo superior y termina en un borde inferior recto. Ese borde es la cisura: la condensación llena el lóbulo y se detiene en su límite."
+    },
+    {
+     "q": "¿Qué proyección ayuda a ubicar en qué lóbulo está?",
+     "options": [
+      "El perfil de tórax",
+      "El frente en espiración",
+      "La lordótica apical",
+      "El decúbito lateral con rayo horizontal"
+     ],
+     "answer": 0,
+     "explain": "El frente dice derecha o izquierda, arriba o abajo. El perfil agrega adelante o atrás y muestra las cisuras, que son las que separan los lóbulos. Por eso el par frente y perfil es el estudio estándar."
+    },
+    {
+     "q": "La paciente está débil y dice que se marea de pie. ¿Cómo hacés el estudio?",
+     "options": [
+      "De pie igual, pidiéndole que aguante unos segundos",
+      "Sentada y erguida, anotando cómo se hizo",
+      "Acostada en la mesa, con rayo vertical",
+      "Lo postergás hasta que se sienta mejor"
+     ],
+     "answer": 1,
+     "explain": "Sentada y erguida se conserva casi todo lo que da la placa de pie: buena inspiración y niveles visibles, sin riesgo de caída. Se registra la posición y la proyección para quien informa."
+    }
+   ],
+   "takeaway": "Frente y perfil ubican la lesión. Si el paciente no puede estar de pie, sentado erguido antes que acostado.",
+   "links": [
+    {
+     "href": "#/atlas?p=torax-pa",
+     "label": "Ver el tórax PA en el atlas"
+    },
+    {
+     "href": "#/estudio/paciente",
+     "label": "Repasar atención del paciente"
+    }
+   ]
+  },
+  {
+   "id": "lec-torcedura-colectivo",
+   "title": "Torcedura al bajar del colectivo",
+   "cat": "lectura",
+   "level": 2,
+   "modality": "rx",
+   "image": "rx-fx-tobillo",
+   "context": "Mujer de 39 años que se dobló el tobillo al bajar del colectivo. No puede apoyar el pie y tiene el tobillo muy hinchado. Esta es la proyección de frente.",
+   "steps": [
+    {
+     "q": "¿Qué se ve?",
+     "options": [
+      "Una fractura del calcáneo con hundimiento",
+      "Un trazo en el peroné y la mortaja ensanchada",
+      "Una fractura de la base del quinto metatarsiano",
+      "Una articulación normal, con espacios parejos"
+     ],
+     "answer": 1,
+     "explain": "Hay un trazo de fractura en el peroné distal y el espacio entre el astrágalo y el maléolo medial está más abierto que el resto de la articulación. Esa asimetría indica que el tobillo perdió estabilidad."
+    },
+    {
+     "q": "¿Qué proyección muestra mejor la mortaja completa?",
+     "options": [
+      "AP con 15 a 20° de rotación interna",
+      "AP con 45° de rotación externa",
+      "Lateral con el rayo horizontal",
+      "Axial de calcáneo a 40°"
+     ],
+     "answer": 0,
+     "explain": "Con 15 a 20° de rotación interna los dos maléolos quedan en el mismo plano y el espacio articular se ve parejo en los tres lados. En la AP estricta el peroné tapa parte de la articulación."
+    },
+    {
+     "q": "La paciente llega con una férula y mucho dolor. ¿Cómo lográs las proyecciones?",
+     "options": [
+      "Sacás la férula y llevás el pie a 90° con firmeza",
+      "Le pedís que se pare para hacerlas con carga",
+      "Movés el tubo y el receptor, no el tobillo",
+      "Hacés solo el frente y cancelás el resto"
+     ],
+     "answer": 2,
+     "explain": "Con una fractura inestable no se fuerza la posición ni se retira la inmovilización sin indicación. Se angula el tubo, se gira la pierna entera desde la cadera o se usa rayo horizontal para el perfil."
+    }
+   ],
+   "takeaway": "Tobillo traumático: frente, mortaja y perfil. Si hay fractura, se mueve el equipo, no el pie.",
+   "links": [
+    {
+     "href": "#/estudio/paciente",
+     "label": "Repasar atención del paciente"
+    }
+   ]
+  },
+  {
+   "id": "lec-torax-prequirurgico",
+   "title": "Un tórax de rutina con algo más",
+   "cat": "lectura",
+   "level": 1,
+   "modality": "rx",
+   "image": "rx-marcapasos",
+   "context": "Varón de 72 años. Viene por un tórax PA prequirúrgico y comenta que después tiene turno en el mismo centro para una resonancia de rodilla.",
+   "steps": [
+    {
+     "q": "¿Qué elemento se ve además de la anatomía normal?",
+     "options": [
+      "Un catéter venoso central por vía yugular",
+      "Suturas metálicas en el esternón",
+      "Un generador bajo la piel con un cable hacia el corazón",
+      "Una prótesis valvular a la altura del corazón"
+     ],
+     "answer": 2,
+     "explain": "Se ve una caja densa en la región pectoral y un electrodo que entra por las venas hasta las cavidades derechas del corazón: un marcapasos."
+    },
+    {
+     "q": "¿Qué significa eso para la resonancia que tiene después?",
+     "options": [
+      "Nada, si la resonancia es de una rodilla",
+      "Que hay que hacerla con una bobina más chica",
+      "Que solo hay que evitar el contraste",
+      "Que no entra a la sala hasta verificar el dispositivo"
+     ],
+     "answer": 3,
+     "explain": "El campo magnético y la radiofrecuencia actúan sobre todo el cuerpo, no solo sobre la zona estudiada. Hay marcapasos compatibles bajo ciertas condiciones, pero hay que identificar el modelo y coordinar con cardiología antes de que el paciente entre."
+    },
+    {
+     "q": "¿Qué hacés con lo que viste?",
+     "options": [
+      "Avisás al servicio de resonancia antes del turno",
+      "Nada, porque el cuestionario de resonancia lo va a detectar",
+      "Le decís al paciente que cancele y se vaya a su casa",
+      "Lo anotás en el pedido de tórax y lo entregás"
+     ],
+     "answer": 0,
+     "explain": "El cuestionario de seguridad puede fallar: pacientes que no recuerdan, no entienden o no lo consideran importante. Si vos tenés el dato, lo pasás. La decisión sobre el estudio es del equipo de resonancia y del médico."
+    }
+   ],
+   "takeaway": "Lo que ves en una placa puede evitar un accidente en otro equipo. Si encontrás un dispositivo, avisá.",
+   "links": [
+    {
+     "href": "#/estudio/rm",
+     "label": "Repasar resonancia"
+    },
+    {
+     "href": "#/atlas?p=torax-pa",
+     "label": "Ver el tórax PA en el atlas"
+    }
+   ]
+  },
+  {
+   "id": "lec-dolor-que-desgarra",
+   "title": "Un dolor que desgarra entre los omóplatos",
+   "cat": "lectura",
+   "level": 3,
+   "modality": "tc",
+   "image": "tc-diseccion-aortica",
+   "context": "Varón de 58 años, hipertenso, con un dolor torácico muy intenso y brusco que se corre hacia la espalda. Angio-TC de aorta.",
+   "steps": [
+    {
+     "q": "¿Qué se ve dentro de la aorta?",
+     "options": [
+      "Una línea fina que la divide en dos luces",
+      "Un defecto de relleno redondo pegado a la pared",
+      "Burbujas de aire en la parte anterior",
+      "Calcificaciones gruesas en toda la circunferencia"
+     ],
+     "answer": 0,
+     "explain": "Una línea oscura y fina cruza la luz de la aorta: es el colgajo de la íntima, que separa la luz verdadera de la falsa. Acá se ve tanto en la aorta ascendente como en la descendente."
+    },
+    {
+     "q": "¿Qué cobertura tiene que tener el barrido?",
+     "options": [
+      "Solo el tórax, desde los vértices hasta el diafragma",
+      "Desde el cayado aórtico hasta las arterias renales",
+      "Desde los troncos supraaórticos hasta las arterias femorales",
+      "Solo la aorta ascendente, con cortes muy finos"
+     ],
+     "answer": 2,
+     "explain": "La disección puede extenderse hacia arriba y hacia abajo por toda la aorta y sus ramas. El cirujano necesita saber dónde empieza, dónde termina y qué arterias compromete, y además ver los accesos femorales."
+    },
+    {
+     "q": "¿Para qué sirve la sincronización con el ECG en este estudio?",
+     "options": [
+      "Para inyectar menos volumen de contraste",
+      "Para evitar el artefacto de pulsación en la raíz aórtica",
+      "Para acortar el tiempo total de adquisición",
+      "Para prescindir de la apnea del paciente"
+     ],
+     "answer": 1,
+     "explain": "La raíz de la aorta se mueve con cada latido. Sin sincronización aparece un doble contorno que puede simular un colgajo en la aorta ascendente. Si el equipo no la tiene, se usa la rotación más rápida disponible."
+    }
+   ],
+   "takeaway": "Angio-TC de aorta: de los troncos supraaórticos a las femorales. Y ante este hallazgo, el médico se entera antes de que el paciente baje de la mesa.",
+   "links": [
+    {
+     "href": "#/estudio/tc",
+     "label": "Repasar tomografía"
+    },
+    {
+     "href": "#/estudio/contraste",
+     "label": "Repasar medios de contraste"
+    }
+   ]
+  },
+  {
+   "id": "lec-columna-rigida",
+   "title": "Caída leve en una columna rígida",
+   "cat": "lectura",
+   "level": 3,
+   "modality": "tc",
+   "image": "tc-fx-vertebral",
+   "context": "Varón de 63 años con espondilitis anquilosante. Se cayó de una silla y desde entonces tiene dolor lumbar intenso. Reconstrucción sagital de la TC.",
+   "steps": [
+    {
+     "q": "¿Qué muestra la reconstrucción?",
+     "options": [
+      "Un disco que protruye hacia el canal",
+      "Un trazo que atraviesa la vértebra de adelante hacia atrás",
+      "Una curva lateral de toda la columna",
+      "Una vértebra más densa que las demás"
+     ],
+     "answer": 1,
+     "explain": "El trazo cruza el cuerpo vertebral y sigue por los elementos posteriores. En una columna fusionada, que se comporta como un hueso largo, una fractura así compromete toda la estabilidad."
+    },
+    {
+     "q": "¿Cómo pasás a este paciente de la camilla a la mesa?",
+     "options": [
+      "Le pedís que se siente y se pase solo",
+      "Lo ayudás a girar de costado y a incorporarse",
+      "Lo deslizás tirando de los brazos y las piernas",
+      "En bloque, con tabla y varias personas"
+     ],
+     "answer": 3,
+     "explain": "Con sospecha de fractura inestable la columna no se flexiona, no se rota y no se sienta al paciente. Se traslada en bloque, con tabla de transferencia y la cantidad de gente necesaria, respetando la postura que el paciente ya tiene."
+    },
+    {
+     "q": "¿Qué reconstrucciones entregás?",
+     "options": [
+      "Sagital y coronal con filtro óseo y cortes finos",
+      "Solo axiales con filtro de partes blandas",
+      "Proyección de máxima intensidad en cortes gruesos",
+      "Solo un modelo 3D de superficie"
+     ],
+     "answer": 0,
+     "explain": "Las fracturas horizontales pueden pasar inadvertidas en los cortes axiales porque el trazo es paralelo al plano de corte. Las reconstrucciones sagital y coronal con filtro óseo son las que las muestran."
+    }
+   ],
+   "takeaway": "Columna traumática: movilización en bloque y reconstrucciones sagital y coronal con filtro óseo.",
+   "links": [
+    {
+     "href": "#/estudio/tc",
+     "label": "Repasar tomografía"
+    },
+    {
+     "href": "#/estudio/paciente",
+     "label": "Repasar atención del paciente"
+    }
+   ]
+  },
+  {
+   "id": "lec-portatil-de-madrugada",
+   "title": "Portátil a las tres de la mañana",
+   "cat": "lectura",
+   "level": 2,
+   "modality": "rx",
+   "image": "rx-edema-pulmonar",
+   "context": "Mujer de 64 años con antecedentes cardíacos, internada, con falta de aire intensa que empeora al acostarse. Tórax AP con equipo portátil.",
+   "steps": [
+    {
+     "q": "¿Cómo se distribuyen las opacidades?",
+     "options": [
+      "En un solo lóbulo, con un borde neto",
+      "En los vértices, con cavidades",
+      "A los dos lados, alrededor de los hilios",
+      "En la periferia, pegadas a la pleura"
+     ],
+     "answer": 2,
+     "explain": "Opacidades bilaterales y bastante simétricas que salen de los hilios hacia el pulmón, como alas de mariposa. Es la distribución típica del edema pulmonar de origen cardíaco."
+    },
+    {
+     "q": "¿Por qué no se puede valorar el tamaño del corazón igual que en una PA de pie?",
+     "options": [
+      "Porque el portátil usa menos kilovoltaje",
+      "Porque la AP y la distancia corta lo magnifican",
+      "Porque la grilla deforma la silueta cardíaca",
+      "Porque en inspiración el corazón se ve más chico"
+     ],
+     "answer": 1,
+     "explain": "En AP el corazón queda lejos del receptor, y el portátil trabaja a menos distancia que el 1,80 m de la sala. Las dos cosas agrandan la silueta. Por eso se rotula AP, portátil y la posición del paciente."
+    },
+    {
+     "q": "¿En qué posición conviene hacerle la placa?",
+     "options": [
+      "Acostada del todo, para que no se mueva",
+      "En decúbito lateral, con rayo horizontal",
+      "Boca abajo, para despejar las bases",
+      "Lo más erguida que tolere"
+     ],
+     "answer": 3,
+     "explain": "Un paciente con edema pulmonar no tolera estar acostado. Sentado o semisentado respira mejor, inspira más y el diafragma baja. El receptor va perpendicular al rayo para no deformar la imagen."
+    }
+   ],
+   "takeaway": "En el portátil, paciente lo más erguido posible y la placa siempre rotulada: AP, posición y hora.",
+   "links": [
+    {
+     "href": "#/atlas?p=torax-pa",
+     "label": "Ver el tórax PA en el atlas"
+    },
+    "#/estudio/s/quirofano"
+   ]
+  },
+  {
+   "id": "lec-giro-de-rodilla",
+   "title": "Giro de rodilla jugando al fútbol",
+   "cat": "lectura",
+   "level": 3,
+   "modality": "rm",
+   "image": "rm-rotura-lca",
+   "context": "Varón de 27 años. Giró con el pie apoyado, sintió un chasquido y la rodilla se le hinchó en pocas horas. RM de rodilla, corte sagital.",
+   "steps": [
+    {
+     "q": "¿Qué se ve en el centro de la articulación, en la escotadura?",
+     "options": [
+      "Una banda oscura, tensa y continua del fémur a la tibia",
+      "Una banda interrumpida, de bordes borrosos",
+      "Un fragmento de hueso suelto entre los cóndilos",
+      "Un menisco desplazado hacia adelante"
+     ],
+     "answer": 1,
+     "explain": "El ligamento cruzado anterior normal es una banda oscura, recta y continua. Acá sus fibras están interrumpidas y con señal aumentada: es una rotura."
+    },
+    {
+     "q": "¿Cómo posicionás la rodilla en la bobina?",
+     "options": [
+      "En extensión completa, forzando contra la camilla",
+      "En flexión de 90°, con el pie apoyado",
+      "En flexión leve, con una ligera rotación externa",
+      "En rotación interna máxima"
+     ],
+     "answer": 2,
+     "explain": "Con 10 a 15° de flexión y una leve rotación externa el ligamento cruzado anterior queda mejor alineado con el plano sagital. La rodilla debe quedar cómoda y bien fijada con almohadillas: un estudio largo con dolor es un estudio movido."
+    },
+    {
+     "q": "¿Cómo orientás los cortes sagitales?",
+     "options": [
+      "Paralelos al trayecto del ligamento cruzado anterior",
+      "Perpendiculares a la diáfisis del fémur",
+      "Paralelos a la interlínea articular",
+      "Paralelos a la cara posterior de la rótula"
+     ],
+     "answer": 0,
+     "explain": "Se planifican sobre un axial, siguiendo la cara interna del cóndilo femoral lateral, que es la dirección del ligamento. Si se cortan sagitales estrictos, el ligamento aparece repartido en varios cortes y puede simular una rotura."
+    }
+   ],
+   "takeaway": "Rodilla en RM: leve flexión, bien fijada, y sagitales oblicuos siguiendo el cruzado anterior.",
+   "links": [
+    {
+     "href": "#/estudio/rm",
+     "label": "Repasar resonancia"
+    }
+   ]
+  },
+  {
    "id": "tec-torax-rotado",
    "title": "Tórax PA que salió rotado",
    "cat": "tecnica",
