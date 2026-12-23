@@ -1,0 +1,1292 @@
+{
+ "id": "pediatria",
+ "title": "Radiología pediátrica",
+ "lead": "Técnica, inmovilización, dosis y trato con niñas, niños y familias: un chico no es un adulto en miniatura.",
+ "tabs": [
+  {
+   "id": "bases",
+   "name": "Bases",
+   "type": "cards",
+   "items": [
+    {
+     "title": "En qué se diferencia del adulto",
+     "body": [
+      "El cuerpo del niño cambia de tamaño, de proporciones y de composición con la edad. La técnica, el posicionamiento y el trato cambian con él."
+     ],
+     "bullets": [
+      "Mayor radiosensibilidad: los tejidos en crecimiento tienen más células en división.",
+      "Más años de vida por delante para que aparezca un efecto tardío de la radiación.",
+      "Cuerpo chico: los órganos están cerca entre sí y un campo mal colimado irradia mucho más de lo necesario.",
+      "Proporciones distintas: cabeza grande, cuello corto, tórax redondeado, abdomen prominente, miembros cortos.",
+      "Más médula ósea roja activa, repartida también en los huesos largos.",
+      "Menos contraste natural: poco tejido graso y huesos menos mineralizados.",
+      "Cartílagos de crecimiento (fisis) y núcleos de osificación que aparecen a distintas edades. Pueden confundirse con fracturas.",
+      "Frecuencia respiratoria y cardíaca altas: hace falta un tiempo de exposición muy corto.",
+      "Cooperación variable según la edad, el dolor y el miedo."
+     ]
+    },
+    {
+     "title": "ALARA e Image Gently",
+     "body": [
+      "ALARA significa mantener la dosis tan baja como sea razonablemente posible para obtener la imagen que el médico necesita. Image Gently es una campaña internacional que aplica esa idea a la pediatría: adaptar siempre la técnica al tamaño del niño.",
+      "La dosis más fácil de evitar es la de la repetición. En pediatría, una placa bien preparada vale más que dos apuradas."
+     ],
+     "bullets": [
+      "Justificación: el estudio lo indica el médico. Si el pedido no es claro o parece repetido, consultá antes de irradiar.",
+      "Optimización: técnica según peso o espesor, no según la costumbre con adultos.",
+      "Preferir, cuando sirven, métodos sin radiación ionizante: ecografía y resonancia. La decisión es médica.",
+      "Solo las proyecciones necesarias. Las comparativas no son de rutina.",
+      "Colimar con la luz al área de interés, no confiar en el recorte digital posterior.",
+      "Registrar la dosis o los indicadores de exposición cuando el equipo los da."
+     ]
+    },
+    {
+     "title": "Adaptar la técnica",
+     "bullets": [
+      "Tiempo de exposición lo más corto posible para congelar el movimiento: mA alto y tiempo mínimo.",
+      "kV acorde al espesor. Un kV demasiado bajo sube la dosis en piel sin mejorar la imagen; hoy se tiende a kV algo más altos con filtración adicional.",
+      "mAs bajo, ajustado por peso o por espesor medido. Tené a mano una tabla de técnicas pediátricas del equipo.",
+      "Sin grilla cuando el espesor es menor a unos 10 a 12 cm (casi todo en lactantes y niños pequeños, y miembros a cualquier edad). La grilla obliga a subir la dosis.",
+      "Filtración adicional de aluminio y cobre si el equipo la ofrece (por ejemplo 1 mm de aluminio más 0,1 a 0,2 mm de cobre): quita los rayos blandos que solo dan dosis en piel.",
+      "Foco fino para miembros y huesos chicos.",
+      "Control automático de exposición: en niños pequeños suele no ser confiable, porque el cuerpo no cubre las cámaras. Técnica manual.",
+      "Receptor digital: la imagen se ve bien aunque sobreexpongas. Controlá el indicador de exposición para no acostumbrarte a dar de más.",
+      "Distancia foco receptor estándar. No acerques el tubo para ganar tiempo."
+     ]
+    },
+    {
+     "title": "Colimación",
+     "body": [
+      "Es la medida de protección más eficaz en pediatría. En un lactante, dos centímetros de más en cada lado pueden incluir la tiroides, las gónadas o media médula ósea."
+     ],
+     "bullets": [
+      "Colimá con la luz sobre la piel, en los cuatro lados.",
+      "Los bordes de colimación deben verse en la imagen: es la prueba de que colimaste.",
+      "No uses un tórax para ver el abdomen ni al revés. Si piden las dos regiones, se decide con el médico si va una toracoabdominal o dos placas.",
+      "En miembros, incluí las articulaciones que piden y no el miembro entero por las dudas.",
+      "Las manos de quien sostiene, siempre fuera de la luz."
+     ]
+    },
+    {
+     "title": "Protección gonadal: una práctica que cambió",
+     "body": [
+      "Durante décadas se colocó protección plomada sobre las gónadas en casi todas las radiografías pediátricas. En los últimos años, varias sociedades científicas de física médica y de radiología recomendaron dejar de usarla de rutina.",
+      "No todos los servicios adoptaron el cambio. Seguí el protocolo escrito de tu servicio y, si no existe, consultá al responsable de radioprotección."
+     ],
+     "bullets": [
+      "Motivos del cambio: las dosis actuales son muy bajas, el riesgo hereditario resultó menor de lo que se creía y el protector suele quedar mal ubicado.",
+      "El protector puede tapar anatomía y obligar a repetir.",
+      "Si el protector entra en la zona del control automático de exposición, el equipo puede aumentar la dosis.",
+      "La mayor parte de la dosis fuera del campo viene de la dispersa interna, que el protector no detiene.",
+      "Lo que nunca cambió: colimar bien, técnica ajustada y no repetir.",
+      "Si los padres piden el protector, escuchalos y explicales con calma. Muchos servicios aceptan colocarlo si no interfiere con el estudio.",
+      "Si lo usás: fuera del área de interés, bien ubicado según el sexo, y nunca en la primera placa de pelvis o caderas si puede tapar lo que se busca."
+     ]
+    },
+    {
+     "title": "Comunicación según la edad",
+     "bullets": [
+      "Recién nacido y lactante pequeño: no entiende palabras, pero sí el tono, el calor y el hambre. Voz suave, manos tibias, rapidez. Ayuda que haya comido hace poco y use chupete.",
+      "Lactante mayor (6 meses a 2 años): miedo a los extraños y a separarse de los padres. Que el adulto de confianza esté cerca y a la vista.",
+      "Preescolar (2 a 5 años): pensamiento concreto y mágico. Frases cortas, de a una indicación. Mostrá el equipo: « es una cámara de fotos grande », « la luz no quema ». Juego y premios.",
+      "Escolar (6 a 12 años): entiende explicaciones simples y quiere colaborar. Explicale qué vas a hacer y qué tiene que hacer. Ensayá la respiración.",
+      "Adolescente: trato de casi adulto. Cuidá el pudor, ofrecé bata, explicá. La pregunta sobre embarazo se hace en privado, sin los padres delante cuando sea posible, según el protocolo del servicio.",
+      "Siempre: ponete a la altura de sus ojos, decí la verdad (si va a molestar, decilo), no amenaces con inyecciones ni con dejarlo solo.",
+      "Elogiá el esfuerzo aunque la placa haya costado."
+     ]
+    },
+    {
+     "title": "El rol de los padres",
+     "body": [
+      "Un adulto tranquilo es la mejor ayuda para la inmovilización. Un adulto asustado transmite el miedo. Dedicá un minuto a explicarle qué va a pasar y qué necesitás de él."
+     ],
+     "bullets": [
+      "Explicá el estudio y pedí su colaboración antes de entrar a la sala.",
+      "Preguntá a la mujer que acompaña si puede estar embarazada. Si lo está o tiene dudas, no se queda en la sala: sostiene otra persona.",
+      "Quien sostiene usa delantal plomado y, si es posible, protector de tiroides. Sus manos quedan fuera del haz.",
+      "Indicale con precisión de dónde sostener y hacia dónde mirar.",
+      "El personal de radiología no debería sostener de rutina: su exposición se acumula todos los días.",
+      "Si el adulto no puede (se angustia, no logra sostener), buscá otra opción: otro familiar, un dispositivo o personal no expuesto.",
+      "Hermanos y otros acompañantes esperan afuera."
+     ]
+    },
+    {
+     "title": "Antes de disparar",
+     "bullets": [
+      "Identidad: nombre completo y fecha de nacimiento, confirmados con el adulto y con la pulsera si está internado.",
+      "Pedido: región, lado y motivo. En pediatría el error de lado es fácil si el niño no señala.",
+      "Retirar ropa con broches, cierres, estampados gruesos, pañal si tapa (y cambiarlo si está mojado), collares, cadenitas, chupete con cinta, hebillas y trenzas.",
+      "Sala templada, receptor tibio en los más chicos.",
+      "Todo preparado antes de traer al niño: receptor, técnica, marcador, dispositivos.",
+      "Ensayo de la respiración en los que colaboran.",
+      "Observá al niño: en los que no obedecen, se dispara mirando el tórax o el abdomen, o al final del llanto en inspiración."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inmovilizacion",
+   "name": "Inmovilización",
+   "type": "cards",
+   "items": [
+    {
+     "title": "Principios",
+     "body": [
+      "Inmovilizar no es castigar. Es evitar el movimiento durante un segundo para no tener que repetir. Se usa lo mínimo necesario, el menor tiempo posible y siempre explicándolo antes al niño y al adulto."
+     ],
+     "bullets": [
+      "Primero probá con explicación, juego y distracción. Después, con dispositivos. La sujeción por una persona es el último recurso.",
+      "Tené todo listo antes: el niño inmovilizado se cansa y se asusta en segundos.",
+      "Nunca dejes solo a un niño sobre la mesa. Una mano sobre él hasta el último momento.",
+      "Vigilá el color, la respiración y el llanto. Si algo no está bien, soltá.",
+      "Cuidá zonas con dolor, fracturas, vías y sondas.",
+      "Soltá apenas termina la exposición y devolvelo a los brazos del adulto."
+     ]
+    },
+    {
+     "title": "Recién nacido y lactante pequeño",
+     "bullets": [
+      "Suele alcanzar con envolverlo: sábana o manta ajustada tipo momia, dejando libre la zona a estudiar.",
+      "Bolsas de arena livianas o almohadillas a los costados y sobre las piernas, nunca sobre el tórax ni el abdomen.",
+      "Cintas de velcro o vendas blandas sobre las rodillas y los brazos, sin apretar.",
+      "Chupete, y sacarosa oral si el servicio la usa. Recién alimentado está más tranquilo.",
+      "Abrigo: gorro, manta sobre las zonas que no se estudian, receptor tibio.",
+      "Para tórax en decúbito: un adulto sostiene los brazos extendidos junto a la cabeza con una mano y las piernas con la otra."
+     ]
+    },
+    {
+     "title": "Lactante mayor y niño pequeño",
+     "body": [
+      "Es la edad más difícil: tiene fuerza, no entiende razones y teme a los extraños."
+     ],
+     "bullets": [
+      "Tórax erguido: dispositivo tipo Pigg-O-Stat, si el servicio lo tiene. El niño va sentado, con los brazos arriba, sostenido por dos valvas plásticas.",
+      "Tabla de inmovilización con cintas de velcro para decúbito.",
+      "Envoltura tipo momia para cráneo, cuello y miembros.",
+      "Banda de compresión de la mesa sobre las piernas o la pelvis, sin apretar.",
+      "Sostén por el adulto, con indicaciones precisas.",
+      "Distracción: juguete con luz o sonido, canción, video en el celular a la altura donde tiene que mirar."
+     ]
+    },
+    {
+     "title": "Preescolar",
+     "bullets": [
+      "Muchos colaboran si entienden y si se convierte en un juego: « hacé de estatua », « vamos a sacarle una foto a tus huesos ».",
+      "Mostrale cómo se mueve el equipo y prendé la luz del colimador sobre su mano.",
+      "Dejá que el muñeco o el adulto « se saque la placa » primero.",
+      "Indicaciones de a una, con demostración.",
+      "Bolsas de arena y cintas como recordatorio de no moverse, más que como sujeción.",
+      "Premio al final: sticker, diploma, elogio."
+     ]
+    },
+    {
+     "title": "Escolar y adolescente",
+     "bullets": [
+      "Explicación clara y ensayo. Casi nunca hace falta sujetar.",
+      "Apoyos y cuñas de espuma para mantener la posición con comodidad.",
+      "Respetá el pudor: bata, puerta cerrada, solo las personas necesarias.",
+      "El adolescente puede preferir entrar solo. Preguntale.",
+      "Con dolor o discapacidad, adaptá la posición al paciente y no al revés."
+     ]
+    },
+    {
+     "title": "Dispositivos",
+     "bullets": [
+      "Pigg-O-Stat: soporte con asiento regulable y dos valvas transparentes que sostienen el tronco con los brazos elevados. Para tórax y abdomen erguidos hasta los 3 o 4 años. Parece incómodo pero es seguro y da buenas placas. Las valvas pueden dejar líneas en los bordes de la imagen.",
+      "Tabla de inmovilización: tabla acolchada con cintas para cabeza, tronco y miembros. Útil en decúbito y con rayo horizontal.",
+      "Envoltura tipo momia: sábana doblada en triángulo o rectángulo. Se envuelve un brazo, se pasa por debajo de la espalda, se envuelve el otro y se cierra.",
+      "Bolsas de arena: largas y livianas, para brazos y piernas. Fuera del campo.",
+      "Cintas de velcro, vendas elásticas y cinta adhesiva hipoalergénica (con la parte que toca la piel doblada o con gasa).",
+      "Cuñas y bloques de espuma radiolúcidos: para oblicuas y perfiles.",
+      "Placa de acrílico: para sostener manos y pies planos sin que los dedos de un adulto entren al campo.",
+      "Sujetadores de cabeza: pinzas blandas o bloques a los lados."
+     ]
+    },
+    {
+     "title": "Quién sostiene y cómo",
+     "bullets": [
+      "Orden de preferencia: dispositivo; madre, padre o acompañante; personal del hospital que no trabaja con radiaciones. El personal de radiología, solo si no hay otra opción.",
+      "Nunca una mujer embarazada ni un menor de edad.",
+      "Delantal plomado, protector de tiroides si hay, y guantes plomados si las manos quedan cerca del campo.",
+      "Ubicación: al costado del haz, nunca delante ni detrás del receptor en la línea del rayo.",
+      "Tórax en decúbito: una persona toma los brazos por encima de los codos y los lleva junto a la cabeza, sosteniéndola entre ellos; otra sostiene las piernas a la altura de las rodillas.",
+      "Miembros: sostener por encima y por debajo de la zona de interés, con las manos fuera de la luz.",
+      "Explicá que tiene que sostener firme solo un momento y avisale cuando vas a disparar."
+     ]
+    },
+    {
+     "title": "Distracción",
+     "bullets": [
+      "Burbujas, juguetes con luz, títeres de dedo.",
+      "Video o canción en el celular del adulto, ubicado hacia donde querés que mire.",
+      "Contar juntos: « cuando llegue a tres, estatua ».",
+      "Preguntas sobre algo que le guste mientras posicionás.",
+      "Para la inspiración en los más chicos: pedile que sople una vela imaginaria o un molinete y dispará cuando toma aire después.",
+      "El llanto no impide la placa de tórax: al final de cada llanto hay una inspiración profunda."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "estudios",
+   "name": "Estudios",
+   "type": "studies",
+   "groups": [
+    {"id": "torax", "name": "Tórax y vía aérea"},
+    {"id": "abdomen", "name": "Abdomen"},
+    {"id": "esqueleto", "name": "Esqueleto"},
+    {"id": "cabeza", "name": "Cabeza y cuello"},
+    {"id": "contrastados", "name": "Contrastados"}
+   ],
+   "items": [
+    {
+     "id": "ped-torax",
+     "group": "torax",
+     "name": "Tórax pediátrico",
+     "aka": "Tórax frente y perfil",
+     "purpose": "Es el estudio más pedido en pediatría: pulmones, corazón, mediastino y pared torácica, sobre todo por infección respiratoria, dificultad para respirar o control.",
+     "indications": [
+      "Sospecha de neumonía o de complicación de una infección respiratoria.",
+      "Dificultad respiratoria.",
+      "Sospecha de cuerpo extraño.",
+      "Cardiopatía, control de tubos y catéteres."
+     ],
+     "prep": [
+      "Tórax descubierto. Retirá cadenitas, collares de ámbar, chupete con cinta y ropa con broches.",
+      "Trenzas y colitas hacia arriba, fuera de los vértices.",
+      "Explicá al adulto cómo va a sostener y entregale el delantal."
+     ],
+     "steps": [
+      "Elegí la posición según la edad: hasta los 3 o 4 años, anteroposterior en decúbito dorsal o erguido en dispositivo; desde que se para y colabora, posteroanterior de pie como en el adulto.",
+      "Decúbito: niño boca arriba sobre el receptor, sin grilla. Brazos extendidos junto a la cabeza, piernas sostenidas. Cabeza derecha, sin girar.",
+      "Verificá que hombros y caderas estén alineados y planos contra el receptor.",
+      "Erguido: sentado o parado, mentón levantado, brazos arriba o manos en las caderas con los hombros hacia adelante.",
+      "Centrá a la altura de la línea mamilar. Distancia según la posición: alrededor de 100 a 120 cm en decúbito y 150 a 180 cm de pie.",
+      "Colimá: arriba por encima de los hombros, abajo en el reborde costal, a los lados en la piel. El abdomen queda afuera.",
+      "Técnica manual, sin grilla en los chicos, tiempo mínimo.",
+      "Dispará en inspiración. En el que no colabora, mirá el tórax o el abdomen y dispará cuando se eleva; si llora, al final del llanto, cuando toma aire.",
+      "Perfil solo si está indicado o si el protocolo del servicio lo incluye: lado izquierdo contra el receptor, brazos arriba junto a la cabeza.",
+      "Controlá la imagen antes de soltar al niño de la posición."
+     ],
+     "images": [
+      "Frente: anteroposterior en decúbito o erguido, o posteroanterior de pie.",
+      "Perfil izquierdo, si está indicado."
+     ],
+     "criteria": [
+      "Desde los vértices hasta los senos costofrénicos, con las paredes laterales.",
+      "Inspiración: al menos 8 arcos costales posteriores, o 5 a 6 anteriores, por encima del diafragma.",
+      "Sin rotación: clavículas simétricas, arcos costales anteriores de igual longitud a ambos lados, tráquea en la línea media.",
+      "Sin lordosis: las clavículas no quedan por encima de los vértices y las costillas anteriores no se ven horizontales o hacia arriba.",
+      "Sin movimiento: diafragma y contorno cardíaco nítidos.",
+      "Se ve la columna a través del corazón y la trama vascular en la periferia.",
+      "Bordes de colimación visibles, sin brazos del adulto, mentón ni abdomen de más."
+     ],
+     "errors": [
+      "Espiración: el corazón parece grande, el mediastino ancho y los pulmones densos. Simula patología. Repetir solo si impide la valoración; consultá.",
+      "Rotación: un pulmón más oscuro que el otro y mediastino desplazado. Alineá hombros y caderas y cuidá que la cabeza no gire.",
+      "Lordosis por tirar los brazos hacia atrás o por rayo inclinado: bases ocultas. Brazos hacia arriba, no hacia atrás, y rayo perpendicular.",
+      "Mentón sobre los vértices: elevá el mentón.",
+      "Manos del adulto en el campo: sostener por encima de los codos y colimar.",
+      "Pliegues de piel o de ropa que parecen una línea de neumotórax: alisá la ropa y la sábana."
+     ],
+     "protection": [
+      "Colimación estricta y tiempo mínimo.",
+      "Posteroanterior en cuanto la edad lo permita: reduce la dosis en mamas, tiroides y esternón.",
+      "Delantal para quien sostiene."
+     ],
+     "tip": "El timo es normal en lactantes y puede verse grande hasta los 2 o 3 años: da una imagen triangular como una vela de barco al costado del mediastino. No es un error tuyo ni una masa."
+    },
+    {
+     "id": "ped-via-aerea",
+     "group": "torax",
+     "name": "Vía aérea alta y cavum",
+     "aka": "Perfil de cuello de partes blandas, perfil de cavum, cuello frente",
+     "purpose": "Mostrar la columna de aire desde la nasofaringe hasta la tráquea: tamaño de las adenoides, epiglotis, espacio retrofaríngeo y estrechamiento subglótico.",
+     "indications": [
+      "Respiración bucal y ronquido: valoración de adenoides (cavum).",
+      "Estridor o tos perruna: laringotraqueítis (crup).",
+      "Sospecha de cuerpo extraño en la vía aérea alta o el esófago cervical."
+     ],
+     "contra": [
+      "Niño con dificultad respiratoria grave, babeo, que no quiere acostarse: no lo acuestes ni lo obligues. Puede tener una epiglotitis u otra obstrucción. Se mantiene sentado, tranquilo, con su acompañante, y el médico decide si se hace la placa y está presente."
+     ],
+     "steps": [
+      "Perfil de cuello: niño sentado o de pie, de costado al receptor, sin grilla. En lactantes, en decúbito con rayo horizontal o lateral sobre la mesa.",
+      "Plano sagital paralelo al receptor. Hombros hacia abajo y hacia atrás.",
+      "Cuello en extensión leve: mentón un poco elevado. La flexión hace que los tejidos por delante de la columna parezcan engrosados.",
+      "Cavum: boca cerrada, respirando por la nariz. Dispará en inspiración nasal. Centrá cerca del ángulo de la mandíbula.",
+      "Cuello para vía aérea: centrá a la altura de la laringe (C4). Dispará en inspiración lenta.",
+      "Incluí desde la base del cráneo y la nasofaringe hasta la entrada del tórax.",
+      "Técnica de partes blandas: kV bajo, tiempo corto.",
+      "Frente de cuello si lo piden: anteroposterior con el mentón elevado, para ver la columna de aire subglótica."
+     ],
+     "images": [
+      "Perfil de cuello o de cavum.",
+      "Frente de cuello, a pedido."
+     ],
+     "criteria": [
+      "Perfil estricto: ramas de la mandíbula superpuestas.",
+      "Columna de aire visible desde la nasofaringe hasta la tráquea.",
+      "Hombros por debajo de la zona de interés.",
+      "Cavum con la boca cerrada: el paladar blando no está pegado a la pared posterior.",
+      "Sin movimiento ni deglución."
+     ],
+     "errors": [
+      "Cuello en flexión o placa en espiración: el espacio por delante de la columna parece ancho y simula un absceso. Extensión leve e inspiración.",
+      "Boca abierta, llanto o deglución en el cavum: el paladar se eleva y el cavum parece ocupado. Repetir con boca cerrada.",
+      "Rotación: se desdobla la mandíbula y se deforma la vía aérea.",
+      "Técnica de hueso: las partes blandas se queman. Bajá el kV o ajustá el procesado."
+     ],
+     "protection": [
+      "Colimá al cuello. Órbitas y tórax quedan fuera."
+     ],
+     "tip": "En el frente de cuello del crup, el médico busca un afinamiento de la columna de aire por debajo de las cuerdas, en forma de punta de lápiz o campanario. Tu parte es una placa en inspiración, centrada y sin rotar."
+    },
+    {
+     "id": "ped-cuerpo-extrano",
+     "group": "torax",
+     "name": "Cuerpo extraño aspirado o ingerido",
+     "aka": "Tórax en inspiración y espiración, decúbitos laterales, placa de cuello a pelvis",
+     "purpose": "Localizar un cuerpo extraño radiopaco, o mostrar los signos indirectos de uno radiolúcido en un bronquio (atrapamiento de aire).",
+     "indications": [
+      "Episodio de atragantamiento con tos persistente.",
+      "Ingesta presenciada o sospechada de moneda, pila botón, imán u otro objeto."
+     ],
+     "steps": [
+      "Preguntá al adulto qué objeto era, de qué material y cuándo ocurrió. Si tienen uno igual, sirve verlo.",
+      "Cuerpo extraño ingerido: una o dos placas que cubran desde la nasofaringe hasta el ano (cuello, tórax y abdomen). Si el objeto está en el cuello o el tórax, se agrega perfil.",
+      "Cuerpo extraño aspirado en niño que colabora: tórax de frente en inspiración y otro en espiración forzada.",
+      "En el que no colabora: tórax en decúbito lateral derecho e izquierdo, con rayo horizontal y proyección anteroposterior. Reemplazan a la espiración.",
+      "En cada decúbito lateral, el pulmón de abajo debería perder volumen por el peso. Si queda inflado, sugiere aire atrapado de ese lado.",
+      "Esperá uno o dos minutos en cada decúbito antes de disparar.",
+      "Marcá con claridad cada placa: inspiración, espiración, y cuál lado está abajo.",
+      "Si ves una pila botón o más de un imán, avisá de inmediato al médico: son urgencias."
+     ],
+     "images": [
+      "Ingerido: cuello, tórax y abdomen de frente; perfil si el objeto está por encima del diafragma.",
+      "Aspirado: tórax en inspiración y en espiración, o decúbitos laterales derecho e izquierdo."
+     ],
+     "criteria": [
+      "Todo el tubo digestivo cubierto, sin espacios entre placas.",
+      "Inspiración y espiración realmente distintas: comparar la altura del diafragma.",
+      "Sin rotación en los decúbitos laterales.",
+      "Marcas de fase respiratoria y de lado presentes."
+     ],
+     "errors": [
+      "Hacer solo el tórax en un objeto ingerido: puede estar en la faringe o ya en el intestino.",
+      "Dos placas en la misma fase respiratoria: no sirven para ver atrapamiento. Ensayá con el niño.",
+      "No rotular qué lado está abajo: la interpretación se invierte.",
+      "Objetos de la ropa confundidos con el cuerpo extraño: desvestí al niño."
+     ],
+     "protection": [
+      "Son varias exposiciones: colimá cada una y evitá repetir preparando bien.",
+      "En controles posteriores de un objeto ingerido, solo el abdomen, y solo si el médico lo pide."
+     ],
+     "tip": "Una moneda en el esófago suele verse de cara en el frente y de canto en el perfil. La pila botón se distingue por un doble borde o halo en el frente y un escalón en el perfil. No diagnosticás, pero si lo ves, avisás ya."
+    },
+    {
+     "id": "ped-abdomen",
+     "group": "abdomen",
+     "name": "Abdomen pediátrico",
+     "aka": "Abdomen frente en decúbito, abdomen de pie, rayo horizontal",
+     "purpose": "Ver la distribución del gas intestinal, buscar signos de obstrucción o perforación, localizar sondas, catéteres y cuerpos extraños.",
+     "indications": [
+      "Vómitos biliosos, distensión, sospecha de obstrucción.",
+      "Sospecha de perforación.",
+      "Control de sondas y catéteres.",
+      "Constipación: indicación discutida, a criterio médico."
+     ],
+     "prep": [
+      "Retirá el pañal si está mojado o tiene mucho relleno, o abrilo y corrélo hacia abajo.",
+      "Sacá la ropa con broches y cierres."
+     ],
+     "steps": [
+      "Frente en decúbito dorsal sobre el receptor. Sin grilla en lactantes y niños pequeños.",
+      "Piernas extendidas y sostenidas, brazos hacia arriba o al costado fuera del campo.",
+      "Centrá a la altura del ombligo en lactantes y de las crestas ilíacas en niños mayores.",
+      "Colimá desde el diafragma hasta la sínfisis del pubis y a los lados hasta la piel.",
+      "Dispará en espiración si colabora. En el lactante, cuando el abdomen está quieto.",
+      "Segunda placa con rayo horizontal, si se busca aire libre o niveles: de pie en el que puede, o decúbito lateral izquierdo, o decúbito dorsal con rayo horizontal lateral en el que no se puede mover.",
+      "En decúbito lateral izquierdo, esperá unos minutos antes de disparar e incluí el flanco derecho, que queda arriba.",
+      "Marcá posición y lado de arriba."
+     ],
+     "images": [
+      "Abdomen frente en decúbito dorsal.",
+      "Abdomen de pie, decúbito lateral izquierdo o dorsal con rayo horizontal, según indicación."
+     ],
+     "criteria": [
+      "Desde las cúpulas diafragmáticas hasta la sínfisis del pubis, con los flancos.",
+      "Sin rotación: alas ilíacas simétricas.",
+      "Sin movimiento.",
+      "En rayo horizontal: lado superior completo y marcado."
+     ],
+     "errors": [
+      "Diafragma cortado: en el lactante el abdomen llega más alto de lo que parece. Subí el borde superior.",
+      "Pañal mojado o con crema: da densidades que confunden.",
+      "Gónadas masculinas dentro del campo sin necesidad: el borde inferior va en la sínfisis.",
+      "Rayo inclinado en la placa de niveles: tiene que ser horizontal."
+     ],
+     "protection": [
+      "Colimación a la piel.",
+      "Protector gonadal solo si el protocolo del servicio lo indica y no tapa la región de interés."
+     ],
+     "tip": "Si piden abdomen de pie en un lactante, se lo puede sostener sentado o colgado de las axilas en un dispositivo. Si no es seguro, proponé el decúbito lateral izquierdo."
+    },
+    {
+     "id": "ped-enterocolitis",
+     "group": "abdomen",
+     "name": "Abdomen del recién nacido: enterocolitis necrotizante",
+     "aka": "ECN, NEC, abdomen frente y rayo horizontal en incubadora",
+     "purpose": "Seguir la evolución de una enfermedad intestinal grave del prematuro. El médico busca gas en la pared del intestino, en la vena porta y, sobre todo, aire libre por perforación.",
+     "prep": [
+      "Higiene de manos y normas de la unidad.",
+      "Coordiná con la enfermera. Estos bebés están muy graves: mínima manipulación.",
+      "Receptor limpio, cubierto y tibio."
+     ],
+     "steps": [
+      "Abdomen de frente en decúbito dorsal, con el receptor en la bandeja o debajo del bebé.",
+      "Colimá desde el diafragma hasta la sínfisis. Si hay catéteres, puede pedirse toracoabdominal.",
+      "Segunda placa con rayo horizontal para buscar aire libre. La forma depende del servicio y de lo que tolere el bebé.",
+      "Decúbito dorsal con rayo horizontal lateral: el bebé no se mueve. El receptor va vertical contra un flanco y el tubo del otro lado. El aire libre se ve debajo de la pared anterior.",
+      "Decúbito lateral izquierdo con rayo horizontal: la enfermera lo coloca con el lado izquierdo abajo unos minutos. El aire libre se ve sobre el hígado, en el flanco derecho.",
+      "Brazos hacia arriba para que no se superpongan.",
+      "Técnica baja, sin grilla, tiempo mínimo.",
+      "Marcá posición, lado de arriba y hora. Suelen pedirse controles seriados cada pocas horas."
+     ],
+     "images": [
+      "Abdomen anteroposterior en decúbito dorsal.",
+      "Abdomen con rayo horizontal: lateral en decúbito dorsal o decúbito lateral izquierdo."
+     ],
+     "criteria": [
+      "Todo el abdomen incluido, con el diafragma.",
+      "En rayo horizontal, la pared abdominal que queda arriba completa y sin quemar.",
+      "Misma posición y técnica en los controles sucesivos, para poder comparar.",
+      "Hora registrada."
+     ],
+     "errors": [
+      "Pared anterior cortada o quemada en el rayo horizontal: es justo donde se junta el aire. Centrá y colimá con cuidado.",
+      "Rayo no horizontal.",
+      "Cables, sensores de temperatura o pañal sobre el abdomen.",
+      "Cambiar la posición de un control a otro sin avisar."
+     ],
+     "protection": [
+      "Son muchas placas en pocos días a un paciente muy chico: colimación estricta, técnica mínima y sin repeticiones.",
+      "Delantal para la enfermera que sostiene."
+     ],
+     "tip": "Preguntá siempre qué proyección con rayo horizontal usa el neonatólogo de guardia y mantené la misma en toda la serie."
+    },
+    {
+     "id": "ped-caderas",
+     "group": "esqueleto",
+     "name": "Caderas: displasia del desarrollo",
+     "aka": "Pelvis frente, Von Rosen, Lauenstein o posición de rana",
+     "purpose": "Evaluar la relación entre la cabeza del fémur y el acetábulo en el lactante. En los primeros meses, cuando la cabeza femoral todavía es cartílago, el método de elección es la ecografía; la radiografía se usa más desde los 4 a 6 meses.",
+     "indications": [
+      "Sospecha clínica de displasia o luxación de cadera.",
+      "Factores de riesgo con ecografía dudosa o no disponible.",
+      "Control de tratamiento con arnés o yeso.",
+      "En niños mayores: cojera, enfermedad de Perthes, epifisiolisis."
+     ],
+     "prep": [
+      "Retirá el pañal.",
+      "Explicá al adulto cómo va a sostener las piernas."
+     ],
+     "steps": [
+      "Pelvis de frente: decúbito dorsal, pelvis sin rotación ni inclinación.",
+      "Piernas extendidas, juntas y paralelas, con las rótulas hacia arriba (rotación neutra). El adulto sostiene las rodillas hacia abajo sin forzar.",
+      "Evitá que arquee la espalda: la lordosis inclina la pelvis y cambia la forma del acetábulo. Una leve flexión de caderas ayuda.",
+      "Centrá en la línea media, justo por encima de la sínfisis del pubis.",
+      "Colimá: desde las crestas ilíacas hasta el tercio proximal de los fémures.",
+      "Von Rosen: piernas extendidas, en abducción de 45 grados y rotación interna. Si la cadera está bien, el eje del fémur apunta al acetábulo.",
+      "Lauenstein o rana: caderas en flexión y abducción, con las plantas de los pies juntas. Da una vista lateral de las cabezas y cuellos femorales. Más usada en el niño mayor.",
+      "Sin grilla en lactantes. Tiempo mínimo.",
+      "Protección gonadal: según el protocolo. En la primera placa suele evitarse para no tapar el acetábulo ni el sacro."
+     ],
+     "images": [
+      "Pelvis anteroposterior en posición neutra.",
+      "Von Rosen o rana, según el pedido."
+     ],
+     "criteria": [
+      "Pelvis simétrica: agujeros obturadores iguales y alas ilíacas del mismo ancho.",
+      "Sin inclinación: el cartílago trirradiado se ve bien definido en ambos lados.",
+      "Fémures paralelos y en rotación neutra en la placa de frente.",
+      "Incluye ambas caderas completas y el tercio proximal de los fémures."
+     ],
+     "errors": [
+      "Pelvis rotada: un agujero obturador más grande que el otro. Las mediciones no son válidas. Alineá y repetí si el médico lo pide.",
+      "Pelvis inclinada por lordosis: agujeros obturadores aplanados. Flexioná un poco las caderas.",
+      "Piernas en rotación externa o separadas en la placa neutra: cambia la relación del fémur con el acetábulo.",
+      "Protector mal ubicado que tapa el acetábulo.",
+      "Pañal o broches en la imagen."
+     ],
+     "protection": [
+      "La colimación correcta es lo principal: no incluyas abdomen ni fémures completos.",
+      "Controles repetidos durante meses: técnica mínima cada vez."
+     ],
+     "tip": "Sobre esta placa el médico traza líneas: la de Hilgenreiner, horizontal por los dos cartílagos trirradiados, y la de Perkins, vertical por el borde externo del acetábulo. Si la pelvis está rotada o inclinada, esas líneas mienten. Por eso la simetría es tu criterio número uno."
+    },
+    {
+     "id": "ped-edad-osea",
+     "group": "esqueleto",
+     "name": "Edad ósea",
+     "aka": "Mano y muñeca izquierda, Greulich y Pyle",
+     "purpose": "Estimar la maduración del esqueleto comparando los núcleos de osificación y las fisis de la mano con un atlas de referencia. Se compara con la edad cronológica.",
+     "indications": [
+      "Baja o alta talla, trastornos del crecimiento.",
+      "Pubertad precoz o retrasada.",
+      "Seguimiento de tratamientos endocrinológicos.",
+      "Planificación de cirugías ortopédicas."
+     ],
+     "steps": [
+      "Mano y muñeca izquierdas, por convención, sin importar si el niño es diestro o zurdo. Es la mano con la que se hicieron los atlas.",
+      "Proyección posteroanterior: palma apoyada sobre el receptor, sin grilla.",
+      "Dedos extendidos y apenas separados, pulgar a unos 30 grados del índice. Eje del dedo medio alineado con el antebrazo.",
+      "Incluí desde la punta de los dedos hasta el tercio distal del radio y el cúbito.",
+      "Centrá en la cabeza del tercer metacarpiano.",
+      "Foco fino, técnica de detalle óseo.",
+      "En niños pequeños, sostené la mano plana con una placa de acrílico o con cinta sobre los dedos, no con los dedos de un adulto.",
+      "Anotá o verificá la fecha de nacimiento: el médico la necesita para comparar.",
+      "En menores de 1 o 2 años, algunos servicios agregan o prefieren rodilla o pie, donde hay más núcleos a esa edad. Seguí el protocolo."
+     ],
+     "images": [
+      "Mano y muñeca izquierdas, posteroanterior, en una sola placa."
+     ],
+     "criteria": [
+      "Todas las falanges, metacarpianos, carpo y extremos distales de radio y cúbito incluidos.",
+      "Mano plana, dedos sin flexión ni superposición.",
+      "Trabécula ósea y bordes de las fisis nítidos.",
+      "Marcador de lado izquierdo."
+     ],
+     "errors": [
+      "Mano derecha por error: repetir no siempre hace falta, pero el médico debe saberlo. Verificá el lado antes.",
+      "Dedos flexionados: las epífisis se superponen. Aplaná con acrílico.",
+      "Muñeca cortada: los extremos de radio y cúbito son parte de la evaluación.",
+      "Las dos manos sin que lo pidan: es el doble de campo."
+     ],
+     "protection": [
+      "Dosis muy baja. Colimá a la mano y alejá el cuerpo del niño del haz: sentado de costado a la mesa."
+     ],
+     "tip": "La mano izquierda es la regla. Si la izquierda tiene yeso, malformación o lesión, consultá con el médico antes de hacer la derecha y dejalo anotado."
+    },
+    {
+     "id": "ped-espinograma",
+     "group": "esqueleto",
+     "name": "Espinograma: columna total",
+     "aka": "Columna completa de pie, estudio de escoliosis, telerradiografía de columna",
+     "purpose": "Mostrar toda la columna de pie, en carga, para medir las curvas de una escoliosis o una alteración del perfil y seguir su evolución.",
+     "indications": [
+      "Escoliosis: diagnóstico y controles.",
+      "Cifosis y otras alteraciones del eje.",
+      "Control de corsé o de cirugía."
+     ],
+     "prep": [
+      "Descalzo. Sin corpiño con aro, cadenas ni ropa con metal. Bata.",
+      "Preguntá si usa corsé y si el médico pidió la placa con o sin él.",
+      "En adolescentes mujeres, consultá posibilidad de embarazo en privado."
+     ],
+     "steps": [
+      "De pie, descalzo, con el peso repartido en los dos pies y las rodillas extendidas. Sin corregir la postura: la placa debe mostrar cómo se para.",
+      "Frente en posteroanterior, con el pecho hacia el receptor: reduce mucho la dosis en mamas y tiroides. Usá anteroposterior solo si el equipo o el protocolo lo exigen.",
+      "Brazos relajados al costado del cuerpo, mirada al frente.",
+      "Receptor largo o adquisición en dos o tres tramos que el equipo une. Distancia larga, de 180 cm o más, según el equipo.",
+      "Incluí desde la base del cráneo o C7 hasta las cabezas femorales, con las dos crestas ilíacas completas.",
+      "Colimá a los lados sin cortar las crestas ilíacas ni la parrilla costal si la curva es grande.",
+      "Usá el filtro de compensación si el equipo lo tiene, para igualar la zona dorsal y la lumbar.",
+      "Apnea en inspiración suave, o lo que indique el protocolo.",
+      "Perfil: de pie, con los brazos hacia adelante (manos sobre las clavículas o sobre un soporte) para despejar la columna.",
+      "Si hay diferencia de longitud de piernas y usa realce, preguntá si va con o sin él y dejalo anotado.",
+      "Proyecciones con inclinación lateral (bending) solo a pedido, antes de una cirugía."
+     ],
+     "images": [
+      "Columna total de frente, posteroanterior, de pie.",
+      "Columna total de perfil, de pie.",
+      "Inclinaciones laterales, a pedido."
+     ],
+     "criteria": [
+      "Toda la columna en una imagen, de C7 al sacro, con las crestas ilíacas y las cabezas femorales.",
+      "Pelvis sin rotación.",
+      "Unión de los tramos sin escalones ni vértebras duplicadas o faltantes.",
+      "Densidad pareja de arriba abajo.",
+      "Marcador de lado bien visible: en una columna rotada es fácil confundirse.",
+      "Indicado si se hizo con corsé o con realce."
+     ],
+     "errors": [
+      "Crestas ilíacas cortadas: no se puede valorar el signo de Risser. Bajá o abrí el campo abajo.",
+      "Paciente que se mueve entre un tramo y otro: la unión falla. Explicá y sostené con apoyos.",
+      "Corregirle la postura o pedirle que se pare derecho: falsea la curva.",
+      "Anteroposterior de rutina: más dosis en mamas sin beneficio.",
+      "Calzado puesto o rodillas flexionadas: cambian la pelvis."
+     ],
+     "protection": [
+      "Son pacientes que se controlan muchas veces durante años, en su mayoría mujeres adolescentes. Posteroanterior, técnica de baja dosis y solo las proyecciones pedidas.",
+      "Algunos servicios cuentan con equipos de baja dosis específicos para columna total.",
+      "En los controles suele alcanzar con el frente."
+     ],
+     "tip": "El signo de Risser mide la osificación de la cresta ilíaca, de 0 a 5, y le dice al médico cuánto crecimiento le queda al paciente. Vos no lo medís, pero sin crestas completas en la placa nadie puede hacerlo."
+    },
+    {
+     "id": "ped-miembros",
+     "group": "esqueleto",
+     "name": "Miembros y placas comparativas",
+     "aka": "Trauma de miembros en el niño, comparativo con el lado sano",
+     "purpose": "Estudiar un hueso o una articulación con dos proyecciones perpendiculares, teniendo en cuenta que las fisis y los núcleos de osificación forman parte de la imagen normal.",
+     "steps": [
+      "Dos proyecciones a 90 grados, frente y perfil, como en el adulto.",
+      "Huesos largos: incluí las dos articulaciones vecinas si lo piden o si el dolor no está bien localizado. En el niño pequeño que no señala, el médico suele pedir el miembro más amplio.",
+      "Posicioná con suavidad. No fuerces una posición con dolor: mové el tubo y el receptor alrededor del miembro.",
+      "Sin grilla, foco fino, tiempo corto.",
+      "Sostén: por encima y por debajo de la zona, con manos fuera del campo, o con placa de acrílico y cinta.",
+      "Retirá férulas provisorias solo si el médico lo autoriza. Si no, aumentá un poco la técnica y avisá que se hizo con férula.",
+      "Comparativas: no son de rutina. Se hacen cuando el médico las pide para resolver una duda concreta sobre una fisis o un núcleo.",
+      "Si se hace comparativa, misma proyección, misma posición y misma técnica en el lado sano, cada lado en su placa y bien marcado.",
+      "En el niño que camina y cojea sin trauma claro, puede pedirse el miembro inferior completo: buscan fracturas sutiles de tibia."
+     ],
+     "images": [
+      "Frente y perfil de la región pedida.",
+      "Oblicuas en mano, pie, codo o tobillo según protocolo.",
+      "Lado sano, solo con indicación."
+     ],
+     "criteria": [
+      "Dos planos realmente perpendiculares.",
+      "Articulación de interés centrada.",
+      "Partes blandas visibles: en el niño, el derrame o la hinchazón pueden ser el único signo.",
+      "Fisis nítidas, sin movimiento.",
+      "Lado marcado."
+     ],
+     "errors": [
+      "Comparativo de rutina: duplica la dosis sin indicación. Esperá el pedido.",
+      "Perfil rotado en un niño que no se deja: usá rayo horizontal y dejá el miembro como está.",
+      "Dedos del adulto sobre el hueso: acrílico, cintas o sostén más lejos.",
+      "Cortar las partes blandas con una ventana muy dura: revisá el procesado."
+     ],
+     "protection": [
+      "Colimá al segmento. Sentá al niño de modo que el tronco y las gónadas no queden en la línea del haz."
+     ],
+     "tip": "Cuándo sí un comparativo: duda del médico entre fractura y núcleo de osificación, sobre todo en codo. Cuándo no: porque siempre se hizo así."
+    },
+    {
+     "id": "ped-codo",
+     "group": "esqueleto",
+     "name": "Codo pediátrico",
+     "aka": "Codo frente y perfil, fractura supracondílea, núcleos CRITOE",
+     "purpose": "Estudiar el codo del niño, donde los seis núcleos de osificación aparecen en un orden conocido y las fracturas pueden ser muy sutiles.",
+     "indications": [
+      "Caída sobre la mano extendida con dolor de codo.",
+      "Sospecha de fractura supracondílea, de cóndilo lateral o de epicóndilo medial.",
+      "Codo que no extiende después de un trauma."
+     ],
+     "steps": [
+      "No fuerces la extensión ni la flexión. Con dolor, el codo se estudia en la posición en que viene.",
+      "Perfil: codo flexionado a 90 grados, antebrazo con el pulgar hacia arriba, hombro, codo y muñeca en el mismo plano y a la misma altura. Sentá al niño bajo o subí la mesa.",
+      "Frente: lo ideal es el codo extendido con la palma hacia arriba. Si no extiende, dos placas de frente con el codo flexionado: una con el húmero apoyado en el receptor y otra con el antebrazo apoyado.",
+      "Con férula o cabestrillo y mucho dolor: perfil con rayo horizontal sin mover el brazo.",
+      "Centrá en la articulación. Incluí el tercio distal del húmero y el tercio proximal del antebrazo.",
+      "Sin grilla, foco fino, técnica que muestre partes blandas.",
+      "Oblicuas solo a pedido.",
+      "Si el médico duda entre núcleo y fragmento, puede pedir el codo sano en la misma proyección."
+     ],
+     "images": [
+      "Codo de frente.",
+      "Codo de perfil a 90 grados.",
+      "Frentes parciales si no extiende."
+     ],
+     "criteria": [
+      "Perfil verdadero: epicóndilos superpuestos; la parte distal del húmero forma una figura de reloj de arena u ocho.",
+      "Almohadillas grasas visibles: la técnica no debe quemar las partes blandas.",
+      "Frente sin rotación: epicóndilos de perfil, radio y cúbito apenas superpuestos en proximal.",
+      "Articulación centrada."
+     ],
+     "errors": [
+      "Perfil con el hombro más alto que el codo: el húmero se proyecta oblicuo y el perfil no es verdadero. Igualá las alturas.",
+      "Forzar la extensión para el frente: dolor y riesgo de desplazar una fractura.",
+      "Técnica dura que borra las almohadillas grasas: el médico pierde un signo clave de derrame.",
+      "Perfil con el antebrazo en pronación: cambia la relación del radio con el capitellum."
+     ],
+     "protection": [
+      "Colimá al codo. El niño sentado de costado, con el tronco fuera del haz."
+     ],
+     "tip": "Mirá la tabla de núcleos del codo (CRITOE). Saber qué núcleos corresponden a cada edad te ayuda a entender por qué el médico pide un comparativo y a no confundir un núcleo con un movimiento o un artefacto."
+    },
+    {
+     "id": "ped-serie-osea-maltrato",
+     "group": "esqueleto",
+     "name": "Serie ósea por sospecha de maltrato",
+     "aka": "Serie esquelética, estudio radiológico completo del esqueleto",
+     "purpose": "Buscar fracturas recientes y antiguas en todo el esqueleto de un niño pequeño cuando el equipo médico sospecha lesiones no accidentales. Es un estudio con valor médico y legal.",
+     "indications": [
+      "Sospecha de maltrato físico en menores de 2 años.",
+      "En niños de 2 a 5 años, según el caso y la decisión médica.",
+      "Hermanos pequeños o convivientes de un niño maltratado, si el equipo lo indica."
+     ],
+     "prep": [
+      "El pedido lo hace el médico tratante, que ya habló con la familia. Vos no explicás la sospecha.",
+      "Tiempo y calma: son muchas placas. Organizá el orden para mover poco al niño.",
+      "Ayuda para sostener: mejor personal del hospital que un familiar, según lo que indique el equipo tratante.",
+      "Identificación correcta en cada imagen: nombre, fecha, hora y lado."
+     ],
+     "steps": [
+      "Cada región se radiografía por separado, centrada y colimada, con técnica de alto detalle óseo. No se hace una sola placa de todo el cuerpo.",
+      "Cráneo: frente y perfil. Se agrega Towne si se sospecha lesión occipital.",
+      "Columna: perfil de columna cervical y perfil de columna dorsolumbar.",
+      "Tórax: frente y perfil, con técnica de hueso para ver las costillas. Muchos protocolos agregan oblicuas derecha e izquierda de parrilla costal.",
+      "Abdomen y pelvis: frente, incluyendo la columna lumbosacra.",
+      "Miembros superiores: húmero de frente, antebrazo de frente, mano posteroanterior, de cada lado.",
+      "Miembros inferiores: fémur de frente, pierna de frente, pie de frente, de cada lado.",
+      "Si hay un hallazgo o una zona dudosa, el médico pide proyecciones adicionales: perfil y vistas centradas en la articulación.",
+      "Sin grilla en casi todo, foco fino, tiempo corto. Las metáfisis de rodillas, tobillos y muñecas tienen que verse con mucha nitidez.",
+      "Revisá cada imagen antes de pasar a la siguiente: movimiento, lado, colimación.",
+      "Si el radiólogo está disponible, que vea las imágenes antes de que el niño se retire.",
+      "Suele indicarse una serie de control alrededor de las 2 semanas, porque algunas fracturas se ven mejor cuando empiezan a formar callo."
+     ],
+     "images": [
+      "Cráneo frente y perfil.",
+      "Columna cervical perfil; columna dorsolumbar perfil.",
+      "Tórax frente y perfil; oblicuas costales según protocolo.",
+      "Abdomen y pelvis frente.",
+      "Húmeros, antebrazos y manos.",
+      "Fémures, piernas y pies."
+     ],
+     "criteria": [
+      "Todas las regiones del protocolo presentes y rotuladas.",
+      "Cada placa centrada en su región, no en el niño entero.",
+      "Detalle óseo fino, sin movimiento.",
+      "Lado, fecha y hora en cada imagen.",
+      "Sin manos de quien sostiene sobre los huesos."
+     ],
+     "errors": [
+      "Una placa única de cuerpo entero: no tiene detalle suficiente y no se acepta como serie ósea.",
+      "Omitir manos, pies o columna para terminar antes: el estudio queda incompleto.",
+      "Imágenes sin lado o con el lado equivocado: en un estudio con valor legal es grave.",
+      "Comentarios delante de la familia sobre lo que se ve o sobre el motivo del estudio.",
+      "Borrar imágenes defectuosas sin criterio: seguí la norma del servicio sobre qué se guarda."
+     ],
+     "aftercare": [
+      "Entregá el estudio por la vía habitual, sin demoras.",
+      "Si observaste algo durante el estudio (marcas en la piel, dolor al mover una zona, un comentario del niño o del adulto), comunicalo al médico responsable de forma objetiva."
+     ],
+     "protection": [
+      "Son unas veinte exposiciones: cada una colimada y con técnica pediátrica. La indicación está justificada por lo que está en juego.",
+      "Delantal para quien sostiene."
+     ],
+     "tip": "Trabajá como en cualquier otro estudio: con cuidado, con buen trato hacia el niño y hacia el adulto, y sin gestos ni comentarios. Tu aporte es que las imágenes sean completas e impecables."
+    },
+    {
+     "id": "ped-craneo",
+     "group": "cabeza",
+     "name": "Cráneo",
+     "aka": "Cráneo frente, perfil y Towne",
+     "purpose": "Mostrar la bóveda del cráneo y las suturas. Su uso se redujo mucho: en el trauma con riesgo de lesión cerebral el médico suele indicar tomografía, y en el trauma leve muchas veces no hace falta imagen.",
+     "indications": [
+      "Sospecha de cierre precoz de suturas o deformidad de la cabeza.",
+      "Parte de la serie ósea.",
+      "Control de válvula de derivación.",
+      "Trauma en lactantes, según el protocolo del servicio."
+     ],
+     "steps": [
+      "Retirá hebillas, colitas, aros y chupete.",
+      "Inmovilizá el cuerpo con envoltura tipo momia y la cabeza con bloques de espuma o con las manos enguantadas del adulto por fuera del campo.",
+      "Frente: decúbito dorsal, mentón hacia el pecho hasta que la línea que une el ojo con el conducto auditivo quede perpendicular al receptor. Rayo perpendicular o con leve angulación caudal, según la proyección pedida.",
+      "Perfil: lo más simple es el rayo horizontal con el niño boca arriba y el receptor vertical junto a la cabeza. Evita girar el cuello y muestra niveles.",
+      "Towne: decúbito dorsal, mentón al pecho y rayo inclinado unos 30 grados hacia los pies, para ver el occipital.",
+      "Colimá a la piel del cráneo.",
+      "Tiempo mínimo. Dispará cuando el niño está quieto."
+     ],
+     "images": [
+      "Cráneo de frente.",
+      "Cráneo de perfil.",
+      "Towne, si se pide."
+     ],
+     "criteria": [
+      "Frente sin rotación: distancia igual entre el borde de cada órbita y la tabla externa.",
+      "Perfil estricto: techos de las órbitas y ramas de la mandíbula superpuestos.",
+      "Toda la bóveda incluida, con partes blandas.",
+      "Sin movimiento."
+     ],
+     "errors": [
+      "Rotación: suturas asimétricas que confunden. Alineá el plano medio.",
+      "Hebillas y trenzas: parecen líneas o densidades.",
+      "Manos del adulto sobre la bóveda.",
+      "Confundir suturas normales con fracturas no es tu tarea, pero una placa simétrica ayuda a quien informa."
+     ],
+     "protection": [
+      "Colimá y evitá repetir: cristalino y tiroides están cerca del campo."
+     ],
+     "tip": "En el lactante la cabeza es grande y el occipital sobresale: un realce bajo los hombros alinea el cuello y facilita la posición."
+    },
+    {
+     "id": "ped-shunt",
+     "group": "cabeza",
+     "name": "Serie de válvula",
+     "aka": "Shunt series, control de derivación ventriculoperitoneal",
+     "purpose": "Seguir todo el recorrido de una válvula de derivación de líquido cefalorraquídeo, desde el cráneo hasta el abdomen, para buscar desconexiones, roturas o acodaduras del catéter.",
+     "indications": [
+      "Niño con válvula y síntomas de mal funcionamiento: dolor de cabeza, vómitos, somnolencia.",
+      "Control después de una cirugía o de un trauma."
+     ],
+     "steps": [
+      "Preguntá o verificá de qué lado está la válvula y hacia dónde drena: peritoneo en la mayoría, a veces aurícula o pleura.",
+      "Cráneo de frente y de perfil, incluyendo el reservorio de la válvula.",
+      "Cuello: incluido en el perfil de cráneo o en una placa propia. Es un sitio frecuente de rotura.",
+      "Tórax de frente, que incluya la base del cuello.",
+      "Abdomen de frente, hasta la pelvis, para ver el extremo distal del catéter.",
+      "Las placas deben solaparse: ningún tramo del catéter sin cubrir.",
+      "Técnica que permita ver un tubo fino poco radiopaco. No quemes las partes blandas.",
+      "Si la válvula es programable, el neurocirujano puede pedir una placa centrada y perpendicular al reservorio para leer su regulación."
+     ],
+     "images": [
+      "Cráneo frente y perfil.",
+      "Cuello.",
+      "Tórax frente.",
+      "Abdomen frente."
+     ],
+     "criteria": [
+      "Catéter visible sin interrupciones entre una placa y la siguiente.",
+      "Extremo distal incluido.",
+      "Sin movimiento."
+     ],
+     "errors": [
+      "Dejar un hueco entre tórax y abdomen o entre cráneo y tórax: la desconexión puede estar justo ahí.",
+      "Ropa con cordones o tubuladuras que se confunden con el catéter: desvestí.",
+      "Técnica muy penetrada que borra el catéter."
+     ],
+     "protection": [
+      "Estos niños reciben muchos estudios a lo largo de la vida. Colimá en banda siguiendo el trayecto y evitá repeticiones."
+     ],
+     "tip": "Un niño con válvula que está somnoliento o vomita es una urgencia. Hacé la serie sin demoras y avisá si empeora mientras está con vos."
+    },
+    {
+     "id": "ped-senos",
+     "group": "cabeza",
+     "name": "Senos paranasales",
+     "aka": "Mentonasoplaca (Waters), frontonasoplaca (Caldwell), perfil",
+     "purpose": "Mostrar los senos maxilares y, en niños mayores, los frontales y etmoidales. Su utilidad es limitada y discutida en niños pequeños, porque los senos todavía no están desarrollados.",
+     "steps": [
+      "Tené en cuenta el desarrollo: los senos maxilares y etmoidales existen desde el nacimiento pero son chicos; los frontales se neumatizan recién hacia los 6 a 8 años o más tarde.",
+      "Mentonasoplaca: sentado o de pie, mentón apoyado en el receptor y nariz separada, boca cerrada o abierta según el protocolo. Rayo horizontal. Es la proyección principal para los senos maxilares.",
+      "Frontonasoplaca: frente y nariz apoyadas. En niños mayores, para frontales y etmoidales.",
+      "Perfil a pedido.",
+      "De pie o sentado siempre que se pueda: permite ver niveles líquidos.",
+      "En el niño pequeño suele alcanzar con una sola proyección. Consultá el protocolo.",
+      "Colimá a la cara."
+     ],
+     "images": [
+      "Mentonasoplaca.",
+      "Frontonasoplaca y perfil, según edad y pedido."
+     ],
+     "criteria": [
+      "Sin rotación: distancia igual entre el borde orbitario y la tabla externa a cada lado.",
+      "Mentonasoplaca: los peñascos se proyectan por debajo del piso de los senos maxilares.",
+      "Rayo horizontal y paciente erguido."
+     ],
+     "errors": [
+      "Extensión insuficiente: los peñascos tapan los senos maxilares. Elevá más el mentón.",
+      "Placa en decúbito: no se ven niveles.",
+      "Pedir frontales en un niño de 3 años: no están desarrollados. No es un error técnico, pero conviene saberlo."
+     ],
+     "protection": [
+      "Colimación estrecha. Cristalino y tiroides cerca: nada de repeticiones por apuro."
+     ],
+     "tip": "Para la mentonasoplaca, pedile que apoye la pera y mire hacia arriba, como para ver el techo. Lo entienden mejor que cualquier explicación de ángulos."
+    },
+    {
+     "id": "ped-contrastados",
+     "group": "contrastados",
+     "name": "Contrastados en pediatría: CUGM y tránsito",
+     "aka": "Cistouretrografía miccional, seriada esofagogastroduodenal, colon por enema",
+     "purpose": "Estudios con contraste bajo radioscopia que hace el médico radiólogo con la asistencia de la técnica. Acá va lo propio de pediatría; el procedimiento completo está en la sección de estudios contrastados.",
+     "indications": [
+      "CUGM: infección urinaria, sospecha de reflujo vesicoureteral o de válvulas de uretra.",
+      "Seriada esofagogastroduodenal: vómitos, sospecha de malrotación, reflujo, trastornos de la deglución.",
+      "Colon por enema: sospecha de enfermedad de Hirschsprung, obstrucción baja del recién nacido, invaginación (con fines de tratamiento, a cargo del médico)."
+     ],
+     "prep": [
+      "Ayuno corto y proporcional a la edad: en lactantes suele alcanzar con saltear una toma. Seguí el protocolo.",
+      "CUGM: sin ayuno. Suele pedirse urocultivo negativo reciente.",
+      "Explicá a los padres antes de entrar: qué se va a hacer, cuánto dura y cómo pueden ayudar.",
+      "Tené mamadera, chupete o tetina para dar el contraste oral."
+     ],
+     "materials": [
+      "Contraste: sulfato de bario o yodado hidrosoluble según la indicación médica. Ante sospecha de perforación o en el recién nacido, el médico suele elegir yodado de baja osmolaridad.",
+      "CUGM: sonda fina, contraste yodado diluido y tibio, goteo por gravedad.",
+      "Dispositivos de inmovilización y protección para los padres."
+     ],
+     "steps": [
+      "Prepará la sala antes de que entre el niño: contraste tibio, sonda, receptor, técnica pediátrica de radioscopia.",
+      "Radioscopia pulsada con pocos pulsos por segundo, sin grilla en los más chicos, colimación ajustada y captura de la última imagen en lugar de exposiciones adicionales.",
+      "Inmovilizá con tabla o envoltura y con la ayuda de un adulto protegido.",
+      "CUGM: sondaje con técnica aséptica a cargo del médico o de enfermería. Llenado de la vejiga por gravedad, imágenes de la vejiga, oblicuas, micción con uretra y control de los riñones al final.",
+      "Seriada: contraste por mamadera, de costado y de frente. La imagen clave es la posición del ángulo duodenoyeyunal.",
+      "Limpiá y abrigá al niño apenas termina.",
+      "Registrá tiempo de radioscopia y dosis."
+     ],
+     "criteria": [
+      "Imágenes clave del protocolo guardadas.",
+      "Tiempo de radioscopia corto y registrado.",
+      "Colimación visible."
+     ],
+     "errors": [
+      "Contraste frío: el niño llora y, en la CUGM, orina antes de tiempo.",
+      "Radioscopia continua o con grilla en un lactante: dosis innecesaria.",
+      "No tener todo preparado: el estudio se alarga con el niño inmovilizado.",
+      "No explicar a los padres: la angustia del adulto complica todo."
+     ],
+     "aftercare": [
+      "CUGM: puede haber ardor al orinar las primeras veces. Indicá que tome líquido, según lo que diga el médico.",
+      "Bario: puede aclarar las heces uno o dos días. Ofrecer líquidos."
+     ],
+     "protection": [
+      "Pulsos bajos, sin magnificación, colimación y última imagen.",
+      "Padres con delantal, lejos del haz, y nunca una embarazada en la sala."
+     ],
+     "tip": "En la CUGM, la micción sobre la mesa es lo más difícil para un niño con pudor. Privacidad, pocas personas en la sala y paciencia sirven más que insistir."
+    }
+   ]
+  },
+  {
+   "id": "codo",
+   "name": "Núcleos del codo",
+   "type": "table",
+   "intro": "Orden de aparición de los núcleos de osificación del codo (regla CRITOE). Las edades son aproximadas, con gran variación normal; en las niñas aparecen uno o dos años antes. Lo constante es el orden.",
+   "heads": ["Letra", "Núcleo", "Edad aproximada"],
+   "rows": [
+    ["C", "Capitellum (cóndilo humeral)", "1 año"],
+    ["R", "Cabeza del radio", "3 a 5 años"],
+    ["I", "Epicóndilo interno (medial, epitróclea)", "5 a 7 años"],
+    ["T", "Tróclea", "7 a 9 años"],
+    ["O", "Olécranon", "9 a 10 años"],
+    ["E", "Epicóndilo externo (lateral)", "11 a 12 años"]
+   ]
+  },
+  {
+   "id": "tecnica",
+   "name": "Técnica por edad",
+   "type": "table",
+   "intro": "Valores orientativos para tórax de frente con equipo digital. Dependen del equipo, del receptor, de la filtración y del espesor real del niño. Usá siempre la tabla validada de tu servicio.",
+   "heads": ["Edad", "Tórax frente", "Notas"],
+   "rows": [
+    ["Prematuro y recién nacido", "55 a 65 kV, 1 a 2 mAs", "Sin grilla. Decúbito. Tiempo mínimo"],
+    ["Lactante (1 a 12 meses)", "60 a 70 kV, 1,5 a 2,5 mAs", "Sin grilla. Decúbito o dispositivo erguido"],
+    ["1 a 5 años", "65 a 75 kV, 2 a 3 mAs", "Sin grilla. Erguido en cuanto se pueda"],
+    ["6 a 10 años", "70 a 90 kV, 2 a 4 mAs", "PA de pie. Grilla según espesor"],
+    ["11 a 15 años", "90 a 120 kV, 2 a 5 mAs", "PA de pie, como adulto delgado"],
+    ["Miembros, toda edad", "45 a 60 kV, mAs bajo", "Sin grilla, foco fino"],
+    ["Abdomen de lactante", "60 a 70 kV, 2 a 4 mAs", "Sin grilla hasta 10 a 12 cm de espesor"],
+    ["Pelvis de lactante", "55 a 65 kV, 2 a 3 mAs", "Sin grilla. Colimación estricta"]
+   ]
+  },
+  {
+   "id": "neonatologia",
+   "name": "Neonatología",
+   "type": "cards",
+   "items": [
+    {
+     "title": "El paciente de la unidad neonatal",
+     "body": [
+      "Son recién nacidos prematuros o enfermos, algunos de menos de un kilo. Tienen la piel frágil, se enfrían rápido, se infectan con facilidad y toleran mal que los toquen. Además reciben muchas radiografías en pocas semanas.",
+      "La regla es simple: entrar preparada, tocar lo mínimo, irradiar lo justo."
+     ],
+     "bullets": [
+      "Coordiná siempre con la enfermera a cargo: ella conoce al bebé y decide cuándo es buen momento.",
+      "Agrupá las placas con otros cuidados cuando se pueda, para no despertarlo varias veces.",
+      "Hablá bajo y evitá golpes y ruidos sobre la incubadora.",
+      "Si los padres están presentes, presentate y explicales qué vas a hacer."
+     ]
+    },
+    {
+     "title": "Incubadora y servocuna",
+     "bullets": [
+      "Incubadora cerrada: mantiene temperatura y humedad. Tiene puertas laterales y, en general, una bandeja para el receptor debajo del colchón.",
+      "Usar la bandeja evita tocar al bebé, pero aleja el receptor: algo más de magnificación. Verificá que el receptor quede centrado bajo el tórax.",
+      "Si no hay bandeja, la enfermera levanta al bebé y vos deslizás el receptor cubierto y tibio.",
+      "El haz atraviesa la cúpula de acrílico: atenúa poco, pero los bordes, orificios y accesorios dejan sombra.",
+      "Servocuna (cuna radiante abierta): acceso más fácil. Hay que correr el calefactor superior para ubicar el tubo y devolverlo a su lugar enseguida.",
+      "No apoyes nada sobre la incubadora ni uses su techo como mesa."
+     ]
+    },
+    {
+     "title": "Asepsia",
+     "bullets": [
+      "Lavado de manos al ingresar a la unidad, hasta los codos, sin anillos, pulseras ni reloj.",
+      "Alcohol en gel antes y después de cada incubadora.",
+      "Camisolín y guantes según la norma de la unidad y el aislamiento del bebé.",
+      "Equipo rodante limpio antes de entrar. En muchos hospitales hay uno exclusivo para la unidad.",
+      "Receptor desinfectado y dentro de una funda o bolsa nueva para cada bebé.",
+      "Marcadores de lado limpios, o marcado digital, según el servicio.",
+      "Si estás resfriada o con una lesión en las manos, avisá: puede que no debas entrar."
+     ]
+    },
+    {
+     "title": "Termorregulación",
+     "body": [
+      "El recién nacido pierde calor muy rápido, sobre todo el prematuro. El frío le hace gastar oxígeno y energía."
+     ],
+     "bullets": [
+      "Abrí solo las puertas laterales, no la cúpula, y el menor tiempo posible.",
+      "Receptor tibio: guardalo en un lugar templado o cubrilo con una compresa precalentada. Nunca metal o plástico frío directo contra la piel.",
+      "Tené todo listo antes de abrir: equipo ubicado, técnica cargada, colimación aproximada.",
+      "No destapes más de lo necesario.",
+      "Al terminar, cerrá las puertas y avisá a la enfermera."
+     ]
+    },
+    {
+     "title": "Mínima manipulación",
+     "bullets": [
+      "No muevas al bebé vos sola: lo posiciona la enfermera.",
+      "No retires ni desconectes nada sin preguntar: tubo, sensores, vías.",
+      "Evitá girarle la cabeza con brusquedad. En el prematuro, los cambios bruscos de posición pueden ser peligrosos.",
+      "Si hace falta un perfil o una placa de aire libre, se hace con rayo horizontal sin mover al bebé.",
+      "Observá el monitor: si baja la saturación o la frecuencia cardíaca, pará y avisá.",
+      "Una sola exposición bien hecha. La repetición también es manipulación."
+     ]
+    },
+    {
+     "title": "Catéteres umbilicales",
+     "body": [
+      "Por el ombligo del recién nacido se pueden colocar un catéter en la vena y otro en la arteria. Después de colocarlos se pide una placa toracoabdominal para ver dónde quedó la punta."
+     ],
+     "bullets": [
+      "Catéter venoso umbilical: sube derecho desde el ombligo hacia el hígado y llega a la vena cava inferior. La punta suele buscarse cerca de la unión de la cava con la aurícula derecha, apenas por encima del diafragma.",
+      "Catéter arterial umbilical: primero baja hacia la pelvis, hace una curva y después sube por la aorta, a la izquierda de la columna. La punta se deja en posición alta (dorsal media) o baja (lumbar), según el servicio.",
+      "La placa incluye desde el tórax hasta la pelvis, para ver todo el recorrido y la curva del catéter arterial.",
+      "A veces piden un perfil con rayo horizontal para distinguir uno de otro: el arterial va por detrás, el venoso por delante.",
+      "Dejá los tramos externos de los catéteres y las tubuladuras extendidos hacia los lados, sin cruzar el abdomen.",
+      "Si después de la placa el médico corrige la posición, se repite: tené el equipo cerca y no desarmes."
+     ]
+    },
+    {
+     "title": "Otros tubos del recién nacido",
+     "bullets": [
+      "Tubo endotraqueal: la punta en la tráquea, entre las clavículas y la carina. En un recién nacido, un centímetro es mucho.",
+      "Mantené la cabeza derecha y en posición neutra: la flexión baja la punta del tubo y la extensión la sube.",
+      "Sonda orogástrica o nasogástrica: la punta en el estómago.",
+      "Catéter central de inserción periférica: muy fino y poco visible. Usá la mejor nitidez y, si lo piden, se inyecta una pequeña cantidad de contraste. Colocá el miembro en la posición que indique el médico, porque la punta se desplaza con el brazo.",
+      "Drenaje pleural: incluí todo el tórax.",
+      "Sensores de temperatura y electrodos: fuera del campo si se puede."
+     ]
+    },
+    {
+     "title": "Radioprotección en la unidad",
+     "bullets": [
+      "Colimación con la luz, ajustada al pedido: tórax, abdomen o toracoabdominal. No el bebé entero.",
+      "Técnica mínima validada para el peso. Sin grilla.",
+      "La enfermera que sostiene: delantal, manos fuera del haz.",
+      "Aviso verbal antes del disparo. El resto del personal y los padres se alejan 2 metros.",
+      "La dosis que llega a las incubadoras vecinas es muy baja. Igual se cuida la dirección del haz en los rayos horizontales.",
+      "Protección gonadal: según el protocolo de la unidad. En un cuerpo tan pequeño, lo decisivo es la colimación."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sensibles",
+   "name": "Situaciones sensibles",
+   "type": "cards",
+   "items": [
+    {
+     "title": "Tu rol ante la sospecha de maltrato",
+     "body": [
+      "La técnica no diagnostica maltrato ni lo descarta. Tu rol es hacer un estudio completo y de calidad, tratar bien al niño y a quien lo acompaña, y comunicar al profesional responsable lo que observaste.",
+      "La protección de niñas, niños y adolescentes es una obligación de todo el equipo de salud. La comunicación a los organismos de protección la hace la institución por sus canales, de acuerdo con la normativa vigente."
+     ],
+     "bullets": [
+      "No investigás, no interrogás, no confrontás.",
+      "Tampoco mirás para otro lado: lo que viste se informa a quien corresponde.",
+      "Ante la duda, consultá con el médico radiólogo o con tu jefatura antes de que el niño se retire."
+     ]
+    },
+    {
+     "title": "Qué puede llamar la atención",
+     "body": [
+      "Ninguno de estos signos prueba nada por sí solo. Son motivos para avisar, no para sacar conclusiones."
+     ],
+     "bullets": [
+      "Marcas en la piel que ves al desvestir: moretones en distintos estadios, marcas con forma de objeto, quemaduras.",
+      "Lesiones en un niño que todavía no camina ni gatea.",
+      "Un relato que cambia o que no se corresponde con la lesión.",
+      "Varios estudios por traumatismos en poco tiempo.",
+      "Dolor al mover una zona que no era la del pedido.",
+      "Un niño muy temeroso, o demasiado quieto, o descuidado en su higiene y abrigo.",
+      "Algo que el propio niño cuenta."
+     ]
+    },
+    {
+     "title": "A quién avisar",
+     "bullets": [
+      "Al médico que pidió el estudio o al médico de guardia.",
+      "Al médico radiólogo.",
+      "A tu jefatura o supervisión.",
+      "El equipo médico activa el protocolo de la institución, que suele incluir al servicio social y a salud mental.",
+      "Avisá en privado, lejos de la familia y de otros pacientes.",
+      "No lo comentes con compañeros que no participan del caso ni fuera del hospital. Es información confidencial."
+     ]
+    },
+    {
+     "title": "Qué registrar",
+     "bullets": [
+      "Los hechos: qué viste y qué escuchaste, con fecha y hora.",
+      "Las palabras textuales del niño o del adulto, entre comillas, si dijeron algo relevante.",
+      "Quién acompañaba al niño.",
+      "A quién le avisaste y a qué hora.",
+      "Sin interpretaciones ni adjetivos: « hematoma en muslo derecho » y no « golpe por maltrato ».",
+      "En el lugar que indique el servicio: historia clínica, libro de novedades o informe a la jefatura.",
+      "Las imágenes, completas y bien identificadas, son parte del registro. No se fotografían con el celular personal."
+     ]
+    },
+    {
+     "title": "Sin juicios",
+     "body": [
+      "La persona que acompaña al niño puede no tener nada que ver con la lesión. Y si la sospecha se confirma, enfrentarla en la sala solo pone en riesgo al niño y al estudio."
+     ],
+     "bullets": [
+      "Mismo trato amable y profesional que con cualquier familia.",
+      "No hagas preguntas sobre cómo pasó más allá de lo que necesitás para el estudio.",
+      "No hagas comentarios ni gestos al ver las imágenes.",
+      "Si te preguntan qué se ve, respondé como siempre: el informe lo hace el médico.",
+      "No amenaces ni anticipes consecuencias.",
+      "Si el adulto se pone agresivo o quiere retirarse con el niño antes de terminar, no lo retengas por la fuerza: avisá de inmediato al médico y a seguridad."
+     ]
+    },
+    {
+     "title": "Si el niño te cuenta algo",
+     "bullets": [
+      "Escuchalo con calma, sin mostrar espanto.",
+      "No lo interrogues ni le pidas detalles. No le sugieras respuestas.",
+      "Decile que hizo bien en contarlo y que no es su culpa.",
+      "No le prometas guardar el secreto: explicale que se lo vas a contar a alguien que puede ayudarlo.",
+      "Avisá enseguida al médico responsable y anotá sus palabras tal como las dijo."
+     ]
+    },
+    {
+     "title": "Adolescentes: pudor, embarazo y confidencialidad",
+     "bullets": [
+      "Ofrecé bata y privacidad para cambiarse. En la sala, solo las personas necesarias.",
+      "La pregunta sobre un posible embarazo se hace a toda paciente en edad fértil, con respeto y, si es posible, sin los padres delante.",
+      "Si hay posibilidad de embarazo, el estudio no se hace hasta consultar con el médico.",
+      "Lo que la adolescente te dice es confidencial dentro del equipo de salud.",
+      "Usá el nombre con el que la persona se identifica."
+     ]
+    },
+    {
+     "title": "Niños con discapacidad o con mucho miedo",
+     "bullets": [
+      "Preguntá al adulto qué lo calma y qué lo altera. Es quien más sabe.",
+      "En niños con trastornos del espectro autista: menos estímulos, luces bajas, pocas personas, anticipar cada paso, respetar sus tiempos.",
+      "Con espasticidad o deformidades: adaptá la proyección a la posición posible y anotá cómo se hizo.",
+      "Silla de ruedas: muchas placas pueden hacerse sin pasarlo a la mesa.",
+      "Si no se logra un estudio útil sin riesgo, no insistas: informá al médico. Puede reprogramarse o hacerse con sedación.",
+      "Cuidarte también es parte del trabajo: después de un caso difícil, hablalo con tu equipo o tu jefatura."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "artefactos",
+   "name": "Artefactos y errores",
+   "type": "artifacts",
+   "items": [
+    {
+     "name": "Movimiento",
+     "look": "Bordes borrosos del diafragma, del corazón o de las corticales. Trabécula ósea sin definición.",
+     "cause": "Tiempo de exposición largo, niño sin inmovilizar o disparo en mal momento.",
+     "fix": "mA alto con tiempo mínimo, inmovilización adecuada y disparo cuando el niño está quieto o al final de la inspiración."
+    },
+    {
+     "name": "Tórax en espiración",
+     "look": "Pulmones chicos y densos, corazón que parece grande, mediastino ancho, tráquea que se curva hacia la derecha.",
+     "cause": "Disparo durante la espiración o en pleno llanto, antes de la toma de aire.",
+     "fix": "Observá el tórax y dispará al final de la inspiración. Contá los arcos costales antes de dar la placa por buena."
+    },
+    {
+     "name": "Rotación",
+     "look": "Un pulmón más oscuro que el otro, clavículas asimétricas, costillas anteriores más largas de un lado, mediastino desplazado.",
+     "cause": "Cabeza girada, hombros o caderas desalineados, sostén desparejo.",
+     "fix": "Cabeza derecha, hombros y caderas planos sobre el receptor. Controlá desde los pies de la mesa antes de disparar."
+    },
+    {
+     "name": "Lordosis",
+     "look": "Clavículas por encima de los vértices, costillas anteriores horizontales o hacia arriba, corazón de forma rara.",
+     "cause": "Brazos tirados hacia atrás, espalda arqueada o rayo angulado hacia la cabeza.",
+     "fix": "Brazos hacia arriba junto a la cabeza, espalda apoyada y rayo perpendicular."
+    },
+    {
+     "name": "Manos de quien sostiene",
+     "look": "Dedos o huesos de la mano de un adulto dentro de la imagen.",
+     "cause": "Sostén demasiado cerca de la zona de interés y campo abierto.",
+     "fix": "Sostener más lejos, usar acrílico, cintas o bolsas de arena y colimar con la luz."
+    },
+    {
+     "name": "Timo confundido con patología",
+     "look": "Mediastino superior ancho en un lactante, con borde ondulado o en forma de vela.",
+     "cause": "Es anatomía normal. La espiración y la rotación lo hacen parecer más grande.",
+     "fix": "No es un error técnico. Asegurá una placa en inspiración y sin rotar para que el médico lo valore bien."
+    },
+    {
+     "name": "Pliegues de piel y de ropa",
+     "look": "Líneas finas rectas o curvas sobre el tórax que pueden simular un neumotórax o una fractura.",
+     "cause": "Piel plegada contra el receptor en lactantes, sábanas arrugadas, ropa.",
+     "fix": "Alisá la sábana, retirá la ropa y acomodá la piel. Las líneas que siguen más allá del tórax son pliegues."
+    },
+    {
+     "name": "Objetos externos",
+     "look": "Broches, cierres, cadenitas, collares, hebillas, estampados, trenzas, chupete, pañal mojado.",
+     "cause": "No se desvistió o no se revisó al niño.",
+     "fix": "Desvestí la región, revisá cuello y cabeza y cambiá el pañal si hace falta."
+    },
+    {
+     "name": "Líneas del dispositivo de inmovilización",
+     "look": "Líneas verticales nítidas a los lados del tórax o bandas densas regulares.",
+     "cause": "Bordes de las valvas del soporte, cintas de velcro o bolsas de arena dentro del campo.",
+     "fix": "Colocá los elementos fuera de la zona de interés. Si no se puede, conocé su aspecto para no confundirlo."
+    },
+    {
+     "name": "Orificio o borde de la incubadora",
+     "look": "Imagen redonda clara o una línea recta que cruza el tórax o el abdomen del recién nacido.",
+     "cause": "El haz atraviesa un orificio, un borde o un accesorio de la cúpula.",
+     "fix": "Desplazá el tubo o al bebé unos centímetros y mirá el recorrido del haz antes de disparar."
+    },
+    {
+     "name": "Campo demasiado abierto",
+     "look": "Un pedido de tórax que muestra desde la cabeza hasta la pelvis. No se ven bordes de colimación.",
+     "cause": "No se colimó con la luz o se confió en el recorte digital.",
+     "fix": "Colimá en los cuatro lados antes de disparar. El recorte en pantalla no reduce la dosis."
+    },
+    {
+     "name": "Sobreexposición que no se nota",
+     "look": "Imagen digital de buen aspecto con un indicador de exposición fuera del rango recomendado.",
+     "cause": "Técnica de adulto o mAs excesivo. El procesado digital lo compensa.",
+     "fix": "Usá la tabla pediátrica y controlá el indicador de exposición en cada placa."
+    },
+    {
+     "name": "Grilla innecesaria",
+     "look": "Imagen correcta pero con dosis doble o triple de la necesaria. A veces líneas de grilla o corte.",
+     "cause": "Uso del bucky o de la grilla en un niño de poco espesor.",
+     "fix": "Receptor directo sobre la mesa, sin grilla, por debajo de 10 a 12 cm de espesor."
+    },
+    {
+     "name": "Control automático en niño pequeño",
+     "look": "Placa muy clara o muy oscura, o tiempo de exposición largo con movimiento.",
+     "cause": "El cuerpo no cubre las cámaras del exposímetro.",
+     "fix": "Técnica manual según tabla en lactantes y niños pequeños."
+    },
+    {
+     "name": "Protector gonadal mal ubicado",
+     "look": "Sombra densa que tapa el sacro, el pubis o el acetábulo.",
+     "cause": "Protector colocado sin referencias o que se movió.",
+     "fix": "Seguí el protocolo del servicio. Si se usa, ubicalo con referencias anatómicas y no en la placa en la que puede tapar lo que se busca."
+    },
+    {
+     "name": "Fisis confundida con fractura",
+     "look": "Línea oscura que cruza el extremo de un hueso largo, o un fragmento óseo separado cerca de una articulación.",
+     "cause": "Cartílago de crecimiento o núcleo de osificación normales.",
+     "fix": "No es un error. Lográ dos proyecciones bien perpendiculares y hacé el comparativo solo si el médico lo pide."
+    },
+    {
+     "name": "Error de lado",
+     "look": "Marcador ausente, equivocado o agregado después en la pantalla.",
+     "cause": "Niño que no indica dónde le duele, apuro, pedido poco claro.",
+     "fix": "Confirmá el lado con el adulto y con el pedido, y colocá el marcador en el receptor antes de disparar."
+    }
+   ]
+  }
+ ]
+}

@@ -22,7 +22,10 @@ def check_q(tag, opts, ans):
     L = [len(o) for o in opts]
     if L[ans] > 1.25 * max(l for i, l in enumerate(L) if i != ans): warn.append(f"{tag}: correcta más larga {L} ({ans})")
 
+ONLY = next((a.split("=")[1].split(",") for a in sys.argv if a.startswith("--only=")), None)
+PREV = {x["id"] for x in (load("sections.json")["sections"] if os.path.exists(os.path.join(C, "sections.json")) else [])}
 for sid, sub in ORDER:
+    if ONLY and sid not in ONLY and sid not in PREV: continue
     f = f"sec_{sid}.json"
     if not os.path.exists(os.path.join(C, f)): continue
     d = load(f); n_st = 0; seen = set()

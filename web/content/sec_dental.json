@@ -1,0 +1,1293 @@
+{
+ "id": "dental",
+ "title": "Radiología dental y maxilofacial",
+ "lead": "Técnicas intraorales, panorámica, cefalometría y tomografía de haz cónico: posicionamiento, errores típicos y radioprotección.",
+ "tabs": [
+  {
+   "id": "bases",
+   "name": "Bases",
+   "type": "cards",
+   "items": [
+    {
+     "title": "Panorama general",
+     "body": [
+      "La radiología dental se divide en dos grandes grupos. En las técnicas intraorales el receptor se coloca dentro de la boca y se obtienen imágenes de pocos dientes con mucho detalle. En las extraorales el receptor queda fuera de la boca y se ve una zona amplia: los dos maxilares, el cráneo o las articulaciones.",
+      "A esto se suma la tomografía computada de haz cónico (CBCT), que da imágenes en tres dimensiones."
+     ],
+     "bullets": [
+      "Intraorales: periapical, bitewing o aleta de mordida, oclusal.",
+      "Extraorales: panorámica, telerradiografía de perfil y frontal, proyecciones de ATM.",
+      "Volumétrica: CBCT.",
+      "El pedido lo hace el odontólogo o el médico. La técnica posiciona, adquiere y controla la calidad. El diagnóstico no es tarea de la técnica."
+     ]
+    },
+    {
+     "title": "Equipo intraoral",
+     "body": [
+      "Es un tubo pequeño montado en un brazo articulado, fijo a la pared, de pie o portátil. Trabaja con kilovoltaje y miliamperaje fijos o con pocas opciones. Lo que se ajusta en cada toma es el tiempo de exposición, según la zona y el tamaño del paciente."
+     ],
+     "bullets": [
+      "Kilovoltaje habitual: 60 a 70 kV.",
+      "Corriente: 4 a 8 mA, según el equipo.",
+      "Tiempo: fracciones de segundo. Menos tiempo en dientes anteriores y en niños, más en molares superiores.",
+      "Cono o cilindro localizador abierto, que fija la distancia entre el foco y la piel. Se prefieren los conos largos, de 20 cm o más.",
+      "Colimador circular de unos 6 cm de diámetro en la piel, o colimador rectangular ajustado al tamaño del receptor.",
+      "Los receptores digitales necesitan menos tiempo que la película."
+     ]
+    },
+    {
+     "title": "Ortopantomógrafo",
+     "body": [
+      "El equipo panorámico hace girar el tubo y el receptor alrededor de la cabeza del paciente. El haz es una ranura vertical angosta. Durante el giro solo queda nítida una zona curva con forma de herradura, llamada capa focal o zona de corte. Lo que está dentro de esa capa se ve bien, y lo que queda adelante o atrás sale borroso y deformado.",
+      "Todo el posicionamiento de la panorámica consiste en meter los dientes y los maxilares dentro de esa capa."
+     ],
+     "bullets": [
+      "El haz entra desde atrás y desde abajo, con una leve inclinación hacia arriba.",
+      "La capa focal es más angosta en la zona anterior: ahí el posicionamiento perdona menos.",
+      "Parámetros orientativos: 60 a 80 kV y 5 a 15 mA, con un giro de 10 a 20 segundos, según el equipo y el programa.",
+      "Elementos de posicionamiento: bloque de mordida con ranura, apoyo de mentón, apoyos de sienes o de frente, luces láser y manijas.",
+      "Programas habituales: panorámica estándar, pediátrica, ATM, senos maxilares, media arcada."
+     ]
+    },
+    {
+     "title": "Cefalostato",
+     "body": [
+      "Es el accesorio para telerradiografías de cráneo. Suele estar montado en un brazo lateral del equipo panorámico. Fija la cabeza con dos olivas que entran en los conductos auditivos externos y un apoyo en el nasion.",
+      "La distancia entre el foco y el plano sagital medio es larga y fija, de alrededor de 1,5 metros. Así la magnificación es baja y siempre igual, lo que permite medir y comparar estudios en el tiempo."
+     ],
+     "bullets": [
+      "Tiene un filtro en cuña para que se vea el perfil de los tejidos blandos.",
+      "La regla del apoyo nasal sirve para corregir la magnificación en las mediciones.",
+      "Algunos equipos traen una placa para la radiografía carpal."
+     ]
+    },
+    {
+     "title": "CBCT",
+     "body": [
+      "La tomografía de haz cónico usa un haz en forma de cono o pirámide y un detector plano. Con un solo giro de 180 a 360 grados alrededor de la cabeza obtiene cientos de proyecciones, y el software reconstruye un volumen.",
+      "Frente a la tomografía médica tiene mejor resolución espacial para hueso y dientes y, en general, menos dosis. Tiene peor contraste para tejidos blandos y más ruido."
+     ],
+     "bullets": [
+      "Vóxel isotrópico: mide lo mismo en los tres ejes, por lo que las reconstrucciones en cualquier plano tienen la misma resolución.",
+      "Paciente de pie, sentado o acostado, según el equipo.",
+      "Los valores de gris no son unidades Hounsfield confiables.",
+      "Muy sensible al movimiento y al metal."
+     ]
+    },
+    {
+     "title": "Receptores",
+     "body": [
+      "Hay tres tipos de receptor intraoral. La calidad de imagen es comparable. Cambian el manejo, el espesor y el tiempo hasta ver la imagen."
+     ],
+     "bullets": [
+      "Película: flexible y delgada, con una lámina de plomo detrás. Necesita revelado químico. Es la que más dosis requiere.",
+      "Placa de fósforo fotoestimulable: delgada, flexible y sin cable, parecida a la película. Guarda una imagen latente que se lee con un escáner láser. Hay que protegerla de la luz intensa antes de escanearla, y se raya y se dobla con facilidad.",
+      "Sensor de estado sólido (CCD o CMOS): rígido, más grueso y con cable. La imagen aparece al instante. Su área activa es algo menor que el tamaño exterior.",
+      "Todos se usan con funda descartable y se desinfectan entre pacientes.",
+      "Tamaños: 0 para niños pequeños, 1 para dientes anteriores, 2 estándar de adulto, 4 para la técnica oclusal.",
+      "El lado sensible va hacia el tubo. En la película y en la placa hay un punto o marca de orientación."
+     ]
+    },
+    {
+     "title": "Nomenclatura dentaria FDI",
+     "body": [
+      "El sistema de la Federación Dental Internacional nombra cada diente con dos dígitos. El primero indica el cuadrante y el segundo la posición del diente contando desde la línea media.",
+      "Se lee dígito por dígito: el 36 es el tres seis, no el treinta y seis."
+     ],
+     "bullets": [
+      "Cuadrantes permanentes: 1 superior derecho, 2 superior izquierdo, 3 inferior izquierdo, 4 inferior derecho. Derecha e izquierda son las del paciente.",
+      "Dientes permanentes del 1 al 8: incisivo central, incisivo lateral, canino, primer premolar, segundo premolar, primer molar, segundo molar, tercer molar.",
+      "Cuadrantes temporarios: 5 superior derecho, 6 superior izquierdo, 7 inferior izquierdo, 8 inferior derecho.",
+      "Dientes temporarios del 1 al 5: incisivo central, incisivo lateral, canino, primer molar, segundo molar.",
+      "Ejemplos: 11 incisivo central superior derecho, 23 canino superior izquierdo, 36 primer molar inferior izquierdo, 48 tercer molar inferior derecho, 75 segundo molar temporario inferior izquierdo.",
+      "Adulto completo: 32 dientes. Dentición temporaria completa: 20 dientes."
+     ]
+    },
+    {
+     "title": "Planos y líneas de referencia",
+     "body": [
+      "El posicionamiento de la cabeza se describe con unos pocos planos. Conviene saber ubicarlos sobre la cara del paciente."
+     ],
+     "bullets": [
+      "Plano sagital medio: divide la cabeza en mitad derecha e izquierda. Pasa por la glabela, la punta de la nariz y el mentón.",
+      "Línea media: la marca del plano sagital medio sobre la cara. No siempre coincide con la línea entre los incisivos centrales.",
+      "Plano de Frankfurt: va del borde superior del conducto auditivo externo (porion) al borde inferior de la órbita. En la panorámica y en la telerradiografía queda paralelo al piso.",
+      "Plano oclusal: superficie donde contactan los dientes superiores e inferiores. En las intraorales se ubica paralelo al piso para el maxilar que se estudia.",
+      "Línea trago-ala de la nariz: paralela al plano oclusal superior. Sirve para ubicar la arcada superior horizontal.",
+      "Línea trago-comisura de la boca: sirve para ubicar la arcada inferior horizontal cuando el paciente abre la boca."
+     ]
+    },
+    {
+     "title": "Radioprotección en odontología",
+     "body": [
+      "Las dosis por imagen son bajas, pero se hacen muchos estudios y muchos pacientes son niños y jóvenes. Se aplican los mismos principios de siempre: justificación, optimización y límites de dosis para el personal."
+     ],
+     "bullets": [
+      "Colimador rectangular en intraorales: reduce la dosis al paciente en más de la mitad frente al circular.",
+      "Receptor digital o película rápida, y el menor tiempo que dé una imagen útil.",
+      "Posicionadores con anillo guía: menos repeticiones por corte de cono o mala angulación.",
+      "Collar tiroideo en intraorales, sobre todo en niños y jóvenes. En la panorámica no se usa, porque tapa el haz.",
+      "Delantal plomado según el protocolo del servicio y la normativa vigente.",
+      "La técnica nunca sostiene el receptor ni el cono. Si hace falta ayuda, sostiene un acompañante con delantal.",
+      "Durante el disparo: detrás de una barrera, o a 2 metros o más del paciente y fuera de la dirección del haz primario.",
+      "Con equipos portátiles de mano, seguí las instrucciones del fabricante: escudo de retrodispersión colocado y equipo perpendicular al paciente."
+     ]
+    },
+    {
+     "title": "Control de infecciones",
+     "body": [
+      "En las intraorales el receptor está en contacto con saliva y a veces con sangre. Las medidas de bioseguridad son parte de la técnica."
+     ],
+     "bullets": [
+      "Guantes para toda maniobra dentro de la boca, y cambio entre pacientes.",
+      "Funda descartable en sensores y placas. Desinfección igual después de retirarla.",
+      "Posicionadores esterilizables o descartables.",
+      "No tocar el teclado, el disparador ni el tubo con guantes contaminados, o cubrirlos con film.",
+      "En la panorámica: funda descartable en el bloque de mordida y desinfección de apoyos y manijas."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "estudios",
+   "name": "Estudios",
+   "type": "studies",
+   "groups": [
+    {"id": "intraorales", "name": "Intraorales"},
+    {"id": "extraorales", "name": "Extraorales"},
+    {"id": "cbct", "name": "CBCT"}
+   ],
+   "items": [
+    {
+     "id": "periapical-paralelismo",
+     "group": "intraorales",
+     "name": "Periapical con técnica de paralelismo",
+     "aka": "Técnica paralela, de cono largo o del ángulo recto",
+     "purpose": "Muestra el diente completo, de la corona al ápice, con el hueso que lo rodea. El paralelismo da la imagen con menos deformación y es la técnica de elección.",
+     "indications": [
+      "Dolor dental, sospecha de lesión en el ápice.",
+      "Endodoncia: diagnóstico, longitud de trabajo y control.",
+      "Evaluación del hueso de soporte.",
+      "Traumatismos dentarios.",
+      "Control de implantes y de extracciones."
+     ],
+     "contra": [
+      "Trismus o imposibilidad de abrir la boca: se evalúa una técnica extraoral.",
+      "Paladar muy plano, piso de boca poco profundo o torus grandes dificultan ubicar el receptor paralelo: se puede recurrir a la bisectriz.",
+      "Embarazo: se hace si está indicado y justificado, con la protección que indique el servicio."
+     ],
+     "prep": [
+      "Pedile que se saque prótesis removibles, aparatos removibles, anteojos y piercings de labio, lengua o nariz.",
+      "Explicale que va a morder un posicionador y que tiene que quedarse quieto unos segundos.",
+      "Colocá el collar tiroideo y el delantal según el protocolo."
+     ],
+     "materials": [
+      "Equipo intraoral con cono largo.",
+      "Receptor tamaño 2, o tamaño 1 para dientes anteriores.",
+      "Posicionador con bloque de mordida, brazo y anillo guía, en su versión para anteriores o para posteriores.",
+      "Fundas descartables, guantes, rollos de algodón."
+     ],
+     "steps": [
+      "Sentá al paciente derecho, con la cabeza apoyada y el plano sagital medio vertical.",
+      "Armá el posicionador con el receptor: vertical para dientes anteriores, horizontal para posteriores.",
+      "Llevá el receptor dentro de la boca, alejado del diente, hacia el centro del paladar o hacia la lengua. Ahí hay lugar para ponerlo paralelo al eje largo del diente.",
+      "Centrá el diente que interesa en el receptor, dejando unos milímetros libres por encima del borde incisal u oclusal.",
+      "Pedile que muerda despacio y firme el bloque. Si no llega con el diente antagonista, agregá un rollo de algodón.",
+      "Deslizá el anillo guía hasta cerca de la piel y alineá el cono con el anillo, sin tocar la cara.",
+      "El rayo central queda perpendicular al diente y al receptor a la vez. Si usás colimador rectangular, alinealo con el receptor.",
+      "Seleccioná el tiempo según la zona, salí de la sala o ubicate detrás de la barrera, y dispará mirando al paciente.",
+      "Retirá el receptor, sacá la funda y procesá o controlá la imagen."
+     ],
+     "images": [
+      "Una imagen por zona: incisivos centrales, lateral y canino, premolares, molares, según el pedido."
+     ],
+     "criteria": [
+      "Diente completo, con 2 o 3 mm de hueso más allá del ápice.",
+      "Longitud del diente sin elongación ni escorzo.",
+      "Contactos proximales abiertos, sin superposición entre dientes vecinos.",
+      "Sin corte de cono.",
+      "Densidad y contraste que permitan distinguir esmalte, dentina, cámara pulpar, espacio del ligamento periodontal y cortical alveolar.",
+      "Diente de interés en el centro del receptor."
+     ],
+     "errors": [
+      "Receptor pegado al diente: se curva o queda inclinado, y deforma. Alejalo hacia el centro de la boca.",
+      "Ápice cortado: receptor poco profundo o paciente que no mordió del todo. Recolocá y pedile que muerda firme.",
+      "Corte de cono: el cono no quedó alineado con el anillo. Alineá antes de disparar.",
+      "Superposición de contactos: mala orientación horizontal del receptor. Ubicalo paralelo a la arcada en esa zona.",
+      "Reflejo nauseoso en molares superiores: trabajá rápido, pedile que respire por la nariz y dejá esa toma para el final."
+     ],
+     "protection": [
+      "Colimador rectangular si el equipo lo permite.",
+      "Collar tiroideo.",
+      "Nunca sostengas el receptor: usá el posicionador."
+     ],
+     "tip": "Tené el equipo programado y el cono cerca antes de poner el receptor en la boca. Cuanto menos tiempo pasa el receptor adentro, menos se mueve el paciente y menos náuseas hay."
+    },
+    {
+     "id": "periapical-bisectriz",
+     "group": "intraorales",
+     "name": "Periapical con técnica de bisectriz",
+     "aka": "Técnica del ángulo bisectado, de cono corto",
+     "purpose": "Alternativa al paralelismo cuando no se puede colocar el receptor paralelo al diente. El receptor se apoya contra el diente y el rayo se dirige perpendicular a la bisectriz del ángulo que forman el diente y el receptor.",
+     "indications": [
+      "Paladar plano, piso de boca poco profundo, boca chica.",
+      "Niños que no toleran el posicionador.",
+      "Endodoncia con dique de goma y clamp colocados.",
+      "Pacientes con torus o con mucho reflejo nauseoso."
+     ],
+     "contra": [
+      "Si se puede hacer paralelismo, se prefiere el paralelismo: deforma menos y es más reproducible."
+     ],
+     "prep": [
+      "Igual que en el paralelismo: sin prótesis removibles ni objetos metálicos en la zona.",
+      "Explicale cómo va a sostener el receptor o el posicionador."
+     ],
+     "materials": [
+      "Equipo intraoral.",
+      "Receptor tamaño 2 o 1.",
+      "Posicionador para bisectriz o pinza portarreceptor."
+     ],
+     "steps": [
+      "Ubicá la cabeza: para el maxilar superior, línea trago-ala de la nariz paralela al piso. Para el inferior, línea trago-comisura paralela al piso con la boca abierta.",
+      "Colocá el receptor apoyado contra la cara palatina o lingual del diente, sobresaliendo unos 2 o 3 mm del borde incisal u oclusal.",
+      "Sostenelo con el posicionador o la pinza. Lo sostiene el paciente, no la técnica.",
+      "Imaginá la bisectriz del ángulo entre el eje largo del diente y el plano del receptor.",
+      "Dirigí el rayo central perpendicular a esa bisectriz, apuntando al ápice del diente.",
+      "Usá las angulaciones verticales orientativas de cada zona como punto de partida y ajustá según la anatomía.",
+      "Angulación horizontal: el rayo pasa por los espacios interproximales, perpendicular a la arcada en esa zona.",
+      "Controlá que el cono cubra todo el receptor y dispará."
+     ],
+     "images": [
+      "Una imagen por zona, según el pedido."
+     ],
+     "criteria": [
+      "Diente completo con hueso periapical.",
+      "Longitud de la imagen similar a la longitud real del diente.",
+      "Contactos proximales abiertos.",
+      "Sin corte de cono."
+     ],
+     "errors": [
+      "Elongación: angulación vertical insuficiente. Aumentá la angulación.",
+      "Escorzo: angulación vertical excesiva. Disminuí la angulación.",
+      "Superposición de contactos: angulación horizontal incorrecta. Dirigí el rayo por los espacios interproximales.",
+      "Película o placa doblada contra el paladar: no presiones de más, sostené desde el borde.",
+      "Superposición del malar sobre los ápices de los molares superiores: es frecuente con la bisectriz. Se reduce con el paralelismo."
+     ],
+     "protection": [
+      "Collar tiroideo: en la bisectriz superior el haz apunta hacia abajo, en dirección al cuello."
+     ],
+     "tip": "Regla para recordar: si el diente sale largo, faltó ángulo. Si sale corto, sobró ángulo."
+    },
+    {
+     "id": "bitewing",
+     "group": "intraorales",
+     "name": "Bitewing o aleta de mordida",
+     "aka": "Interproximal, radiografía coronal",
+     "purpose": "Muestra en una sola imagen las coronas de los dientes superiores e inferiores de un sector y la cresta del hueso alveolar. Es la mejor técnica para ver caries entre los dientes.",
+     "indications": [
+      "Detección de caries interproximales.",
+      "Control de restauraciones: bordes desbordantes, caries por debajo.",
+      "Evaluación de la altura de la cresta ósea.",
+      "Controles periódicos en niños y adultos, según el riesgo."
+     ],
+     "prep": [
+      "Sin prótesis removibles.",
+      "Explicale que va a morder una aleta con los dientes de atrás."
+     ],
+     "materials": [
+      "Equipo intraoral.",
+      "Receptor tamaño 2 en adultos, tamaño 0 o 1 en niños.",
+      "Aleta de mordida adhesiva o posicionador para bitewing con anillo guía."
+     ],
+     "steps": [
+      "Paciente sentado, plano oclusal paralelo al piso y plano sagital medio vertical.",
+      "Colocá el receptor en posición horizontal por dentro de los dientes inferiores, paralelo a la arcada del sector.",
+      "Para premolares: el borde anterior del receptor llega a la mitad distal del canino inferior. Para molares: centrá en el segundo molar.",
+      "Sostené la aleta sobre las caras oclusales inferiores y pedile que cierre despacio hasta morder con los dientes de atrás en su mordida habitual.",
+      "Angulación vertical: alrededor de 5 a 10 grados positivos, con el cono apuntando apenas hacia abajo.",
+      "Angulación horizontal: el rayo pasa exactamente por los contactos entre los dientes, perpendicular a la arcada.",
+      "Centrá el cono en la aleta, a la altura del plano oclusal, y dispará."
+     ],
+     "images": [
+      "Lo habitual en adultos: dos por lado, premolares y molares.",
+      "En niños: una por lado."
+     ],
+     "criteria": [
+      "Coronas superiores e inferiores completas, en partes iguales.",
+      "Plano oclusal horizontal en el centro de la imagen.",
+      "Contactos proximales abiertos, sin superposición.",
+      "Cresta alveolar visible en los dos maxilares.",
+      "En la de premolares se ve la cara distal del canino."
+     ],
+     "errors": [
+      "Superposición de contactos: es el error que inutiliza el bitewing. Corregí la angulación horizontal.",
+      "Plano oclusal inclinado: receptor mal orientado o paciente que mordió torcido. Recolocá.",
+      "No se ve la cresta ósea: angulación vertical excesiva o receptor muy alto o muy bajo.",
+      "Falta el último molar: receptor demasiado adelante."
+     ],
+     "protection": [
+      "Colimador rectangular y collar tiroideo."
+     ],
+     "tip": "Mirá la arcada desde arriba antes de colocar el receptor: la línea de los contactos de premolares y la de molares no tienen la misma dirección. Por eso se hacen dos tomas con distinta angulación horizontal."
+    },
+    {
+     "id": "oclusal",
+     "group": "intraorales",
+     "name": "Oclusal",
+     "aka": "Oclusal superior, oclusal inferior, topográfica, de sección transversal",
+     "purpose": "Imagen amplia de un maxilar, con el receptor grande apoyado sobre el plano oclusal. Muestra zonas que no entran en una periapical y sirve para localizar en sentido vestibular o lingual.",
+     "indications": [
+      "Dientes retenidos o supernumerarios, sobre todo caninos superiores.",
+      "Cálculos en el conducto de la glándula submandibular.",
+      "Quistes y lesiones grandes.",
+      "Fracturas del maxilar o de la mandíbula.",
+      "Niños o pacientes con trismus que no toleran periapicales."
+     ],
+     "prep": [
+      "Sin prótesis removibles ni piercings.",
+      "Explicale que va a morder el receptor suave, como un sándwich, sin apretar."
+     ],
+     "materials": [
+      "Equipo intraoral.",
+      "Receptor tamaño 4, o tamaño 2 en niños.",
+      "Funda descartable."
+     ],
+     "steps": [
+      "Oclusal superior topográfica: plano oclusal superior paralelo al piso. Receptor con el lado sensible hacia arriba, eje largo de lado a lado, bien atrás. El paciente muerde suave. Rayo central por el puente de la nariz, con unos 65 grados positivos.",
+      "Oclusal superior lateral: receptor desplazado hacia el lado de interés. Rayo con unos 60 grados positivos, entrando por debajo del ángulo externo del ojo.",
+      "Oclusal inferior topográfica: cabeza inclinada hacia atrás. Receptor con el lado sensible hacia abajo. Rayo central por la punta del mentón, con unos 55 grados negativos respecto del plano oclusal.",
+      "Oclusal inferior de sección transversal: cabeza bien hacia atrás, hasta que el plano oclusal quede casi vertical. Rayo central perpendicular al receptor, entrando por debajo del mentón, en el piso de la boca.",
+      "En todos los casos: plano sagital medio vertical, cono que cubre todo el receptor, y paciente quieto."
+     ],
+     "images": [
+      "Una imagen del maxilar pedido, en la variante que corresponda."
+     ],
+     "criteria": [
+      "Arcada completa o sector de interés dentro de la imagen.",
+      "Imagen simétrica en las topográficas.",
+      "En la sección transversal inferior: dientes vistos de punta, como círculos, y piso de boca visible.",
+      "Sin corte de cono."
+     ],
+     "errors": [
+      "Receptor con el lado sensible al revés: imagen clara y con trama. Verificá la orientación.",
+      "Receptor poco profundo: no entra la zona posterior. Llevalo hasta tocar la rama, sin lastimar.",
+      "Mordida fuerte: marca o dobla la placa de fósforo. Pedile que cierre suave.",
+      "Corte de cono: el campo circular no cubre el receptor grande. Centrá bien."
+     ],
+     "protection": [
+      "Collar tiroideo, sobre todo en la oclusal superior, donde el haz baja hacia el cuello."
+     ],
+     "tip": "Para un cálculo en el conducto submandibular se usa menos tiempo de exposición que para hueso. Con el tiempo habitual el cálculo, que es poco denso, se quema."
+    },
+    {
+     "id": "serie-periapical-completa",
+     "group": "intraorales",
+     "name": "Serie periapical completa",
+     "aka": "Seriada periapical, boca completa",
+     "purpose": "Conjunto ordenado de periapicales y bitewings que muestra todos los dientes y todo el hueso alveolar de la boca.",
+     "indications": [
+      "Evaluación periodontal completa.",
+      "Plan de tratamiento integral con muchas piezas afectadas.",
+      "Hoy se pide menos: en muchos casos se reemplaza por una panorámica más periapicales o bitewings seleccionados."
+     ],
+     "prep": [
+      "Sin prótesis removibles.",
+      "Avisale que son varias tomas y que lleva unos minutos."
+     ],
+     "materials": [
+      "Equipo intraoral con colimador rectangular.",
+      "Receptores tamaño 1 y 2.",
+      "Juego completo de posicionadores, para anteriores, posteriores y bitewing.",
+      "Montaje digital o cartón de montaje."
+     ],
+     "steps": [
+      "Trabajá siempre en el mismo orden para no saltear ni repetir zonas.",
+      "Empezá por los dientes anteriores superiores: son las tomas más fáciles de tolerar y el paciente gana confianza.",
+      "Seguí con anteriores inferiores, después premolares y molares de cada cuadrante.",
+      "Dejá para el final los molares superiores, que son los que más náuseas dan.",
+      "Hacé los bitewings de premolares y de molares de cada lado.",
+      "Controlá cada imagen antes de pasar a la siguiente.",
+      "Montá las imágenes como si miraras al paciente de frente: su derecha queda a tu izquierda."
+     ],
+     "images": [
+      "Lo más común: 14 periapicales, 7 superiores y 7 inferiores.",
+      "Más 2 a 4 bitewings.",
+      "El número total varía entre 14 y 20 según el protocolo y el tamaño de la boca."
+     ],
+     "criteria": [
+      "Cada diente aparece completo en al menos una imagen.",
+      "Cada contacto proximal aparece abierto en al menos una imagen.",
+      "Imágenes bien identificadas y montadas en el lugar correcto."
+     ],
+     "errors": [
+      "Montaje invertido derecha por izquierda: guiate por el punto de orientación y por la anatomía.",
+      "Zona salteada: trabajá con un orden fijo y tildá cada toma.",
+      "Demasiadas repeticiones: usá posicionadores con anillo guía en todas las tomas."
+     ],
+     "protection": [
+      "Es el estudio intraoral de mayor dosis. El colimador rectangular y el receptor digital son los que más la reducen.",
+      "Collar tiroideo en todo el procedimiento."
+     ],
+     "tip": "Para montar: los molares superiores tienen tres raíces y arriba se ve el seno maxilar. Los inferiores tienen dos raíces bien separadas y abajo se ve el conducto dentario."
+    },
+    {
+     "id": "localizacion-clark",
+     "group": "intraorales",
+     "name": "Localización con técnica de Clark",
+     "aka": "Regla del objeto bucal, desplazamiento del tubo",
+     "purpose": "Permite saber si un diente retenido, un conducto o un cuerpo extraño está por vestibular o por palatino o lingual, usando dos periapicales tomadas con distinta angulación horizontal.",
+     "indications": [
+      "Canino superior retenido.",
+      "Supernumerarios.",
+      "Separar conductos superpuestos en endodoncia.",
+      "Cuerpos extraños y restos de raíz."
+     ],
+     "materials": [
+      "Equipo intraoral.",
+      "Dos receptores tamaño 2 o 1."
+     ],
+     "steps": [
+      "Tomá una primera periapical de la zona con la angulación habitual.",
+      "Sin mover al paciente ni cambiar la posición del receptor, desplazá el tubo hacia mesial o hacia distal y tomá la segunda.",
+      "Anotá hacia dónde moviste el tubo en la segunda toma. Sin ese dato no se puede interpretar.",
+      "Se comparan las dos imágenes: el objeto que se mueve en el mismo sentido que el tubo está por palatino o lingual. El que se mueve en sentido contrario está por vestibular."
+     ],
+     "images": [
+      "Periapical ortorradial.",
+      "Periapical mesiorradial o distorradial."
+     ],
+     "criteria": [
+      "Las dos imágenes muestran el objeto y los dientes de referencia.",
+      "Queda registrado el sentido del desplazamiento del tubo."
+     ],
+     "errors": [
+      "No registrar hacia dónde se movió el tubo: las imágenes no se pueden interpretar.",
+      "Cambiar también la angulación vertical: confunde el desplazamiento. Mové solo en horizontal."
+     ],
+     "tip": "Hoy la CBCT de campo chico resuelve estas dudas con más precisión, pero la técnica de Clark sigue siendo útil, rápida y de dosis mínima."
+    },
+    {
+     "id": "panoramica",
+     "group": "extraorales",
+     "name": "Panorámica",
+     "aka": "Ortopantomografía, OPG, radiografía panorámica",
+     "purpose": "Muestra en una sola imagen los dos maxilares, todos los dientes, las articulaciones temporomandibulares y la parte baja de los senos maxilares. Es el estudio de visión general en odontología.",
+     "indications": [
+      "Evaluación general antes de un tratamiento.",
+      "Terceros molares y dientes retenidos.",
+      "Ortodoncia: dentición mixta, gérmenes, agenesias.",
+      "Lesiones grandes, quistes, fracturas de mandíbula.",
+      "Planificación inicial de implantes.",
+      "Pacientes que no toleran intraorales."
+     ],
+     "contra": [
+      "Paciente que no puede quedarse quieto durante todo el giro.",
+      "Imposibilidad de mantenerse erguido: algunos equipos permiten trabajar con silla de ruedas.",
+      "No sirve para caries incipientes ni para detalle fino: para eso se usan intraorales.",
+      "Embarazo: solo si está justificado y según el protocolo del servicio."
+     ],
+     "prep": [
+      "Pedile que se saque todo el metal de cabeza y cuello: aros, collares, piercings de lengua, labio, nariz y ceja, hebillas, vinchas, anteojos y audífonos.",
+      "También prótesis removibles y aparatos de ortodoncia removibles.",
+      "Si usa campera con capucha, cuello alto grueso o bufanda, que se los saque: traban el giro del equipo.",
+      "Explicale que el equipo gira alrededor de la cabeza sin tocarlo y que tiene que quedarse inmóvil de 10 a 20 segundos."
+     ],
+     "materials": [
+      "Ortopantomógrafo.",
+      "Bloque de mordida con funda descartable.",
+      "Apoyo de mentón para desdentados, si el equipo lo trae.",
+      "Delantal plomado para panorámica, sin collar tiroideo."
+     ],
+     "steps": [
+      "Seleccioná el programa y el tamaño del paciente. Ajustá kV y mA según la contextura.",
+      "Colocá el delantal bajo, por debajo de la nuca y bien apoyado sobre hombros y espalda, para que no se interponga en el haz.",
+      "Ajustá la altura del equipo a la del paciente, apenas más alto que su mentón, para que tenga que estirarse.",
+      "Pedile que se tome de las manijas, dé un pequeño paso hacia adelante y estire el cuello. La columna cervical tiene que quedar derecha, con el cuerpo como colgado de las manijas.",
+      "Pedile que muerda el bloque en la ranura, con los incisivos superiores e inferiores borde a borde.",
+      "Apoyá el mentón en el soporte.",
+      "Encendé las luces. Plano sagital medio: la luz vertical pasa por el centro de la cara, sin giro ni inclinación.",
+      "Plano de Frankfurt: la luz horizontal va del borde superior del conducto auditivo al borde inferior de la órbita, paralela al piso. Subí o bajá apenas el equipo para lograrlo.",
+      "Luz de la capa focal: tiene que caer donde indica el fabricante, en general sobre el canino superior o entre el incisivo lateral y el canino.",
+      "Cerrá los apoyos de las sienes o de la frente.",
+      "Dale la última indicación: tragar saliva, pegar toda la lengua contra el paladar, cerrar los labios y no moverse hasta que el equipo deje de girar.",
+      "Dispará manteniendo el pulsador apretado durante todo el giro y sin dejar de mirar al paciente.",
+      "Abrí los apoyos, ayudalo a salir y controlá la imagen."
+     ],
+     "images": [
+      "Una imagen panorámica.",
+      "Programas opcionales: pediátrica de campo reducido, ATM boca abierta y cerrada, senos maxilares."
+     ],
+     "criteria": [
+      "Plano oclusal con una curva suave hacia arriba, como una sonrisa leve.",
+      "Dientes anteriores nítidos, de ancho normal, superiores e inferiores apenas separados.",
+      "Ramas de la mandíbula del mismo ancho a ambos lados y molares de tamaño similar.",
+      "Cóndilos completos y a la misma altura.",
+      "Paladar duro por encima de los ápices de los dientes superiores, sin taparlos.",
+      "Columna cervical a los costados, sin superponerse en el centro.",
+      "Sin banda oscura de aire sobre los ápices superiores.",
+      "Hioides por debajo de la mandíbula, sin superponerse.",
+      "Sin objetos metálicos ni imágenes fantasma evitables.",
+      "Borde inferior de la mandíbula continuo, sin escalones."
+     ],
+     "errors": [
+      "Mentón bajo: sonrisa exagerada. Corregí el plano de Frankfurt.",
+      "Mentón alto: sonrisa plana o invertida y paladar sobre los ápices. Corregí el plano de Frankfurt.",
+      "Paciente adelantado: anteriores angostos y borrosos. Controlá la ranura del bloque y la luz del canino.",
+      "Paciente atrasado: anteriores anchos y borrosos. Lo mismo.",
+      "Cabeza girada: un lado ancho y el otro angosto. Alineá el plano sagital medio.",
+      "Lengua baja: banda oscura sobre los ápices superiores. Insistí con la indicación.",
+      "Columna encorvada: sombra clara en el centro. Paso adelante y cuello estirado.",
+      "Aros o collar olvidados: imagen fantasma. Revisá antes de posicionar.",
+      "Ver la pestaña de errores de la panorámica para el detalle de cada uno."
+     ],
+     "aftercare": [
+      "Devolvele los objetos personales.",
+      "Retirá la funda del bloque y desinfectá los apoyos y las manijas."
+     ],
+     "protection": [
+      "Delantal sin collar tiroideo: el collar se interpone en el haz, que entra desde abajo y desde atrás.",
+      "Elegí el programa pediátrico o el campo reducido cuando alcanza.",
+      "Una repetición duplica la dosis: revisá todo antes de disparar."
+     ],
+     "tip": "Hacé una prueba de giro sin radiación si el equipo lo permite y el paciente es ancho de hombros o tiene cuello corto. Si el equipo roza el hombro, el paciente se mueve y perdés la imagen."
+    },
+    {
+     "id": "panoramica-desdentado",
+     "group": "extraorales",
+     "name": "Panorámica en el paciente desdentado",
+     "aka": "Panorámica en edéntulo",
+     "purpose": "Variante de posicionamiento para pacientes sin dientes anteriores, que no pueden morder el bloque en la ranura.",
+     "indications": [
+      "Control antes de prótesis o implantes.",
+      "Búsqueda de restos de raíces o lesiones en los maxilares."
+     ],
+     "prep": [
+      "Retirá las prótesis completas, salvo indicación expresa del profesional de dejarlas.",
+      "El resto, igual que en la panorámica estándar."
+     ],
+     "steps": [
+      "Reemplazá el bloque de mordida por el apoyo de mentón, o usá rollos de algodón sobre el bloque para que apoye los rebordes.",
+      "Sin dientes, la mandíbula tiende a irse hacia adelante y hacia arriba. Controlá con la luz de la capa focal, que suele ubicarse sobre la comisura de la boca.",
+      "Llevá el mentón apenas más abajo que en un paciente con dientes, según indique el fabricante, para separar los rebordes.",
+      "El resto del posicionamiento es igual: plano sagital medio, columna derecha, lengua al paladar."
+     ],
+     "criteria": [
+      "Rebordes superior e inferior separados y nítidos.",
+      "Ramas simétricas.",
+      "Sin superposición de la columna."
+     ],
+     "errors": [
+      "Rebordes superpuestos: faltó separarlos con el apoyo o los rollos.",
+      "Reborde anterior borroso: paciente fuera de la capa focal. Controlá la luz lateral."
+     ],
+     "tip": "En el desdentado conviene bajar un poco los parámetros de exposición respecto de un adulto con dientes, según el equipo, porque hay menos estructura que atravesar."
+    },
+    {
+     "id": "telerradiografia-perfil",
+     "group": "extraorales",
+     "name": "Telerradiografía de perfil",
+     "aka": "Cefalometría lateral, telerradiografía lateral de cráneo",
+     "purpose": "Radiografía lateral del cráneo y la cara, estandarizada, sobre la que se trazan puntos y se miden ángulos y distancias. Es la base del diagnóstico en ortodoncia y cirugía ortognática.",
+     "indications": [
+      "Diagnóstico y plan de tratamiento de ortodoncia.",
+      "Control de crecimiento y de evolución del tratamiento.",
+      "Planificación de cirugía ortognática.",
+      "Evaluación de la vía aérea superior y del perfil blando."
+     ],
+     "contra": [
+      "Paciente que no tolera las olivas o no logra quedarse quieto.",
+      "Embarazo: según justificación y protocolo."
+     ],
+     "prep": [
+      "Sacar aros, collares, hebillas, anteojos, audífonos y piercings.",
+      "Pelo suelto, sin rodete ni colita alta que moleste en las olivas.",
+      "Explicale que las olivas presionan un poco en los oídos pero no duelen."
+     ],
+     "materials": [
+      "Equipo con cefalostato.",
+      "Fundas descartables para las olivas.",
+      "Filtro para tejidos blandos."
+     ],
+     "steps": [
+      "Seleccioná el programa lateral y ajustá los parámetros según el tamaño del paciente.",
+      "Paciente de pie o sentado, derecho, de costado al receptor, con el lado que indique el protocolo del servicio hacia el receptor.",
+      "Ajustá la altura y colocá las olivas en los dos conductos auditivos externos, con suavidad. El plano sagital medio queda paralelo al receptor.",
+      "Ubicá el plano de Frankfurt paralelo al piso. Podés pedirle que mire a un punto a la altura de sus ojos.",
+      "Bajá el apoyo nasal hasta el nasion, sin presionar.",
+      "Dientes en oclusión habitual, mordiendo con los dientes de atrás. Labios relajados, sin forzar el cierre.",
+      "Ubicá el filtro de tejidos blandos sobre el perfil, de la frente al mentón.",
+      "Pedile que no trague ni se mueva y dispará."
+     ],
+     "images": [
+      "Una telerradiografía lateral de cráneo."
+     ],
+     "criteria": [
+      "Se ven la silla turca, el nasion, las órbitas, los dos maxilares completos, el mentón y el perfil blando, de la frente al mentón.",
+      "Olivas superpuestas una sobre la otra: indica que no hay rotación ni inclinación.",
+      "Bordes inferiores de la mandíbula y ramas casi superpuestos.",
+      "Dientes en oclusión.",
+      "Plano de Frankfurt horizontal.",
+      "Perfil de nariz, labios y mentón visible.",
+      "Columna cervical alta incluida."
+     ],
+     "errors": [
+      "Olivas desdobladas: cabeza rotada o inclinada. Recolocalas en los dos oídos.",
+      "Boca entreabierta o mandíbula adelantada: altera todas las medidas. Verificá la oclusión antes de disparar.",
+      "Perfil blando quemado: faltó el filtro o está mal ubicado.",
+      "Mentón o nariz cortados: receptor o paciente mal centrados.",
+      "Labios apretados: perfil blando no representativo. Pedile que los relaje."
+     ],
+     "protection": [
+      "Colimá al área de interés: no hace falta incluir toda la calota.",
+      "Collar tiroideo si no tapa la columna cervical que se necesita ver, según el protocolo."
+     ],
+     "tip": "Mirá la boca justo antes de disparar. Muchos pacientes, al acomodarse, abren apenas o adelantan la mandíbula. Si el pedido dice otra posición, como reposo o con registro de mordida, respetalo y anotalo."
+    },
+    {
+     "id": "telerradiografia-frontal",
+     "group": "extraorales",
+     "name": "Telerradiografía frontal",
+     "aka": "Cefalometría posteroanterior, PA de cráneo en cefalostato",
+     "purpose": "Radiografía posteroanterior estandarizada del cráneo y la cara. Sirve para evaluar asimetrías y dimensiones transversales.",
+     "indications": [
+      "Asimetrías faciales y desviación de la mandíbula.",
+      "Mordidas cruzadas y evaluación transversal de los maxilares.",
+      "Planificación de cirugía ortognática."
+     ],
+     "prep": [
+      "Igual que en la telerradiografía de perfil."
+     ],
+     "materials": [
+      "Equipo con cefalostato, girado a la posición frontal."
+     ],
+     "steps": [
+      "Girá el cefalostato 90 grados respecto de la posición lateral.",
+      "Paciente de frente al receptor, con la frente y la nariz hacia el receptor.",
+      "Colocá las olivas en los dos conductos auditivos. El plano sagital medio queda perpendicular al receptor.",
+      "Plano de Frankfurt paralelo al piso.",
+      "Dientes en oclusión habitual y labios relajados.",
+      "Pedile que no se mueva y dispará."
+     ],
+     "images": [
+      "Una telerradiografía posteroanterior."
+     ],
+     "criteria": [
+      "Sin rotación: distancia igual entre el borde externo de cada órbita y el borde del cráneo.",
+      "Tabique nasal y apófisis crista galli en la línea media.",
+      "Sin inclinación lateral.",
+      "Incluye desde la calota o el techo de las órbitas hasta el mentón, según el protocolo."
+     ],
+     "errors": [
+      "Rotación: simula una asimetría que no existe. Controlá las olivas.",
+      "Mentón levantado o bajo: cambia la proyección de los peñascos sobre las órbitas. Corregí el plano de Frankfurt."
+     ],
+     "tip": "En un estudio pedido justamente por asimetría, no corrijas la cara torcida del paciente para que se vea derecha. Lo que se alinea son las olivas y el plano de Frankfurt."
+    },
+    {
+     "id": "atm-boca-abierta-cerrada",
+     "group": "extraorales",
+     "name": "ATM boca abierta y boca cerrada",
+     "aka": "Articulación temporomandibular, programa de ATM",
+     "purpose": "Muestra los cóndilos de la mandíbula en las dos posiciones para evaluar su forma y cuánto se desplazan al abrir.",
+     "indications": [
+      "Dolor, ruidos o limitación al abrir la boca.",
+      "Control de la forma del cóndilo: desgaste, fractura.",
+      "Evaluación inicial antes de estudios más complejos. El disco articular se ve con resonancia, no con rayos X."
+     ],
+     "contra": [
+      "Luxación o dolor intenso que impide abrir: se hace solo la posición que el paciente tolere y se anota."
+     ],
+     "prep": [
+      "Igual que la panorámica: sin metal en cabeza y cuello.",
+      "Explicale que son dos giros, uno con la boca cerrada y otro con la boca bien abierta."
+     ],
+     "materials": [
+      "Ortopantomógrafo con programa de ATM.",
+      "Apoyo específico para ATM, en lugar del bloque de mordida, si el equipo lo trae."
+     ],
+     "steps": [
+      "Seleccioná el programa de ATM. En muchos equipos se reemplaza el bloque de mordida por un apoyo nasal o subnasal, para que la boca quede libre.",
+      "Posicioná con el plano sagital medio vertical y el plano de Frankfurt horizontal. Ubicá la luz lateral sobre la zona del cóndilo, según el fabricante.",
+      "Primera exposición: boca cerrada, mordiendo con los dientes de atrás en su mordida habitual.",
+      "Segunda exposición: boca abierta al máximo, sin mover la cabeza. Podés usar un abrebocas o un bloque si el paciente no logra sostener la apertura.",
+      "Controlá que la cabeza no se haya movido entre una y otra."
+     ],
+     "images": [
+      "Cuatro imágenes en una misma placa: cóndilo derecho e izquierdo, con boca cerrada y con boca abierta."
+     ],
+     "criteria": [
+      "Los dos cóndilos completos, con la cavidad glenoidea y la eminencia articular.",
+      "Posiciones bien identificadas: lado y boca abierta o cerrada.",
+      "Sin movimiento."
+     ],
+     "errors": [
+      "Cóndilo cortado: paciente mal ubicado respecto de la luz. Reposicioná.",
+      "Apertura insuficiente en la segunda toma: explicá de nuevo o usá un bloque.",
+      "Cabeza que se mueve al abrir: fijá bien los apoyos."
+     ],
+     "tip": "También existen proyecciones convencionales, como la transcraneal lateral oblicua. Hoy, cuando hace falta ver bien el hueso de la articulación, se pide CBCT."
+    },
+    {
+     "id": "carpal-edad-osea",
+     "group": "extraorales",
+     "name": "Radiografía carpal para edad ósea",
+     "aka": "Mano y muñeca, edad ósea",
+     "purpose": "Radiografía de mano y muñeca para estimar la maduración esquelética. En ortodoncia ayuda a saber si el paciente está antes, durante o después del pico de crecimiento.",
+     "indications": [
+      "Planificación de ortodoncia y ortopedia en niños y adolescentes.",
+      "Estudios de crecimiento pedidos por pediatría o endocrinología."
+     ],
+     "prep": [
+      "Sacar anillos, pulseras y reloj."
+     ],
+     "materials": [
+      "Equipo de rayos convencional, o placa para carpal del cefalostato."
+     ],
+     "steps": [
+      "Por convención se estudia la mano izquierda.",
+      "Proyección posteroanterior: palma apoyada sobre el receptor, dedos apenas separados, pulgar algo separado del índice.",
+      "Mano, muñeca y antebrazo alineados en un mismo eje.",
+      "Rayo central perpendicular, dirigido a la cabeza del tercer metacarpiano.",
+      "Incluí desde la punta de los dedos hasta el extremo distal del radio y el cúbito."
+     ],
+     "images": [
+      "Una PA de mano y muñeca izquierda."
+     ],
+     "criteria": [
+      "Todos los huesos de la mano, el carpo completo y las epífisis distales de radio y cúbito.",
+      "Dedos separados, sin superposición.",
+      "Detalle suficiente para ver las epífisis y los cartílagos de crecimiento."
+     ],
+     "errors": [
+      "Dedos flexionados o juntos: no se ven bien las epífisis de las falanges.",
+      "No incluir radio y cúbito distales: faltan centros de osificación clave.",
+      "Radiografiar la mano derecha sin motivo: los atlas de referencia usan la izquierda."
+     ],
+     "tip": "La edad ósea la determina el médico comparando con un atlas de referencia. Algunos ortodoncistas evalúan la maduración directamente en las vértebras cervicales de la telerradiografía de perfil, sin pedir la carpal."
+    },
+    {
+     "id": "cbct-dental",
+     "group": "cbct",
+     "name": "Tomografía de haz cónico",
+     "aka": "CBCT, cone beam, tomografía volumétrica dental",
+     "purpose": "Imagen en tres dimensiones de dientes y maxilares, con alta resolución para hueso. Se usa cuando las imágenes en dos dimensiones no alcanzan para decidir.",
+     "indications": [
+      "Implantes: altura, ancho y calidad del hueso, y relación con el conducto dentario inferior y el seno maxilar.",
+      "Terceros molares inferiores: relación de las raíces con el conducto dentario.",
+      "Dientes retenidos y supernumerarios: posición exacta y daño a los dientes vecinos.",
+      "Endodoncia: conductos no encontrados, fracturas de raíz, lesiones que no se ven en la periapical. Se usa campo chico y vóxel pequeño.",
+      "ATM: forma del hueso de los cóndilos.",
+      "Quistes, tumores, traumatismos y cirugía ortognática."
+     ],
+     "contra": [
+      "No es un estudio de rutina ni de tamizaje: tiene que haber una pregunta que la imagen en dos dimensiones no responde.",
+      "No sirve para tejidos blandos.",
+      "Paciente que no puede quedarse inmóvil.",
+      "Embarazo: según justificación y protocolo.",
+      "Muchas restauraciones metálicas en la zona: los artefactos pueden inutilizar el estudio para caries o fracturas finas."
+     ],
+     "prep": [
+      "Sacar todo el metal de cabeza y cuello, igual que en la panorámica, y las prótesis removibles.",
+      "Si el pedido es para implantes con guía radiográfica, el paciente la lleva colocada.",
+      "Explicale que el equipo gira una sola vez, que dura entre 5 y 40 segundos según el equipo, y que no tiene que moverse ni tragar."
+     ],
+     "materials": [
+      "Equipo de CBCT.",
+      "Apoyo de mentón o bloque de mordida, y fijación de la cabeza con vincha o apoyos laterales.",
+      "Delantal plomado según el protocolo."
+     ],
+     "steps": [
+      "Leé el pedido y elegí el campo de visión (FOV) más chico que incluya la zona de interés.",
+      "Elegí la resolución: vóxel pequeño para endodoncia y detalles finos, vóxel mayor para implantes o campos grandes.",
+      "Posicioná al paciente sentado o de pie, derecho, con la cabeza fija con el apoyo de mentón y la vincha.",
+      "Alineá con las luces: plano sagital medio centrado y plano oclusal o plano de Frankfurt horizontal, según el fabricante.",
+      "Centrá el campo sobre la zona de interés con las luces o con las imágenes de exploración previas, si el equipo las hace.",
+      "Dientes en la posición que indique el pedido: en general apenas separados con un rollo de algodón o un bloque, para que no se superpongan las coronas.",
+      "Indicale que no se mueva, que no trague y que respire suave por la nariz. Puede cerrar los ojos si las luces o el giro lo distraen.",
+      "Adquirí y controlá el volumen antes de que el paciente se retire: zona completa y sin movimiento.",
+      "Exportá el volumen en formato DICOM con su visor, según el protocolo del servicio."
+     ],
+     "images": [
+      "Un volumen, del que se reconstruyen cortes axiales, coronales y sagitales.",
+      "Reconstrucción panorámica y cortes transversales a la arcada.",
+      "Reconstrucciones en tres dimensiones."
+     ],
+     "criteria": [
+      "La zona de interés completa dentro del campo, con margen.",
+      "Sin doble contorno ni borrosidad por movimiento.",
+      "Arcadas separadas, cuando el pedido lo requiere.",
+      "Campo y resolución acordes a la indicación.",
+      "Artefactos metálicos que no impiden evaluar la zona pedida."
+     ],
+     "errors": [
+      "Campo más grande de lo necesario: dosis de más y más estructuras para informar. Ajustá el FOV al pedido.",
+      "Movimiento: dobles contornos en todo el volumen. Fijá bien la cabeza y explicá la duración.",
+      "Zona de interés cortada: mal centrado. Usá las imágenes de exploración.",
+      "Metal olvidado: rayas claras y oscuras que cruzan la imagen. Revisá antes de adquirir.",
+      "Vóxel mínimo para todo: aumenta la dosis y el ruido sin beneficio. Elegilo según la indicación."
+     ],
+     "protection": [
+      "La dosis depende sobre todo del tamaño del campo, de la resolución y del equipo. Va de unas decenas a varios cientos de microsievert, en general por encima de una panorámica y por debajo de una tomografía médica de la misma zona.",
+      "Campo chico siempre que alcance.",
+      "Programas de baja dosis en niños y en controles."
+     ],
+     "tip": "En campos grandes entran base de cráneo, senos, vía aérea y columna cervical. Todo lo que queda en el volumen tiene que ser informado por un profesional, otro motivo para no agrandar el campo sin necesidad."
+    }
+   ]
+  },
+  {
+   "id": "errores-panoramica",
+   "name": "Errores panorámica",
+   "type": "artifacts",
+   "items": [
+    {
+     "name": "Mentón bajo",
+     "look": "Plano oclusal en forma de V o sonrisa exagerada. Incisivos inferiores borrosos y acortados. Cóndilos altos, a veces cortados por el borde superior. Hioides superpuesto a la mandíbula.",
+     "cause": "Cabeza inclinada hacia adelante: el plano de Frankfurt cae hacia adelante en lugar de quedar horizontal.",
+     "fix": "Levantá el mentón hasta que la luz horizontal una el conducto auditivo con el borde inferior de la órbita, paralela al piso."
+    },
+    {
+     "name": "Mentón alto",
+     "look": "Plano oclusal plano o curvado hacia abajo, como sonrisa invertida. Paladar duro como banda clara sobre los ápices superiores. Incisivos superiores borrosos. Cóndilos hacia los bordes laterales de la imagen. Mandíbula ancha y aplanada.",
+     "cause": "Cabeza inclinada hacia atrás: el plano de Frankfurt sube hacia adelante.",
+     "fix": "Bajá el mentón hasta que el plano de Frankfurt quede paralelo al piso. Muchas veces alcanza con bajar apenas el equipo."
+    },
+    {
+     "name": "Paciente adelantado",
+     "look": "Dientes anteriores angostos y borrosos. Premolares superpuestos. Columna cervical superpuesta a las ramas de la mandíbula.",
+     "cause": "Los dientes anteriores quedaron por delante de la capa focal: no mordió en la ranura del bloque, o el equipo no se ajustó con la luz lateral.",
+     "fix": "Incisivos borde a borde dentro de la ranura. Verificá la luz de la capa focal sobre el canino, o donde indique el fabricante."
+    },
+    {
+     "name": "Paciente atrasado",
+     "look": "Dientes anteriores anchos y borrosos. Imagen ensanchada en sentido horizontal. Pueden verse imágenes fantasma de las ramas.",
+     "cause": "Los dientes anteriores quedaron por detrás de la capa focal: mordió por detrás de la ranura o no apoyó el mentón.",
+     "fix": "Llevalo hacia adelante hasta que muerda en la ranura y apoye el mentón. Controlá la luz lateral."
+    },
+    {
+     "name": "Cabeza rotada",
+     "look": "Dientes posteriores y rama anchos de un lado y angostos del otro. Contactos superpuestos de un lado. Cóndilos de distinto tamaño.",
+     "cause": "Plano sagital medio girado. El lado que quedó más atrás, lejos del receptor, se magnifica. El lado adelantado se angosta.",
+     "fix": "Centrá la luz vertical en la línea media de la cara y cerrá los apoyos de las sienes. Mirá al paciente desde atrás para comprobar la simetría."
+    },
+    {
+     "name": "Cabeza inclinada hacia un lado",
+     "look": "Un cóndilo más alto que el otro. Borde inferior de la mandíbula inclinado. Un lado de la mandíbula se ve más grande.",
+     "cause": "Plano sagital medio inclinado: una oreja más baja que la otra. Mentón mal apoyado.",
+     "fix": "Alineá la luz vertical con glabela, nariz y mentón. Verificá que los ojos queden a la misma altura."
+    },
+    {
+     "name": "Lengua baja",
+     "look": "Banda oscura horizontal sobre los ápices de los dientes superiores, por debajo del paladar duro.",
+     "cause": "El paciente no pegó la lengua al paladar. Queda aire entre el dorso de la lengua y el paladar, que sobreexpone esa zona.",
+     "fix": "Pedile que trague y que mantenga toda la lengua pegada al paladar, no solo la punta. Repetí la indicación justo antes de disparar."
+    },
+    {
+     "name": "Labios abiertos",
+     "look": "Zona oscura sobre las coronas de los dientes anteriores.",
+     "cause": "Aire delante de los dientes porque el paciente no cerró los labios sobre el bloque.",
+     "fix": "Pedile que cierre los labios alrededor del bloque de mordida."
+    },
+    {
+     "name": "Columna encorvada",
+     "look": "Sombra clara vertical, en forma de pirámide o columna, en el centro de la imagen, sobre los dientes anteriores y la sínfisis.",
+     "cause": "Cuello encogido o paciente inclinado hacia adelante. La columna cervical atenúa el haz cuando el tubo pasa por detrás.",
+     "fix": "Pedile que dé un paso adelante, que se tome de las manijas y que estire el cuello. La espalda derecha, como colgado."
+    },
+    {
+     "name": "Imagen fantasma de aros o collares",
+     "look": "Imagen clara, borrosa y agrandada del objeto, en el lado opuesto y más arriba que el objeto real. Un aro izquierdo aparece sobre el seno maxilar o la rama del lado derecho.",
+     "cause": "Objeto metálico ubicado entre el tubo y el centro de giro. El haz, que sube desde abajo, lo proyecta sobre el lado contrario.",
+     "fix": "Retirá aros, collares, piercings, hebillas y audífonos antes de posicionar. Preguntá y mirá: el pelo largo tapa los aros."
+    },
+    {
+     "name": "Movimiento",
+     "look": "Escalón u onda en el borde inferior de la mandíbula. Sector de la imagen borroso o con dientes duplicados o faltantes.",
+     "cause": "El paciente se movió, tragó, habló o siguió al equipo con la cabeza durante el giro.",
+     "fix": "Explicá antes cuánto dura y que el equipo no lo toca. Pedile que mire un punto fijo o que cierre los ojos. Repetí."
+    },
+    {
+     "name": "Delantal mal puesto",
+     "look": "Sombra clara en forma de cono o de aleta de tiburón en la parte baja y central de la imagen, que tapa la mandíbula.",
+     "cause": "Delantal demasiado alto en la nuca, o collar tiroideo colocado. El plomo se interpone en el haz.",
+     "fix": "Delantal para panorámica bajo, por debajo de la nuca, bien apoyado en los hombros. Sin collar tiroideo."
+    },
+    {
+     "name": "Prótesis o aparatos removibles",
+     "look": "Imagen metálica de ganchos, barras o placas sobre los dientes y el paladar.",
+     "cause": "No se retiró la prótesis parcial, el aparato removible o el retenedor.",
+     "fix": "Preguntá siempre por prótesis y aparatos y pedí que los saque. Los aparatos fijos se dejan."
+    },
+    {
+     "name": "Roce del equipo con el hombro",
+     "look": "Banda vertical de distinta densidad o sector borroso, por una detención o un cambio de velocidad en el giro.",
+     "cause": "Hombros altos, cuello corto, ropa abultada o equipo demasiado bajo.",
+     "fix": "Pedile que baje y relaje los hombros. Hacé un giro de prueba sin radiación. Sacá ropa gruesa."
+    },
+    {
+     "name": "Exposición incorrecta",
+     "look": "Imagen muy clara y sin detalle, o muy oscura con pérdida de las zonas delgadas. En digital, imagen con mucho ruido.",
+     "cause": "Parámetros que no corresponden al tamaño del paciente.",
+     "fix": "Elegí el programa por contextura. Subí en pacientes grandes y bajá en niños y desdentados."
+    }
+   ]
+  },
+  {
+   "id": "errores-intraorales",
+   "name": "Errores intraorales",
+   "type": "artifacts",
+   "items": [
+    {
+     "name": "Elongación",
+     "look": "Dientes más largos que en la realidad. Los ápices pueden quedar fuera de la imagen.",
+     "cause": "Angulación vertical insuficiente: el rayo llegó demasiado horizontal. En la bisectriz, rayo perpendicular al diente en lugar de a la bisectriz.",
+     "fix": "Aumentá la angulación vertical. Con posicionador, verificá que el receptor esté paralelo al diente."
+    },
+    {
+     "name": "Escorzo",
+     "look": "Dientes más cortos y anchos que en la realidad.",
+     "cause": "Angulación vertical excesiva: el rayo llegó demasiado inclinado. En la bisectriz, rayo perpendicular al receptor en lugar de a la bisectriz.",
+     "fix": "Disminuí la angulación vertical."
+    },
+    {
+     "name": "Corte de cono",
+     "look": "Zona clara sin imagen, de borde curvo con colimador circular o recto con colimador rectangular.",
+     "cause": "El haz no cubrió todo el receptor: cono mal centrado o no alineado con el anillo guía.",
+     "fix": "Centrá el cono sobre el receptor y alinealo con el anillo antes de disparar."
+    },
+    {
+     "name": "Superposición de contactos",
+     "look": "Las caras proximales de dientes vecinos se montan una sobre otra y no se ven los espacios interproximales.",
+     "cause": "Angulación horizontal incorrecta: el rayo no pasó por los contactos.",
+     "fix": "Dirigí el rayo perpendicular a la arcada en esa zona, por los espacios interproximales. Ubicá el receptor paralelo a los dientes."
+    },
+    {
+     "name": "Película o placa doblada",
+     "look": "Imagen estirada o deformada en un borde o una esquina. En la placa de fósforo, línea o marca que se repite en todas las imágenes siguientes.",
+     "cause": "Receptor flexible curvado contra el paladar o el piso de la boca, o apretado con el dedo.",
+     "fix": "No fuerces el receptor. Usá posicionador y alejalo del diente. Descartá las placas de fósforo marcadas."
+    },
+    {
+     "name": "Doble exposición",
+     "look": "Dos imágenes superpuestas en el mismo receptor, muy oscuras.",
+     "cause": "Se usó dos veces la misma película o la misma placa de fósforo sin procesarla o borrarla.",
+     "fix": "Separá siempre los receptores expuestos de los vírgenes. El paciente recibió dos exposiciones y hay que repetir las dos tomas."
+    },
+    {
+     "name": "Receptor al revés",
+     "look": "Imagen clara, con un dibujo en espiga o trama en la película. En la placa de fósforo, imagen invertida en espejo, con la marca de orientación visible.",
+     "cause": "El lado no sensible quedó hacia el tubo. En la película el haz atravesó la lámina de plomo.",
+     "fix": "Verificá el lado sensible antes de colocar. Repetí la toma."
+    },
+    {
+     "name": "Ápices cortados",
+     "look": "No se ve el ápice ni el hueso periapical.",
+     "cause": "Receptor colocado poco profundo, o paciente que no mordió del todo el bloque. También por elongación.",
+     "fix": "Llevá el receptor más profundo, hacia el centro de la boca, y pedile que muerda firme."
+    },
+    {
+     "name": "Coronas cortadas",
+     "look": "Falta el borde incisal o la cara oclusal.",
+     "cause": "Receptor demasiado profundo, sin margen por fuera del borde de los dientes.",
+     "fix": "Dejá 2 o 3 mm de receptor por fuera del borde incisal u oclusal."
+    },
+    {
+     "name": "Movimiento",
+     "look": "Imagen borrosa, con bordes dobles.",
+     "cause": "Se movió el paciente, el receptor o el brazo del tubo durante el disparo.",
+     "fix": "Apoyá bien la cabeza, esperá a que el brazo del equipo deje de oscilar y pedile que no se mueva. Usá el menor tiempo posible."
+    },
+    {
+     "name": "Imagen clara",
+     "look": "Poca densidad, imagen pálida, con ruido en digital.",
+     "cause": "Tiempo de exposición insuficiente, cono muy alejado de la piel o paciente de mayor espesor. En la placa de fósforo, exposición a la luz antes del escaneo.",
+     "fix": "Ajustá el tiempo a la zona, acercá el cono y escaneá la placa enseguida, protegida de la luz."
+    },
+    {
+     "name": "Imagen oscura",
+     "look": "Mucha densidad, pérdida de las estructuras delgadas, como la cresta alveolar.",
+     "cause": "Tiempo de exposición excesivo para la zona o para el tamaño del paciente.",
+     "fix": "Bajá el tiempo, sobre todo en dientes anteriores, niños y desdentados."
+    },
+    {
+     "name": "Objetos superpuestos",
+     "look": "Imagen metálica o clara sobre los dientes: prótesis removible, piercing, armazón de anteojos, a veces el dedo del paciente.",
+     "cause": "No se retiraron los objetos, o el paciente sostuvo el receptor con el dedo dentro del campo.",
+     "fix": "Retirá prótesis, piercings y anteojos. Usá posicionador en lugar del dedo."
+    },
+    {
+     "name": "Rayas y marcas en la placa de fósforo",
+     "look": "Líneas, puntos o manchas claras que aparecen siempre en el mismo lugar.",
+     "cause": "Placa rayada, mordida o sucia por el uso.",
+     "fix": "Manipulá las placas por los bordes, usá funda y cartón protector, y reemplazá las dañadas."
+    }
+   ]
+  },
+  {
+   "id": "anatomia",
+   "name": "Anatomía",
+   "type": "cards",
+   "items": [
+    {
+     "title": "Cómo se mira una panorámica",
+     "body": [
+      "La panorámica se mira como si tuvieras al paciente de frente: su lado derecho queda a tu izquierda. Tiene que llevar una marca de lado.",
+      "No te toca diagnosticar, pero sí reconocer las estructuras normales. Es la forma de saber si la imagen está completa y bien posicionada, y de no confundir un reparo normal con un artefacto."
+     ],
+     "bullets": [
+      "Claro o radiopaco: esmalte, hueso cortical, metal.",
+      "Oscuro o radiolúcido: aire, tejidos blandos, conductos, cavidades.",
+      "Orden práctico para revisar: cóndilos y ramas, borde inferior de la mandíbula, maxilar y senos, y al final los dientes."
+     ]
+    },
+    {
+     "title": "Mandíbula",
+     "bullets": [
+      "Cóndilo: extremo superior y posterior de la rama, redondeado, dentro de la cavidad glenoidea del temporal.",
+      "Apófisis coronoides: punta triangular en la parte anterior y superior de la rama. Se proyecta por debajo del arco cigomático y sobre la tuberosidad del maxilar.",
+      "Escotadura sigmoidea: curva entre el cóndilo y la coronoides.",
+      "Rama y ángulo de la mandíbula.",
+      "Conducto dentario inferior: banda oscura con dos bordes claros finos. Va desde el agujero mandibular, en la rama, hacia adelante por debajo de los molares.",
+      "Agujero mentoniano: zona oscura redondeada cerca de los ápices de los premolares inferiores. No confundirlo con una lesión.",
+      "Línea oblicua externa: línea clara que baja desde la rama hacia la zona de los molares.",
+      "Línea milohioidea: línea clara por dentro, más baja.",
+      "Sínfisis y apófisis geni, en la línea media.",
+      "Borde inferior o basal: cortical gruesa, clara y continua."
+     ]
+    },
+    {
+     "title": "Maxilar superior y tercio medio",
+     "bullets": [
+      "Seno maxilar: cavidad oscura amplia por encima de premolares y molares superiores. Su piso se ve como una línea clara ondulada.",
+      "Paladar duro: banda clara horizontal por encima de los ápices superiores.",
+      "Fosas nasales, tabique nasal y cornetes inferiores, en el centro.",
+      "Espina nasal anterior.",
+      "Tuberosidad del maxilar, por detrás del último molar.",
+      "Apófisis cigomática del maxilar y hueso malar: imagen clara en forma de U sobre la zona del primer molar superior.",
+      "Arco cigomático: banda clara horizontal hacia atrás.",
+      "Órbitas: se ve el borde inferior en la parte alta de la imagen.",
+      "Apófisis pterigoides y fisura pterigomaxilar, con forma de gota invertida."
+     ]
+    },
+    {
+     "title": "Estructuras vecinas",
+     "bullets": [
+      "Hueso hioides: imagen clara, doble, por debajo o a la altura del borde inferior de la mandíbula.",
+      "Columna cervical: a los dos costados de la imagen, por fuera de las ramas.",
+      "Apófisis estiloides: espícula fina y clara que baja por detrás de la rama.",
+      "Apófisis mastoides y conducto auditivo externo, por detrás del cóndilo.",
+      "Eminencia articular y cavidad glenoidea del temporal.",
+      "Lóbulo de la oreja: sombra tenue sobre la rama."
+     ]
+    },
+    {
+     "title": "Aire y tejidos blandos",
+     "body": [
+      "El aire se ve oscuro y los tejidos blandos como un gris tenue. Sus sombras cruzan la imagen y es fácil confundirlas con algo anormal, como una fractura."
+     ],
+     "bullets": [
+      "Vía aérea: nasofaringe y orofaringe, como bandas oscuras que cruzan las ramas en diagonal.",
+      "Espacio de aire entre la lengua y el paladar: banda oscura sobre los ápices superiores cuando la lengua queda baja.",
+      "Dorso de la lengua: sombra gris curva.",
+      "Paladar blando: sombra gris que baja por detrás del paladar duro.",
+      "Labios y surco nasolabial: líneas tenues sobre los dientes anteriores y los premolares.",
+      "Nariz: sombra de la punta y de las alas sobre la zona anterior del maxilar."
+     ]
+    },
+    {
+     "title": "Imágenes fantasma",
+     "body": [
+      "Una imagen fantasma es la proyección de una estructura densa del lado opuesto, que el haz atraviesa antes de llegar al centro de giro. Aparece del otro lado, más arriba, borrosa y agrandada, sobre todo en sentido horizontal.",
+      "Algunas son inevitables y forman parte de la imagen normal. Otras se evitan retirando objetos."
+     ],
+     "bullets": [
+      "Normales: columna cervical en el centro, rama y ángulo del lado opuesto, hioides, paladar duro.",
+      "Evitables: aros, collares, piercings, hebillas, audífonos, prótesis removibles.",
+      "Imagen doble: estructuras de la línea media, como el hioides o el paladar duro, se registran dos veces, una de cada lado.",
+      "Un aro da dos imágenes: la real, nítida y en su lugar, y la fantasma, borrosa, del otro lado y más alta."
+     ]
+    },
+    {
+     "title": "Dientes y periodonto en la imagen",
+     "bullets": [
+      "Esmalte: la capa más clara, cubre la corona.",
+      "Dentina: gris, forma el cuerpo del diente.",
+      "Cámara pulpar y conductos: oscuros, en el centro.",
+      "Espacio del ligamento periodontal: línea oscura fina alrededor de la raíz.",
+      "Cortical alveolar o lámina dura: línea clara fina que rodea ese espacio.",
+      "Cresta alveolar: borde del hueso entre los dientes.",
+      "Hueso trabecular: trama de líneas claras con espacios oscuros.",
+      "Gérmenes dentarios en los niños: coronas en formación dentro de una cripta oscura, por debajo o por encima de los dientes temporarios."
+     ]
+    },
+    {
+     "title": "Reparos en las periapicales",
+     "bullets": [
+      "Incisivos superiores: agujero incisivo, sutura media del paladar, fosas nasales, espina nasal anterior.",
+      "Canino superior: imagen en Y invertida, donde se cruzan el piso de la fosa nasal y el borde del seno maxilar.",
+      "Molares superiores: piso del seno maxilar, apófisis cigomática en forma de U, tuberosidad, apófisis coronoides de la mandíbula.",
+      "Incisivos inferiores: apófisis geni, agujero lingual, cresta mentoniana.",
+      "Premolares inferiores: agujero mentoniano.",
+      "Molares inferiores: conducto dentario inferior, línea oblicua externa, línea milohioidea."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "especiales",
+   "name": "Casos especiales",
+   "type": "cards",
+   "items": [
+    {
+     "title": "Niños",
+     "body": [
+      "Los niños son más sensibles a la radiación y tienen más años por delante. Cada exposición tiene que estar bien justificada y optimizada. La colaboración se gana antes de empezar."
+     ],
+     "bullets": [
+      "Mostrale el equipo y el receptor, y explicale qué va a sentir con palabras simples.",
+      "Receptores chicos: tamaño 0 o 1. Tamaño 2 para la oclusal.",
+      "Tiempo de exposición reducido respecto del adulto.",
+      "Collar tiroideo en intraorales.",
+      "Panorámica: programa pediátrico, con campo y parámetros reducidos. Usá un banquito o sentalo para ajustar la altura.",
+      "Antes de los 5 o 6 años es difícil que se queden quietos todo el giro de la panorámica.",
+      "Si hace falta sostener al niño o el receptor, lo hace el acompañante con delantal, nunca la técnica. Preguntá antes si la acompañante puede estar embarazada.",
+      "Empezá por la toma más fácil para que tome confianza."
+     ]
+    },
+    {
+     "title": "Dentición mixta",
+     "body": [
+      "Entre los 6 y los 12 años conviven dientes temporarios y permanentes, y dentro del hueso están los gérmenes de los que todavía no salieron. La panorámica es el estudio que mejor muestra el conjunto."
+     ],
+     "bullets": [
+      "Permite contar los dientes, detectar agenesias y supernumerarios, y ver el orden de erupción.",
+      "Los gérmenes de los premolares se ven entre las raíces de los molares temporarios.",
+      "No confundas un germen con una lesión: la cripta oscura que lo rodea es normal.",
+      "En la arcada chica del niño es fácil quedar fuera de la capa focal: controlá bien la luz lateral."
+     ]
+    },
+    {
+     "title": "Reflejo nauseoso",
+     "body": [
+      "Es la dificultad más frecuente en las intraorales, sobre todo en molares superiores. Tiene un componente físico y otro de ansiedad."
+     ],
+     "bullets": [
+      "Dejá las tomas de molares superiores para el final.",
+      "Tené todo programado: el receptor tiene que estar en la boca el menor tiempo posible.",
+      "Colocalo con un movimiento firme y sin deslizarlo por el paladar.",
+      "Pedile que respire profundo por la nariz.",
+      "Distraelo: que levante un pie, que cuente o que mire un punto.",
+      "Transmití seguridad y no menciones las náuseas.",
+      "Si no se puede, consultá por una alternativa: bitewing, panorámica o una técnica extraoral."
+     ]
+    },
+    {
+     "title": "Paciente desdentado",
+     "bullets": [
+      "Intraorales: el receptor se sostiene con el posicionador, agregando rollos de algodón en el lugar de los dientes que faltan.",
+      "Los rebordes son bajos: el receptor queda más horizontal y a menudo conviene la bisectriz.",
+      "Reducí el tiempo de exposición, porque hay menos tejido que atravesar.",
+      "Panorámica: apoyo de mentón o rollos de algodón en lugar de morder la ranura.",
+      "Las prótesis completas se retiran, salvo indicación expresa."
+     ]
+    },
+    {
+     "title": "Terceros molares",
+     "body": [
+      "La zona del tercer molar es la más difícil de alcanzar con un receptor intraoral. El estudio habitual es la panorámica y, si la raíz está cerca del conducto dentario inferior, la CBCT."
+     ],
+     "bullets": [
+      "Periapical de tercer molar inferior: receptor bien atrás y abajo, entre la lengua y la mandíbula. Pedile que relaje la lengua y que cierre despacio.",
+      "Si no entra con posicionador, se puede sostener el receptor con una pinza portarreceptor.",
+      "Tercer molar superior: receptor alto y atrás. Pedile que cierre un poco la boca para relajar la mejilla.",
+      "En la panorámica, verificá que la imagen incluya completas las ramas y los terceros molares."
+     ]
+    },
+    {
+     "title": "Endodoncia",
+     "bullets": [
+      "Se toman periapicales durante el tratamiento, con el dique de goma, el clamp y las limas colocados.",
+      "No se puede morder un posicionador común: hay posicionadores especiales para endodoncia, o se usa la bisectriz.",
+      "El diente tiene que verse completo, con el ápice y unos milímetros de hueso.",
+      "A veces se pide una segunda toma con otra angulación horizontal para separar conductos superpuestos. Anotá hacia dónde moviste el tubo."
+     ]
+    },
+    {
+     "title": "Embarazo",
+     "body": [
+      "En las radiografías dentales el haz no se dirige al abdomen y la dosis al feto es prácticamente nula. Aun así, se aplica el criterio de justificación: se hace lo necesario y se posterga lo que puede esperar."
+     ],
+     "bullets": [
+      "Preguntá siempre a las mujeres en edad fértil.",
+      "Si el estudio está indicado, se hace con la mejor técnica para no repetir y con la protección que indique el protocolo del servicio.",
+      "Los estudios de control o de rutina se postergan.",
+      "Ante la duda, consultá con el profesional que hizo el pedido."
+     ]
+    },
+    {
+     "title": "Trismus y trauma",
+     "bullets": [
+      "Si el paciente no puede abrir la boca, las intraorales no son posibles: se pasa a panorámica, a oclusal con el receptor apenas introducido o a técnicas extraorales.",
+      "En el traumatismo dentario reciente, colocá el receptor con mucha suavidad y sin apoyar sobre el diente lesionado.",
+      "Ante sospecha de fractura de mandíbula: panorámica, y la proyección o la tomografía que pida el médico.",
+      "No pidas que muerda fuerte el bloque de la panorámica si hay dientes flojos o fractura."
+     ]
+    },
+    {
+     "title": "Pacientes con discapacidad o en silla de ruedas",
+     "bullets": [
+      "Muchos equipos panorámicos y de CBCT permiten entrar con la silla. Sacá los apoyabrazos y la cabecera si molestan en el giro.",
+      "Hacé un giro de prueba sin radiación.",
+      "Explicá cada paso antes de hacerlo, con frases cortas, y pedí ayuda al acompañante.",
+      "Si no puede quedarse quieto, no dispares por probar: consultá por otra técnica.",
+      "Con temblor o movimientos involuntarios, elegí la técnica de menor tiempo: una intraoral con sensor dura mucho menos que una panorámica."
+     ]
+    },
+    {
+     "title": "Ortodoncia fija, implantes y metal",
+     "bullets": [
+      "Los aparatos fijos, coronas, puentes e implantes no se pueden retirar: se trabaja con ellos.",
+      "En la panorámica y la telerradiografía no impiden el estudio.",
+      "En la CBCT producen rayas y zonas oscuras alrededor del metal. Ajustá el campo para dejar fuera el metal que no interesa, cuando se pueda.",
+      "Los retenedores y aparatos removibles sí se retiran."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "angulaciones",
+   "name": "Angulaciones",
+   "type": "table",
+   "intro": "Angulación vertical orientativa para la técnica de bisectriz, con el plano oclusal del maxilar estudiado paralelo al piso. Positiva: el cono apunta hacia abajo. Negativa: apunta hacia arriba. Ajustá según la anatomía de cada paciente.",
+   "heads": ["Zona", "Maxilar superior", "Mandíbula"],
+   "rows": [
+    ["Incisivos", "+40 a +50", "-15 a -20"],
+    ["Caninos", "+45 a +55", "-20 a -30"],
+    ["Premolares", "+30 a +40", "-10 a -15"],
+    ["Molares", "+20 a +30", "-5 a 0"],
+    ["Bitewing", "+5 a +10", "Mismo disparo"],
+    ["Oclusal topográfica", "+65", "-55"],
+    ["Oclusal transversal", "No se usa", "90 al receptor"]
+   ]
+  },
+  {
+   "id": "dosis",
+   "name": "Dosis",
+   "type": "table",
+   "intro": "Dosis efectivas orientativas. Varían mucho según el equipo, el receptor, la colimación y el protocolo. Como referencia, la radiación natural de fondo es de unos 6 a 8 microsievert por día.",
+   "heads": ["Estudio", "Dosis efectiva", "Nota"],
+   "rows": [
+    ["Periapical o bitewing", "1 a 8 µSv", "Menor con colimador rectangular"],
+    ["Serie completa", "30 a 170 µSv", "Según colimador y receptor"],
+    ["Oclusal", "Cerca de 8 µSv", "Orientativo"],
+    ["Panorámica", "10 a 30 µSv", "Menor en programa pediátrico"],
+    ["Telerradiografía", "2 a 10 µSv", "Con colimación"],
+    ["Carpal", "Menos de 1 µSv", "Extremidad"],
+    ["CBCT campo chico", "20 a 100 µSv", "Pocos dientes"],
+    ["CBCT campo mediano", "50 a 300 µSv", "Una o dos arcadas"],
+    ["CBCT campo grande", "100 a 1000 µSv", "Cara completa"],
+    ["TC médica de macizo facial", "500 a 2000 µSv", "Como comparación"]
+   ]
+  }
+ ]
+}

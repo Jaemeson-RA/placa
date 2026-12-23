@@ -283,7 +283,7 @@ async function seccion(id, tab, sub) {
       ${block('Radioprotección', bul(st.protection), 'shield')}
       ${block('Después del estudio', bul(st.aftercare), 'heart-pulse')}
       ${block('En la práctica', st.tip ? prose(st.tip) : '', 'zap')}
-      <div class="grid" style="grid-template-columns:1fr 1fr;margin-top:18px">${pv ? `<a class="btn ghost sm" href="#/estudio/s/${id}/e/${pv.id}">${ic('chevron-left')}<span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(pv.name)}</span></a>` : '<span></span>'}${nx ? `<a class="btn ghost sm" href="#/estudio/s/${id}/e/${nx.id}"><span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(nx.name)}</span>${ic('chevron-right')}</a>` : ''}</div>`);
+      <div class="grid" style="grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin-top:18px">${pv ? `<a class="btn ghost sm" style="min-width:0" href="#/estudio/s/${id}/e/${pv.id}">${ic('chevron-left')}<span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(pv.name)}</span></a>` : '<span></span>'}${nx ? `<a class="btn ghost sm" style="min-width:0" href="#/estudio/s/${id}/e/${nx.id}"><span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(nx.name)}</span>${ic('chevron-right')}</a>` : ''}</div>`);
     return;
   }
   setTop(d.title, true);
@@ -292,7 +292,7 @@ async function seccion(id, tab, sub) {
     cards: t => `${t.intro ? `<div class="block">${prose(t.intro)}</div>` : ''}${(t.items || []).map(mCard).join('')}`,
     studies: t => { const rows = l => `<div class="rows">${l.map(x => row(`#/estudio/s/${id}/e/${x.id}`, x.name, x.aka || x.purpose, S.seen[`s-${id}-${x.id}`] ? '<i class="dot" title="Vista"></i>' : '<i class="dot off"></i>')).join('')}</div>`; const its = t.items || []; const gs = (t.groups || []).filter(g => its.some(x => x.group === g.id)); const rest = its.filter(x => !gs.some(g => g.id === x.group));
       return `${t.intro ? `<div class="block">${prose(t.intro)}</div>` : ''}${gs.map(g => `<p class="eyebrow" style="margin:16px 0 8px">${esc(g.name)}</p>${rows(its.filter(x => x.group === g.id))}`).join('')}${rest.length ? `<div style="margin-top:14px">${rows(rest)}</div>` : ''}`; },
-    table: t => `${t.intro ? `<div class="block">${prose(t.intro)}</div>` : ''}<div style="margin-top:12px">${table(t.heads || [], t.rows || [])}</div>${t.note ? `<p class="small muted" style="margin-top:8px">${esc(t.note)}</p>` : ''}`,
+    table: t => `${t.intro ? `<div class="block">${prose(t.intro)}</div>` : ''}<div class="tfix" style="margin-top:12px">${table(t.heads || [], t.rows || [])}</div>${t.note ? `<p class="small muted" style="margin-top:8px">${esc(t.note)}</p>` : ''}`,
     artifacts: t => `<div style="margin-top:12px">${artifacts(t.items)}</div>`,
   };
   page(`${head('Estudio', d.title, d.lead)}

@@ -1,0 +1,29 @@
+{
+ "sections": [
+  {
+   "id": "contrastados",
+   "title": "Estudios contrastados",
+   "sub": "Radioscopía: digestivo, urinario, histerosalpingografía y más"
+  },
+  {
+   "id": "densitometria",
+   "title": "Densitometría ósea",
+   "sub": "DXA: posicionamiento, T-score, errores y control de calidad"
+  },
+  {
+   "id": "dental",
+   "title": "Radiología dental y maxilofacial",
+   "sub": "Intraorales, panorámica, telerradiografía y CBCT"
+  },
+  {
+   "id": "quirofano",
+   "title": "Quirófano y equipo portátil",
+   "sub": "Arco en C, procedimientos y radiografía en cama"
+  },
+  {
+   "id": "pediatria",
+   "title": "Radiología pediátrica",
+   "sub": "Inmovilización, técnica y estudios por edad"
+  }
+ ]
+}

@@ -272,3 +272,4 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
 .sl .seg svg{width:15px;height:15px}
 .q-opt.picked{border-color:var(--accent);background:var(--accent-soft)} .q-opt.picked i{border-color:var(--accent);background:var(--accent);color:#fff}
 .btn[disabled]{opacity:.45;pointer-events:none}
+.tfix .table{table-layout:fixed;font-size:13px} .tfix .table td,.tfix .table th{overflow-wrap:anywhere;hyphens:auto;padding:9px 9px}

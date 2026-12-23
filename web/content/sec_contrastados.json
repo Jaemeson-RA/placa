@@ -1,0 +1,2248 @@
+{
+ "id": "contrastados",
+ "title": "Estudios contrastados",
+ "lead": "Estudios radiológicos con medio de contraste bajo radioscopia: preparación, técnica, secuencia de imágenes y rol de la técnica en la sala.",
+ "tabs": [
+  {
+   "id": "bases",
+   "name": "Bases",
+   "type": "cards",
+   "items": [
+    {
+     "title": "Qué es un estudio contrastado",
+     "body": [
+      "Es un estudio radiológico en el que se introduce un medio de contraste en una cavidad, un conducto o un órgano hueco para hacerlo visible. Los tejidos blandos tienen densidades parecidas y no se distinguen en una placa simple. El contraste cambia la absorción de los rayos X y dibuja la luz y la pared del órgano.",
+      "La mayoría se hace bajo radioscopia (fluoroscopia), que muestra la imagen en tiempo real. Eso permite ver el pasaje del contraste, la motilidad y elegir el momento exacto de cada placa."
+     ],
+     "bullets": [
+      "Contraste positivo: absorbe más que el tejido y se ve blanco (bario, yodo).",
+      "Contraste negativo: absorbe menos y se ve negro (aire, CO2).",
+      "Simple contraste: solo positivo. Muestra contornos, calibre y defectos de relleno grandes.",
+      "Doble contraste: una capa fina de positivo sobre la mucosa más gas que distiende. Muestra el detalle fino de la mucosa."
+     ]
+    },
+    {
+     "title": "El equipo de radioscopia",
+     "body": [
+      "La sala clásica es un seriógrafo: mesa basculante (de vertical a Trendelenburg), tubo, receptor de imagen y monitor. En el equipo convencional el tubo está debajo de la mesa y el receptor arriba, y el operador trabaja al lado del paciente. En el telecomandado el tubo suele estar arriba de la mesa y todo se maneja desde la consola, detrás del biombo o del vidrio plomado.",
+      "El arco en C se usa en quirófano (colangiografía intraoperatoria, pielografía ascendente) y en algunos estudios de sala."
+     ],
+     "bullets": [
+      "Mesa basculante con apoyapiés, hombreras y agarraderas: revisá que estén firmes antes de inclinar al paciente.",
+      "Compresor o cono de compresión: separa asas y afina el espesor.",
+      "Seriador o adquisición digital: toma las placas localizadas (spots) durante la escopia.",
+      "Pedal de escopia: solo se pisa cuando alguien está mirando el monitor.",
+      "Cronómetro de escopia con alarma, habitualmente a los 5 minutos: se anota el tiempo total al terminar."
+     ]
+    },
+    {
+     "title": "Intensificador de imagen y detector plano",
+     "body": [
+      "El intensificador de imagen convierte los rayos X en luz, después en electrones que se aceleran, y otra vez en luz sobre una pantalla de salida pequeña que capta una cámara. El detector plano digital convierte los rayos X en señal eléctrica directamente sobre un panel."
+     ],
+     "bullets": [
+      "Intensificador: campo redondo, distorsión en los bordes (en almohadilla o en S), viñeteo y pérdida de brillo con los años.",
+      "Detector plano: campo rectangular, sin distorsión geométrica, mayor rango dinámico, menos volumen sobre el paciente y, en general, menos dosis para la misma calidad.",
+      "Magnificación electrónica (campo chico): mejora el detalle pero sube la dosis al paciente. Usala solo cuando hace falta.",
+      "Control automático de brillo o de exposición: el equipo ajusta kV y mA según el espesor. Si entra mucho bario, metal o delantal en el campo, sube la dosis."
+     ]
+    },
+    {
+     "title": "Escopia pulsada y última imagen retenida",
+     "body": [
+      "En la escopia continua el tubo emite todo el tiempo. En la pulsada emite pulsos cortos, por ejemplo 15, 7,5 o 3 por segundo. A menos pulsos por segundo, menos dosis, con una imagen algo más entrecortada.",
+      "La última imagen retenida (last image hold) deja en el monitor la última imagen al soltar el pedal. Sirve para pensar, colimar y posicionar sin irradiar."
+     ],
+     "bullets": [
+      "Para estudios digestivos de rutina alcanza con pocos pulsos por segundo.",
+      "Para la videodeglución se necesita una cadencia alta, porque la deglución dura alrededor de un segundo.",
+      "Muchos equipos permiten guardar la última imagen retenida o un tramo de escopia como documento, sin hacer una exposición extra.",
+      "Colimación virtual: en equipos digitales se ajustan los colimadores sobre la imagen retenida, sin escopia."
+     ]
+    },
+    {
+     "title": "Sulfato de bario",
+     "body": [
+      "Es el contraste de elección para el tubo digestivo cuando la pared está sana. Es una suspensión, no una solución: no se disuelve ni se absorbe, por eso hay que agitarla bien antes de usarla. La concentración se expresa en peso sobre volumen (p/v) y cambia según el estudio."
+     ],
+     "bullets": [
+      "Alta densidad, alrededor de 200 a 250 % p/v: doble contraste de esófago, estómago y duodeno.",
+      "Densidad media, alrededor de 40 a 100 % p/v: esofagograma simple, SEGD simple, tránsito de delgado.",
+      "Colon por enema doble contraste: bario denso, alrededor de 70 a 100 % p/v.",
+      "Colon por enema simple contraste: bario diluido, alrededor de 15 a 25 % p/v, para poder ver a través de la columna.",
+      "Pasta o bario espeso: defecografía y estudio de la deglución con consistencias.",
+      "Los valores cambian según la marca y el protocolo del servicio: leé siempre el rótulo y la indicación de preparación."
+     ]
+    },
+    {
+     "title": "Contrastes iodados hidrosolubles",
+     "body": [
+      "Son soluciones de yodo que se mezclan con el agua y se reabsorben si salen de la luz. Se usan por vía endovenosa (urograma), dentro de cavidades y conductos (vejiga, uretra, útero, vía biliar, fístulas, articulaciones) y por vía oral o rectal cuando el bario está contraindicado."
+     ],
+     "bullets": [
+      "Preferilos al bario cuando hay sospecha de perforación o de fuga de una sutura, en el posoperatorio reciente y antes de una cirugía o endoscopia inmediata.",
+      "Iónicos hiperosmolares por boca: si se aspiran pueden provocar edema pulmonar. Con riesgo de aspiración se usa un no iónico de baja osmolaridad o isoosmolar.",
+      "Los hiperosmolares arrastran agua hacia la luz intestinal: cuidado en niños, ancianos y deshidratados.",
+      "Dan menos densidad y menos detalle de mucosa que el bario, y se diluyen a lo largo del intestino.",
+      "Aunque no se inyecten en vena, una pequeña parte se absorbe: siempre preguntá por reacciones previas al contraste.",
+      "Intratecal (mielografía): solo no iónicos aprobados para esa vía."
+     ]
+    },
+    {
+     "title": "Aire, CO2 y agentes efervescentes",
+     "body": [
+      "El gas es el contraste negativo del doble contraste. En el estómago se genera con gránulos o polvo efervescente que libera CO2. En el colon se insufla aire ambiente con una pera, o CO2 con un insuflador."
+     ],
+     "bullets": [
+      "Efervescente: se toma con muy poca agua, de un trago, y se le pide al paciente que no eructe.",
+      "El CO2 se reabsorbe rápido y deja menos distensión y dolor después del estudio que el aire.",
+      "En el colon se insufla de a poco, bajo control de escopia, y se frena si hay dolor intenso.",
+      "En la enteroclisis el segundo contraste puede ser metilcelulosa en lugar de gas."
+     ]
+    },
+    {
+     "title": "Glucagón y antiespasmódicos",
+     "body": [
+      "Se usan para frenar el peristaltismo y relajar la pared. Así se distiende mejor el órgano, baja el espasmo y el paciente tolera más el estudio. Los indica y los administra el médico o enfermería. La técnica prepara el material, pregunta los antecedentes y observa al paciente."
+     ],
+     "bullets": [
+      "Butilbromuro de hioscina, endovenoso o intramuscular. Precaución o contraindicación en glaucoma de ángulo cerrado, retención urinaria por próstata, taquiarritmias y miastenia.",
+      "Puede dar visión borrosa, boca seca y taquicardia: avisale al paciente que no maneje hasta ver bien.",
+      "Glucagón, endovenoso o intramuscular en dosis bajas. Contraindicado en feocromocitoma e insulinoma. Precaución en diabéticos.",
+      "El glucagón puede dar náuseas si se inyecta rápido.",
+      "El efecto dura pocos minutos: tené todo listo antes de que se administre."
+     ]
+    },
+    {
+     "title": "El rol de la técnica",
+     "body": [
+      "El estudio lo dirige el médico radiólogo (o el especialista que corresponda), pero la sala funciona por la técnica. En muchos servicios la técnica hace sola la parte radiográfica de varios estudios, como el urograma."
+     ],
+     "bullets": [
+      "Antes: revisar la orden, identificar al paciente, confirmar preparación y ayuno, preguntar alergias y embarazo, preparar el contraste y la mesa.",
+      "Explicar el estudio con palabras simples: qué va a sentir, cuánto dura, qué tiene que hacer.",
+      "Durante: posicionar, colimar, manejar la mesa, tomar las placas, cronometrar, asistir con el material, vigilar al paciente.",
+      "Mantener la asepsia cuando hay sondas, punciones o catéteres.",
+      "Después: ayudar al paciente, dar las indicaciones de cuidado, registrar contraste, volumen, lote, tiempo de escopia y dosis.",
+      "Lo que no le corresponde: indicar medicación, colocar sondas uretrales o cánulas cervicales si el servicio lo reserva al médico, e informar el resultado al paciente."
+     ]
+    },
+    {
+     "title": "Consentimiento y verificaciones",
+     "body": [
+      "Antes de empezar se confirma que el paciente entendió el estudio y aceptó hacerlo. En los estudios invasivos o con contraste endovenoso se firma el consentimiento informado según el protocolo de la institución. Lo explica y lo obtiene el médico. La técnica verifica que esté."
+     ],
+     "bullets": [
+      "Identidad con dos datos: nombre completo y DNI o fecha de nacimiento.",
+      "Orden médica: estudio pedido, lado, diagnóstico presuntivo.",
+      "Preparación cumplida: dieta, laxantes, horas de ayuno.",
+      "Alergias: contraste iodado, látex, medicamentos. Reacciones en estudios anteriores.",
+      "Embarazo: fecha de última menstruación en toda mujer en edad fértil.",
+      "Para contraste endovenoso: función renal (creatinina reciente), diabetes y metformina, asma, enfermedad cardíaca, según el protocolo.",
+      "Cirugías, biopsias o endoscopias recientes y estudios previos con bario.",
+      "Carro de paro, oxígeno y aspiración revisados y a mano."
+     ]
+    },
+    {
+     "title": "Radioprotección en radioscopia",
+     "body": [
+      "La escopia da poca tasa de dosis por segundo, pero el tiempo se acumula. Además hay personal dentro de la sala. La fuente de radiación para el personal es el paciente, que dispersa el haz."
+     ],
+     "bullets": [
+      "Tiempo: escopia intermitente, en toques cortos. Usá la última imagen retenida. Prestá atención a la alarma de los 5 minutos.",
+      "Distancia: un paso atrás baja mucho la dosis (ley del cuadrado inverso). Quedate lo más lejos que permita la tarea.",
+      "Blindaje: delantal plomado, protector tiroideo, anteojos plomados si trabajás cerca, cortinas plomadas del seriógrafo y mampara.",
+      "Colimación: campo chico es menos dosis al paciente, menos dispersa y mejor imagen.",
+      "Geometría: receptor lo más cerca posible del paciente y tubo lo más lejos posible.",
+      "Posición del tubo: con el tubo debajo de la mesa la dispersa va sobre todo hacia abajo. Con el tubo arriba, la dispersa va hacia la cabeza y el tronco de quien está al lado: en el telecomandado se trabaja desde la consola.",
+      "En proyecciones laterales con arco, parate del lado del receptor, no del lado del tubo.",
+      "Magnificación y cadencia alta solo cuando hacen falta.",
+      "Dosímetro personal siempre. Si hay uno solo, se usa según indique el servicio de dosimetría, habitualmente debajo del delantal a la altura del tórax. Si hay dos, el segundo va sobre el delantal a la altura del cuello.",
+      "Quien sostiene a un paciente no debe ser siempre la misma persona, nunca una embarazada, y siempre con delantal y fuera del haz directo.",
+      "Registrá el tiempo de escopia y el producto dosis área o el kerma si el equipo lo informa."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "estudios",
+   "name": "Estudios",
+   "type": "studies",
+   "groups": [
+    {"id": "digestivo", "name": "Aparato digestivo"},
+    {"id": "urinario", "name": "Aparato urinario"},
+    {"id": "gineco", "name": "Ginecología"},
+    {"id": "otros", "name": "Otros estudios"}
+   ],
+   "items": [
+    {
+     "id": "videodeglucion",
+     "group": "digestivo",
+     "name": "Videodeglución",
+     "aka": "Videofluoroscopia de la deglución, VFD, estudio dinámico de la deglución",
+     "purpose": "Graba en video las fases oral y faríngea de la deglución con distintas consistencias. Muestra si el alimento pasa a la vía aérea y qué maniobras o texturas lo evitan.",
+     "indications": [
+      "Disfagia orofaríngea: ACV, Parkinson, ELA, demencias.",
+      "Tos o ahogos al comer, neumonías a repetición.",
+      "Control después de cirugía o radioterapia de cabeza y cuello.",
+      "Niños con trastornos de la alimentación."
+     ],
+     "contra": [
+      "Paciente que no puede mantenerse alerta o sentado ni seguir consignas mínimas.",
+      "Sospecha de perforación o fístula: se cambia el contraste, lo decide el médico.",
+      "Riesgo alto de aspiración masiva: se empieza con volúmenes mínimos y aspiración lista."
+     ],
+     "prep": [
+      "En general no requiere ayuno estricto. Algunos servicios piden 2 a 4 horas sin comer.",
+      "Que traiga sus prótesis dentales y, si usa, su espesante y sus utensilios habituales.",
+      "Si viene con sonda nasogástrica o traqueostomía, avisar antes."
+     ],
+     "materials": [
+      "Equipo de radioscopia con grabación de video o serie rápida.",
+      "Silla de videodeglución o silla angosta que entre entre la mesa vertical y el receptor.",
+      "Bario en varias consistencias: líquido fino, néctar, miel, semisólido (puré o yogur con bario) y sólido (galletita untada con pasta de bario).",
+      "Cucharas, jeringas y vasos con medidas de 3, 5 y 10 ml.",
+      "Aspirador, oxígeno y guantes. Babero y toallas."
+     ],
+     "steps": [
+      "Prepará las consistencias antes de que entre el paciente, rotuladas y en orden.",
+      "Sentá al paciente de perfil, derecho, con los hombros bajos para que no tapen la faringe.",
+      "Centrá en perfil: el campo va de los labios a la columna cervical y del paladar duro al esófago cervical (C7).",
+      "La fonoaudióloga o el médico da cada bolo y avisa. Vos iniciás la grabación justo antes y cortás cuando el bolo pasó al esófago.",
+      "Se avanza de menor a mayor volumen y de la consistencia más segura a la más difícil, según indique quien dirige.",
+      "Si hay aspiración, se prueban maniobras: mentón al pecho, rotación de la cabeza, deglución forzada.",
+      "Girá al paciente a frente (AP) para ver simetría, residuos en valléculas y senos piriformes, y seguí el bolo por el esófago.",
+      "Si aspira mucho y no tose, se suspende. Avisá y asistí con la aspiración."
+     ],
+     "images": [
+      "Perfil en reposo, sin contraste.",
+      "Perfil con cada consistencia y volumen, grabado.",
+      "Frente (AP) con una o dos degluciones.",
+      "Barrido del esófago en AP u oblicua si se pide."
+     ],
+     "criteria": [
+      "Se ven labios, lengua, paladar blando, hioides, epiglotis, laringe, tráquea proximal y esfínter esofágico superior.",
+      "Perfil verdadero: ramas mandibulares superpuestas.",
+      "Hombros fuera de la faringe.",
+      "Cada secuencia rotulada con consistencia y volumen.",
+      "Cadencia suficiente para no perder el momento de la aspiración."
+     ],
+     "errors": [
+      "Empezar a grabar tarde: se pierde la fase oral. Iniciá cuando la cuchara se acerca a la boca.",
+      "Hombros sobre la faringe: bajalos pidiendo que tome el borde de la silla con las manos.",
+      "Escopia continua entre un bolo y otro: soltá el pedal entre degluciones.",
+      "Cadencia baja para ahorrar dosis: se escapan aspiraciones breves. Respetá la cadencia del protocolo."
+     ],
+     "aftercare": [
+      "Enjuague de boca y limpieza de la cara.",
+      "Si aspiró, queda en observación y se avisa al médico tratante. Puede necesitar kinesiología respiratoria.",
+      "Tomar líquidos, si los tiene permitidos, para eliminar el bario."
+     ],
+     "protection": [
+      "Colimá a la zona de interés, sin órbitas si se puede.",
+      "Quien da de comer usa delantal, protector tiroideo y se ubica fuera del haz, con las manos fuera del campo.",
+      "El tiempo de escopia sube rápido: grabá solo las degluciones."
+     ],
+     "tip": "Acordá con la fonoaudióloga una palabra corta para empezar y otra para cortar. Evita grabar de más y perder el inicio."
+    },
+    {
+     "id": "esofagograma",
+     "group": "digestivo",
+     "name": "Esofagograma",
+     "aka": "Esofagografía, tránsito esofágico, trago de bario",
+     "purpose": "Estudia la forma, el calibre, la mucosa y la motilidad del esófago desde la faringe hasta el cardias.",
+     "indications": [
+      "Disfagia, odinofagia, regurgitación.",
+      "Estenosis, anillos, divertículos (Zenker), acalasia.",
+      "Hernia hiatal y reflujo gastroesofágico.",
+      "Várices esofágicas, compresiones extrínsecas.",
+      "Control posoperatorio (con hidrosoluble)."
+     ],
+     "contra": [
+      "Sospecha de perforación o fuga: no se usa bario, se usa hidrosoluble.",
+      "Riesgo de aspiración: evitar el hidrosoluble iónico hiperosmolar.",
+      "Obstrucción completa con retención: volúmenes mínimos."
+     ],
+     "prep": [
+      "Si se estudia solo el esófago, en general no hace falta ayuno prolongado. Muchos servicios piden 4 horas.",
+      "Si se continúa con estómago y duodeno, ayuno de 8 horas.",
+      "Retirar collares, aros, prótesis dentales removibles y ropa con metal."
+     ],
+     "materials": [
+      "Bario de densidad media a alta, en vaso con sorbete o bombilla.",
+      "Opcional: bario espeso o pasta, comprimido de bario, efervescente para doble contraste.",
+      "Agua para la prueba de reflujo.",
+      "Mesa basculante con apoyapiés."
+     ],
+     "steps": [
+      "Paciente de pie contra la mesa vertical. Escopia breve de tórax y abdomen superior sin contraste.",
+      "Con el vaso en la mano izquierda, toma un trago y lo retiene en la boca hasta la orden.",
+      "Fase de pie en oblicua anterior derecha (OAD 35 a 40 grados): el esófago se proyecta entre la columna y el corazón.",
+      "Para doble contraste: efervescente primero y luego tragos seguidos de bario denso, placas rápidas con el esófago distendido.",
+      "Se baja la mesa a horizontal. En prono OAD el paciente toma con sorbete: tragos únicos para evaluar el peristaltismo y tragos continuos para distender el esófago distal.",
+      "Maniobras de reflujo en decúbito: Valsalva, toser, giro de izquierda a derecha, prueba del sifón con agua, Trendelenburg leve.",
+      "Placas localizadas de la unión esofagogástrica.",
+      "Si hay sospecha de estenosis, puede pedirse un comprimido de bario o un bolo sólido."
+     ],
+     "images": [
+      "Faringe y esófago cervical: frente y perfil.",
+      "Esófago torácico en OAD, tercio superior, medio e inferior.",
+      "Perfil izquierdo de esófago.",
+      "AP o PA de esófago completo.",
+      "Prono OAD con esófago lleno.",
+      "Unión esofagogástrica localizada, con y sin maniobras."
+     ],
+     "criteria": [
+      "Esófago visible de C6 al estómago, lleno de contraste.",
+      "En OAD, esófago libre entre la columna y la silueta cardíaca.",
+      "Penetración suficiente para verlo a través del mediastino.",
+      "Sin movimiento: exposición corta, en apnea después de tragar.",
+      "Hombros y brazos fuera del campo en el perfil."
+     ],
+     "errors": [
+      "Disparar tarde, con el esófago ya vacío: disparar mientras traga o justo después del trago.",
+      "Oblicuidad insuficiente, esófago sobre la columna: girá más al paciente.",
+      "Bario mal mezclado, con grumos: agitá antes de servir.",
+      "Estudiar solo de pie: en decúbito se evalúan la motilidad y el reflujo."
+     ],
+     "aftercare": [
+      "Tomar abundante líquido durante 24 a 48 horas si no tiene restricción.",
+      "Avisar que las heces pueden salir blancas o claras uno a tres días.",
+      "Si no evacua en dos días o tiene dolor, que consulte."
+     ],
+     "tip": "Pedile que sostenga el vaso con la mano izquierda. En OAD esa mano queda adelante y puede tomar sin moverse."
+    },
+    {
+     "id": "segd-doble-contraste",
+     "group": "digestivo",
+     "name": "Seriada esofagogastroduodenal, doble contraste",
+     "aka": "SEGD, seriada gastroduodenal, tránsito esofagogastroduodenal",
+     "purpose": "Estudia esófago, estómago y duodeno hasta el ángulo de Treitz. El doble contraste muestra el relieve fino de la mucosa.",
+     "indications": [
+      "Dolor epigástrico, dispepsia, sospecha de úlcera o gastritis.",
+      "Hernia hiatal y reflujo.",
+      "Lesiones tumorales, cuando no hay endoscopia o como complemento.",
+      "Evaluación anatómica antes o después de cirugía (bariátrica, antirreflujo)."
+     ],
+     "contra": [
+      "Sospecha de perforación: hidrosoluble.",
+      "Obstrucción de colon: el bario por boca puede impactarse.",
+      "Posoperatorio inmediato: hidrosoluble.",
+      "Antecedentes que contraindiquen el antiespasmódico, si se va a usar."
+     ],
+     "prep": [
+      "Ayuno de 8 horas para sólidos y líquidos, habitualmente desde la medianoche.",
+      "No fumar ni mascar chicle esa mañana: aumentan la secreción gástrica.",
+      "Consultar con el médico la medicación de la mañana.",
+      "Si hay otros estudios pedidos, la SEGD va después del colon por enema y del urograma."
+     ],
+     "materials": [
+      "Bario de alta densidad, alrededor de 200 a 250 % p/v, unos 120 a 150 ml.",
+      "Gránulos o polvo efervescente y 10 ml de agua.",
+      "Antiespasmódico según indicación médica.",
+      "Mesa basculante, compresor, vasos y sorbete."
+     ],
+     "steps": [
+      "Escopia inicial de pie: se busca líquido retenido o aire libre.",
+      "Si se indica, el médico o enfermería administra el antiespasmódico.",
+      "El paciente toma el efervescente con poca agua y de un trago. Pedile que no eructe.",
+      "Toma el bario denso en tragos rápidos. Se obtienen las placas de esófago en doble contraste, de pie, en oblicua posterior izquierda.",
+      "Se baja la mesa. El paciente gira una o dos vueltas completas sobre sí mismo para bañar toda la mucosa.",
+      "Se toman las placas de estómago en las distintas posiciones, moviendo al paciente para que el bario y el aire cambien de lugar.",
+      "Se levanta la cabecera o se pone de pie para el fundus en doble contraste.",
+      "Placas localizadas de bulbo duodenal, con y sin compresión.",
+      "Al final, maniobras de reflujo y placa panorámica."
+     ],
+     "images": [
+      "Esófago en doble contraste, de pie.",
+      "Decúbito supino AP: cuerpo y antro en doble contraste, bario en el fundus.",
+      "Oblicua posterior izquierda (OPI): antro y bulbo con aire.",
+      "Oblicua posterior derecha: cuerpo alto y curvatura menor.",
+      "Lateral derecha: pared posterior, espacio retrogástrico, bulbo y marco duodenal.",
+      "Prono OAD: antro, píloro y bulbo llenos de bario, marco duodenal.",
+      "De pie o semisentado, OPI: fundus en doble contraste.",
+      "Bulbo duodenal: cuatro placas localizadas en distintos grados de llenado.",
+      "Panorámica de estómago y duodeno."
+     ],
+     "criteria": [
+      "Mucosa cubierta por una capa fina y pareja de bario, con buena distensión gaseosa.",
+      "Todas las regiones vistas en doble contraste al menos una vez: fundus, cuerpo, antro, bulbo.",
+      "Sin superposición del duodeno o del yeyuno sobre el antro.",
+      "Bulbo desplegado, sin superponerse al píloro.",
+      "Sin borrosidad por movimiento: apnea en espiración."
+     ],
+     "errors": [
+      "El paciente eructa y pierde el gas: explicá antes que va a sentir ganas y que tiene que tragar saliva. Puede repetirse el efervescente.",
+      "Demorar las placas: el bario pasa al delgado y tapa el estómago. Trabajá rápido los primeros minutos.",
+      "Mucosa mal bañada: hacé girar de nuevo al paciente.",
+      "Bario floculado por líquido retenido: verificá el ayuno antes de empezar.",
+      "Burbujas del efervescente que simulan pólipos: cambian de lugar con el movimiento."
+     ],
+     "aftercare": [
+      "Líquidos abundantes y, si el servicio lo indica, un laxante suave.",
+      "Heces blancas por uno a tres días.",
+      "Si recibió antiespasmódico, esperar a ver bien antes de manejar."
+     ],
+     "protection": [
+      "Colimá a estómago y duodeno. No hace falta incluir pelvis.",
+      "Usá las placas localizadas con escopia mínima previa."
+     ],
+     "tip": "Dejá el efervescente y el vaso de bario servidos y a mano antes de subir al paciente. El estudio se gana en los primeros tres minutos."
+    },
+    {
+     "id": "segd-simple-contraste",
+     "group": "digestivo",
+     "name": "Seriada esofagogastroduodenal, simple contraste",
+     "aka": "SEGD simple, seriada con bario",
+     "purpose": "Muestra contornos, calibre, vaciamiento y motilidad de esófago, estómago y duodeno con bario solo. Se usa cuando el paciente no tolera el doble contraste o cuando interesa la función más que la mucosa.",
+     "indications": [
+      "Pacientes añosos, poco móviles o que no colaboran.",
+      "Sospecha de obstrucción al tracto de salida gástrico.",
+      "Compresiones extrínsecas, hernias grandes.",
+      "Pediatría: reflujo, malrotación, estenosis hipertrófica de píloro."
+     ],
+     "contra": [
+      "Las mismas que para el doble contraste.",
+      "Sospecha de perforación o fuga: hidrosoluble."
+     ],
+     "prep": [
+      "Ayuno de 8 horas en adultos.",
+      "Lactantes: saltear una toma, alrededor de 3 a 4 horas.",
+      "No fumar ni mascar chicle."
+     ],
+     "materials": [
+      "Bario de densidad media, alrededor de 40 a 100 % p/v, 200 a 300 ml en adultos.",
+      "Compresor, sorbete, mesa basculante.",
+      "En lactantes: mamadera con tetina de orificio amplio."
+     ],
+     "steps": [
+      "Escopia inicial sin contraste.",
+      "Primeros tragos de pie: esófago y pliegues gástricos con poca cantidad (fase de relieve mucoso).",
+      "Completa el vaso: estómago lleno, de pie. Se evalúan forma, posición y ondas peristálticas.",
+      "Mesa horizontal: prono y OAD para el vaciamiento hacia el bulbo y el marco duodenal.",
+      "Compresión dosificada sobre antro y bulbo para separar paredes y ver defectos.",
+      "Supino y OPI para fundus y cara posterior.",
+      "Se sigue el contraste hasta el ángulo de Treitz y se documenta su posición."
+     ],
+     "images": [
+      "Esófago en OAD.",
+      "Estómago de pie, PA, con poco bario y lleno.",
+      "Prono PA y OAD: cuerpo, antro, píloro y bulbo llenos.",
+      "Lateral derecha.",
+      "Supino AP y OPI.",
+      "Bulbo con compresión.",
+      "Marco duodenal y ángulo de Treitz."
+     ],
+     "criteria": [
+      "Estómago completo incluido, con penetración suficiente para ver a través del bario.",
+      "Píloro y bulbo de perfil, sin superposición.",
+      "Ángulo de Treitz identificado.",
+      "Apnea en espiración."
+     ],
+     "errors": [
+      "Subexposición: el bario queda como una mancha blanca sin detalle. En simple contraste se trabaja con kV alto.",
+      "Demasiado bario de entrada: se pierde el relieve mucoso. Primero pocos tragos.",
+      "No documentar el Treitz en un niño con vómitos: es el dato clave para malrotación."
+     ],
+     "aftercare": [
+      "Líquidos abundantes. Heces blancas por unos días.",
+      "En lactantes, avisar a los padres del color de la materia fecal."
+     ],
+     "tip": "En simple contraste subí el kV, en el orden de 100 a 120 según el equipo, para atravesar la columna de bario. En doble contraste se trabaja algo más bajo."
+    },
+    {
+     "id": "transito-intestino-delgado",
+     "group": "digestivo",
+     "name": "Tránsito de intestino delgado",
+     "aka": "Tránsito intestinal, seguimiento de delgado",
+     "purpose": "Sigue el bario por yeyuno e íleon hasta que llega al ciego. Evalúa calibre, pliegues, tiempo de tránsito y el íleon terminal.",
+     "indications": [
+      "Enfermedad de Crohn, sospecha de estenosis.",
+      "Diarrea crónica, malabsorción.",
+      "Suboclusión intestinal, adherencias.",
+      "Tumores de delgado, fístulas."
+     ],
+     "contra": [
+      "Sospecha de perforación.",
+      "Obstrucción completa de colon.",
+      "Íleo paralítico u obstrucción aguda de delgado: se prefiere otro método o hidrosoluble."
+     ],
+     "prep": [
+      "Dieta liviana, pobre en residuos, el día anterior.",
+      "Ayuno de 8 horas.",
+      "Algunos servicios indican un laxante suave la tarde anterior.",
+      "Avisar que el estudio puede durar varias horas: que venga con tiempo y acompañado si es mayor."
+     ],
+     "materials": [
+      "Bario de densidad media, alrededor de 40 a 60 % p/v, de 400 a 600 ml.",
+      "Compresor o paleta de compresión.",
+      "Marcadores de tiempo.",
+      "Chasis o detector de 35 x 43 cm."
+     ],
+     "steps": [
+      "Placa simple de abdomen antes del contraste.",
+      "El paciente toma el bario en pocos minutos. Si se pidió SEGD, se hace primero y se completa el volumen.",
+      "Anotá la hora en que terminó de tomar: es el tiempo cero.",
+      "Placas panorámicas en decúbito prono a intervalos: cada 15 a 30 minutos la primera hora y luego cada 30 a 60 minutos.",
+      "Poné en cada placa el marcador de tiempo.",
+      "Entre placas el paciente puede caminar o quedarse en decúbito lateral derecho, que favorece el vaciamiento gástrico.",
+      "Mostrale cada placa al médico: él decide cuándo hacer escopia.",
+      "Cuando el bario llega al ciego, se hace escopia con compresión del íleon terminal y de la válvula ileocecal, con placas localizadas."
+     ],
+     "images": [
+      "Abdomen simple.",
+      "Panorámica a los 15 y 30 minutos: yeyuno.",
+      "Panorámicas a los 60, 90 y 120 minutos, o más, hasta el ciego.",
+      "Localizadas con compresión del íleon terminal.",
+      "Localizadas de cualquier asa anormal."
+     ],
+     "criteria": [
+      "Abdomen completo, del diafragma a la sínfisis en las tardías.",
+      "Marcador de tiempo visible en todas.",
+      "Asas separadas: el prono comprime y despliega.",
+      "Estudio terminado recién cuando se ve el ciego con contraste.",
+      "Sin movimiento: apnea en espiración."
+     ],
+     "errors": [
+      "Olvidar el marcador de tiempo: la placa pierde valor. Colocalo antes de posicionar.",
+      "Dar por terminado sin ver el ciego: confirmá con el médico.",
+      "Hacer las placas en supino: las asas se superponen. Preferí el prono.",
+      "Centrar siempre igual: las primeras se centran más alto (L2), las tardías a la altura de las crestas ilíacas."
+     ],
+     "aftercare": [
+      "Líquidos abundantes y dieta con fibra.",
+      "Heces blancas por varios días. Consultar si pasan más de dos días sin evacuar."
+     ],
+     "tip": "Si a la hora el bario sigue en el estómago, avisá al médico. Decúbito lateral derecho o una caminata suelen acelerar el vaciamiento."
+    },
+    {
+     "id": "enteroclisis",
+     "group": "digestivo",
+     "name": "Enteroclisis",
+     "aka": "Enema de intestino delgado",
+     "purpose": "Estudia el intestino delgado en doble contraste, infundiendo el contraste directamente en el yeyuno por una sonda. Distiende mejor las asas que el tránsito por boca.",
+     "indications": [
+      "Enfermedad de Crohn, estenosis cortas.",
+      "Suboclusión de causa no aclarada.",
+      "Tumores pequeños, sangrado de origen oscuro.",
+      "Hoy se reemplaza a menudo por la enterotomografía o la enterorresonancia."
+     ],
+     "contra": [
+      "Sospecha de perforación.",
+      "Obstrucción completa.",
+      "Imposibilidad de pasar la sonda."
+     ],
+     "prep": [
+      "Dieta líquida el día anterior y laxante según el servicio: el ciego tiene que estar limpio.",
+      "Ayuno de 8 horas.",
+      "Explicar el paso de la sonda por la nariz, que es la parte molesta."
+     ],
+     "materials": [
+      "Sonda de enteroclisis con guía, lubricante y anestésico local en gel o aerosol.",
+      "Bario de densidad media, de 200 a 500 ml.",
+      "Metilcelulosa, de 1 a 2 litros, o agua o aire según la técnica.",
+      "Bomba de infusión o jeringas grandes."
+     ],
+     "steps": [
+      "El médico pasa la sonda por la nariz bajo escopia hasta el yeyuno proximal, más allá del ángulo de Treitz.",
+      "Vos manejás la mesa y las posiciones que ayudan a pasar el píloro: lateral derecha y luego supino.",
+      "Se infunde el bario a ritmo constante, alrededor de 75 a 100 ml por minuto.",
+      "Después se infunde la metilcelulosa, que empuja el bario y deja las asas distendidas y transparentes.",
+      "Se sigue la cabeza de la columna con escopia intermitente y se toman placas localizadas con compresión de cada segmento.",
+      "Panorámicas cuando el contraste llega al íleon terminal y al ciego.",
+      "Se retira la sonda aspirando el contenido gástrico si hubo reflujo."
+     ],
+     "images": [
+      "Abdomen simple.",
+      "Localizadas de yeyuno proximal, medio y distal.",
+      "Localizadas de íleon e íleon terminal con compresión.",
+      "Panorámica en prono y en supino."
+     ],
+     "criteria": [
+      "Asas distendidas de forma pareja, con pliegues bien definidos.",
+      "Sin reflujo importante de contraste al estómago.",
+      "Íleon terminal demostrado."
+     ],
+     "errors": [
+      "Punta de la sonda en duodeno: hay reflujo al estómago y vómitos. Se avanza más allá del Treitz.",
+      "Infusión demasiado rápida: atonía y reflujo. Demasiado lenta: no distiende.",
+      "Escopia prolongada durante la colocación de la sonda: usá pulsada y última imagen retenida."
+     ],
+     "aftercare": [
+      "Puede haber diarrea por la metilcelulosa durante unas horas.",
+      "Líquidos abundantes.",
+      "Molestia nasal o de garganta transitoria."
+     ],
+     "tip": "Tené la bomba cebada y las dos soluciones listas antes de que el médico pase la sonda. El paciente tolera poco tiempo la sonda colocada."
+    },
+    {
+     "id": "colon-enema-simple",
+     "group": "digestivo",
+     "name": "Colon por enema, simple contraste",
+     "aka": "Enema opaco, enema baritado",
+     "purpose": "Llena todo el colon con bario diluido por vía rectal, del recto al ciego. Muestra calibre, contornos, estenosis y defectos de relleno grandes.",
+     "indications": [
+      "Sospecha de obstrucción, estenosis o vólvulo (según el caso, con hidrosoluble).",
+      "Divertículos, fístulas.",
+      "Pacientes que no toleran el doble contraste.",
+      "Pediatría: enfermedad de Hirschsprung, sin preparación previa."
+     ],
+     "contra": [
+      "Sospecha de perforación, megacolon tóxico, peritonitis.",
+      "Biopsia profunda o polipectomía reciente: se espera alrededor de una semana, según indique el médico.",
+      "Colitis aguda grave.",
+      "Alergia al látex: usar cánula y balón sin látex."
+     ],
+     "prep": [
+      "Dieta sin residuos o líquidos claros 24 a 48 horas antes.",
+      "Laxantes o solución de limpieza la tarde anterior, según el protocolo.",
+      "Abundante líquido el día previo.",
+      "Ayuno desde la medianoche.",
+      "Algunos servicios agregan un enema de limpieza la mañana del estudio."
+     ],
+     "materials": [
+      "Bolsa de enema descartable con tubuladura, pinza y cánula rectal, con o sin balón.",
+      "Bario diluido, alrededor de 15 a 25 % p/v, de 1 a 1,5 litros.",
+      "Pie de suero, lubricante, guantes, zalea, chata.",
+      "Compresor."
+     ],
+     "steps": [
+      "Placa simple de abdomen para controlar la preparación.",
+      "Prepará la bolsa, mezclá bien, purgá el aire de la tubuladura y pinzá.",
+      "Paciente en posición de Sims: decúbito lateral izquierdo, rodilla derecha flexionada.",
+      "Se introduce la cánula lubricada con suavidad, unos 3 a 4 cm, primero hacia el ombligo y luego hacia atrás. Según el servicio la coloca el médico, enfermería o la técnica.",
+      "El balón de retención solo se infla por indicación médica y bajo control de escopia.",
+      "Colgá la bolsa a no más de 60 a 100 cm sobre la mesa.",
+      "Se abre la pinza y el médico sigue la columna con escopia. Vos rotás al paciente: prono u oblicuas para el sigmoides, supino para el transverso.",
+      "Si hay cólico, se pinza, se baja la bolsa y se pide respiración lenta por la boca.",
+      "Placas localizadas de recto, sigmoides, ángulos y ciego. Se confirma el llenado del ciego por el reflujo al íleon o al apéndice.",
+      "Panorámicas con el colon lleno.",
+      "Se baja la bolsa al piso para drenar, se retira la cánula y el paciente va al baño.",
+      "Placa posevacuación."
+     ],
+     "images": [
+      "Abdomen simple.",
+      "Recto de perfil.",
+      "Sigmoides en oblicuas.",
+      "Ángulo esplénico (OAD u OPI) y ángulo hepático (OAI u OPD).",
+      "Ciego localizado, con compresión.",
+      "Panorámica AP o PA con colon lleno.",
+      "PA axial de rectosigma, si se pide.",
+      "Posevacuación."
+     ],
+     "criteria": [
+      "Colon completo, del recto al ciego, incluido en la panorámica.",
+      "Ángulos desplegados en las oblicuas.",
+      "Penetración suficiente para ver a través del bario: kV alto.",
+      "Sin restos fecales que simulen lesiones.",
+      "Posevacuación con relieve mucoso visible."
+     ],
+     "errors": [
+      "Bolsa demasiado alta: llena rápido, da cólico y riesgo. Mantenela a la altura indicada.",
+      "Aire en la tubuladura: purgá antes de colocar la cánula.",
+      "Bario frío o caliente: usalo tibio o a temperatura ambiente, según el servicio. Nunca caliente.",
+      "No controlar la placa simple: se estudia un colon sucio. Mostrásela al médico antes de empezar.",
+      "Cortar la panorámica: usá el formato grande a lo largo y, si no entra, dos placas."
+     ],
+     "aftercare": [
+      "Baño cerca y sin apuro. Ofrecé toallas y un lugar para higienizarse.",
+      "Líquidos abundantes y fibra. Laxante suave si el servicio lo indica.",
+      "Heces blancas por varios días.",
+      "Consultar ante dolor fuerte, fiebre, sangrado o falta de evacuación en 48 horas."
+     ],
+     "protection": [
+      "Colimá al abdomen. En la panorámica no se puede proteger gónadas sin tapar colon.",
+      "Verificá posibilidad de embarazo antes de empezar."
+     ],
+     "tip": "Antes de abrir la pinza, explicale que va a sentir ganas de evacuar y que tiene que apretar el ano y respirar por la boca. Un paciente avisado retiene mucho mejor."
+    },
+    {
+     "id": "colon-enema-doble",
+     "group": "digestivo",
+     "name": "Colon por enema, doble contraste",
+     "aka": "Enema baritado con doble contraste, colon con aire",
+     "purpose": "Cubre la mucosa del colon con una capa fina de bario denso y lo distiende con aire. Muestra pólipos, lesiones pequeñas y cambios finos de la mucosa.",
+     "indications": [
+      "Búsqueda de pólipos y cáncer de colon cuando no se hace colonoscopia o fue incompleta.",
+      "Enfermedad inflamatoria intestinal fuera del brote agudo.",
+      "Diverticulosis.",
+      "Cambios del ritmo evacuatorio, sangrado."
+     ],
+     "contra": [
+      "Las mismas del enema simple: perforación, megacolon tóxico, colitis grave, biopsia profunda reciente.",
+      "Paciente que no puede girar ni retener: se prefiere simple contraste.",
+      "Antecedentes que contraindiquen el antiespasmódico."
+     ],
+     "prep": [
+      "La limpieza tiene que ser excelente: dieta líquida, laxantes y abundante agua, como para una colonoscopia.",
+      "Ayuno desde la medianoche.",
+      "Un colon húmedo o con restos arruina el estudio: preguntá cómo fue la última deposición."
+     ],
+     "materials": [
+      "Bolsa de enema con cánula para doble contraste, con vía de aire.",
+      "Bario denso, alrededor de 70 a 100 % p/v, de 300 a 500 ml.",
+      "Pera de insuflación o insuflador de CO2.",
+      "Antiespasmódico según indicación.",
+      "Chasis o detector grande y soporte para rayo horizontal."
+     ],
+     "steps": [
+      "Placa simple y control de la preparación.",
+      "Cánula en posición de Sims. Antiespasmódico si se indica.",
+      "Con el paciente en prono u oblicua, se deja entrar el bario hasta el ángulo esplénico o el transverso medio.",
+      "Se baja la bolsa al piso y se drena el recto.",
+      "Se insufla aire de a poco. El paciente va girando, del prono al lateral derecho y al supino, y el aire empuja el bario hasta el ciego.",
+      "Se levanta la mesa para drenar el recto si queda mucho bario.",
+      "Placas localizadas con escopia y luego la serie panorámica, sin demoras: el bario se seca y se desprende.",
+      "Los decúbitos laterales y la bipedestación se hacen con rayo horizontal.",
+      "Se retira la cánula y el paciente evacua. Placa posevacuación si se pide."
+     ],
+     "images": [
+      "Recto de perfil.",
+      "Sigmoides: oblicuas y PA axial con el rayo angulado 30 a 40 grados hacia caudal, en prono.",
+      "Supino AP y prono PA panorámicas.",
+      "Oblicuas para los ángulos hepático y esplénico.",
+      "Decúbito lateral derecho con rayo horizontal: el aire sube y muestra el lado izquierdo.",
+      "Decúbito lateral izquierdo con rayo horizontal: el aire muestra el lado derecho.",
+      "De pie: ángulos y transverso.",
+      "Ciego localizado.",
+      "Recto en lateral con rayo horizontal, en prono, si se pide."
+     ],
+     "criteria": [
+      "Cada segmento visto en doble contraste en al menos dos proyecciones.",
+      "Capa de bario continua, sin grietas ni grumos.",
+      "Buena distensión, sin espasmo.",
+      "En los decúbitos laterales, todo el colon incluido, con el lado de arriba bien expuesto.",
+      "Marcadores de lado y de posición (decúbito, de pie) en cada placa."
+     ],
+     "errors": [
+      "Demasiado bario: tapa en vez de pintar. Drená antes de insuflar.",
+      "Poco aire: las paredes quedan colapsadas. Insuflá más, de a poco.",
+      "Demorar la serie: el bario se cuartea. Tené los chasis y las posiciones pensadas de antemano.",
+      "Sobreexponer el lado de arriba en los decúbitos: usá filtro de compensación o bajá la técnica.",
+      "Olvidar el marcador de rayo horizontal: el nivel hidroaéreo confunde al leer."
+     ],
+     "aftercare": [
+      "Distensión y cólicos leves por el aire: caminar ayuda a eliminarlo.",
+      "Líquidos abundantes, fibra y laxante suave si se indica.",
+      "Si recibió antiespasmódico, no manejar hasta ver bien.",
+      "Consultar ante dolor intenso, fiebre o sangrado."
+     ],
+     "protection": [
+      "Son muchas placas: evitá repeticiones revisando el posicionamiento antes de disparar.",
+      "Escopia solo para guiar el llenado y las localizadas."
+     ],
+     "tip": "Para saber qué lado muestra cada decúbito lateral, acordate de que el aire sube: con el lado derecho abajo se estudia el colon izquierdo."
+    },
+    {
+     "id": "colon-enema-hidrosoluble",
+     "group": "digestivo",
+     "name": "Colon por enema con hidrosoluble",
+     "aka": "Enema con contraste iodado, enema hidrosoluble",
+     "purpose": "Estudia el colon con contraste iodado diluido cuando el bario está contraindicado. Busca fugas, estenosis y el nivel de una obstrucción.",
+     "indications": [
+      "Sospecha de perforación o de fuga de una anastomosis.",
+      "Control de una sutura colorrectal antes de cerrar una ostomía de protección.",
+      "Obstrucción de colon, vólvulo, antes de una cirugía.",
+      "Íleo meconial en el recién nacido, donde además puede ser terapéutico."
+     ],
+     "contra": [
+      "Antecedente de reacción grave al contraste iodado: lo evalúa el médico.",
+      "Megacolon tóxico.",
+      "Deshidratación no corregida si se usa hiperosmolar, sobre todo en niños."
+     ],
+     "prep": [
+      "Muchas veces es de urgencia y se hace sin preparación.",
+      "En el control posoperatorio programado, la que indique el cirujano. A veces ninguna, para no forzar la sutura.",
+      "Vía endovenosa colocada en pacientes internados o pediátricos, según indicación."
+     ],
+     "materials": [
+      "Contraste iodado hidrosoluble diluido con agua o solución fisiológica, según el protocolo, de 500 a 1000 ml.",
+      "Bolsa de enema y sonda blanda. En anastomosis bajas, sonda fina sin balón.",
+      "Guantes, lubricante, zalea."
+     ],
+     "steps": [
+      "Placa simple de abdomen. Con sospecha de perforación, además una con rayo horizontal para ver aire libre.",
+      "La sonda la coloca el médico con mucha suavidad. En anastomosis bajas no se infla balón.",
+      "Bolsa baja, llenado lento por gravedad, bajo escopia.",
+      "Se toman placas localizadas de la zona de la sutura o de la estenosis en frente, oblicuas y perfil.",
+      "Si se ve contraste fuera de la luz, se documenta, se frena el llenado y se avisa.",
+      "Se drena por gravedad. Placa posevacuación: a veces la fuga se ve recién ahí."
+     ],
+     "images": [
+      "Abdomen simple.",
+      "Recto y anastomosis de perfil y en oblicuas.",
+      "Localizadas de la zona de interés en llenado precoz y completo.",
+      "Panorámica.",
+      "Posevacuación."
+     ],
+     "criteria": [
+      "Zona de la sutura demostrada en al menos dos proyecciones.",
+      "Llenado sin presión excesiva.",
+      "Posevacuación incluida.",
+      "Técnica con kV algo menor que para el bario, porque el yodo diluido contrasta menos."
+     ],
+     "errors": [
+      "Usar la técnica de bario: el contraste iodado diluido queda lavado. Bajá el kV según el equipo.",
+      "Omitir la posevacuación: se pierden fugas pequeñas.",
+      "Inflar un balón sobre una anastomosis baja: riesgo de dañarla. No se usa balón."
+     ],
+     "aftercare": [
+      "Puede dar diarrea por efecto osmótico.",
+      "Hidratación, en especial en niños y ancianos.",
+      "Observar por reacciones al contraste, aunque son poco frecuentes por esta vía."
+     ],
+     "tip": "Guardá un tramo de escopia del llenado precoz si el equipo lo permite. Una fuga chica se ve mejor en movimiento que en la placa."
+    },
+    {
+     "id": "defecografia",
+     "group": "digestivo",
+     "name": "Defecografía",
+     "aka": "Proctografía de evacuación, videodefecografía",
+     "purpose": "Registra el recto y el canal anal en reposo, durante la contracción, el pujo y la evacuación. Evalúa la función del piso pelviano.",
+     "indications": [
+      "Constipación con dificultad evacuatoria.",
+      "Sensación de evacuación incompleta.",
+      "Sospecha de rectocele, intususcepción rectal, prolapso, enterocele.",
+      "Incontinencia fecal, antes de una cirugía de piso pelviano."
+     ],
+     "contra": [
+      "Embarazo.",
+      "Cirugía rectal reciente o proceso inflamatorio agudo, salvo indicación."
+     ],
+     "prep": [
+      "Según el servicio: sin preparación o un enema pequeño de limpieza unas horas antes.",
+      "Si se quiere ver el intestino delgado, toma bario por boca 1 a 2 horas antes.",
+      "Explicar el estudio con detalle y con calma: la colaboración depende de que el paciente no tenga vergüenza."
+     ],
+     "materials": [
+      "Pasta de bario espesa, con consistencia parecida a la materia fecal, de 150 a 300 ml.",
+      "Jeringas grandes o pistola de inyección y cánula rectal.",
+      "Asiento radiolúcido tipo inodoro, que se fija a la mesa vertical, con bolsa colectora.",
+      "Opcional: contraste vaginal, marcador en el periné."
+     ],
+     "steps": [
+      "En decúbito lateral izquierdo, el médico inyecta la pasta en el recto hasta que el paciente siente deseo evacuatorio.",
+      "Al retirar la cánula se deja un poco de pasta en el canal anal para marcarlo.",
+      "El paciente se sienta en el asiento radiolúcido, de perfil respecto del haz.",
+      "Centrá en perfil estricto sobre el recto, incluyendo sacro, cóccix, pubis y ano.",
+      "Se registra en reposo, con contracción voluntaria (apretar), con pujo sin evacuar y durante la evacuación completa.",
+      "La evacuación se graba en video o serie rápida.",
+      "Dejá al paciente lo más solo posible: luz baja, personal mínimo, biombo.",
+      "Placa final posevacuación, con pujo."
+     ],
+     "images": [
+      "Perfil en reposo.",
+      "Perfil en contracción.",
+      "Perfil en pujo.",
+      "Secuencia de evacuación.",
+      "Perfil posevacuación, en reposo y pujando."
+     ],
+     "criteria": [
+      "Perfil verdadero de pelvis: cabezas femorales superpuestas.",
+      "Sínfisis del pubis y cóccix incluidos, que son las referencias para las mediciones.",
+      "Canal anal marcado con contraste.",
+      "Evacuación registrada de principio a fin."
+     ],
+     "errors": [
+      "Pasta muy líquida: se escapa y no simula la materia fecal. Respetá la consistencia.",
+      "Cortar el pubis o el cóccix: no se puede medir. Abrí el campo.",
+      "Sala llena de gente: el paciente se inhibe y no evacua. Reducí el personal.",
+      "Sobreexposición del periné: el aire alrededor quema la imagen. Usá filtro o ajustá la técnica."
+     ],
+     "aftercare": [
+      "Baño e higiene con tiempo.",
+      "Líquidos abundantes.",
+      "Puede eliminar restos de pasta blanca durante el día."
+     ],
+     "protection": [
+      "La pelvis recibe el haz directo: escopia breve, grabá solo las maniobras.",
+      "Confirmá ausencia de embarazo."
+     ],
+     "tip": "Dale las cuatro consignas antes de sentarlo: quieto, apretar, pujar, evacuar. Después repetilas con las mismas palabras."
+    },
+    {
+     "id": "fistulografia",
+     "group": "digestivo",
+     "name": "Fistulografía",
+     "aka": "Sinografía",
+     "purpose": "Opacifica un trayecto fistuloso desde su orificio en la piel. Muestra su recorrido, su extensión y si se comunica con una cavidad o un órgano.",
+     "indications": [
+      "Fístulas enterocutáneas posoperatorias.",
+      "Fístulas perianales, cuando no se dispone de resonancia.",
+      "Trayectos de drenajes, abscesos crónicos, osteomielitis con fístula."
+     ],
+     "contra": [
+      "Infección aguda con sepsis: lo decide el médico.",
+      "Reacción grave previa al contraste iodado."
+     ],
+     "prep": [
+      "No requiere ayuno, salvo indicación.",
+      "Retirar apósitos y limpiar la piel alrededor del orificio."
+     ],
+     "materials": [
+      "Contraste iodado hidrosoluble.",
+      "Catéter fino, sonda de alimentación pediátrica o cánula plástica sin aguja, jeringas de 10 y 20 ml.",
+      "Campo estéril, guantes, gasas, antiséptico.",
+      "Marcador metálico pequeño para señalar el orificio."
+     ],
+     "steps": [
+      "Placa simple de la región, con el marcador metálico sobre el orificio.",
+      "Antisepsia de la piel y campo estéril.",
+      "El médico introduce el catéter unos centímetros en el trayecto. Se ocluye el orificio con una gasa para evitar el reflujo.",
+      "Inyección lenta bajo escopia. Se frena si hay dolor o resistencia.",
+      "Placas en al menos dos proyecciones perpendiculares, más oblicuas si hace falta.",
+      "Si el contraste entra en un asa o una cavidad, se documenta en llenado precoz, antes de que se tape el trayecto.",
+      "Se limpia el contraste derramado en la piel antes de cada placa."
+     ],
+     "images": [
+      "Simple con marcador.",
+      "Frente con contraste.",
+      "Perfil con contraste.",
+      "Oblicuas localizadas.",
+      "Tardía, si se busca comunicación con intestino."
+     ],
+     "criteria": [
+      "Trayecto completo visible, del orificio al fondo.",
+      "Dos proyecciones ortogonales.",
+      "Orificio cutáneo identificado con el marcador.",
+      "Sin contraste sobre la piel o la ropa."
+     ],
+     "errors": [
+      "Contraste derramado en la piel que simula trayectos: limpiá y repetí.",
+      "Una sola proyección: no se sabe la profundidad. Siempre dos.",
+      "Inyectar a presión: dolor y riesgo de bacteriemia. Inyección suave."
+     ],
+     "aftercare": [
+      "Curación y apósito nuevo.",
+      "Avisar que puede salir contraste por el orificio durante unas horas."
+     ],
+     "tip": "Registrá cuántos mililitros entraron. Es un dato que el cirujano pide y que no se ve en la placa."
+    },
+    {
+     "id": "sialografia",
+     "group": "digestivo",
+     "name": "Sialografía",
+     "aka": "Estudio contrastado de glándulas salivales",
+     "purpose": "Opacifica los conductos de la glándula parótida o de la submaxilar por su orificio en la boca. Muestra cálculos, estenosis y dilataciones.",
+     "indications": [
+      "Litiasis salival.",
+      "Sialoadenitis crónica o recurrente.",
+      "Estenosis del conducto, sialectasias (síndrome de Sjögren).",
+      "Hoy se complementa o reemplaza con ecografía, tomografía o resonancia."
+     ],
+     "contra": [
+      "Infección aguda de la glándula.",
+      "Reacción grave previa al contraste iodado.",
+      "Estudio de tiroides con yodo programado en los días siguientes: avisar al médico."
+     ],
+     "prep": [
+      "Sin ayuno.",
+      "Retirar prótesis dentales, aros y collares.",
+      "Enjuague bucal."
+     ],
+     "materials": [
+      "Dilatadores lagrimales y cánula roma fina o catéter de sialografía.",
+      "Contraste iodado hidrosoluble, de 0,5 a 2 ml.",
+      "Jugo de limón o caramelo ácido (sialogogo).",
+      "Buena luz, lupa, gasas, jeringa de 2 o 5 ml."
+     ],
+     "steps": [
+      "Placas simples de la glándula: los cálculos pueden quedar tapados por el contraste.",
+      "Se da limón para ver salir la saliva y ubicar el orificio.",
+      "El médico dilata y canaliza el conducto: el de Stenon (parótida) frente al segundo molar superior, el de Wharton (submaxilar) en el piso de la boca, junto al frenillo.",
+      "Se fija el catéter. El paciente lo sostiene cerrando los labios.",
+      "Inyección lenta hasta que el paciente siente tensión o molestia en la glándula.",
+      "Placas con el catéter colocado, sin demora.",
+      "Se retira el catéter, se da limón y a los 5 minutos se toma la placa de evacuación."
+     ],
+     "images": [
+      "Simples: perfil y frente o tangencial.",
+      "Parótida: AP tangencial, perfil y oblicua lateral.",
+      "Submaxilar: perfil con cabeza extendida, oblicua lateral, y a veces axial inferosuperior.",
+      "Placa de evacuación a los 5 minutos."
+     ],
+     "criteria": [
+      "Conducto principal y ramas intraglandulares opacificados.",
+      "Glándula libre de superposición con la rama mandibular o la columna.",
+      "Placa simple previa y placa de evacuación presentes."
+     ],
+     "errors": [
+      "No hacer la placa simple: el cálculo queda oculto en el contraste.",
+      "Sobrellenado: se opacifica el parénquima y se borran los conductos. Parar con la primera molestia.",
+      "Burbujas en la jeringa que simulan cálculos: purgá bien."
+     ],
+     "aftercare": [
+      "Puede haber hinchazón y molestia leve uno o dos días.",
+      "Masaje suave y caramelos ácidos para ayudar a vaciar.",
+      "Consultar ante fiebre o dolor en aumento."
+     ],
+     "tip": "Para el tangencial de parótida, pedile que infle la mejilla. Separa la glándula de la mandíbula."
+    },
+    {
+     "id": "colangiografia-trans-kehr",
+     "group": "digestivo",
+     "name": "Colangiografía por tubo de Kehr",
+     "aka": "Colangiografía trans-Kehr, posoperatoria, por tubo en T",
+     "purpose": "Opacifica la vía biliar a través del tubo en T que quedó en el colédoco después de una cirugía. Busca cálculos residuales y confirma el pasaje al duodeno antes de retirar el tubo.",
+     "indications": [
+      "Control posoperatorio de la exploración de la vía biliar, habitualmente entre 7 y 10 días después o cuando indique el cirujano.",
+      "Sospecha de litiasis residual, estenosis o fuga."
+     ],
+     "contra": [
+      "Colangitis activa: lo decide el médico.",
+      "Reacción grave previa al contraste iodado."
+     ],
+     "prep": [
+      "Ayuno de 4 a 6 horas, según el servicio.",
+      "En algunos servicios se pinza el tubo un rato antes para que se llene de bilis y no entre aire. Solo por indicación médica.",
+      "Preguntar por fiebre, dolor o ictericia."
+     ],
+     "materials": [
+      "Contraste iodado hidrosoluble diluido con solución fisiológica, de 20 a 40 ml en total, preparado según el protocolo.",
+      "Jeringas de 20 ml, aguja o adaptador, pinza para el tubo.",
+      "Antiséptico, gasas y guantes estériles."
+     ],
+     "steps": [
+      "Placa simple de hipocondrio derecho.",
+      "Se desinfecta el extremo del tubo. Se aspira bilis para sacar el aire y se conecta la jeringa sin dejar burbujas.",
+      "El médico inyecta lento, en fracciones de 3 a 5 ml, bajo escopia.",
+      "Primero se documenta el colédoco distal con poco contraste: un cálculo chico se tapa si se llena mucho.",
+      "Luego se llenan los conductos hepáticos. Ayuda un Trendelenburg leve o girar al paciente sobre su lado izquierdo.",
+      "Oblicua posterior derecha para sacar el colédoco de encima de la columna.",
+      "Se confirma el pasaje de contraste al duodeno.",
+      "Al terminar se deja el tubo a bolsa colectora, a drenaje libre, salvo otra indicación."
+     ],
+     "images": [
+      "Simple de hipocondrio derecho.",
+      "AP en llenado precoz: colédoco distal.",
+      "AP con vía biliar completa, intra y extrahepática.",
+      "Oblicua posterior derecha.",
+      "Placa con pasaje a duodeno.",
+      "Tardía, si el pasaje se demora."
+     ],
+     "criteria": [
+      "Conductos hepáticos derecho e izquierdo, hepático común, colédoco y papila visibles.",
+      "Colédoco libre de la columna en la oblicua.",
+      "Sin burbujas de aire en la vía biliar.",
+      "Pasaje al duodeno documentado."
+     ],
+     "errors": [
+      "Burbujas de aire inyectadas: simulan cálculos. Son redondas, se mueven y suben al cambiar de posición.",
+      "Contraste demasiado concentrado: tapa los cálculos chicos. Se usa diluido.",
+      "Inyectar a presión: dolor, colangitis, bacteriemia. Inyección suave y fraccionada.",
+      "Llenar todo de entrada: se pierde el colédoco distal. Placa precoz primero."
+     ],
+     "aftercare": [
+      "Tubo abierto a bolsa.",
+      "Avisar ante fiebre, escalofríos o dolor en las horas siguientes.",
+      "Registrar el volumen inyectado."
+     ],
+     "protection": [
+      "Colimá al cuadrante superior derecho.",
+      "Quien inyecta usa jeringa con prolongador para sacar las manos del haz."
+     ],
+     "tip": "Cargá las jeringas con la punta hacia arriba, golpeá suave y purgá. Una burbuja de dos milímetros puede terminar en una nueva exploración del paciente."
+    },
+    {
+     "id": "colangiografia-intraoperatoria",
+     "group": "digestivo",
+     "name": "Colangiografía intraoperatoria",
+     "aka": "CIO, colangiografía transcística",
+     "purpose": "Opacifica la vía biliar durante la colecistectomía, por un catéter colocado en el conducto cístico. Busca cálculos en el colédoco y confirma la anatomía.",
+     "indications": [
+      "Sospecha de litiasis coledociana durante la cirugía.",
+      "Anatomía biliar dudosa.",
+      "De rutina en algunos equipos quirúrgicos."
+     ],
+     "contra": [
+      "Reacción grave previa al contraste iodado: lo evalúan el cirujano y el anestesista."
+     ],
+     "materials": [
+      "Arco en C con funda estéril. En su defecto, equipo portátil con chasis en el túnel de la mesa.",
+      "Contraste iodado diluido, preparado en la mesa de instrumentación.",
+      "Delantales plomados para todo el equipo."
+     ],
+     "steps": [
+      "Llegá antes de que empiece la cirugía. Probá el arco, cargá los datos del paciente y verificá que la mesa sea radiolúcida en la zona.",
+      "Entrá el arco con la funda estéril, sin tocar el campo quirúrgico.",
+      "Centrá en el hipocondrio derecho. Usá la última imagen retenida para ajustar.",
+      "Pedí que retiren del campo las pinzas y los separadores metálicos que tapan la vía biliar.",
+      "Si se puede, se inclina la mesa unos 15 a 20 grados hacia la derecha del paciente, para sacar el colédoco de la columna.",
+      "Avisá en voz alta antes de irradiar.",
+      "El anestesista deja al paciente en apnea durante la adquisición.",
+      "El cirujano inyecta en dos tiempos: poco volumen para el colédoco distal y luego más para los conductos hepáticos.",
+      "Guardá las imágenes, mostráselas al cirujano y esperá a que confirme antes de retirar el equipo."
+     ],
+     "images": [
+      "Llenado precoz: colédoco distal y pasaje al duodeno.",
+      "Llenado completo: conductos hepáticos derecho e izquierdo.",
+      "Escopia grabada del pasaje, si el equipo lo permite."
+     ],
+     "criteria": [
+      "Vía biliar intra y extrahepática completa.",
+      "Pasaje de contraste al duodeno.",
+      "Sin instrumental superpuesto.",
+      "Sin borrosidad respiratoria."
+     ],
+     "errors": [
+      "Instrumental sobre el colédoco: pedí que lo retiren antes de inyectar.",
+      "Arco mal centrado, que obliga a repetir la inyección: centrá antes con un toque de escopia.",
+      "Contaminar el campo con el arco: avisá cada movimiento y respetá la funda.",
+      "No avisar la irradiación: el personal queda sin protección."
+     ],
+     "protection": [
+      "Arco con el tubo debajo de la mesa y el receptor arriba, pegado al paciente.",
+      "Todo el personal con delantal. El que no es necesario sale o se aleja.",
+      "Escopia pulsada, toques cortos."
+     ],
+     "tip": "Marcá en el piso la posición de las ruedas del arco cuando quede centrado. Si hay que sacarlo y volver a entrar, lo ubicás sin escopia."
+    },
+    {
+     "id": "urograma-excretor",
+     "group": "urinario",
+     "name": "Urograma excretor",
+     "aka": "UIV, urografía intravenosa, pielografía endovenosa",
+     "purpose": "Muestra riñones, cálices, pelvis, uréteres y vejiga a medida que el riñón elimina el contraste inyectado en vena. Da información anatómica y una idea de la función.",
+     "indications": [
+      "Litiasis urinaria, hematuria.",
+      "Malformaciones, duplicaciones, estenosis ureterales.",
+      "Control posoperatorio urológico.",
+      "Hoy lo reemplaza en gran parte la urotomografía, pero sigue pidiéndose."
+     ],
+     "contra": [
+      "Reacción grave previa al contraste iodado.",
+      "Insuficiencia renal: lo evalúa el médico con la creatinina.",
+      "Embarazo.",
+      "Precaución: asma, diabetes con metformina, mieloma, deshidratación, insuficiencia cardíaca.",
+      "La compresión ureteral no se usa con cólico o litiasis obstructiva, masa abdominal, aneurisma de aorta, cirugía o trauma reciente, ostomías ni en niños pequeños."
+     ],
+     "prep": [
+      "Dieta liviana sin residuos el día anterior y laxante suave, según el protocolo, para sacar materia y gas de encima de los riñones.",
+      "Ayuno de sólidos de 4 a 6 horas. No se indica deshidratar: puede tomar agua, salvo otra indicación.",
+      "Creatinina reciente.",
+      "Consultar al médico la conducta con la metformina.",
+      "Orinar justo antes de empezar."
+     ],
+     "materials": [
+      "Contraste iodado no iónico, de 300 a 370 mg de yodo por ml. Dosis habitual de 1 a 1,5 ml por kilo, de 50 a 100 ml en el adulto, según indicación médica.",
+      "Material de venopunción, vía periférica.",
+      "Banda de compresión ureteral con dos almohadillas.",
+      "Marcadores de tiempo, cronómetro.",
+      "Carro de paro, oxígeno, medicación de urgencia."
+     ],
+     "steps": [
+      "Verificá identidad, preparación, alergias, creatinina, embarazo y consentimiento.",
+      "Placa simple del árbol urinario en decúbito supino. Mostrásela al médico antes de inyectar.",
+      "El médico o enfermería coloca la vía e inyecta el contraste. Anotá la hora de inicio de la inyección: es el tiempo cero.",
+      "No dejes solo al paciente. Los primeros minutos son los de mayor riesgo de reacción.",
+      "Placa nefrográfica inmediata, hasta el primer minuto, localizada en riñones.",
+      "Placa a los 5 minutos, localizada en riñones.",
+      "Si no hay contraindicación, colocá la compresión: almohadillas a la altura de las espinas ilíacas anterosuperiores, a ambos lados de la línea media.",
+      "Placa a los 10 minutos con compresión, localizada en riñones: cálices y pelvis distendidos.",
+      "A los 15 minutos soltá la compresión y hacé enseguida la panorámica, para ver los uréteres llenos.",
+      "Placa de vejiga llena a los 20 o 30 minutos. Oblicuas si se piden.",
+      "El paciente orina y se hace la placa posmiccional.",
+      "Si un riñón elimina tarde, se agregan placas tardías, a 1, 2 o más horas, según indique el médico."
+     ],
+     "images": [
+      "Simple de árbol urinario, 35 x 43 cm, del polo superior renal a la sínfisis.",
+      "Nefrograma inmediato o al minuto.",
+      "5 minutos: riñones.",
+      "10 minutos: riñones con compresión.",
+      "15 minutos: panorámica al soltar la compresión.",
+      "Oblicuas posteriores a 30 grados, opcionales: el riñón del lado elevado queda de frente.",
+      "20 a 30 minutos: vejiga llena, con el rayo algo angulado hacia caudal si se pide.",
+      "Posmiccional, de pie o en decúbito.",
+      "Opcionales: de pie (ptosis renal), prono (llena mejor los uréteres), tardías."
+     ],
+     "criteria": [
+      "Panorámica: de los polos superiores de los riñones a la sínfisis del pubis incluida.",
+      "Localizada de riñones: centrada entre el apéndice xifoides y las crestas ilíacas.",
+      "Sin rotación: apófisis espinosas en el centro, alas ilíacas simétricas.",
+      "Apnea en espiración, sin movimiento. Contornos renales y bordes del psoas nítidos.",
+      "Marcador de tiempo y de lado en todas las placas.",
+      "Contraste suficiente: kV moderado, en el orden de 65 a 75 según el equipo."
+     ],
+     "errors": [
+      "Olvidar el marcador de tiempo: la serie pierde sentido. Preparalos todos antes.",
+      "Contar el tiempo desde el final de la inyección: se cuenta desde el inicio.",
+      "Cortar la sínfisis en la panorámica: se pierde la vejiga y la próstata. Centrá en las crestas ilíacas y verificá el borde inferior.",
+      "Inyectar sin hacer la placa simple: un cálculo queda oculto en el contraste.",
+      "kV alto: el contraste iodado pierde densidad. Mantenelo moderado.",
+      "Soltar la compresión y demorar la placa: los uréteres se vacían en segundos."
+     ],
+     "aftercare": [
+      "Observación de 15 a 30 minutos, con la vía colocada, según el protocolo.",
+      "Tomar abundante líquido las 24 horas siguientes.",
+      "Indicaciones sobre la metformina según el médico.",
+      "Avisar que consulte si aparecen ronchas, picazón o dificultad para respirar en las horas siguientes."
+     ],
+     "protection": [
+      "Colimá a la zona en las localizadas de riñones.",
+      "Protección gonadal en el varón si no tapa la zona de interés.",
+      "En mujeres en edad fértil, confirmar ausencia de embarazo.",
+      "No agregues placas que no estén pedidas."
+     ],
+     "tip": "Armá antes la fila de marcadores de tiempo en el orden de la serie. Cuando corre el reloj no hay tiempo para buscarlos."
+    },
+    {
+     "id": "cistouretrografia-miccional",
+     "group": "urinario",
+     "name": "Cistouretrografía miccional",
+     "aka": "CUGM, cistouretrografía miccional seriada, uretrocistografía miccional",
+     "purpose": "Llena la vejiga con contraste por una sonda y registra la micción. Busca reflujo vesicoureteral y estudia la vejiga y la uretra.",
+     "indications": [
+      "Infecciones urinarias a repetición, sobre todo en niños.",
+      "Sospecha de reflujo vesicoureteral, control de reflujo conocido.",
+      "Dilatación de la vía urinaria detectada por ecografía.",
+      "Varones: válvulas de uretra posterior, estenosis.",
+      "Disfunción miccional, incontinencia, control después de cirugía o trauma vesical."
+     ],
+     "contra": [
+      "Infección urinaria activa no tratada: se pide urocultivo negativo reciente, según el protocolo.",
+      "Trauma uretral sospechado: primero uretrografía retrógrada.",
+      "Reacción grave previa al contraste iodado.",
+      "Embarazo."
+     ],
+     "prep": [
+      "Sin ayuno.",
+      "Urocultivo negativo y profilaxis antibiótica si el médico la indica.",
+      "Orinar antes de empezar. En niños se explica el estudio a los padres y al chico, con palabras de su edad."
+     ],
+     "materials": [
+      "Sonda vesical fina, acorde a la edad. En lactantes, sonda de alimentación de 5 a 8 French.",
+      "Material estéril de sondaje: guantes, antiséptico, lubricante con anestésico, campo.",
+      "Contraste iodado hidrosoluble diluido, tibio, en frasco o bolsa con tubuladura.",
+      "Pie de suero: frasco a unos 60 a 100 cm sobre la mesa.",
+      "Recipiente o chata para orinar, zaleas absorbentes."
+     ],
+     "steps": [
+      "Placa simple de abdomen y pelvis.",
+      "Sondaje con técnica estéril, por el médico o enfermería según el servicio. Se vacía la vejiga y se anota el residuo.",
+      "Se conecta el contraste y se llena por gravedad, lento. Nunca a presión con jeringa, salvo indicación.",
+      "Escopia breve en el llenado precoz: es el momento para ver un ureterocele.",
+      "Se llena hasta la capacidad esperada o hasta que el paciente tiene deseo fuerte de orinar.",
+      "Con vejiga llena: frente y oblicuas de ambos lados, centradas en las uniones ureterovesicales.",
+      "Se retira la sonda o se orina alrededor de ella, según el protocolo.",
+      "Durante la micción: placas de uretra. En el varón, en oblicua a 30 o 45 grados o de perfil. En la mujer, de frente.",
+      "Durante la micción, toques de escopia sobre ambas fosas renales: hay reflujos que aparecen solo al orinar.",
+      "Placa posmiccional que incluya riñones y vejiga."
+     ],
+     "images": [
+      "Simple de abdomen y pelvis.",
+      "Vejiga en llenado precoz.",
+      "Vejiga llena AP.",
+      "Oblicuas derecha e izquierda de vejiga y uréteres distales.",
+      "Uretra durante la micción.",
+      "Fosas renales durante la micción, si hay reflujo.",
+      "Posmiccional de abdomen."
+     ],
+     "criteria": [
+      "Uretra completa visible durante la micción, de cuello vesical a meato.",
+      "Uniones ureterovesicales desplegadas en las oblicuas.",
+      "Posmiccional con riñones incluidos.",
+      "Si hay reflujo, documentado hasta su nivel más alto, para graduarlo.",
+      "Tiempo de escopia mínimo, registrado."
+     ],
+     "errors": [
+      "No mirar los riñones durante la micción: se pierde el reflujo. Un toque de escopia en cada fosa renal.",
+      "Sobrellenar la vejiga: dolor y riesgo. Respetá la capacidad esperada.",
+      "Frasco demasiado alto: reflujo falso por presión. Mantené la altura indicada.",
+      "En el varón, uretra de frente: se superpone. Oblicuá.",
+      "El paciente no logra orinar acostado: probá sentado o de pie, agua tibia, canilla abierta y paciencia."
+     ],
+     "aftercare": [
+      "Tomar líquido. Puede haber ardor al orinar y orina rosada el primer día.",
+      "Consultar ante fiebre, dolor o si no orina.",
+      "Antibiótico según indicación médica."
+     ],
+     "protection": [
+      "Escopia pulsada con cadencia baja y última imagen retenida guardada en lugar de placas, cuando el equipo lo permite.",
+      "Colimación estricta. En niños se retira la parrilla si el equipo lo permite.",
+      "Protección testicular en el varón mientras no se estudie la uretra.",
+      "Los padres que acompañan usan delantal y no pueden estar embarazadas."
+     ],
+     "tip": "El estudio no termina si el paciente no orina. Cuidá el clima de la sala: poca gente, luz suave, temperatura agradable y nada de apuro."
+    },
+    {
+     "id": "uretrografia-retrograda",
+     "group": "urinario",
+     "name": "Uretrografía retrógrada",
+     "aka": "Uretrocistografía retrógrada, UCR",
+     "purpose": "Opacifica la uretra masculina inyectando contraste desde el meato. Es el estudio de elección para la uretra anterior.",
+     "indications": [
+      "Estenosis de uretra.",
+      "Trauma de pelvis o de periné con sangre en el meato, antes de colocar una sonda.",
+      "Fístulas, divertículos, control posoperatorio."
+     ],
+     "contra": [
+      "Infección uretral aguda.",
+      "Instrumentación uretral muy reciente, según el médico.",
+      "Reacción grave previa al contraste iodado."
+     ],
+     "prep": [
+      "Sin ayuno.",
+      "Orinar antes.",
+      "Higiene del glande con antiséptico."
+     ],
+     "materials": [
+      "Sonda Foley fina, de 12 a 14 French, o pinza de tipo Knutsson o Brodny.",
+      "Contraste iodado hidrosoluble, de 20 a 30 ml, en jeringa de 50 ml.",
+      "Guantes estériles, antiséptico, gasas, jeringa de 2 ml para el balón."
+     ],
+     "steps": [
+      "Placa simple de pelvis en la misma posición del estudio.",
+      "Paciente en oblicua posterior derecha de 30 a 45 grados: muslo derecho flexionado y apoyado, pierna izquierda extendida.",
+      "El médico introduce la punta de la sonda y fija el balón en la fosa navicular con 1 a 2 ml de aire o agua. No se usa lubricante en exceso, porque la sonda se sale.",
+      "El pene se tracciona suave, extendido sobre el muslo derecho, para desplegar la uretra.",
+      "Inyección lenta y continua. La placa se toma durante la inyección, sin detenerla.",
+      "Si se quiere ver la uretra posterior, se completa con la fase miccional después de llenar la vejiga."
+     ],
+     "images": [
+      "Simple oblicua.",
+      "Oblicua con contraste, durante la inyección.",
+      "AP opcional.",
+      "Fase miccional en oblicua, si se pide."
+     ],
+     "criteria": [
+      "Uretra completa, del meato al cuello vesical, desplegada y sin superposición con el fémur.",
+      "Uretra peneana, bulbar, membranosa y prostática identificables.",
+      "Contraste que alcanza la vejiga.",
+      "Sin burbujas de aire."
+     ],
+     "errors": [
+      "Disparar después de inyectar: la uretra ya se vació. Disparar durante la inyección.",
+      "Poca oblicuidad o poca tracción: la uretra bulbar se acorta y se superpone.",
+      "Burbujas en la jeringa: simulan cálculos o pólipos.",
+      "Inyectar con fuerza: paso de contraste a las venas y dolor. Presión suave."
+     ],
+     "aftercare": [
+      "Puede haber ardor y unas gotas de sangre.",
+      "Tomar líquido. Consultar ante fiebre o retención."
+     ],
+     "protection": [
+      "Las gónadas quedan dentro del campo: colimá ajustado, escopia mínima y una sola placa bien hecha.",
+      "Las manos de quien inyecta, fuera del haz: usá prolongador."
+     ],
+     "tip": "Contá en voz alta: inyecto, uno, dos, tres, disparo. Coordina al médico que inyecta con vos que disparás."
+    },
+    {
+     "id": "pielografia-ascendente",
+     "group": "urinario",
+     "name": "Pielografía ascendente",
+     "aka": "Pielografía retrógrada, ureteropielografía retrógrada",
+     "purpose": "Opacifica el uréter y las cavidades renales inyectando contraste por un catéter ureteral colocado por cistoscopia. No depende de la función renal.",
+     "indications": [
+      "Riñón que no elimina contraste en el urograma o en la tomografía.",
+      "Estudio de una obstrucción ureteral o de un defecto de relleno.",
+      "Antes de colocar un catéter doble J o durante una ureteroscopia.",
+      "Pacientes que no pueden recibir contraste endovenoso, según el médico."
+     ],
+     "contra": [
+      "Infección urinaria no tratada.",
+      "Imposibilidad de hacer la cistoscopia."
+     ],
+     "prep": [
+      "Se hace en quirófano o en sala de cistoscopia, con anestesia o sedación: ayuno según anestesia.",
+      "Urocultivo y profilaxis antibiótica según indicación."
+     ],
+     "materials": [
+      "Arco en C o mesa urológica con radioscopia.",
+      "Contraste iodado hidrosoluble diluido, de 5 a 10 ml por lado.",
+      "El catéter ureteral y el cistoscopio los maneja el urólogo."
+     ],
+     "steps": [
+      "Paciente en posición de litotomía. Centrá el arco de modo que entren riñón, uréter y vejiga, o prevé dos posiciones.",
+      "Imagen simple antes de inyectar, con el catéter ya colocado.",
+      "El urólogo inyecta lento, bajo escopia. Se frena con el primer dolor lumbar o cuando los cálices se ven llenos.",
+      "Imagen del sistema pielocalicial lleno.",
+      "Mientras se retira el catéter se sigue inyectando para dibujar el uréter: imagen de uréter.",
+      "Imagen tardía a los pocos minutos para ver el vaciado, si se pide.",
+      "Rotulá bien el lado en cada imagen."
+     ],
+     "images": [
+      "Simple con catéter.",
+      "Pielograma: cálices y pelvis.",
+      "Ureterograma, durante el retiro.",
+      "Tardía de vaciado."
+     ],
+     "criteria": [
+      "Cálices nítidos, sin sobredistensión.",
+      "Uréter visible en todo su trayecto.",
+      "Lado identificado.",
+      "Sin burbujas de aire."
+     ],
+     "errors": [
+      "Sobredistensión: el contraste pasa a las venas y al intersticio del riñón, con dolor y riesgo de infección. Poco volumen, inyección suave.",
+      "Burbujas de aire que simulan cálculos o tumores.",
+      "Lado mal rotulado: verificá con el urólogo antes de guardar."
+     ],
+     "aftercare": [
+      "Control en recuperación anestésica.",
+      "Puede haber ardor al orinar y orina con algo de sangre.",
+      "Avisar ante fiebre o dolor lumbar."
+     ],
+     "protection": [
+      "Arco con el tubo debajo de la mesa y receptor pegado al paciente.",
+      "Todo el equipo con delantal. Avisá antes de irradiar."
+     ],
+     "tip": "Con las piernas en litotomía el arco tiene poco lugar. Probá el recorrido del arco antes de que el urólogo arme el campo."
+    },
+    {
+     "id": "pielografia-descendente",
+     "group": "urinario",
+     "name": "Pielografía descendente por nefrostomía",
+     "aka": "Pielografía anterógrada, nefrostograma",
+     "purpose": "Opacifica las cavidades renales y el uréter inyectando contraste por un catéter de nefrostomía ya colocado. Controla la posición del catéter y la permeabilidad del uréter.",
+     "indications": [
+      "Control de una nefrostomía antes de retirarla o cambiarla.",
+      "Estudio de una estenosis ureteral, litiasis residual o fuga después de una cirugía.",
+      "Control de una anastomosis ureteral."
+     ],
+     "contra": [
+      "Infección activa con fiebre: lo decide el médico.",
+      "Reacción grave previa al contraste iodado."
+     ],
+     "prep": [
+      "Sin ayuno, salvo indicación.",
+      "Preguntar por fiebre o dolor lumbar. Antibiótico si el médico lo indica."
+     ],
+     "materials": [
+      "Contraste iodado hidrosoluble diluido, de 10 a 20 ml.",
+      "Jeringas, llave de tres vías, antiséptico, gasas y guantes estériles.",
+      "Bolsa colectora nueva."
+     ],
+     "steps": [
+      "Paciente en decúbito prono o en oblicua, según por dónde salga el catéter.",
+      "Placa simple.",
+      "Se desinfecta la conexión. Se aspira orina primero para descomprimir: no se inyecta más volumen del que se sacó, salvo indicación.",
+      "Inyección lenta por gravedad o con jeringa a baja presión, bajo escopia.",
+      "Placas de cálices y pelvis, y luego del uréter hasta la vejiga.",
+      "Para que el contraste baje al uréter distal, se levanta la cabecera de la mesa o se pone al paciente semisentado.",
+      "Al terminar se reconecta la bolsa a drenaje libre."
+     ],
+     "images": [
+      "Simple.",
+      "Cavidades renales: AP y oblicua.",
+      "Uréter proximal, medio y distal.",
+      "Vejiga con contraste, que confirma la permeabilidad.",
+      "Tardía de drenaje."
+     ],
+     "criteria": [
+      "Posición del catéter documentada.",
+      "Uréter demostrado hasta la vejiga, o nivel de la obstrucción claro.",
+      "Sin sobredistensión ni burbujas."
+     ],
+     "errors": [
+      "Inyectar a presión sobre un sistema infectado: bacteriemia. Aspirar antes y usar baja presión.",
+      "Tironear del catéter al mover al paciente: fijalo y acompañalo con la mano.",
+      "Dejar el catéter cerrado al terminar: verificá que drene."
+     ],
+     "aftercare": [
+      "Catéter a bolsa, fijación revisada.",
+      "Avisar ante fiebre, escalofríos o dolor.",
+      "Registrar el volumen inyectado."
+     ],
+     "tip": "Antes de girar al paciente, mirá por dónde pasa la tubuladura. La mayoría de las nefrostomías que se salen, se salen en una camilla."
+    },
+    {
+     "id": "histerosalpingografia",
+     "group": "gineco",
+     "name": "Histerosalpingografía",
+     "aka": "HSG",
+     "purpose": "Opacifica la cavidad uterina y las trompas de Falopio inyectando contraste por el cuello del útero. Muestra la forma de la cavidad y si las trompas son permeables.",
+     "indications": [
+      "Estudio de infertilidad.",
+      "Abortos a repetición, sospecha de malformación uterina.",
+      "Control después de cirugía tubaria o de ligadura.",
+      "Pólipos, miomas submucosos, sinequias."
+     ],
+     "contra": [
+      "Embarazo o posibilidad de embarazo.",
+      "Infección pelviana o vaginal activa.",
+      "Menstruación o sangrado activo.",
+      "Cirugía uterina o tubaria muy reciente.",
+      "Reacción grave previa al contraste iodado."
+     ],
+     "prep": [
+      "Se da turno en la primera mitad del ciclo, después de terminada la menstruación y antes de la ovulación: habitualmente entre los días 7 y 10 o 12, contando desde el primer día de la menstruación.",
+      "Abstinencia sexual o método de barrera desde la menstruación hasta el estudio.",
+      "Analgésico o antiespasmódico una hora antes, si el médico lo indica.",
+      "Antibiótico profiláctico en algunos protocolos.",
+      "Vejiga vacía. Que venga acompañada y traiga una toallita higiénica."
+     ],
+     "materials": [
+      "Mesa con estribos o posición ginecológica sobre la mesa de escopia.",
+      "Espéculo, pinza, antiséptico, campo estéril.",
+      "Cánula de HSG o catéter con balón.",
+      "Contraste iodado hidrosoluble, de 10 a 20 ml, tibio.",
+      "Jeringas de 10 o 20 ml, fuente de luz."
+     ],
+     "steps": [
+      "Preguntá la fecha de la última menstruación y confirmá que se cumplan las condiciones. Si hay duda, avisá al médico antes de empezar.",
+      "Placa simple de pelvis.",
+      "Posición ginecológica. El médico coloca el espéculo, limpia el cuello y fija la cánula o el catéter.",
+      "Se purga el aire de la cánula antes de inyectar.",
+      "Se retira o se corre el espéculo si tapa la imagen. La paciente estira las piernas con cuidado.",
+      "Inyección lenta bajo escopia intermitente.",
+      "Placa de llenado precoz: cavidad uterina con poco contraste.",
+      "Placa con cavidad llena y trompas opacificadas.",
+      "Placa cuando el contraste se derrama al peritoneo, que es la prueba de permeabilidad.",
+      "Oblicuas si hay superposición.",
+      "Se retira la cánula. Placa tardía a los pocos minutos para ver cómo se reparte el contraste en la pelvis."
+     ],
+     "images": [
+      "Simple de pelvis.",
+      "Llenado precoz de la cavidad.",
+      "Cavidad llena y trompas.",
+      "Pasaje al peritoneo, de ambos lados.",
+      "Oblicuas derecha e izquierda, opcionales.",
+      "Tardía o de evacuación."
+     ],
+     "criteria": [
+      "Útero y ambas trompas dentro del campo, centrado unos 5 cm por encima de la sínfisis.",
+      "Cavidad uterina desplegada, de frente, sin la cánula superpuesta.",
+      "Trompas visibles en todo su trayecto.",
+      "Derrame peritoneal documentado, o su ausencia demostrada.",
+      "Sin burbujas de aire.",
+      "Pocas placas y escopia mínima."
+     ],
+     "errors": [
+      "Burbujas de aire en la cavidad: simulan pólipos. Purgá la cánula.",
+      "Perder el llenado precoz: las lesiones chicas de la cavidad se tapan con el útero lleno.",
+      "Espéculo metálico sobre el útero: pedí que lo retiren o lo corran.",
+      "Espasmo de una trompa que simula obstrucción: se espera, se indica antiespasmódico y se repite la imagen.",
+      "Escopia continua: es una paciente joven con los ovarios dentro del campo. Toques cortos."
+     ],
+     "aftercare": [
+      "Reposo unos minutos. Puede haber dolor tipo menstrual y mareo.",
+      "Pérdida de contraste y manchado leve de sangre uno o dos días: usar toallita, no tampón.",
+      "Consultar ante fiebre, dolor intenso o flujo con mal olor.",
+      "No retirarse sola si se siente mareada."
+     ],
+     "protection": [
+      "No se puede proteger gónadas: son la zona de estudio. La protección es colimar, bajar el tiempo y evitar repeticiones.",
+      "Escopia pulsada de baja cadencia. Guardar imágenes de escopia en lugar de exposiciones, si el equipo lo permite.",
+      "Sin magnificación, salvo necesidad."
+     ],
+     "tip": "Es un estudio que genera mucha ansiedad. Explicá cada paso antes de hacerlo y avisá cuándo va a sentir el cólico: dura pocos segundos."
+    },
+    {
+     "id": "artrografia",
+     "group": "otros",
+     "name": "Artrografía",
+     "aka": "Artrografía convencional, punción para artro-RM o artro-TC",
+     "purpose": "Opacifica el interior de una articulación con contraste inyectado por punción. Hoy se usa sobre todo como primer tiempo de una artrorresonancia o artrotomografía.",
+     "indications": [
+      "Hombro: manguito rotador, labrum, capsulitis.",
+      "Cadera: labrum, aflojamiento de prótesis.",
+      "Muñeca: ligamentos y fibrocartílago triangular.",
+      "Rodilla, tobillo, codo: cuerpos libres, cartílago."
+     ],
+     "contra": [
+      "Infección de la piel en el sitio de punción.",
+      "Anticoagulación o trastornos de coagulación: lo evalúa el médico.",
+      "Reacción grave previa al contraste.",
+      "Contraindicaciones de la resonancia, si sigue una artro-RM."
+     ],
+     "prep": [
+      "Sin ayuno.",
+      "Preguntar por anticoagulantes, alergias e infecciones.",
+      "Traer estudios previos."
+     ],
+     "materials": [
+      "Mesa estéril: antiséptico, campos, anestésico local, agujas, jeringas, tubuladura de extensión.",
+      "Contraste iodado no iónico. Para artro-RM, gadolinio muy diluido en solución fisiológica.",
+      "Volúmenes orientativos: hombro de 10 a 15 ml, cadera de 10 a 15 ml, rodilla de 20 a 40 ml, muñeca de 2 a 4 ml.",
+      "Marcador metálico para señalar el punto de entrada."
+     ],
+     "steps": [
+      "Placas simples de la articulación.",
+      "Posicioná según la articulación. Hombro: supino, brazo en rotación externa. Cadera: supino, pierna en leve rotación interna.",
+      "Con escopia, el médico marca el punto de entrada en la piel.",
+      "Antisepsia amplia y campos. Mantené la esterilidad al alcanzar el material.",
+      "Anestesia local y punción bajo escopia intermitente.",
+      "Prueba con unas gotas de contraste: si la aguja está dentro, el contraste se aleja de la punta y dibuja la articulación.",
+      "Se inyecta el volumen completo y se retira la aguja.",
+      "Movilización suave de la articulación para repartir el contraste.",
+      "Placas de artrografía, o traslado sin demora a resonancia o tomografía."
+     ],
+     "images": [
+      "Simples previas.",
+      "Imagen de confirmación intraarticular.",
+      "Hombro: AP en rotación interna y externa, axilar.",
+      "Otras articulaciones: frente, perfil y oblicuas según el caso."
+     ],
+     "criteria": [
+      "Contraste dentro de la cápsula, sin extravasación a partes blandas.",
+      "Distensión suficiente.",
+      "Sin burbujas, salvo que se busque doble contraste."
+     ],
+     "errors": [
+      "Inyección fuera de la articulación: el contraste queda como una mancha alrededor de la aguja. Se reposiciona.",
+      "Demorar el traslado a resonancia: el contraste se reabsorbe y se diluye. Coordiná el turno antes de punzar.",
+      "Burbujas en la tubuladura: en resonancia simulan cuerpos libres. Purgá."
+     ],
+     "aftercare": [
+      "Reposo relativo de la articulación 24 a 48 horas.",
+      "Sensación de tensión o crujidos por unas horas.",
+      "Consultar ante fiebre, enrojecimiento o dolor en aumento."
+     ],
+     "tip": "Antes de la punción, llamá a resonancia y confirmá que el equipo está libre. El paciente tiene que entrar al resonador dentro de la media hora, aproximadamente."
+    },
+    {
+     "id": "mielografia",
+     "group": "otros",
+     "name": "Mielografía",
+     "aka": "Radiculografía, mielo-TC",
+     "purpose": "Opacifica el espacio subaracnoideo con contraste inyectado por punción lumbar. Dibuja la médula, las raíces y las compresiones del canal. Casi siempre se completa con tomografía.",
+     "indications": [
+      "Pacientes que no pueden hacerse resonancia: marcapasos no compatible, implantes, claustrofobia grave.",
+      "Estenosis de canal, hernias de disco, antes de una cirugía.",
+      "Fugas de líquido cefalorraquídeo."
+     ],
+     "contra": [
+      "Hipertensión endocraneana.",
+      "Anticoagulación o trastornos de coagulación.",
+      "Infección en el sitio de punción.",
+      "Reacción grave previa al contraste, antecedente de convulsiones: lo evalúa el médico.",
+      "Embarazo."
+     ],
+     "prep": [
+      "Ayuno de 4 a 6 horas de sólidos, con buena hidratación.",
+      "El médico indica qué medicación suspender, como anticoagulantes y algunos psicofármacos.",
+      "Laboratorio de coagulación reciente.",
+      "Venir acompañado. Consentimiento firmado."
+     ],
+     "materials": [
+      "Mesa basculante con apoyapiés, hombreras y agarraderas bien fijas.",
+      "Bandeja de punción lumbar estéril, aguja espinal fina, anestésico local.",
+      "Contraste iodado no iónico aprobado para uso intratecal, de 10 a 15 ml, en la concentración que indique el médico.",
+      "Tubos para muestra de líquido cefalorraquídeo."
+     ],
+     "steps": [
+      "Verificá en el rótulo que el contraste sea apto para vía intratecal y mostráselo al médico. Un contraste equivocado por esta vía puede ser mortal.",
+      "Paciente en prono con una almohada bajo el abdomen, o en decúbito lateral.",
+      "El médico punza, habitualmente en L3-L4, bajo escopia. Puede tomar muestra de líquido.",
+      "Inyección lenta. Imagen de confirmación: el contraste se dispone en el saco dural.",
+      "Se retira la aguja. Se inclina la mesa para llevar el contraste a la zona de interés.",
+      "Lumbar: mesa semi-erguida. Placas de frente, oblicuas y perfil con rayo horizontal.",
+      "Dorsal y cervical: Trendelenburg controlado, con el mentón extendido y apoyado, para que el contraste no pase a la cabeza.",
+      "Sostené y vigilá al paciente durante cada movimiento de la mesa.",
+      "Traslado a tomografía en el tiempo que indique el médico."
+     ],
+     "images": [
+      "Lumbar: PA, oblicuas y perfil con rayo horizontal.",
+      "Cono medular en PA.",
+      "Cervical: PA y perfil con rayo horizontal en posición de nadador, si se pide.",
+      "Dinámicas en flexión y extensión, opcionales."
+     ],
+     "criteria": [
+      "Columna de contraste continua en la zona de interés.",
+      "Raíces nerviosas visibles en las oblicuas.",
+      "Nivel vertebral identificable.",
+      "Sin contraste intracraneal."
+     ],
+     "errors": [
+      "Cabeza flexionada en Trendelenburg: el contraste pasa al cráneo. Cuello siempre extendido.",
+      "Inyección fuera del saco dural: imagen densa que no se mueve con la inclinación. Avisá antes de seguir.",
+      "Hombreras flojas: riesgo de caída. Revisalas antes."
+     ],
+     "aftercare": [
+      "Reposo con la cabecera elevada, alrededor de 30 a 45 grados, durante varias horas, según el protocolo.",
+      "Hidratación abundante.",
+      "La cefalea es frecuente. Consultar si es intensa, si hay vómitos, fiebre, rigidez de nuca o convulsiones.",
+      "No manejar ese día."
+     ],
+     "tip": "Leé el rótulo del contraste en voz alta junto con el médico antes de cargar la jeringa. Es la verificación más importante de todo el estudio."
+    },
+    {
+     "id": "dacriocistografia",
+     "group": "otros",
+     "name": "Dacriocistografía",
+     "aka": "DCG, estudio contrastado de la vía lagrimal",
+     "purpose": "Opacifica los canalículos, el saco lagrimal y el conducto nasolagrimal inyectando contraste por el punto lagrimal. Ubica el nivel de una obstrucción.",
+     "indications": [
+      "Lagrimeo constante (epífora).",
+      "Sospecha de obstrucción de la vía lagrimal, antes de una cirugía.",
+      "Control posoperatorio."
+     ],
+     "contra": [
+      "Infección aguda del saco lagrimal.",
+      "Reacción grave previa al contraste iodado."
+     ],
+     "prep": [
+      "Sin ayuno.",
+      "Retirar lentes de contacto, maquillaje, aros y prótesis dentales removibles."
+     ],
+     "materials": [
+      "Colirio anestésico.",
+      "Dilatador de punto lagrimal y cánula lagrimal roma o catéter fino.",
+      "Contraste iodado hidrosoluble, de 0,5 a 2 ml por lado.",
+      "Jeringas de 2 ml, gasas."
+     ],
+     "steps": [
+      "Placa simple de órbitas y fosas nasales.",
+      "Paciente en decúbito supino, cabeza fija, mirando hacia arriba y afuera.",
+      "El médico instila el anestésico, dilata el punto lagrimal inferior y coloca la cánula. Suelen estudiarse los dos lados para comparar.",
+      "Inyección lenta. La placa se toma durante la inyección o inmediatamente después.",
+      "Proyección de frente y de perfil.",
+      "Placa tardía a los 5 o 10 minutos si se quiere ver el drenaje."
+     ],
+     "images": [
+      "Simple.",
+      "Frente (tipo Caldwell o Waters) con contraste.",
+      "Perfil con contraste.",
+      "Tardía."
+     ],
+     "criteria": [
+      "Canalículos, saco y conducto nasolagrimal visibles hasta el meato inferior, o nivel de la obstrucción claro.",
+      "Ambos lados en la misma placa de frente.",
+      "Sin movimiento."
+     ],
+     "errors": [
+      "Disparar tarde: el contraste ya drenó a la nariz. Disparar durante la inyección.",
+      "Contraste derramado en el párpado o la mejilla: limpiar antes de la placa.",
+      "Sobreexposición: la vía lagrimal es fina y se quema. Técnica de huesos de cara, colimada."
+     ],
+     "aftercare": [
+      "Puede sentir gusto raro en la garganta por el contraste que drena.",
+      "No frotarse los ojos mientras dure la anestesia."
+     ],
+     "protection": [
+      "Colimación ajustada a las órbitas: el cristalino está en el campo.",
+      "Mínimo de exposiciones."
+     ],
+     "tip": "Avisale que no cierre los ojos con fuerza ni mueva la cabeza cuando sienta el líquido. Es el motivo más común de repetición."
+    },
+    {
+     "id": "flebografia",
+     "group": "otros",
+     "name": "Flebografía de miembro inferior",
+     "aka": "Venografía ascendente",
+     "purpose": "Opacifica las venas profundas de la pierna inyectando contraste en una vena del dorso del pie. Hoy el eco Doppler la reemplazó casi por completo. Se pide en casos puntuales.",
+     "indications": [
+      "Trombosis venosa profunda con Doppler dudoso.",
+      "Mapeo venoso antes de algunas cirugías.",
+      "Malformaciones venosas."
+     ],
+     "contra": [
+      "Reacción grave previa al contraste iodado.",
+      "Insuficiencia renal: lo evalúa el médico.",
+      "Infección o edema marcado del pie que impide la punción.",
+      "Embarazo."
+     ],
+     "prep": [
+      "Ayuno de 4 horas, con buena hidratación.",
+      "Creatinina reciente y preguntas de rutina para contraste endovenoso.",
+      "Pie abrigado o baño tibio para dilatar las venas."
+     ],
+     "materials": [
+      "Mesa basculante con apoyapiés y un cajón o escalón para la pierna sana.",
+      "Aguja tipo mariposa o catéter fino, solución fisiológica.",
+      "Contraste iodado no iónico, de 50 a 100 ml por miembro.",
+      "Lazos o torniquetes."
+     ],
+     "steps": [
+      "El médico o enfermería punza una vena del dorso del pie, en dirección a los dedos.",
+      "Mesa semi-erguida, entre 40 y 60 grados. El paciente apoya el peso en la pierna sana, sobre el cajón. La pierna en estudio queda relajada, sin carga.",
+      "Torniquete sobre el tobillo, y a veces sobre la rodilla, para llevar el contraste al sistema profundo.",
+      "Inyección lenta bajo escopia intermitente.",
+      "Placas de pierna, rodilla y muslo a medida que sube el contraste.",
+      "Para las venas ilíacas y la cava se baja la mesa y se eleva la pierna.",
+      "Al terminar se lava la vena con solución fisiológica y se eleva el miembro."
+     ],
+     "images": [
+      "Pierna: AP con rotación interna y perfil.",
+      "Rodilla: AP y perfil.",
+      "Muslo: AP.",
+      "Pelvis: venas ilíacas."
+     ],
+     "criteria": [
+      "Venas profundas llenas de forma continua, de la pierna a la ilíaca.",
+      "Tibia y peroné separados en la AP con rotación interna.",
+      "Sin contracción muscular, que vacía las venas."
+     ],
+     "errors": [
+      "Paciente que apoya el peso en la pierna estudiada: las venas se vacían por la contracción. Peso en la otra pierna.",
+      "Torniquete flojo: se llenan solo las superficiales.",
+      "Extravasación en el dorso del pie: frenar la inyección y avisar."
+     ],
+     "aftercare": [
+      "Lavado de la vena, elevación del miembro y caminata.",
+      "Hidratación.",
+      "Avisar ante dolor, enrojecimiento o hinchazón en el pie o la pierna."
+     ],
+     "tip": "Si nunca viste una en tu servicio, es normal. Para el examen, quedate con tres ideas: punción en el dorso del pie, mesa semi-erguida y pierna sin carga."
+    }
+   ]
+  },
+  {
+   "id": "preparaciones",
+   "name": "Preparaciones",
+   "type": "table",
+   "intro": "Preparaciones habituales. Cada servicio tiene su protocolo: ante la duda, vale la indicación escrita del servicio.",
+   "heads": ["Estudio", "Preparación", "Ayuno"],
+   "rows": [
+    ["Videodeglución", "Traer prótesis dental y espesante habitual", "No, o 2 a 4 h"],
+    ["Esofagograma", "Retirar metales de cuello y tórax", "4 h según servicio"],
+    ["SEGD", "No fumar ni mascar chicle", "8 h, sólidos y líquidos"],
+    ["Tránsito de delgado", "Dieta liviana el día anterior. Laxante suave opcional", "8 h"],
+    ["Enteroclisis", "Dieta líquida y laxante el día anterior", "8 h"],
+    ["Colon por enema", "Dieta sin residuos 24 a 48 h, laxantes, mucho líquido", "Desde la medianoche"],
+    ["Colon con hidrosoluble", "Según cirujano. Urgencias: sin preparación", "Según indicación"],
+    ["Defecografía", "Nada o enema pequeño. Bario oral 1 a 2 h antes si se pide", "No"],
+    ["Fistulografía", "Retirar apósitos, limpiar la piel", "No"],
+    ["Sialografía", "Retirar prótesis dental. Enjuague bucal", "No"],
+    ["Colangiografía trans-Kehr", "Controlar fiebre y dolor. Pinzar el tubo solo si se indica", "4 a 6 h"],
+    ["Colangiografía intraoperatoria", "La de la cirugía", "El de la anestesia"],
+    ["Urograma excretor", "Dieta sin residuos y laxante. Creatinina. Orinar antes", "4 a 6 h de sólidos"],
+    ["CUGM", "Urocultivo negativo. Orinar antes. Antibiótico si se indica", "No"],
+    ["Uretrografía retrógrada", "Higiene. Orinar antes", "No"],
+    ["Pielografía ascendente", "Urocultivo. Preparación de quirófano", "El de la anestesia"],
+    ["Pielografía por nefrostomía", "Controlar fiebre. Antibiótico si se indica", "No"],
+    ["Histerosalpingografía", "Día 7 a 12 del ciclo. Abstinencia. Analgésico previo", "No, o liviano"],
+    ["Artrografía", "Preguntar anticoagulantes. Coordinar RM o TC", "No"],
+    ["Mielografía", "Coagulación. Suspender medicación indicada. Hidratación", "4 a 6 h de sólidos"],
+    ["Dacriocistografía", "Sin lentes de contacto ni maquillaje", "No"],
+    ["Flebografía", "Creatinina. Hidratación. Pie abrigado", "4 h"]
+   ]
+  },
+  {
+   "id": "dosis",
+   "name": "Volúmenes",
+   "type": "table",
+   "intro": "Contraste y volumen orientativo en adultos. Los valores cambian según el producto y el protocolo del servicio.",
+   "heads": ["Estudio", "Contraste", "Volumen típico"],
+   "rows": [
+    ["Esofagograma", "Bario medio o denso", "100 a 150 ml"],
+    ["SEGD doble contraste", "Bario 200 a 250 % p/v más efervescente", "120 a 150 ml"],
+    ["SEGD simple", "Bario 40 a 100 % p/v", "200 a 300 ml"],
+    ["Tránsito de delgado", "Bario 40 a 60 % p/v", "400 a 600 ml"],
+    ["Enteroclisis", "Bario más metilcelulosa", "200 a 500 ml más 1 a 2 l"],
+    ["Colon simple", "Bario 15 a 25 % p/v", "1 a 1,5 l"],
+    ["Colon doble contraste", "Bario 70 a 100 % p/v más aire", "300 a 500 ml"],
+    ["Colon hidrosoluble", "Iodado diluido", "500 a 1000 ml"],
+    ["Defecografía", "Pasta de bario", "150 a 300 ml"],
+    ["Sialografía", "Iodado hidrosoluble", "0,5 a 2 ml"],
+    ["Trans-Kehr", "Iodado diluido", "20 a 40 ml"],
+    ["Urograma excretor", "Iodado no iónico EV", "1 a 1,5 ml/kg"],
+    ["CUGM", "Iodado diluido, por gravedad", "Hasta capacidad vesical"],
+    ["Uretrografía retrógrada", "Iodado hidrosoluble", "20 a 30 ml"],
+    ["Pielografía ascendente", "Iodado diluido", "5 a 10 ml por lado"],
+    ["Nefrostograma", "Iodado diluido", "10 a 20 ml"],
+    ["Histerosalpingografía", "Iodado hidrosoluble", "10 a 20 ml"],
+    ["Artrografía de hombro", "Iodado, más gadolinio diluido si va a RM", "10 a 15 ml"],
+    ["Mielografía", "No iónico de uso intratecal", "10 a 15 ml"],
+    ["Dacriocistografía", "Iodado hidrosoluble", "0,5 a 2 ml por lado"],
+    ["Flebografía", "Iodado no iónico EV", "50 a 100 ml"]
+   ]
+  },
+  {
+   "id": "contraste",
+   "name": "Contraste",
+   "type": "cards",
+   "items": [
+    {
+     "title": "Cómo se elige el contraste",
+     "body": [
+      "La elección la hace el médico, pero la técnica tiene que conocer el criterio. Es la última barrera antes de que el contraste equivocado llegue al paciente."
+     ],
+     "bullets": [
+      "Tubo digestivo con pared sana: bario.",
+      "Sospecha de perforación o de fuga de sutura: iodado hidrosoluble.",
+      "Posoperatorio digestivo reciente: iodado hidrosoluble.",
+      "Antes de una cirugía o endoscopia inmediata: iodado hidrosoluble, porque el bario ensucia el campo.",
+      "Riesgo de aspiración: evitar el iodado iónico hiperosmolar. Se usa no iónico de baja osmolaridad o bario en poca cantidad, según el médico.",
+      "Sospecha de fístula entre esófago y vía aérea: no iónico de baja osmolaridad.",
+      "Obstrucción de colon: no dar bario por boca.",
+      "Vía urinaria, útero, vía biliar, fístulas, articulaciones: siempre iodado hidrosoluble.",
+      "Espacio subaracnoideo: solo no iónico aprobado para uso intratecal."
+     ]
+    },
+    {
+     "title": "Contraindicaciones del bario",
+     "bullets": [
+      "Perforación sospechada o confirmada de cualquier segmento.",
+      "Fuga de anastomosis o posoperatorio inmediato.",
+      "Megacolon tóxico y colitis aguda grave (enema).",
+      "Biopsia profunda o polipectomía reciente de colon (enema): esperar el tiempo que indique el médico.",
+      "Obstrucción completa de colon (bario por boca).",
+      "Cirugía o endoscopia programada para las horas siguientes.",
+      "Antecedente de reacción a los aditivos de la suspensión, que es raro."
+     ]
+    },
+    {
+     "title": "Precauciones con el contraste iodado",
+     "body": [
+      "El riesgo mayor es por vía endovenosa, pero por cualquier vía hay algo de absorción."
+     ],
+     "bullets": [
+      "Reacción previa al contraste iodado: es el antecedente que más pesa. Avisá siempre al médico.",
+      "Asma, alergias graves a otras sustancias.",
+      "Insuficiencia renal: creatinina o filtrado antes del contraste endovenoso.",
+      "Diabetes con metformina: conducta según la función renal y el protocolo.",
+      "Hipertiroidismo no controlado.",
+      "Deshidratación, mieloma, insuficiencia cardíaca.",
+      "La alergia a los mariscos o a los antisépticos con yodo no predice por sí sola una reacción al contraste, pero se registra y se informa.",
+      "La premedicación la indica el médico."
+     ]
+    },
+    {
+     "title": "Aspiración de contraste",
+     "body": [
+      "Ocurre cuando el contraste tragado pasa a la tráquea y los bronquios. Se ve como un árbol blanco en la escopia. El paciente puede toser o no: la aspiración silente existe."
+     ],
+     "bullets": [
+      "Frená el estudio y avisá al médico.",
+      "Sentá al paciente o ponelo de costado. Pedile que tosa.",
+      "Aspiración de secreciones y oxígeno si hace falta.",
+      "Bario en poca cantidad: suele tolerarse, se elimina con tos y kinesiología.",
+      "Bario en gran cantidad: puede dar insuficiencia respiratoria. Es una urgencia.",
+      "Iodado iónico hiperosmolar: riesgo de edema pulmonar.",
+      "Se deja constancia en el registro y el paciente queda en observación."
+     ]
+    },
+    {
+     "title": "Perforación y salida del contraste",
+     "body": [
+      "El bario fuera de la luz no se reabsorbe. En el peritoneo provoca una peritonitis grave y adherencias. En el mediastino provoca mediastinitis. Por eso ante la menor sospecha se usa hidrosoluble."
+     ],
+     "bullets": [
+      "Signos durante un enema: dolor brusco e intenso, contraste fuera del contorno del colon, caída de la presión, sudoración.",
+      "Conducta: cerrar la pinza, bajar la bolsa, no retirar la cánula hasta que lo indique el médico, avisar de inmediato.",
+      "Controlar signos vitales y preparar la vía endovenosa.",
+      "Factores de riesgo: balón inflado en un recto enfermo, bolsa muy alta, biopsia reciente, colitis, ancianos.",
+      "Paso de bario a las venas: muy raro y muy grave. Se previene con cánula suave y balón solo bajo escopia."
+     ]
+    },
+    {
+     "title": "Impactación de bario",
+     "body": [
+      "El colon absorbe el agua de la suspensión y el bario se endurece. Puede provocar constipación grave, fecaloma y, rara vez, obstrucción."
+     ],
+     "bullets": [
+      "Más riesgo en ancianos, pacientes en cama, constipados crónicos, deshidratados y con medicación que frena el intestino.",
+      "Prevención: mucho líquido 24 a 48 horas, fibra, caminar y laxante suave si el servicio lo indica.",
+      "Avisá que las heces salen blancas o grises hasta eliminar todo el bario.",
+      "Signo de alarma: más de dos días sin evacuar, dolor o distensión.",
+      "El bario residual molesta en una tomografía o en un urograma posterior: por eso el orden de los estudios importa."
+     ]
+    },
+    {
+     "title": "Reacciones al contraste iodado",
+     "body": [
+      "Pueden aparecer en los primeros minutos o, con menos frecuencia, horas después. La técnica es muchas veces la primera en verlas."
+     ],
+     "bullets": [
+      "Leves: calor, gusto metálico, náuseas, pocas ronchas, picazón. Se observa, se tranquiliza y se avisa.",
+      "Moderadas: ronchas extendidas, vómitos repetidos, broncoespasmo leve, hinchazón de la cara. Se avisa de inmediato y se trata.",
+      "Graves: dificultad respiratoria marcada, hinchazón de la garganta, caída de la presión, pérdida de conocimiento, paro. Es una emergencia.",
+      "Conducta: frenar la inyección, no retirar la vía, llamar al médico y pedir ayuda, oxígeno, acercar el carro de paro, controlar signos vitales, anotar la hora.",
+      "Reacción vagal: palidez, sudor, pulso lento y presión baja. Se acuesta al paciente con las piernas elevadas y se avisa.",
+      "Nunca dejes solo al paciente en los primeros minutos después de la inyección."
+     ]
+    },
+    {
+     "title": "Extravasación del contraste endovenoso",
+     "bullets": [
+      "Signos: dolor, ardor o hinchazón en el sitio de punción durante la inyección.",
+      "Frenar la inyección y avisar al médico.",
+      "Elevar el miembro y aplicar compresas, frías o tibias según el protocolo.",
+      "Controlar pulso, color y sensibilidad de la mano.",
+      "Registrar el volumen aproximado y dar pautas de alarma: dolor en aumento, ampollas, cambio de color, hormigueo."
+     ]
+    },
+    {
+     "title": "Orden de los estudios",
+     "body": [
+      "Cuando un paciente tiene varios estudios pedidos, el orden evita que el contraste de uno arruine el otro."
+     ],
+     "bullets": [
+      "Primero los que no usan contraste digestivo: placas simples, ecografía.",
+      "Después los que usan contraste iodado: urograma, tomografía.",
+      "Después el colon por enema.",
+      "Al final los estudios con bario por boca: SEGD y tránsito.",
+      "Si el orden no se respetó, avisá al médico antes de empezar y hacé una placa simple para ver cuánto bario queda."
+     ]
+    },
+    {
+     "title": "Preparación y manejo del contraste",
+     "bullets": [
+      "Verificá producto, concentración, vencimiento y lote antes de abrir.",
+      "Bario: agitá bien. Si se prepara desde polvo, respetá la cantidad de agua indicada.",
+      "Contraste iodado para cavidades: tibio, a temperatura cercana a la del cuerpo, se tolera mejor.",
+      "Jeringas rotuladas cuando hay más de una en la mesa: contraste, solución fisiológica, anestésico.",
+      "Purgá el aire de jeringas, cánulas y tubuladuras.",
+      "Material descartable de un solo uso. Técnica estéril en todo lo que entra a vía urinaria, vía biliar, útero, articulación o canal raquídeo.",
+      "Registrá producto, volumen y lote en la planilla del estudio."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "artefactos",
+   "name": "Artefactos y errores",
+   "type": "artifacts",
+   "items": [
+    {
+     "name": "Burbujas de aire en el contraste",
+     "look": "Defectos redondos, de bordes lisos, que se mueven o suben al cambiar de posición.",
+     "cause": "Jeringa, cánula o tubuladura sin purgar. Frecuente en colangiografía, HSG, sialografía y pielografía.",
+     "fix": "Purgar todo el sistema antes de conectar. Si aparecen, cambiar de posición y repetir la imagen: la burbuja se desplaza, el cálculo no."
+    },
+    {
+     "name": "Restos fecales en el colon",
+     "look": "Defectos de relleno irregulares que simulan pólipos o tumores. Suelen moverse entre una placa y otra.",
+     "cause": "Preparación incompleta.",
+     "fix": "Controlar la placa simple antes de empezar. Si el colon está sucio, el médico decide si se reprograma."
+    },
+    {
+     "name": "Bario floculado",
+     "look": "Bario en grumos o copos, sin capa continua sobre la mucosa.",
+     "cause": "Líquido o moco retenido, suspensión mal mezclada, bario vencido o demora excesiva.",
+     "fix": "Verificar el ayuno, agitar bien, trabajar rápido. En el delgado puede indicar además un problema del paciente: mostrarlo al médico."
+    },
+    {
+     "name": "Capa de bario cuarteada",
+     "look": "Grietas finas en la capa de bario del colon en doble contraste.",
+     "cause": "El bario se secó por demorar la serie.",
+     "fix": "Hacer la serie panorámica sin pausas después de insuflar."
+    },
+    {
+     "name": "Burbujas del efervescente",
+     "look": "Pequeñas imágenes redondas en el estómago que simulan pólipos.",
+     "cause": "Gránulos mal disueltos o espuma.",
+     "fix": "Hacer girar al paciente y repetir. Algunos preparados traen antiespumante."
+    },
+    {
+     "name": "Falta de distensión",
+     "look": "Paredes colapsadas, pliegues gruesos, segmentos angostos que parecen estenosis.",
+     "cause": "Poco gas, eructo, espasmo o pérdida de aire por el ano.",
+     "fix": "Repetir el efervescente o insuflar más. Antiespasmódico si el médico lo indica. Un espasmo cambia con el tiempo, una estenosis no."
+    },
+    {
+     "name": "Exceso de bario",
+     "look": "Órgano blanco y denso, sin detalle. Asas de delgado superpuestas al estómago.",
+     "cause": "Demasiado volumen o demora en las placas de doble contraste.",
+     "fix": "En el colon, drenar antes de insuflar. En el estómago, respetar el volumen y trabajar rápido."
+    },
+    {
+     "name": "Subexposición a través del bario",
+     "look": "El contraste se ve como una mancha blanca plana. No se ve nada dentro de la columna.",
+     "cause": "kV bajo para un estudio de simple contraste.",
+     "fix": "Subir el kV según el equipo. El simple contraste necesita penetración."
+    },
+    {
+     "name": "Contraste iodado lavado",
+     "look": "Vía urinaria o conducto apenas visible, gris, sin contraste.",
+     "cause": "kV demasiado alto, contraste muy diluido o poca dosis.",
+     "fix": "Trabajar con kV moderado. Verificar la dilución."
+    },
+    {
+     "name": "Borrosidad por movimiento",
+     "look": "Contornos dobles o borrosos, sobre todo en asas, riñones y diafragma.",
+     "cause": "Respiración, peristaltismo o tiempo de exposición largo.",
+     "fix": "Apnea bien explicada, tiempo corto, antiespasmódico si está indicado."
+    },
+    {
+     "name": "Contraste sobre la piel o la ropa",
+     "look": "Manchas densas fuera del órgano, que simulan fugas, fístulas o cálculos.",
+     "cause": "Derrame al conectar, pérdida por el ano, la uretra o el orificio fistuloso, bata o zalea manchada.",
+     "fix": "Limpiar la piel, cambiar la bata y la zalea, y repetir la imagen."
+    },
+    {
+     "name": "Objetos superpuestos",
+     "look": "Imágenes metálicas o lineales: espéculo, pinzas, cables, botones, tubuladuras, llaves de tres vías.",
+     "cause": "No retirar el material del campo antes de disparar.",
+     "fix": "Recorrer el campo con la vista antes de cada placa. En quirófano, pedir que retiren el instrumental."
+    },
+    {
+     "name": "Bario residual de un estudio anterior",
+     "look": "Imágenes densas en el colon o el apéndice en la placa simple.",
+     "cause": "Estudio baritado reciente. Orden de estudios mal programado.",
+     "fix": "Hacer siempre la placa simple. Avisar al médico. Puede haber que reprogramar."
+    },
+    {
+     "name": "Gas y materia sobre los riñones",
+     "look": "En el urograma, sombras de gas y materia que tapan cálices y uréteres.",
+     "cause": "Preparación intestinal insuficiente.",
+     "fix": "Compresión, placa en prono, oblicuas o tomografía lineal si el equipo la tiene. Reforzar la preparación al dar el turno."
+    },
+    {
+     "name": "Falta el marcador de tiempo",
+     "look": "Serie de placas sin forma de saber en qué minuto se tomó cada una.",
+     "cause": "Olvido en el apuro de la serie.",
+     "fix": "Dejar los marcadores ordenados antes de inyectar. En digital, anotar el tiempo en la imagen antes de enviarla."
+    },
+    {
+     "name": "Momento equivocado",
+     "look": "Órgano ya vacío: esófago sin bario, uretra sin contraste, uréteres vacíos al soltar la compresión.",
+     "cause": "Disparo tardío.",
+     "fix": "Disparar durante el trago o la inyección. Tener todo listo antes de soltar la compresión."
+    },
+    {
+     "name": "Sobredistensión y paso a las venas",
+     "look": "Contraste en estrías o en venas alrededor de los cálices, del útero o de la uretra.",
+     "cause": "Inyección con demasiada presión o volumen.",
+     "fix": "Inyección lenta, fraccionada, y parar con el primer dolor. Documentar y avisar."
+    },
+    {
+     "name": "Distorsión del intensificador",
+     "look": "Líneas rectas curvadas hacia los bordes, bordes más oscuros.",
+     "cause": "Geometría del intensificador de imagen. Empeora con campos magnéticos cercanos.",
+     "fix": "Centrar la zona de interés. No medir en los bordes de la imagen."
+    },
+    {
+     "name": "Saturación por aire o por borde del cuerpo",
+     "look": "Zonas quemadas, blancas en el monitor, junto a zonas muy oscuras. Frecuente en defecografía, perfil de cuello y decúbitos laterales.",
+     "cause": "El control automático ajusta por la zona densa y satura la zona fina.",
+     "fix": "Colimar, usar filtros de compensación y evitar que entre aire libre en el campo."
+    },
+    {
+     "name": "Corte anatómico",
+     "look": "Falta la sínfisis en el urograma, el ciego o el recto en el colon, el pubis en la defecografía.",
+     "cause": "Centrado alto o bajo, formato chico.",
+     "fix": "Palpar las referencias, usar el formato grande y, si no entra, hacer dos placas."
+    }
+   ]
+  },
+  {
+   "id": "especiales",
+   "name": "Casos especiales",
+   "type": "cards",
+   "items": [
+    {
+     "title": "Pediatría: reglas generales",
+     "bullets": [
+      "El niño no es un adulto chico: es más sensible a la radiación y tiene más años por delante.",
+      "Escopia pulsada con la cadencia más baja que sirva, última imagen retenida guardada en lugar de placas, sin parrilla en los más chicos si el equipo lo permite, colimación estricta.",
+      "Explicale al chico con palabras de su edad y a los padres con detalle. Un chico que entiende colabora.",
+      "Distracción: juguetes, canciones, pantalla. Sala tibia.",
+      "Inmovilización solo la necesaria, con dispositivos antes que con manos.",
+      "Si sostiene un familiar: con delantal, fuera del haz directo y nunca una embarazada.",
+      "Contraste: volúmenes por peso o por edad. Cuidado con los hiperosmolares por el riesgo de deshidratación.",
+      "Ayuno corto en lactantes: saltear una toma suele alcanzar."
+     ]
+    },
+    {
+     "title": "CUGM en el niño",
+     "body": [
+      "Es el estudio contrastado más frecuente en pediatría. Busca reflujo vesicoureteral y, en el varón, válvulas de uretra posterior."
+     ],
+     "bullets": [
+      "Sin sedación de rutina: el chico tiene que orinar despierto.",
+      "Sonda fina, técnica estéril, lubricante con anestésico.",
+      "Contraste tibio, por gravedad, con el frasco a no más de un metro.",
+      "Capacidad vesical esperada, fórmula orientativa después del año: edad en años más 2, por 30 ml. En lactantes se calcula por peso.",
+      "Llenado cíclico en lactantes: se llena y se deja orinar dos o tres veces con la sonda puesta. Encuentra más reflujos.",
+      "Imágenes clave: llenado precoz, vejiga llena, oblicuas, uretra durante la micción, riñones durante la micción y posmiccional.",
+      "En el varón, la uretra durante la micción en oblicua o perfil es obligatoria.",
+      "El reflujo se gradúa de I a V según hasta dónde sube el contraste y cuánto dilata. La graduación la hace el médico, pero la imagen la tenés que tener vos.",
+      "Protegé los testículos mientras no se estudie la uretra."
+     ]
+    },
+    {
+     "title": "Invaginación intestinal: reducción",
+     "body": [
+      "A título informativo. En la invaginación un segmento de intestino se mete dentro del siguiente, en general el íleon dentro del colon. Es una urgencia en lactantes. El diagnóstico se hace por ecografía. La reducción con enema es un tratamiento, lo hace el médico radiólogo con el cirujano avisado."
+     ],
+     "bullets": [
+      "Reducción neumática: aire por vía rectal con control de presión, bajo escopia. Hay un límite máximo de presión que fija el protocolo.",
+      "Reducción hidrostática: solución fisiológica bajo ecografía, o contraste bajo escopia, con la bolsa a una altura de alrededor de un metro.",
+      "Regla clásica: pocos intentos, de pocos minutos cada uno.",
+      "Contraindicaciones: signos de peritonitis, perforación, shock. Esos casos van a cirugía.",
+      "Criterio de éxito: pasa aire o contraste libremente al íleon y desaparece la imagen de la invaginación.",
+      "Riesgo: perforación. Con aire puede dar neumoperitoneo a tensión, por eso se tiene a mano una aguja gruesa para descomprimir.",
+      "Rol de la técnica: equipo listo, escopia pulsada, colimación, sellar bien los glúteos del bebé, documentar el antes y el después, registrar tiempo y dosis.",
+      "El chico llega con vía endovenosa y queda internado en observación: puede repetirse en las horas siguientes."
+     ]
+    },
+    {
+     "title": "Otros estudios pediátricos",
+     "bullets": [
+      "Esofagograma en el lactante: con mamadera, en decúbito lateral. Busca compresiones vasculares, fístula traqueoesofágica y reflujo.",
+      "SEGD en el recién nacido con vómitos biliosos: la imagen que importa es el ángulo de Treitz, a la izquierda de la columna y a la altura del píloro.",
+      "Enema en la enfermedad de Hirschsprung: sin preparación, sin balón, sonda apenas introducida, primeras placas de perfil con poco contraste para ver la zona de transición. Placa tardía a las 24 horas si se pide.",
+      "Enema en el íleo meconial: hidrosoluble, con vía endovenosa colocada e hidratación controlada."
+     ]
+    },
+    {
+     "title": "Paciente ostomizado",
+     "body": [
+      "El colon se puede estudiar a través de la colostomía, y el segmento distal, por el ano o por la fístula mucosa. Preguntá qué tipo de ostomía tiene y qué segmento se quiere ver."
+     ],
+     "bullets": [
+      "Que traiga una bolsa y una placa de recambio. Tené material de ostomía en el servicio.",
+      "La preparación incluye la irrigación del estoma si el paciente la hace habitualmente, según indicación.",
+      "Se usa un cono de irrigación o una sonda blanda fina. La coloca el médico o el propio paciente, que conoce su estoma.",
+      "No se infla un balón dentro del estoma, salvo indicación médica y bajo escopia: la pared no tiene sensibilidad y se puede perforar.",
+      "El paciente o un asistente sostiene el cono apretado contra el estoma.",
+      "Bolsa baja y llenado lento.",
+      "No se usa compresión ureteral ni banda sobre el estoma.",
+      "Al terminar, tiempo e intimidad para vaciar, higienizar y colocar la bolsa nueva.",
+      "En la ileostomía y en el control antes de cerrar una ostomía se usa hidrosoluble."
+     ]
+    },
+    {
+     "title": "Paciente con movilidad reducida",
+     "bullets": [
+      "Antes de dar el turno, averiguá cuánto se mueve: si se para, si gira, si retiene.",
+      "Planificá con el médico un estudio adaptado: simple contraste en lugar de doble, menos posiciones, más giros del tubo y menos del paciente.",
+      "Traslado seguro a la mesa con ayuda suficiente, tabla o sábana de transferencia. Nunca sola.",
+      "Mesa basculante: apoyapiés, cinchas y agarraderas. Inclinación lenta, mirando al paciente.",
+      "No lo dejes solo sobre la mesa.",
+      "Para el enema: cánula con balón por indicación médica si no retiene, chata a mano, zaleas.",
+      "Riesgo de aspiración: cabecera elevada, volúmenes chicos, aspirador listo.",
+      "Riesgo de impactación de bario: reforzá la hidratación y avisá al cuidador o al piso de internación.",
+      "Piel frágil: colchoneta, sin arrastrar."
+     ]
+    },
+    {
+     "title": "Mujer en edad fértil",
+     "body": [
+      "Toda mujer entre la primera menstruación y la menopausia se considera en edad fértil. Los estudios contrastados de abdomen y pelvis irradian directamente el útero."
+     ],
+     "bullets": [
+      "Preguntá siempre, en privado, la fecha de la última menstruación y si puede estar embarazada. Dejá constancia.",
+      "Regla de los 10 días: los estudios de abdomen y pelvis que pueden esperar se programan en los primeros 10 días del ciclo, cuando un embarazo es muy poco probable.",
+      "Si hay atraso o duda: no se hace el estudio y se avisa al médico. Puede pedirse un test de embarazo.",
+      "HSG: entre el fin de la menstruación y la ovulación, habitualmente días 7 a 10 o 12, con abstinencia desde la menstruación.",
+      "Si el estudio es urgente y hay embarazo, lo decide el médico: se evalúa otro método y, si se hace, se reduce la dosis al mínimo.",
+      "Lactancia y contraste iodado: en general no se suspende, según la indicación del médico.",
+      "Cartelería visible en sala de espera y vestuarios pidiendo avisar un posible embarazo."
+     ]
+    },
+    {
+     "title": "Técnica embarazada",
+     "bullets": [
+      "Avisá al servicio en cuanto lo sepas: a partir de la declaración rige el límite de dosis para el feto que fija la normativa vigente.",
+      "Se suele indicar un dosímetro adicional a la altura del abdomen, debajo del delantal.",
+      "Se reorganizan las tareas: en general se evita la sala de escopia y el quirófano con arco, según la política del servicio y la autoridad regulatoria.",
+      "No sostener pacientes durante la exposición."
+     ]
+    },
+    {
+     "title": "Paciente anciano o internado",
+     "bullets": [
+      "La preparación de colon lo deshidrata: verificá cómo llegó, tomale tiempo y avisá si lo ves decaído.",
+      "Diabético en ayuno: turno temprano y atención a la hipoglucemia.",
+      "Audición y comprensión: consignas cortas, de frente, una por vez.",
+      "Revisá sondas, vías, drenajes y oxígeno antes de moverlo.",
+      "Función renal antes de cualquier contraste endovenoso.",
+      "Después del bario, indicación escrita de hidratación para el piso o la familia."
+     ]
+    },
+    {
+     "title": "Paciente con alergia al látex",
+     "bullets": [
+      "Preguntalo siempre antes de un enema o un sondaje.",
+      "Cánulas, balones, sondas y guantes sin látex.",
+      "Turno a primera hora si el servicio lo prevé, con la sala limpia.",
+      "Avisar al médico y registrar."
+     ]
+    }
+   ]
+  }
+ ]
+}

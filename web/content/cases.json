@@ -1141,6 +1141,1158 @@
      "label": "Repasar mamografía"
     }
    ]
+  },
+  {
+   "id": "contrastados-fuga-anastomosis",
+   "title": "Control de sutura con orden de bario",
+   "cat": "contraste",
+   "level": 2,
+   "modality": "est",
+   "image": null,
+   "context": "Llega de internación un paciente operado hace cinco días de una resección de colon con anastomosis. La orden dice «colon por enema» para controlar la sutura. En la sala ya hay una bolsa de bario preparada para el turno anterior, que se suspendió.",
+   "steps": [
+    {
+     "q": "¿Qué hacés con el contraste antes de empezar?",
+     "options": [
+      "Usás la bolsa de bario lista",
+      "Diluís el bario a la mitad",
+      "Avisás y preparás hidrosoluble",
+      "Hacés el estudio solo con aire"
+     ],
+     "answer": 2,
+     "explain": "En el control de una sutura reciente puede haber fuga. El bario fuera de la luz provoca peritonitis grave. Se confirma con el médico y se usa iodado hidrosoluble."
+    },
+    {
+     "q": "El médico va a colocar la sonda rectal. La anastomosis es baja. ¿Qué material le alcanzás?",
+     "options": [
+      "Una sonda blanda sin balón",
+      "Una cánula rígida con balón",
+      "Una Foley con balón grande",
+      "Una cánula de doble contraste"
+     ],
+     "answer": 0,
+     "explain": "Un balón inflado sobre una anastomosis baja puede dañarla. Se usa una sonda fina y blanda, con la bolsa baja y llenado lento."
+    },
+    {
+     "q": "Las placas con el colon lleno no muestran fuga. ¿Qué falta antes de terminar?",
+     "options": [
+      "Insuflar aire para doble contraste",
+      "Repetir todo con bario denso",
+      "Una serie en bipedestación",
+      "La placa posevacuación"
+     ],
+     "answer": 3,
+     "explain": "Algunas fugas pequeñas se ven recién cuando el colon se vacía. La posevacuación es parte del estudio."
+    }
+   ],
+   "takeaway": "Ante una sutura reciente o una sospecha de perforación, nunca bario. Si la orden o el material no coinciden con la situación, se frena y se consulta.",
+   "links": [
+    "#/estudio/s/contrastados"
+   ]
+  },
+  {
+   "id": "contrastados-urograma-reaccion",
+   "title": "Ronchas a los dos minutos del contraste",
+   "cat": "seguridad",
+   "level": 2,
+   "modality": "est",
+   "image": null,
+   "context": "Estás haciendo un urograma excretor a un hombre de 45 años. El médico inyectó el contraste y salió a la sala de informes. A los dos minutos el paciente dice que le pica el cuello y ves ronchas en el pecho. Respira bien y habla normal.",
+   "steps": [
+    {
+     "q": "¿Cuál es tu primera conducta?",
+     "options": [
+      "Seguir la serie y avisar al final",
+      "Quedarte y llamar al médico",
+      "Retirar la vía y sentarlo afuera",
+      "Darle agua y esperar que se pase"
+     ],
+     "answer": 1,
+     "explain": "Una reacción leve puede progresar. No se deja solo al paciente, se avisa enseguida y se mantiene la vía colocada."
+    },
+    {
+     "q": "Mientras llega el médico, ¿qué preparás?",
+     "options": [
+      "Oxígeno y carro de paro",
+      "La banda de compresión ureteral",
+      "Otra dosis de contraste por si falta",
+      "El alta y las indicaciones escritas"
+     ],
+     "answer": 0,
+     "explain": "Se tiene todo listo por si la reacción avanza: oxígeno, medicación de urgencia y control de presión, pulso y respiración. Se anota la hora."
+    },
+    {
+     "q": "El cuadro cede con la medicación indicada. ¿Qué dejás registrado?",
+     "options": [
+      "Solo el tiempo total de escopia",
+      "Nada, porque fue una reacción leve",
+      "Que el paciente es alérgico al yodo",
+      "Contraste, dosis, lote y reacción"
+     ],
+     "answer": 3,
+     "explain": "El registro completo protege al paciente en el próximo estudio. El dato útil es la reacción al producto usado, descrita con precisión."
+    }
+   ],
+   "takeaway": "Los primeros minutos después del contraste endovenoso son los de mayor riesgo. La técnica no se aleja del paciente y sabe dónde está cada elemento de urgencia.",
+   "links": [
+    "#/estudio/s/contrastados"
+   ]
+  },
+  {
+   "id": "contrastados-hsg-fecha",
+   "title": "Histerosalpingografía en día 19",
+   "cat": "paciente",
+   "level": 1,
+   "modality": "est",
+   "image": null,
+   "context": "Una paciente de 31 años viene a hacerse una histerosalpingografía por estudio de infertilidad. Al preguntarle la fecha de su última menstruación, sacás la cuenta: hoy es el día 19 del ciclo. Dice que nadie le explicó cuándo tenía que venir y que tuvo relaciones sin protección la semana pasada.",
+   "steps": [
+    {
+     "q": "¿Qué hacés?",
+     "options": [
+      "La hacés pasar y preparás la mesa",
+      "Le pedís que firme que no hay embarazo",
+      "No empezás y avisás al médico",
+      "Hacés solo la placa simple de pelvis"
+     ],
+     "answer": 2,
+     "explain": "Pasada la ovulación y con relaciones sin protección puede haber un embarazo inicial. El estudio no se hace y el médico decide la conducta."
+    },
+    {
+     "q": "El médico reprograma. ¿Qué indicación de fecha corresponde al nuevo turno?",
+     "options": [
+      "Durante los días de menstruación",
+      "Entre el día 7 y el 12 del ciclo",
+      "Entre el día 20 y el 25 del ciclo",
+      "Cualquier día, con test negativo"
+     ],
+     "answer": 1,
+     "explain": "Después de terminada la menstruación y antes de la ovulación, contando desde el primer día de sangrado."
+    },
+    {
+     "q": "¿Qué otra indicación le das para ese ciclo?",
+     "options": [
+      "Abstinencia hasta el estudio",
+      "Ayuno completo de doce horas",
+      "Laxantes la noche anterior",
+      "Tomar dos litros de agua antes"
+     ],
+     "answer": 0,
+     "explain": "Abstinencia o método de barrera desde la menstruación hasta el estudio, para descartar un embarazo. También venir acompañada y con una toallita higiénica."
+    }
+   ],
+   "takeaway": "Preguntar la fecha de la última menstruación es una verificación de seguridad, no un trámite. Si la fecha no cierra, el estudio se frena antes de irradiar.",
+   "links": [
+    "#/estudio/s/contrastados"
+   ]
+  },
+  {
+   "id": "contrastados-cugm-pediatrica",
+   "title": "CUGM en un nene que no logra orinar",
+   "cat": "tecnica",
+   "level": 2,
+   "modality": "est",
+   "image": null,
+   "context": "Nene de 4 años con infecciones urinarias a repetición. Ya está sondado y la vejiga se está llenando por gravedad. La madre lo acompaña con delantal plomado. El chico está asustado, dice que tiene ganas pero no logra orinar acostado.",
+   "steps": [
+    {
+     "q": "Según la fórmula orientativa, ¿qué capacidad vesical se espera a los 4 años?",
+     "options": [
+      "Alrededor de 60 ml",
+      "Alrededor de 120 ml",
+      "Alrededor de 180 ml",
+      "Alrededor de 300 ml"
+     ],
+     "answer": 2,
+     "explain": "Edad en años más 2, por 30 ml: 6 por 30 son 180 ml. Sirve para no sobrellenar la vejiga."
+    },
+    {
+     "q": "¿Cómo lo ayudás a orinar sin perder el estudio?",
+     "options": [
+      "Pedís que lo seden para que se relaje",
+      "Seguís llenando hasta que se le escape",
+      "Lo retás para que haga fuerza",
+      "Calma, poca gente y probar sentado"
+     ],
+     "answer": 3,
+     "explain": "El chico tiene que orinar despierto. Ayudan el clima tranquilo, el agua tibia, la canilla abierta y cambiar de posición. Sobrellenar es doloroso y riesgoso."
+    },
+    {
+     "q": "Empieza a orinar. ¿Qué no puede faltar en ese momento?",
+     "options": [
+      "Una panorámica de tórax y abdomen",
+      "Uretra oblicua y toque en riñones",
+      "Magnificación sobre la vejiga",
+      "Escopia continua de toda la micción"
+     ],
+     "answer": 1,
+     "explain": "En el varón la uretra se documenta en oblicua o perfil durante la micción. Hay reflujos que aparecen solo al orinar, por eso se miran las fosas renales."
+    }
+   ],
+   "takeaway": "En la CUGM pediátrica la imagen clave ocurre durante la micción. El trabajo de la técnica es lograr que el chico orine tranquilo, con la menor escopia posible.",
+   "links": [
+    "#/estudio/s/contrastados"
+   ]
+  },
+  {
+   "id": "contrastados-aspiracion-bario",
+   "title": "Tos durante el esofagograma",
+   "cat": "seguridad",
+   "level": 2,
+   "modality": "est",
+   "image": null,
+   "context": "Hombre de 78 años con secuela de ACV, derivado para esofagograma por disfagia. Viene en silla de ruedas. Al segundo trago de bario empieza a toser y en la escopia se ve contraste dibujando la tráquea y un bronquio.",
+   "steps": [
+    {
+     "q": "¿Qué hacés en ese momento?",
+     "options": [
+      "Frenás el estudio y avisás al médico",
+      "Le das agua para que arrastre el bario",
+      "Bajás la mesa a posición horizontal",
+      "Le pedís que tome otro trago rápido"
+     ],
+     "answer": 0,
+     "explain": "No se da más nada por boca. Se frena, se avisa, se mantiene al paciente sentado y se le pide que tosa."
+    },
+    {
+     "q": "¿Qué tenés que tener a mano?",
+     "options": [
+      "El efervescente y el antiespasmódico",
+      "La banda de compresión abdominal",
+      "Aspirador de secreciones y oxígeno",
+      "Un laxante y abundante líquido"
+     ],
+     "answer": 2,
+     "explain": "La aspiración de secreciones y el oxígeno son las primeras medidas. Después puede indicarse kinesiología respiratoria y observación."
+    },
+    {
+     "q": "¿Qué dato previo hubiera cambiado la planificación del estudio?",
+     "options": [
+      "La hora de su última comida",
+      "El ACV previo con disfagia",
+      "El peso y la altura del paciente",
+      "La obra social y la orden médica"
+     ],
+     "answer": 1,
+     "explain": "Un paciente neurológico con disfagia tiene riesgo alto de aspiración. Se empieza con volúmenes mínimos y, si corresponde, con una videodeglución."
+    }
+   ],
+   "takeaway": "Leé el diagnóstico de la orden antes de servir el vaso. El riesgo de aspiración se prevé: volúmenes chicos, paciente sentado y aspirador listo.",
+   "links": [
+    "#/estudio/s/contrastados"
+   ]
+  },
+  {
+   "id": "contrastados-kehr-burbuja",
+   "title": "Imagen redonda en el colédoco",
+   "cat": "tecnica",
+   "level": 3,
+   "modality": "est",
+   "image": null,
+   "context": "Colangiografía por tubo de Kehr a los ocho días de una cirugía de vía biliar. Preparaste las jeringas con apuro porque el paciente llegó tarde. En la primera inyección aparece un defecto redondo, de bordes lisos, en el colédoco.",
+   "steps": [
+    {
+     "q": "¿Qué maniobra ayuda a saber si es una burbuja o un cálculo?",
+     "options": [
+      "Inyectar más contraste a presión",
+      "Subir el kV y repetir la placa",
+      "Usar la magnificación del equipo",
+      "Cambiar la posición del paciente"
+     ],
+     "answer": 3,
+     "explain": "La burbuja de aire se desplaza y sube hacia la parte más alta al inclinar o girar al paciente. El cálculo tiende a quedarse o a caer."
+    },
+    {
+     "q": "¿Cómo se previene este problema?",
+     "options": [
+      "Purgando jeringas y conexiones",
+      "Usando contraste sin diluir",
+      "Inyectando todo de una vez",
+      "Pinzando el tubo todo el estudio"
+     ],
+     "answer": 0,
+     "explain": "Se cargan las jeringas con la punta hacia arriba, se purgan y se aspira bilis antes de conectar, para no empujar el aire del tubo."
+    },
+    {
+     "q": "Para ver bien el colédoco distal, ¿qué conviene en la primera placa?",
+     "options": [
+      "Llenar toda la vía biliar antes",
+      "Poner al paciente en Trendelenburg",
+      "Poco contraste y placa precoz",
+      "Esperar el pasaje al duodeno"
+     ],
+     "answer": 2,
+     "explain": "Con poco volumen y contraste diluido los cálculos chicos del colédoco distal no quedan tapados. Después se completa el llenado hacia arriba."
+    }
+   ],
+   "takeaway": "Una burbuja mal purgada puede terminar en un diagnóstico de litiasis residual. Preparar bien las jeringas es parte de la calidad del estudio.",
+   "links": [
+    "#/estudio/s/contrastados"
+   ]
+  },
+  {
+   "id": "densitometria-bario",
+   "title": "La paciente que viene de otro estudio",
+   "cat": "paciente",
+   "level": 1,
+   "modality": "dmo",
+   "image": null,
+   "context": "Una mujer de 68 años llega para su primera densitometría de columna y cadera. En la anamnesis cuenta que hace cuatro días le hicieron una seriada con bario y que esta mañana tomó su comprimido de calcio. Tiene turno ahora y vive lejos.",
+   "steps": [
+    {
+     "q": "¿Qué riesgo tiene hacer el estudio hoy?",
+     "options": [
+      "Una DMO falsamente alta en columna",
+      "Una dosis de radiación más elevada",
+      "Una reacción al contraste residual",
+      "Una falla del control de calidad diario"
+     ],
+     "answer": 0,
+     "explain": "El bario residual y el comprimido de calcio quedan delante de la columna lumbar y el equipo los cuenta como mineral óseo."
+    },
+    {
+     "q": "¿Qué corresponde hacer?",
+     "options": [
+      "Hacer solo la cadera y dar el informe parcial",
+      "Reprogramar según el protocolo del servicio",
+      "Hacer el estudio y aclararlo en una nota",
+      "Indicarle un laxante y hacerlo a la tarde"
+     ],
+     "answer": 1,
+     "explain": "Se posterga hasta que elimine el bario, en general de 7 a 14 días. La técnica no indica medicación. El bario también puede superponerse a la cadera."
+    },
+    {
+     "q": "Al darle el nuevo turno, ¿qué indicación es correcta?",
+     "options": [
+      "Venir con ayuno de ocho horas",
+      "Suspender toda su medicación dos días",
+      "No tomar el calcio el día del estudio",
+      "Tomar dos litros de agua antes del turno"
+     ],
+     "answer": 2,
+     "explain": "Solo se suspende el suplemento de calcio el día del estudio o 24 horas antes, según el protocolo. No hace falta ayuno ni suspender otra medicación."
+    }
+   ],
+   "takeaway": "La anamnesis antes de posicionar evita estudios inválidos: contraste, medicina nuclear, calcio y embarazo se preguntan siempre.",
+   "links": [
+    "#/estudio/s/densitometria"
+   ]
+  },
+  {
+   "id": "densitometria-cadera-rotacion",
+   "title": "El trocánter menor que se ve demasiado",
+   "cat": "tecnica",
+   "level": 2,
+   "modality": "dmo",
+   "image": null,
+   "context": "Hacés una densitometría de cadera izquierda a un varón de 72 años. En la imagen el trocánter menor se ve grande y el cuello femoral parece corto. El paciente tiene el pie apoyado contra el posicionador, pero sin la correa.",
+   "steps": [
+    {
+     "q": "¿Qué error de posicionamiento muestra la imagen?",
+     "options": [
+      "Pierna en abducción excesiva",
+      "Pelvis rotada hacia la derecha",
+      "Barrido iniciado muy abajo",
+      "Rotación interna insuficiente"
+     ],
+     "answer": 3,
+     "explain": "Con la rotación interna correcta el trocánter menor queda oculto detrás del fémur. Si se ve grande, el cuello está acortado y la medición no es reproducible."
+    },
+    {
+     "q": "¿Cómo lo corregís?",
+     "options": [
+      "Rotando toda la pierna y fijando el pie",
+      "Girando solo el pie contra el posicionador",
+      "Elevando las piernas sobre el bloque",
+      "Moviendo la caja del cuello en el análisis"
+     ],
+     "answer": 0,
+     "explain": "La rotación se hace desde la cadera, entre 15 y 25 grados, y el pie se fija con la correa para que no vuelva. Un error de posicionamiento no se arregla en el análisis."
+    },
+    {
+     "q": "El paciente no logra rotar más por dolor de cadera. ¿Qué hacés?",
+     "options": [
+      "Forzás la rotación para cumplir el protocolo",
+      "Adquirís como tolera y lo dejás anotado",
+      "Cancelás el estudio completo sin medir",
+      "Medís el antebrazo dominante en su lugar"
+     ],
+     "answer": 1,
+     "explain": "No se fuerza una articulación dolorosa. Se adquiere con la mejor rotación posible, se anota la limitación y se evalúa medir la otra cadera."
+    }
+   ],
+   "takeaway": "La rotación interna de 15 a 25 grados, hecha desde la cadera y fijada con la correa, es la clave de una cadera reproducible.",
+   "links": [
+    "#/estudio/s/densitometria"
+   ]
+  },
+  {
+   "id": "densitometria-control-lado",
+   "title": "El control que no coincide",
+   "cat": "tecnica",
+   "level": 3,
+   "modality": "dmo",
+   "image": null,
+   "context": "Una paciente de 63 años viene a su control anual. El estudio previo, hecho en el mismo equipo, midió columna y cadera izquierda. Hoy una compañera ya adquirió la cadera derecha. En la columna, el área de L1-L4 es bastante menor que la del año pasado.",
+   "steps": [
+    {
+     "q": "¿Qué problema hay con la cadera derecha?",
+     "options": [
+      "La cadera derecha siempre da valores más bajos",
+      "El equipo no tiene referencia para ese lado",
+      "No es comparable con el estudio previo",
+      "La dosis acumulada en ese lado es mayor"
+     ],
+     "answer": 2,
+     "explain": "El seguimiento se hace en el mismo lado y la misma región. Hay que medir la cadera izquierda, salvo que haya un motivo para cambiar, y en ese caso se anota."
+    },
+    {
+     "q": "El área de L1-L4 cambió mucho. ¿Qué revisás primero?",
+     "options": [
+      "La calibración del tubo de rayos X",
+      "El peso y la talla cargados en la ficha del día",
+      "La fecha de nacimiento de la paciente",
+      "La numeración y las líneas del análisis"
+     ],
+     "answer": 3,
+     "explain": "Un cambio grande de área entre dos estudios sugiere que no se analizaron las mismas vértebras o que los bordes y las líneas están en otro lugar."
+    },
+    {
+     "q": "El cambio de DMO en columna es de -1,8 % y el LSC del servicio es 4,2 %. ¿Qué significa?",
+     "options": [
+      "Que no hay cambio significativo",
+      "Que la paciente perdió hueso este año",
+      "Que el tratamiento no está funcionando",
+      "Que el equipo necesita una recalibración"
+     ],
+     "answer": 0,
+     "explain": "La diferencia es menor que el mínimo cambio significativo, así que entra dentro de la variación propia del método. La interpretación final es del médico."
+    }
+   ],
+   "takeaway": "En un control, abrí el estudio previo antes de posicionar: mismo equipo, mismo lado, mismas regiones y mismo análisis.",
+   "links": [
+    "#/estudio/s/densitometria"
+   ]
+  },
+  {
+   "id": "densitometria-fantoma",
+   "title": "El fantoma no pasa",
+   "cat": "seguridad",
+   "level": 2,
+   "modality": "dmo",
+   "image": null,
+   "context": "Es lunes a primera hora. El fin de semana hubo un corte de luz y la sala está más calurosa que de costumbre. Hacés el control de calidad diario y el equipo indica que el fantoma no pasa. Ya hay tres pacientes en la sala de espera.",
+   "steps": [
+    {
+     "q": "¿Cuál es el primer paso?",
+     "options": [
+      "Atender al primer paciente para no demorar",
+      "Revisar el fantoma y repetir una vez",
+      "Cambiar a mano el valor de calibración",
+      "Apagar el equipo hasta el día siguiente"
+     ],
+     "answer": 1,
+     "explain": "Lo primero es descartar un error simple: fantoma mal ubicado u objeto sobre la camilla. Se repite una vez con todo en orden."
+    },
+    {
+     "q": "El control vuelve a fallar. ¿Qué hacés con los pacientes?",
+     "options": [
+      "Los atendés y repetís el control al final",
+      "Medís solo las caderas, que varían menos",
+      "Suspendés los turnos y avisás al jefe",
+      "Los atendés y aclarás la falla en cada informe"
+     ],
+     "answer": 2,
+     "explain": "Sin control de calidad aprobado los resultados no son confiables. Se suspende la atención, se avisa al responsable y al servicio técnico, y se reprograma."
+    },
+    {
+     "q": "Después del service, ¿qué conviene hacer antes de retomar?",
+     "options": [
+      "Recalcular los informes de la semana previa",
+      "Borrar los registros de los controles fallidos",
+      "Volver a atender sin más controles",
+      "Repetir el fantoma y comparar con los previos"
+     ],
+     "answer": 3,
+     "explain": "Después de una reparación se mide el fantoma varias veces y se compara con la serie anterior, para detectar un salto en la calibración. Los registros nunca se borran."
+    }
+   ],
+   "takeaway": "Si el control de calidad no pasa, no se atienden pacientes. La carta de control y sus registros protegen el seguimiento de todos.",
+   "links": [
+    "#/estudio/s/densitometria"
+   ]
+  },
+  {
+   "id": "dental-pano-aros",
+   "title": "La panorámica con una sombra de más",
+   "cat": "tecnica",
+   "level": 1,
+   "modality": "dental",
+   "image": null,
+   "context": "Hacés una panorámica a una joven de 19 años con el pelo largo y suelto, por control de terceros molares. En la imagen aparece una sombra clara, borrosa y agrandada sobre el seno maxilar derecho. También hay una banda oscura sobre los ápices de los dientes superiores.",
+   "steps": [
+    {
+     "q": "¿Qué es lo más probable que sea la sombra sobre el seno derecho?",
+     "options": [
+      "Imagen fantasma de un aro",
+      "Un tercer molar superior derecho retenido",
+      "Una falla del detector del equipo",
+      "El hueso hioides mal proyectado"
+     ],
+     "answer": 0,
+     "explain": "Un objeto metálico del lado izquierdo se proyecta del lado derecho, más arriba, borroso y agrandado. El pelo largo suele tapar los aros."
+    },
+    {
+     "q": "¿A qué se debe la banda oscura sobre los ápices superiores?",
+     "options": [
+      "Al mentón demasiado levantado",
+      "A la lengua lejos del paladar",
+      "A la columna cervical muy encorvada",
+      "Al delantal colocado muy alto"
+     ],
+     "answer": 1,
+     "explain": "El aire entre el dorso de la lengua y el paladar sobreexpone esa zona. Hay que pedir que trague y mantenga toda la lengua contra el paladar."
+    },
+    {
+     "q": "Los terceros molares superiores no se evalúan bien. ¿Qué hacés?",
+     "options": [
+      "Entregás la imagen con una nota aclaratoria al dorso",
+      "Oscurecés la zona con el software",
+      "Retirás los aros y repetís bien",
+      "Agregás una telerradiografía de perfil"
+     ],
+     "answer": 2,
+     "explain": "Si los artefactos tapan justo la zona del pedido, la imagen no responde la pregunta. Se repite una sola vez, corrigiendo las dos causas."
+    }
+   ],
+   "takeaway": "Antes de posicionar una panorámica, mirá y preguntá por aros, piercings y hebillas. La última indicación siempre es la lengua al paladar.",
+   "links": [
+    "#/estudio/s/dental"
+   ]
+  },
+  {
+   "id": "dental-periapical-nino",
+   "title": "Periapical en un nene que no colabora",
+   "cat": "seguridad",
+   "level": 2,
+   "modality": "dental",
+   "image": null,
+   "context": "Un nene de 5 años llega con su mamá después de un golpe en los incisivos superiores. Piden una periapical de la zona. Está asustado y escupe el posicionador. El odontólogo te sugiere que le sostengas vos el receptor con el dedo para terminar rápido.",
+   "steps": [
+    {
+     "q": "¿Qué respondés a la sugerencia de sostener el receptor?",
+     "options": [
+      "Que lo hacés si te dan guantes plomados",
+      "Que lo hacés por única vez, por ser un niño",
+      "Que lo hacés si el tiempo de disparo es muy corto",
+      "Que la técnica no sostiene el receptor"
+     ],
+     "answer": 3,
+     "explain": "El personal ocupacionalmente expuesto nunca sostiene el receptor ni al paciente durante el disparo, sin importar lo breve que sea."
+    },
+    {
+     "q": "¿Quién puede ayudar a sostener al nene o el receptor?",
+     "options": [
+      "La mamá, con delantal y sin embarazo",
+      "Otra técnica del servicio, por turnos",
+      "La secretaria, desde atrás del sillón",
+      "Nadie, se suspende el estudio siempre"
+     ],
+     "answer": 0,
+     "explain": "Ayuda un acompañante, con delantal plomado, fuera del haz primario y después de preguntar por un posible embarazo."
+    },
+    {
+     "q": "¿Qué ajuste técnico corresponde en este paciente?",
+     "options": [
+      "Receptor tamaño 2 y el tiempo de un adulto",
+      "Receptor chico y tiempo reducido",
+      "Receptor tamaño 4 con mayor kilovoltaje",
+      "Cono alejado de la cara para dar menos dosis"
+     ],
+     "answer": 1,
+     "explain": "En niños se usa receptor tamaño 0 o 1, menor tiempo de exposición y collar tiroideo. Alejar el cono solo da una imagen clara y obliga a repetir."
+    }
+   ],
+   "takeaway": "La técnica nunca sostiene el receptor. En pediatría: explicar, receptor chico, tiempo reducido, collar tiroideo y acompañante protegido.",
+   "links": [
+    "#/estudio/s/dental"
+   ]
+  },
+  {
+   "id": "dental-bitewing-contactos",
+   "title": "El bitewing que no sirve",
+   "cat": "tecnica",
+   "level": 2,
+   "modality": "dental",
+   "image": null,
+   "context": "Te piden bitewings de control a un paciente de 30 años. En el de premolares derechos los contactos aparecen montados unos sobre otros. Además, en un borde hay una zona clara sin imagen, de límite curvo.",
+   "steps": [
+    {
+     "q": "¿Por qué se superponen los contactos?",
+     "options": [
+      "Por exceso en el tiempo de exposición",
+      "Por falta de angulación vertical",
+      "Por mala angulación horizontal",
+      "Por receptor demasiado pequeño"
+     ],
+     "answer": 2,
+     "explain": "El rayo no pasó por los espacios interproximales. Se corrige dirigiéndolo perpendicular a la arcada en el sector de los premolares."
+    },
+    {
+     "q": "¿Qué es la zona clara de límite curvo?",
+     "options": [
+      "Una doble exposición del receptor",
+      "Una placa de fósforo rayada",
+      "Un receptor colocado al revés",
+      "Un corte de cono"
+     ],
+     "answer": 3,
+     "explain": "El haz circular no cubrió todo el receptor. Se corrige centrando el cono en la aleta y alineándolo con el anillo guía."
+    },
+    {
+     "q": "¿Por qué este bitewing hay que repetirlo?",
+     "options": [
+      "Porque no deja ver las caras proximales",
+      "Porque la dosis recibida fue insuficiente",
+      "Porque no incluye los ápices dentarios",
+      "Porque no muestra el seno maxilar"
+     ],
+     "answer": 0,
+     "explain": "El bitewing se pide para ver caries entre los dientes. Con los contactos superpuestos no cumple su objetivo. Los ápices no forman parte de esta técnica."
+    }
+   ],
+   "takeaway": "En el bitewing manda la angulación horizontal. Mirá la dirección de los contactos antes de ubicar el cono.",
+   "links": [
+    "#/estudio/s/dental"
+   ]
+  },
+  {
+   "id": "dental-cbct-fov",
+   "title": "Qué campo elegir en la CBCT",
+   "cat": "seguridad",
+   "level": 3,
+   "modality": "dental",
+   "image": null,
+   "context": "Llega un paciente de 45 años con un pedido de CBCT para evaluar un implante en la zona del diente 46. Tiene varias coronas metálicas en el maxilar superior y usa una prótesis removible. El equipo arranca por defecto con el campo grande, de cara completa.",
+   "steps": [
+    {
+     "q": "¿Qué campo de visión elegís?",
+     "options": [
+      "El campo grande, por si aparece alguna otra cosa",
+      "El campo chico, centrado en el 46",
+      "El de las dos arcadas con las dos ATM",
+      "El que trae el equipo, sin modificarlo"
+     ],
+     "answer": 1,
+     "explain": "Se usa el campo más chico que incluye la zona pedida, con el conducto dentario inferior. Un campo mayor suma dosis sin beneficio para este pedido."
+    },
+    {
+     "q": "¿Qué hacés con la prótesis removible?",
+     "options": [
+      "La dejás, para que el paciente muerda firme",
+      "La dejás solo si es toda de acrílico",
+      "Se la hacés retirar antes de adquirir",
+      "La cubrís con un rollo de algodón"
+     ],
+     "answer": 2,
+     "explain": "El metal de la prótesis produce artefactos en rayas que pueden tapar la zona de interés. Solo se deja una guía radiográfica cuando el pedido lo indica."
+    },
+    {
+     "q": "En el control se ven dobles contornos en todo el volumen. ¿Cuál es la causa?",
+     "options": [
+      "Artefacto por las coronas metálicas superiores",
+      "Vóxel demasiado grande para la zona",
+      "Campo de visión mal centrado",
+      "Movimiento durante el giro"
+     ],
+     "answer": 3,
+     "explain": "El doble contorno generalizado es típico del movimiento. El metal da rayas claras y oscuras alrededor de la corona, no dobles contornos en todo el volumen."
+    }
+   ],
+   "takeaway": "En CBCT la primera decisión de radioprotección es el campo: el mínimo que responde al pedido, con la cabeza bien fija.",
+   "links": [
+    "#/estudio/s/dental"
+   ]
+  },
+  {
+   "id": "quirofano-cadera",
+   "title": "Fractura de cadera en mesa de tracción",
+   "cat": "tecnica",
+   "level": 2,
+   "modality": "fluoro",
+   "image": null,
+   "context": "Te llaman a quirófano para una osteosíntesis de cadera derecha con clavo cefalomedular. El paciente ya está anestesiado sobre la mesa de tracción y todavía no se colocaron los campos. El cirujano te pide que prepares el arco.",
+   "steps": [
+    {
+     "q": "¿Qué hacés antes de que se coloquen los campos estériles?",
+     "options": [
+      "Esperás afuera hasta que el cirujano te llame",
+      "Dejás el arco en perfil para ganar tiempo luego",
+      "Ensayás el frente y el axial y marcás el piso",
+      "Hacés radioscopia continua para calentar el tubo"
+     ],
+     "answer": 2,
+     "explain": "Ensayar las dos vistas sin campos permite detectar choques con la mesa o la pierna sana y volver rápido a cada posición."
+    },
+    {
+     "q": "En el axial, el cuello femoral se ve acortado y el trocánter lo tapa. ¿Qué corregís?",
+     "options": [
+      "La magnificación, para agrandar la cabeza femoral",
+      "La altura de la mesa, bajándola hasta el piso",
+      "La angulación respecto del cuello femoral",
+      "El espejo de la imagen en el monitor de trabajo"
+     ],
+     "answer": 2,
+     "explain": "El cuello se despliega cuando el haz horizontal es perpendicular a su eje. Suele pedir 30 a 45 grados respecto del fémur."
+    },
+    {
+     "q": "Durante los controles en axial, ¿dónde te ubicás?",
+     "options": [
+      "Lejos, y del lado del receptor",
+      "Junto al tubo, para ver el colimador",
+      "Detrás del paciente, en la línea del haz",
+      "Entre el tubo y la mesa de instrumental"
+     ],
+     "answer": 0,
+     "explain": "En el perfil la dispersa es mucho mayor del lado del tubo. El axial de cadera en un paciente grueso es una de las vistas con más dosis."
+    }
+   ],
+   "takeaway": "En cadera, el trabajo se gana antes de la incisión: ensayar frente y axial, marcar posiciones y orientar la imagen.",
+   "links": [
+    "#/estudio/s/quirofano"
+   ]
+  },
+  {
+   "id": "quirofano-colangio",
+   "title": "Colangiografía en una colecistectomía",
+   "cat": "contraste",
+   "level": 2,
+   "modality": "fluoro",
+   "image": null,
+   "context": "Durante una colecistectomía laparoscópica el cirujano decide hacer una colangiografía. Entrás con el arco cubierto con funda estéril. Hay pinzas y trocares en el hipocondrio derecho.",
+   "steps": [
+    {
+     "q": "Antes de la inyección, ¿qué pedís al equipo?",
+     "options": [
+      "Que apaguen la torre de laparoscopía por completo",
+      "Que retiren los instrumentos del campo",
+      "Que coloquen al paciente en decúbito ventral",
+      "Que inyecten el contraste antes de que centres"
+     ],
+     "answer": 1,
+     "explain": "El instrumental metálico superpuesto oculta la vía biliar y confunde al control automático."
+    },
+    {
+     "q": "En la primera imagen aparecen defectos redondos que se mueven dentro del colédoco. ¿Qué puede ser?",
+     "options": [
+      "Clips metálicos de la arteria cística",
+      "Artefactos del detector del arco",
+      "Restos de bario de un estudio previo",
+      "Burbujas de aire en el contraste"
+     ],
+     "answer": 3,
+     "explain": "El aire simula cálculos. Vos no diagnosticás, pero lo mencionás: el cirujano purga el catéter y repite la inyección."
+    },
+    {
+     "q": "¿En qué momento conviene disparar para evitar una imagen movida?",
+     "options": [
+      "Durante la inspiración máxima del respirador",
+      "En apnea, coordinada con el anestesista",
+      "Mientras el cirujano mueve la cámara",
+      "Cuando la mesa todavía se está inclinando"
+     ],
+     "answer": 1,
+     "explain": "La respiración mueve el hígado y la vía biliar. El anestesista detiene la ventilación unos segundos durante la inyección."
+    }
+   ],
+   "takeaway": "En la colangiografía importan el campo despejado, el contraste sin burbujas, la apnea y documentar desde los hepáticos hasta el duodeno.",
+   "links": [
+    "#/estudio/s/quirofano"
+   ]
+  },
+  {
+   "id": "quirofano-columna",
+   "title": "El nivel correcto en una columna lumbar",
+   "cat": "seguridad",
+   "level": 3,
+   "modality": "fluoro",
+   "image": null,
+   "context": "Artrodesis lumbar L4 a L5. Paciente en decúbito ventral. El cirujano coloca una aguja sobre una apófisis espinosa y te pide un perfil para confirmar el nivel. En la imagen se ven tres vértebras pero no el sacro.",
+   "steps": [
+    {
+     "q": "¿Qué hacés con esa imagen?",
+     "options": [
+      "Avisás que falta la referencia y ampliás",
+      "La guardás como marcación porque la aguja se ve bien",
+      "Magnificás la vértebra de la aguja para verla mejor",
+      "Contás desde arriba suponiendo cuál es la primera"
+     ],
+     "answer": 0,
+     "explain": "Sin una referencia segura para contar no se puede afirmar el nivel. Se incluye el sacro o se hacen dos imágenes solapadas."
+    },
+    {
+     "q": "En el frente de L4, la espinosa está corrida hacia un pedículo. ¿Cómo lo corregís?",
+     "options": [
+      "Pidiendo que roten al paciente en la mesa",
+      "Con inclinación craneal de unos 30 grados",
+      "Con angulación lateral del arco",
+      "Invirtiendo la imagen con el espejo"
+     ],
+     "answer": 2,
+     "explain": "La rotación se corrige con el arco. La inclinación craneal o caudal sirve para alinear los platillos, no la espinosa."
+    },
+    {
+     "q": "El perfil lumbar se repite muchas veces. ¿Cómo reducís la dosis del equipo?",
+     "options": [
+      "Tubo del lado del cirujano y modo continuo",
+      "Tubo lejos del cirujano y pulsos bajos",
+      "Receptor bien alejado del paciente y tubo cerca",
+      "Campo abierto sin colimar y magnificado"
+     ],
+     "answer": 1,
+     "explain": "La dispersa es mayor del lado del tubo. Colimar en banda, usar pulsos bajos y acercar el receptor reduce la dosis de todos."
+    }
+   ],
+   "takeaway": "En columna, la imagen de marcación del nivel es un documento de seguridad: siempre con una referencia anatómica para contar.",
+   "links": [
+    "#/estudio/s/quirofano"
+   ]
+  },
+  {
+   "id": "quirofano-torax-uti",
+   "title": "Tórax en terapia intensiva",
+   "cat": "tecnica",
+   "level": 1,
+   "modality": "fluoro",
+   "image": null,
+   "context": "Pedido de tórax en cama para un paciente intubado en terapia intensiva, para controlar el tubo endotraqueal y una vía central recién colocada. Hay otra cama a 1,5 metros y una enfermera junto al paciente.",
+   "steps": [
+    {
+     "q": "Antes de disparar, ¿qué hacés respecto de las personas de la sala?",
+     "options": [
+      "Disparás rápido para no interrumpir a enfermería",
+      "Pedís a la enfermera que sostenga el receptor",
+      "Avisás « rayos » y esperás que se alejen 2 metros",
+      "Cerrás la cortina de la cama y disparás sin avisar"
+     ],
+     "answer": 2,
+     "explain": "En la sala no hay blindajes. El aviso verbal, la distancia y la colimación son la protección. Si el vecino no puede moverse, se usa un biombo o un delantal."
+    },
+    {
+     "q": "¿En qué momento respiratorio disparás en este paciente ventilado?",
+     "options": [
+      "Al final de la inspiración",
+      "Al final de la espiración",
+      "Cuando suena la alarma",
+      "En cualquier momento del ciclo"
+     ],
+     "answer": 0,
+     "explain": "Se observa el tórax o la pantalla del respirador y se dispara en el pico inspiratorio."
+    },
+    {
+     "q": "En la imagen, la punta del tubo parece estar dentro del bronquio derecho. ¿Qué corresponde?",
+     "options": [
+      "Mover vos el tubo unos centímetros",
+      "Repetir la placa al día siguiente",
+      "Borrar la imagen y no decir nada",
+      "Avisar al médico de la sala"
+     ],
+     "answer": 3,
+     "explain": "No diagnosticás ni corregís el tubo, pero un hallazgo llamativo se comunica de inmediato y la imagen se hace llegar rápido."
+    }
+   ],
+   "takeaway": "El tórax en cama es rutina, pero sirve para decisiones urgentes: aviso, distancia, inspiración, marcadores y comunicación.",
+   "links": [
+    "#/estudio/s/quirofano"
+   ]
+  },
+  {
+   "id": "quirofano-aislamiento",
+   "title": "Placa en habitación con aislamiento de contacto",
+   "cat": "seguridad",
+   "level": 2,
+   "modality": "fluoro",
+   "image": null,
+   "context": "Tenés que hacer un abdomen en cama a una paciente con aislamiento de contacto por una bacteria multirresistente. Vas con una compañera y el equipo rodante con detector inalámbrico.",
+   "steps": [
+    {
+     "q": "¿Cómo preparás el detector?",
+     "options": [
+      "Lo usás sin funda y lo lavás con agua",
+      "Lo dejás afuera y usás un chasis viejo",
+      "Lo envolvés con la sábana de la paciente",
+      "Lo colocás en doble bolsa limpia"
+     ],
+     "answer": 3,
+     "explain": "La doble bolsa permite retirar el detector limpio al terminar. El detector nunca se moja: se limpia con paño humedecido."
+    },
+    {
+     "q": "¿Cómo se reparten las tareas entre las dos?",
+     "options": [
+      "Las dos tocan todo y luego limpian el equipo",
+      "Una toca a la paciente y la otra maneja el equipo",
+      "Una entra sola y la otra espera en el office",
+      "Las dos manejan el equipo y nadie mueve a la paciente"
+     ],
+     "answer": 1,
+     "explain": "La técnica de persona sucia y persona limpia evita contaminar el equipo y llevar el germen a otros pacientes."
+    },
+    {
+     "q": "Al salir de la habitación, ¿qué hacés?",
+     "options": [
+      "Te retirás guantes y camisolín e higienizás las manos",
+      "Salís con los guantes puestos hasta el servicio de rayos",
+      "Te sacás el camisolín en el pasillo, junto al equipo rodante",
+      "Guardás los guantes en el bolsillo para el próximo paciente"
+     ],
+     "answer": 0,
+     "explain": "Los elementos de protección se retiran antes de salir y se hace higiene de manos. Después se limpia el equipo, incluidas las ruedas."
+    }
+   ],
+   "takeaway": "El equipo rodante puede transportar gérmenes entre camas. Funda, técnica de dos personas, higiene de manos y limpieza lo evitan.",
+   "links": [
+    "#/estudio/s/quirofano"
+   ]
+  },
+  {
+   "id": "pediatria-torax-lactante",
+   "title": "Tórax en un lactante de 8 meses",
+   "cat": "tecnica",
+   "level": 1,
+   "modality": "ped",
+   "image": null,
+   "context": "Un lactante de 8 meses llega con fiebre y tos para un tórax de frente. Viene con su madre, que está embarazada de cinco meses, y con su abuelo. El bebé llora apenas entra a la sala.",
+   "steps": [
+    {
+     "q": "¿Quién sostiene al bebé durante la exposición?",
+     "options": [
+      "La madre, con doble delantal",
+      "Vos, porque sabés posicionar",
+      "El abuelo, con delantal plomado",
+      "Nadie, se lo deja solo en la mesa"
+     ],
+     "answer": 2,
+     "explain": "Una embarazada no se queda en la sala. El personal de radiología no sostiene de rutina. Un niño nunca queda solo sobre la mesa."
+    },
+    {
+     "q": "El bebé sigue llorando. ¿Cuándo disparás?",
+     "options": [
+      "En pleno grito, con el tórax hundido",
+      "Recién cuando se duerma, aunque tarde",
+      "Al final del llanto, al tomar aire",
+      "En cualquier momento con tiempo largo"
+     ],
+     "answer": 2,
+     "explain": "Al final de cada llanto hay una inspiración profunda. Con un tiempo de exposición mínimo, la placa sale en inspiración y sin movimiento."
+    },
+    {
+     "q": "La imagen muestra desde la boca hasta la pelvis y las manos del abuelo. ¿Cuál fue el error principal?",
+     "options": [
+      "No colimaste con la luz del equipo",
+      "Faltó colocar una grilla bajo el bebé",
+      "El kV fue demasiado bajo para la edad",
+      "Usaste el foco fino en lugar del grueso"
+     ],
+     "answer": 0,
+     "explain": "El campo abierto irradia órganos que no se estudian y las manos de quien sostiene. El recorte digital posterior no reduce la dosis."
+    }
+   ],
+   "takeaway": "En el lactante: sostiene un adulto no embarazado y protegido, se dispara al final de la inspiración y se colima con la luz.",
+   "links": [
+    "#/estudio/s/pediatria"
+   ]
+  },
+  {
+   "id": "pediatria-cuerpo-extrano",
+   "title": "Se atragantó con un maní",
+   "cat": "tecnica",
+   "level": 2,
+   "modality": "ped",
+   "image": null,
+   "context": "Un niño de 2 años tuvo un episodio de atragantamiento mientras comía maní. Desde entonces tose. El médico pide tórax por sospecha de cuerpo extraño bronquial. El niño no obedece órdenes de respiración.",
+   "steps": [
+    {
+     "q": "El maní no se ve en una radiografía. ¿Qué busca entonces el estudio?",
+     "options": [
+      "La forma exacta del maní con técnica de hueso",
+      "Signos indirectos, como aire atrapado",
+      "El contraste que el niño tragó junto con el maní",
+      "Una fractura costal producida por la tos intensa"
+     ],
+     "answer": 1,
+     "explain": "Un cuerpo extraño radiolúcido puede actuar como válvula: el aire entra y no sale. El pulmón de ese lado no se vacía."
+    },
+    {
+     "q": "Como no puede hacer inspiración y espiración a pedido, ¿qué proyecciones corresponden?",
+     "options": [
+      "Frente en lordosis con rayo angulado",
+      "Perfil derecho y perfil izquierdo de pie",
+      "Oblicuas con el niño en el Pigg-O-Stat",
+      "Decúbitos laterales derecho e izquierdo"
+     ],
+     "answer": 3,
+     "explain": "En cada decúbito lateral el pulmón de abajo debería perder volumen. Si queda inflado, sugiere atrapamiento de ese lado."
+    },
+    {
+     "q": "¿Qué no puede faltar en esas dos placas?",
+     "options": [
+      "El protector gonadal en ambas",
+      "La marca de qué lado estaba abajo",
+      "La grilla portátil bien centrada",
+      "La hora exacta de la última comida"
+     ],
+     "answer": 1,
+     "explain": "Sin saber qué lado estaba abajo, la interpretación se invierte. El rótulo es parte del estudio."
+    }
+   ],
+   "takeaway": "Cuando el niño no puede espirar a pedido, los decúbitos laterales hacen el trabajo. Rotular cada placa es indispensable.",
+   "links": [
+    "#/estudio/s/pediatria"
+   ]
+  },
+  {
+   "id": "pediatria-codo",
+   "title": "Caída sobre el brazo a los 6 años",
+   "cat": "paciente",
+   "level": 2,
+   "modality": "ped",
+   "image": null,
+   "context": "Una nena de 6 años se cayó de la hamaca y llega con el codo izquierdo hinchado, sostenido en flexión con un cabestrillo. Llora cuando alguien se acerca al brazo. El pedido dice codo frente y perfil.",
+   "steps": [
+    {
+     "q": "¿Cómo encarás el posicionamiento?",
+     "options": [
+      "Adaptás el tubo y el receptor al brazo, sin forzar",
+      "Extendés el codo rápido para que duela una sola vez",
+      "Pedís al padre que le estire el brazo sobre la mesa",
+      "Hacés solo el perfil y entregás el estudio así"
+     ],
+     "answer": 0,
+     "explain": "Forzar un codo traumatizado causa dolor y puede desplazar una fractura. Se trabaja con rayo horizontal y frentes parciales en flexión."
+    },
+    {
+     "q": "En el perfil, ¿qué técnica conviene?",
+     "options": [
+      "Una muy penetrada, con grilla fina",
+      "Una con tiempo largo y foco grueso",
+      "Una que muestre partes blandas",
+      "Una igual a la del codo de adulto"
+     ],
+     "answer": 2,
+     "explain": "Las almohadillas grasas desplazadas son un signo de derrame que el médico busca. Si las partes blandas se queman, se pierde."
+    },
+    {
+     "q": "El médico ve un fragmento junto al epicóndilo interno y duda si es un núcleo normal. ¿Qué puede pedirte?",
+     "options": [
+      "Una tomografía con contraste yodado",
+      "El codo sano, igual proyección",
+      "Las dos manos para edad ósea",
+      "El mismo codo con el doble de mAs"
+     ],
+     "answer": 1,
+     "explain": "Es una de las indicaciones reales del comparativo: resolver una duda concreta entre núcleo de osificación y fractura."
+    }
+   ],
+   "takeaway": "En el codo del niño no se fuerza la posición, se cuidan las partes blandas y el comparativo se hace solo por pedido.",
+   "links": [
+    "#/estudio/s/pediatria"
+   ]
+  },
+  {
+   "id": "pediatria-serie-osea",
+   "title": "Serie ósea en un lactante de 5 meses",
+   "cat": "paciente",
+   "level": 3,
+   "modality": "ped",
+   "image": null,
+   "context": "Internan a un lactante de 5 meses con una fractura de fémur. El pediatra pide una serie ósea por sospecha de lesiones no accidentales. Lo trae una enfermera; el padre espera en el pasillo y te pregunta por qué le hacen tantas placas.",
+   "steps": [
+    {
+     "q": "¿Qué le respondés al padre?",
+     "options": [
+      "Que se sospecha que alguien lastimó al bebé en su casa",
+      "Que es un control de rutina que se hace a todos los bebés",
+      "Que el médico pidió el estudio y él le explicará",
+      "Que no podés hablar con él y que se retire del pasillo"
+     ],
+     "answer": 2,
+     "explain": "No te corresponde comunicar la sospecha ni mentir. Con trato amable, lo derivás al médico, que es quien informa."
+    },
+    {
+     "q": "¿Cómo realizás la serie?",
+     "options": [
+      "Cada región por separado, centrada y colimada",
+      "Una sola placa grande de todo el cuerpo del bebé",
+      "Solo el fémur sano, el cráneo y el tórax",
+      "Solo las regiones que el bebé tolere bien"
+     ],
+     "answer": 0,
+     "explain": "La serie ósea exige alto detalle en cada segmento, incluidas manos, pies y columna. La placa única de cuerpo entero no sirve."
+    },
+    {
+     "q": "Al desvestirlo ves marcas en el brazo. ¿Qué hacés?",
+     "options": [
+      "Le sacás una foto con tu celular para tener una prueba",
+      "Salís al pasillo y le preguntás al padre qué pasó",
+      "Lo dejás pasar porque el médico ya lo debe haber visto",
+      "Lo informás al médico y registrás lo observado"
+     ],
+     "answer": 3,
+     "explain": "Se comunican los hechos de forma objetiva por los canales del servicio. No se investiga, no se confronta y no se usan dispositivos personales."
+    }
+   ],
+   "takeaway": "Ante la sospecha de maltrato: estudio completo e impecable, trato sin juicios y comunicación objetiva al médico responsable.",
+   "links": [
+    "#/estudio/s/pediatria"
+   ]
+  },
+  {
+   "id": "pediatria-neo-cateteres",
+   "title": "Catéteres umbilicales en un prematuro",
+   "cat": "seguridad",
+   "level": 3,
+   "modality": "ped",
+   "image": null,
+   "context": "En neonatología acaban de colocar catéteres umbilicales arterial y venoso a un prematuro de 1.100 gramos en incubadora. Piden una placa para ver la posición de las puntas. La enfermera a cargo está con vos.",
+   "steps": [
+    {
+     "q": "¿Qué región debe incluir la placa?",
+     "options": [
+      "Solo el tórax, hasta el diafragma",
+      "Todo el cuerpo, con la cabeza",
+      "Solo el abdomen por debajo del ombligo",
+      "Tórax y abdomen, hasta la pelvis"
+     ],
+     "answer": 3,
+     "explain": "El catéter arterial baja a la pelvis antes de subir por la aorta y el venoso llega cerca del corazón. Hay que ver todo el recorrido, sin incluir de más."
+    },
+    {
+     "q": "¿Cómo cuidás la temperatura del bebé?",
+     "options": [
+      "Cúpula levantada para trabajar con comodidad",
+      "Receptor tibio y puertas poco tiempo",
+      "Incubadora apagada mientras dura el estudio",
+      "Bebé destapado por completo sobre el receptor"
+     ],
+     "answer": 1,
+     "explain": "El prematuro pierde calor muy rápido. Se prepara todo antes de abrir y nunca se apoya un receptor frío contra la piel."
+    },
+    {
+     "q": "En la imagen aparece un círculo claro sobre el abdomen. ¿Cuál es la causa más probable?",
+     "options": [
+      "El orificio de la cúpula en el haz",
+      "El catéter venoso perforó el intestino",
+      "El detector tiene un píxel defectuoso",
+      "La técnica fue demasiado baja en mAs"
+     ],
+     "answer": 0,
+     "explain": "Los orificios y bordes de la cúpula dejan sombras que simulan lesiones. Se revisa el recorrido del haz antes de disparar."
+    }
+   ],
+   "takeaway": "En neonatología: preparar todo antes, tocar lo mínimo, colimar al pedido y mirar por dónde pasa el haz.",
+   "links": [
+    "#/estudio/s/pediatria"
+   ]
   }
  ]
 }

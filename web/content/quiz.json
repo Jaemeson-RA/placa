@@ -39,6 +39,26 @@
   {
    "id": "mamografia",
    "name": "Mamografía"
+  },
+  {
+   "id": "contrastados",
+   "name": "Estudios contrastados"
+  },
+  {
+   "id": "densitometria",
+   "name": "Densitometría"
+  },
+  {
+   "id": "dental",
+   "name": "Dental"
+  },
+  {
+   "id": "quirofano",
+   "name": "Quirófano y portátil"
+  },
+  {
+   "id": "pediatria",
+   "name": "Pediatría"
   }
  ],
  "questions": [
@@ -3079,6 +3099,2106 @@
    ],
    "answer": 2,
    "explain": "La paciente puede retirar su consentimiento en cualquier momento. Se libera, se conversa y se reintenta de forma gradual solo si ella acepta; si no, se registra la limitación."
+  },
+  {
+   "id": "contrastados-001",
+   "topic": "contrastados",
+   "level": 1,
+   "q": "¿Qué tipo de contraste es el sulfato de bario?",
+   "options": [
+    "Positivo, no se absorbe",
+    "Negativo, no se absorbe",
+    "Positivo, se reabsorbe",
+    "Negativo, se reabsorbe"
+   ],
+   "answer": 0,
+   "explain": "El bario absorbe más rayos X que el tejido, por eso es positivo y se ve blanco. Es una suspensión que no se disuelve ni se absorbe."
+  },
+  {
+   "id": "contrastados-002",
+   "topic": "contrastados",
+   "level": 1,
+   "q": "Ante una sospecha de perforación del tubo digestivo, ¿qué contraste se usa?",
+   "options": [
+    "Bario de alta densidad",
+    "Iodado hidrosoluble",
+    "Bario muy diluido",
+    "Aire con efervescente"
+   ],
+   "answer": 1,
+   "explain": "El hidrosoluble se reabsorbe si sale de la luz. El bario en el peritoneo o el mediastino provoca una inflamación grave."
+  },
+  {
+   "id": "contrastados-003",
+   "topic": "contrastados",
+   "level": 1,
+   "q": "¿Qué logra el doble contraste frente al simple?",
+   "options": [
+    "Reduce el tiempo del estudio",
+    "Evita la preparación previa",
+    "Muestra mejor la mucosa",
+    "Elimina el uso de escopia"
+   ],
+   "answer": 2,
+   "explain": "Una capa fina de bario sobre la pared, con gas que distiende, deja ver lesiones pequeñas de la mucosa."
+  },
+  {
+   "id": "contrastados-004",
+   "topic": "contrastados",
+   "level": 1,
+   "q": "¿Para qué sirve la última imagen retenida?",
+   "options": [
+    "Para aumentar el brillo",
+    "Para medir la dosis total",
+    "Para grabar todo el estudio",
+    "Para mirar sin irradiar"
+   ],
+   "answer": 3,
+   "explain": "La imagen queda en el monitor al soltar el pedal. Permite pensar, colimar y posicionar sin emitir radiación."
+  },
+  {
+   "id": "contrastados-005",
+   "topic": "contrastados",
+   "level": 1,
+   "q": "En la sala de escopia, ¿cuál es la principal fuente de radiación para el personal?",
+   "options": [
+    "La fuga de la coraza del tubo",
+    "La dispersa que sale del paciente",
+    "El haz directo que atraviesa la mesa",
+    "El monitor y el intensificador"
+   ],
+   "answer": 1,
+   "explain": "El paciente dispersa el haz en todas direcciones. Por eso importan la distancia, el delantal y la colimación."
+  },
+  {
+   "id": "contrastados-006",
+   "topic": "contrastados",
+   "level": 2,
+   "q": "¿Qué efecto tiene la escopia pulsada frente a la continua?",
+   "options": [
+    "Reduce la dosis",
+    "Aumenta el contraste",
+    "Elimina la dispersa",
+    "Agranda la imagen"
+   ],
+   "answer": 0,
+   "explain": "El tubo emite pulsos cortos en lugar de emitir todo el tiempo. A menos pulsos por segundo, menos dosis."
+  },
+  {
+   "id": "contrastados-007",
+   "topic": "contrastados",
+   "level": 2,
+   "q": "¿Qué pasa con la dosis al paciente al usar la magnificación electrónica?",
+   "options": [
+    "Baja, porque el campo es menor",
+    "No cambia, solo cambia el zoom",
+    "Sube, para mantener el brillo",
+    "Baja, porque mejora el detalle"
+   ],
+   "answer": 2,
+   "explain": "Con campo chico el equipo sube la tasa de dosis para mantener el brillo. Se usa solo cuando hace falta."
+  },
+  {
+   "id": "contrastados-008",
+   "topic": "contrastados",
+   "level": 2,
+   "q": "¿Cuál es la mejor geometría para reducir la dosis en escopia?",
+   "options": [
+    "Receptor lejos y tubo cerca del paciente",
+    "Receptor lejos y tubo lejos del paciente",
+    "Receptor cerca y tubo cerca del paciente",
+    "Receptor cerca y tubo lejos del paciente"
+   ],
+   "answer": 3,
+   "explain": "El receptor pegado al paciente y el tubo alejado bajan la dosis en piel, la dispersa y la borrosidad."
+  },
+  {
+   "id": "contrastados-009",
+   "topic": "contrastados",
+   "level": 2,
+   "q": "Un paciente con riesgo de aspiración necesita contraste oral iodado. ¿Cuál se evita?",
+   "options": [
+    "El iónico hiperosmolar",
+    "El no iónico isoosmolar",
+    "El no iónico de baja osmolaridad",
+    "Cualquiera que esté diluido"
+   ],
+   "answer": 0,
+   "explain": "El iónico hiperosmolar aspirado atrae líquido al pulmón y puede provocar edema pulmonar."
+  },
+  {
+   "id": "contrastados-010",
+   "topic": "contrastados",
+   "level": 2,
+   "q": "¿En cuál de estos antecedentes está contraindicado el glucagón?",
+   "options": [
+    "Glaucoma",
+    "Feocromocitoma",
+    "Hipotiroidismo",
+    "Miastenia"
+   ],
+   "answer": 1,
+   "explain": "El glucagón puede desencadenar una crisis hipertensiva en el feocromocitoma. El glaucoma y la miastenia son precauciones de la hioscina."
+  },
+  {
+   "id": "contrastados-011",
+   "topic": "contrastados",
+   "level": 2,
+   "q": "Después de recibir hioscina, ¿qué le avisás al paciente?",
+   "options": [
+    "Que debe hacer ayuno otras seis horas",
+    "Que la orina le va a salir muy oscura",
+    "Que no maneje si ve borroso",
+    "Que puede tener fiebre esa noche"
+   ],
+   "answer": 2,
+   "explain": "La hioscina puede dar visión borrosa transitoria, además de boca seca y taquicardia."
+  },
+  {
+   "id": "contrastados-012",
+   "topic": "contrastados",
+   "level": 1,
+   "q": "¿Cuál es el ayuno habitual para una seriada esofagogastroduodenal en un adulto?",
+   "options": [
+    "No requiere ayuno",
+    "Dos horas",
+    "Cuatro horas",
+    "Ocho horas"
+   ],
+   "answer": 3,
+   "explain": "El estómago tiene que estar vacío y sin secreción. Tampoco se fuma ni se masca chicle esa mañana."
+  },
+  {
+   "id": "contrastados-013",
+   "topic": "contrastados",
+   "level": 2,
+   "q": "¿Por qué se pide no fumar ni mascar chicle antes de una SEGD?",
+   "options": [
+    "Porque aumentan el jugo gástrico",
+    "Porque aceleran el vaciado gástrico",
+    "Porque alteran la densidad del bario",
+    "Porque provocan espasmo del esófago"
+   ],
+   "answer": 0,
+   "explain": "El líquido de secreción diluye el bario y hace que no se adhiera bien a la mucosa."
+  },
+  {
+   "id": "contrastados-014",
+   "topic": "contrastados",
+   "level": 2,
+   "q": "En el esofagograma, ¿qué proyección separa mejor el esófago de la columna y del corazón?",
+   "options": [
+    "La oblicua anterior izquierda",
+    "La oblicua anterior derecha",
+    "El frente posteroanterior",
+    "El frente anteroposterior"
+   ],
+   "answer": 1,
+   "explain": "En OAD de 35 a 40 grados el esófago se proyecta entre la columna y la silueta cardíaca."
+  },
+  {
+   "id": "contrastados-015",
+   "topic": "contrastados",
+   "level": 3,
+   "q": "En la SEGD doble contraste, ¿qué se ve en decúbito supino AP?",
+   "options": [
+    "Antro con bario y fundus con aire",
+    "Todo el estómago lleno de bario",
+    "Fundus con bario, antro con aire",
+    "Bulbo con bario y fundus con aire"
+   ],
+   "answer": 2,
+   "explain": "En supino el fundus es la parte más baja y junta el bario. El aire sube al cuerpo y al antro, que quedan en doble contraste."
+  },
+  {
+   "id": "contrastados-016",
+   "topic": "contrastados",
+   "level": 2,
+   "q": "¿Para qué gira el paciente sobre sí mismo en la SEGD doble contraste?",
+   "options": [
+    "Para vaciar más rápido el estómago",
+    "Para eliminar el gas que sobra",
+    "Para evitar el reflujo al esófago",
+    "Para bañar la mucosa con bario"
+   ],
+   "answer": 3,
+   "explain": "Los giros completos reparten el bario denso en una capa pareja sobre toda la pared gástrica."
+  },
+  {
+   "id": "contrastados-017",
+   "topic": "contrastados",
+   "level": 2,
+   "q": "¿Cuándo se da por terminado un tránsito de intestino delgado?",
+   "options": [
+    "A las dos horas de tomar el bario",
+    "Cuando el bario llega al ciego",
+    "Cuando el estómago queda vacío",
+    "Cuando se ve todo el yeyuno"
+   ],
+   "answer": 1,
+   "explain": "El estudio termina cuando se ve contraste en el ciego y se documenta el íleon terminal con compresión."
+  },
+  {
+   "id": "contrastados-018",
+   "topic": "contrastados",
+   "level": 2,
+   "q": "¿Por qué las panorámicas del tránsito de delgado se hacen en prono?",
+   "options": [
+    "Porque comprime y separa las asas",
+    "Porque acelera el paso del bario",
+    "Porque reduce la dosis en gónadas",
+    "Porque evita el reflujo gástrico"
+   ],
+   "answer": 0,
+   "explain": "El peso del cuerpo comprime el abdomen y despliega las asas, que en supino se superponen."
+  },
+  {
+   "id": "contrastados-019",
+   "topic": "contrastados",
+   "level": 3,
+   "q": "En la enteroclisis, ¿dónde tiene que quedar la punta de la sonda?",
+   "options": [
+    "En el antro, antes del píloro",
+    "En la segunda porción del duodeno",
+    "En el yeyuno, pasando el Treitz",
+    "En el íleon, cerca de la válvula"
+   ],
+   "answer": 2,
+   "explain": "Más allá del ángulo de Treitz se evita el reflujo de contraste al estómago y los vómitos."
+  },
+  {
+   "id": "contrastados-020",
+   "topic": "contrastados",
+   "level": 1,
+   "q": "¿En qué posición se coloca al paciente para introducir la cánula rectal?",
+   "options": [
+    "Decúbito supino con rodillas flexionadas",
+    "Decúbito prono con almohada",
+    "Decúbito lateral derecho, piernas rectas",
+    "Sims, sobre el lado izquierdo"
+   ],
+   "answer": 3,
+   "explain": "En Sims, decúbito lateral izquierdo con la rodilla derecha flexionada, el recto y el sigmoides quedan en posición favorable."
+  },
+  {
+   "id": "contrastados-021",
+   "topic": "contrastados",
+   "level": 2,
+   "q": "¿A qué altura máxima se cuelga la bolsa del enema sobre la mesa?",
+   "options": [
+    "Entre 20 y 30 cm",
+    "Entre 60 y 100 cm",
+    "Entre 120 y 150 cm",
+    "Entre 180 y 200 cm"
+   ],
+   "answer": 1,
+   "explain": "Más alta aumenta la presión, da cólico y sube el riesgo de perforación. Más baja no llena."
+  },
+  {
+   "id": "contrastados-022",
+   "topic": "contrastados",
+   "level": 3,
+   "q": "En el colon doble contraste, ¿qué segmentos muestra con aire el decúbito lateral derecho con rayo horizontal?",
+   "options": [
+    "El lado izquierdo del colon",
+    "El lado derecho del colon",
+    "Solo el recto y el sigmoides",
+    "Solo el ciego y el apéndice"
+   ],
+   "answer": 0,
+   "explain": "El aire sube. Con el lado derecho abajo, el aire llena el colon descendente y el ángulo esplénico."
+  },
+  {
+   "id": "contrastados-023",
+   "topic": "contrastados",
+   "level": 3,
+   "q": "Durante un enema baritado el paciente tiene un dolor brusco e intenso. ¿Qué hacés primero?",
+   "options": [
+    "Retirar enseguida la cánula rectal",
+    "Insuflar aire para distender mejor",
+    "Cerrar la pinza y bajar la bolsa",
+    "Tomar rápido la placa panorámica"
+   ],
+   "answer": 2,
+   "explain": "Se frena el ingreso de contraste y se baja la presión. La cánula no se retira hasta que lo indique el médico, a quien se avisa de inmediato."
+  },
+  {
+   "id": "contrastados-024",
+   "topic": "contrastados",
+   "level": 2,
+   "q": "¿Cuál de estas situaciones contraindica un colon por enema con bario?",
+   "options": [
+    "Constipación de larga evolución",
+    "Diverticulosis ya conocida",
+    "Colonoscopia hecha hace un año",
+    "Megacolon tóxico en curso"
+   ],
+   "answer": 3,
+   "explain": "En el megacolon tóxico la pared está muy frágil y el riesgo de perforación es alto."
+  },
+  {
+   "id": "contrastados-025",
+   "topic": "contrastados",
+   "level": 2,
+   "q": "En la defecografía, ¿en qué proyección se registra la evacuación?",
+   "options": [
+    "Perfil, sentado",
+    "Frente, sentado",
+    "Perfil, acostado",
+    "Frente, de pie"
+   ],
+   "answer": 0,
+   "explain": "El perfil con el paciente sentado en un asiento radiolúcido muestra el ángulo anorrectal y el descenso del piso pelviano."
+  },
+  {
+   "id": "contrastados-026",
+   "topic": "contrastados",
+   "level": 2,
+   "q": "En la colangiografía por tubo de Kehr, ¿qué simula un cálculo?",
+   "options": [
+    "El contraste muy diluido",
+    "Una burbuja de aire",
+    "El pasaje al duodeno",
+    "La columna superpuesta"
+   ],
+   "answer": 1,
+   "explain": "La burbuja da un defecto redondo como un cálculo. Se distingue porque se mueve y sube al cambiar de posición."
+  },
+  {
+   "id": "contrastados-027",
+   "topic": "contrastados",
+   "level": 3,
+   "q": "¿Por qué el contraste de la colangiografía se usa diluido?",
+   "options": [
+    "Porque así no hace falta escopia",
+    "Porque irrita menos la vía biliar",
+    "Porque denso tapa cálculos chicos",
+    "Porque diluido drena más rápido"
+   ],
+   "answer": 2,
+   "explain": "Un contraste muy denso oculta los defectos pequeños dentro de la columna. Diluido deja ver a través."
+  },
+  {
+   "id": "contrastados-028",
+   "topic": "contrastados",
+   "level": 1,
+   "q": "En el urograma excretor, ¿desde cuándo se cuenta el tiempo de la serie?",
+   "options": [
+    "Desde la placa simple",
+    "Desde el final de la inyección",
+    "Desde la primera placa",
+    "Al iniciar la inyección"
+   ],
+   "answer": 3,
+   "explain": "El tiempo cero es el inicio de la inyección. Todos los minutos de la serie se cuentan desde ahí."
+  },
+  {
+   "id": "contrastados-029",
+   "topic": "contrastados",
+   "level": 2,
+   "q": "¿Qué muestra la placa inmediata, hasta el primer minuto, del urograma?",
+   "options": [
+    "Los uréteres en todo su trayecto",
+    "El parénquima renal (nefrograma)",
+    "La vejiga con contraste",
+    "Los cálices y la pelvis llenos"
+   ],
+   "answer": 1,
+   "explain": "En el primer minuto el contraste está en el parénquima. Los cálices aparecen después, hacia los 3 a 5 minutos."
+  },
+  {
+   "id": "contrastados-030",
+   "topic": "contrastados",
+   "level": 2,
+   "q": "¿Para qué se usa la compresión ureteral en el urograma?",
+   "options": [
+    "Para distender cálices y pelvis",
+    "Para llenar antes la vejiga",
+    "Para reducir el gas intestinal",
+    "Para fijar al paciente en la mesa"
+   ],
+   "answer": 0,
+   "explain": "Las almohadillas frenan el drenaje por los uréteres y el sistema colector se llena mejor."
+  },
+  {
+   "id": "contrastados-031",
+   "topic": "contrastados",
+   "level": 3,
+   "q": "¿En cuál de estos casos no se coloca compresión ureteral?",
+   "options": [
+    "Hematuria en estudio",
+    "Infección urinaria previa",
+    "Cólico renal por litiasis",
+    "Control de malformación"
+   ],
+   "answer": 2,
+   "explain": "Con una vía obstruida la compresión aumenta la presión y el dolor. Tampoco se usa con aneurisma, masas, cirugía reciente u ostomías."
+  },
+  {
+   "id": "contrastados-032",
+   "topic": "contrastados",
+   "level": 2,
+   "q": "¿Por qué se hace siempre una placa simple antes de inyectar el contraste del urograma?",
+   "options": [
+    "Porque sirve para calcular la dosis",
+    "Porque mide la función del riñón",
+    "Porque reemplaza la posmiccional",
+    "Porque el contraste tapa cálculos"
+   ],
+   "answer": 3,
+   "explain": "Un cálculo denso queda oculto dentro del contraste. La simple también controla la preparación y la técnica."
+  },
+  {
+   "id": "contrastados-033",
+   "topic": "contrastados",
+   "level": 2,
+   "q": "En la cistouretrografía miccional, ¿cómo se llena la vejiga?",
+   "options": [
+    "Por gravedad, despacio",
+    "Con jeringa, a presión",
+    "Con bomba de infusión",
+    "Por vía endovenosa"
+   ],
+   "answer": 0,
+   "explain": "El llenado por gravedad con el frasco a altura controlada evita presiones altas, que pueden dar un reflujo falso o dañar la vejiga."
+  },
+  {
+   "id": "contrastados-034",
+   "topic": "contrastados",
+   "level": 3,
+   "q": "En la CUGM de un varón, ¿cómo se documenta la uretra durante la micción?",
+   "options": [
+    "De frente estricto, en supino",
+    "En oblicua o de perfil",
+    "En prono, con rayo vertical",
+    "De frente, con rayo caudal"
+   ],
+   "answer": 1,
+   "explain": "De frente la uretra se superpone sobre sí misma. La oblicua o el perfil la despliegan y muestran la uretra posterior."
+  },
+  {
+   "id": "contrastados-035",
+   "topic": "contrastados",
+   "level": 3,
+   "q": "En la uretrografía retrógrada, ¿en qué momento se dispara la placa?",
+   "options": [
+    "Antes de empezar a inyectar",
+    "Al retirar la sonda del meato",
+    "Durante la inyección",
+    "Un minuto después de inyectar"
+   ],
+   "answer": 2,
+   "explain": "La uretra se vacía en cuanto se deja de inyectar. La placa se toma con la inyección en curso."
+  },
+  {
+   "id": "contrastados-036",
+   "topic": "contrastados",
+   "level": 1,
+   "q": "¿En qué momento del ciclo se programa la histerosalpingografía?",
+   "options": [
+    "Durante la menstruación",
+    "En la semana previa a la menstruación",
+    "En cualquier día del ciclo",
+    "Tras la menstruación, antes de ovular"
+   ],
+   "answer": 3,
+   "explain": "Habitualmente entre los días 7 y 10 o 12. Así no hay sangrado y se evita irradiar un embarazo inicial."
+  },
+  {
+   "id": "contrastados-037",
+   "topic": "contrastados",
+   "level": 2,
+   "q": "En la histerosalpingografía, ¿qué imagen prueba que una trompa es permeable?",
+   "options": [
+    "La cavidad uterina llena",
+    "El derrame al peritoneo",
+    "El llenado precoz del útero",
+    "La placa simple de pelvis"
+   ],
+   "answer": 1,
+   "explain": "Si el contraste sale por el extremo de la trompa y se reparte en la pelvis, la trompa está permeable."
+  },
+  {
+   "id": "contrastados-038",
+   "topic": "contrastados",
+   "level": 3,
+   "q": "¿Qué contraste se usa en una mielografía?",
+   "options": [
+    "No iónico de uso intratecal",
+    "Iónico hiperosmolar diluido",
+    "Bario de baja densidad",
+    "Cualquier iodado hidrosoluble"
+   ],
+   "answer": 0,
+   "explain": "Solo los no iónicos aprobados para vía intratecal. Un contraste iónico en el espacio subaracnoideo puede ser mortal."
+  },
+  {
+   "id": "contrastados-039",
+   "topic": "contrastados",
+   "level": 2,
+   "q": "Un paciente tiene pedidos urograma, colon por enema y SEGD. ¿En qué orden se hacen?",
+   "options": [
+    "SEGD, colon y urograma",
+    "Colon, SEGD y urograma",
+    "Urograma, colon y SEGD",
+    "SEGD, urograma y colon"
+   ],
+   "answer": 2,
+   "explain": "Primero el contraste iodado, después el enema y al final el bario por boca, que es el que más tarda en eliminarse."
+  },
+  {
+   "id": "contrastados-040",
+   "topic": "contrastados",
+   "level": 2,
+   "q": "¿Qué indicación le das a un paciente después de un estudio con bario?",
+   "options": [
+    "Hacer reposo en cama por un día",
+    "Seguir en ayuno hasta la noche",
+    "Evitar la fibra por dos días",
+    "Tomar mucho líquido"
+   ],
+   "answer": 3,
+   "explain": "El colon absorbe el agua y el bario se endurece. La hidratación previene la impactación. Las heces salen blancas unos días."
+  },
+  {
+   "id": "densitometria-001",
+   "topic": "densitometria",
+   "level": 1,
+   "q": "¿En qué unidad se expresa la densidad mineral ósea medida con DXA?",
+   "options": [
+    "En g/cm², densidad de área",
+    "En mg/cm³, densidad de volumen",
+    "En unidades Hounsfield del hueso",
+    "En gramos totales de calcio óseo"
+   ],
+   "answer": 0,
+   "explain": "La DXA divide el contenido mineral (g) por el área proyectada (cm²). Es una densidad de área. La densidad volumétrica en mg/cm³ corresponde a la QCT."
+  },
+  {
+   "id": "densitometria-002",
+   "topic": "densitometria",
+   "level": 1,
+   "q": "¿Para qué usa el equipo DXA dos energías de rayos X?",
+   "options": [
+    "Para reducir a la mitad el tiempo de barrido",
+    "Para separar el hueso del tejido blando",
+    "Para obtener una imagen lateral y otra frontal",
+    "Para medir por separado hueso cortical y trabecular"
+   ],
+   "answer": 1,
+   "explain": "Hueso y tejido blando atenúan distinto cada energía. Comparando las dos atenuaciones, el software descuenta el tejido blando y calcula el mineral óseo."
+  },
+  {
+   "id": "densitometria-003",
+   "topic": "densitometria",
+   "level": 1,
+   "q": "El T-score compara la DMO del paciente con:",
+   "options": [
+    "El promedio de personas de su misma edad y sexo",
+    "Su propio valor en el estudio anterior del servicio",
+    "El promedio de adultos jóvenes sanos",
+    "El valor del fantoma de calibración diario"
+   ],
+   "answer": 2,
+   "explain": "El T-score usa como referencia al adulto joven, en el pico de masa ósea. La comparación con la misma edad y sexo es el Z-score."
+  },
+  {
+   "id": "densitometria-004",
+   "topic": "densitometria",
+   "level": 1,
+   "q": "Según la OMS, ¿a partir de qué T-score se habla de osteoporosis?",
+   "options": [
+    "Igual o menor que -1,0 en cualquier sitio",
+    "Igual o menor que -2,0 en columna",
+    "Igual o menor que -3,5 en cadera total",
+    "Igual o menor que -2,5"
+   ],
+   "answer": 3,
+   "explain": "Normal es -1,0 o más, osteopenia entre -1,0 y -2,5, y osteoporosis -2,5 o menos, en los sitios válidos de DXA central."
+  },
+  {
+   "id": "densitometria-005",
+   "topic": "densitometria",
+   "level": 1,
+   "q": "¿Qué vértebras se analizan en la densitometría de columna lumbar AP?",
+   "options": [
+    "L1 a L4",
+    "T12 a L3, según el caso",
+    "L2 a L5, con el sacro",
+    "L1 a L5, todas las lumbares"
+   ],
+   "answer": 0,
+   "explain": "La región estándar es L1-L4. L5 no se incluye porque se superpone con la pelvis y suele tener cambios degenerativos."
+  },
+  {
+   "id": "densitometria-006",
+   "topic": "densitometria",
+   "level": 1,
+   "q": "¿Para qué se elevan las piernas sobre un bloque en la columna lumbar?",
+   "options": [
+    "Para alejar las caderas del haz de rayos",
+    "Para reducir la lordosis lumbar",
+    "Para que el paciente no se mueva en el barrido",
+    "Para rotar los fémures hacia adentro"
+   ],
+   "answer": 1,
+   "explain": "Con caderas y rodillas flexionadas la columna lumbar se aplana contra la camilla, se abren los espacios intervertebrales y se separan mejor los cuerpos."
+  },
+  {
+   "id": "densitometria-007",
+   "topic": "densitometria",
+   "level": 1,
+   "q": "¿Cuánta rotación interna se le da a la pierna en la densitometría de cadera?",
+   "options": [
+    "Ninguna, con el pie en posición neutra",
+    "Entre 5 y 10 grados, sin posicionador",
+    "Entre 15 y 25 grados",
+    "Entre 40 y 45 grados, hasta el tope"
+   ],
+   "answer": 2,
+   "explain": "Con 15 a 25 grados de rotación interna el cuello femoral queda paralelo a la camilla y se ve en toda su longitud."
+  },
+  {
+   "id": "densitometria-008",
+   "topic": "densitometria",
+   "level": 2,
+   "q": "En la imagen de cadera el trocánter menor se ve grande y bien definido. ¿Qué indica?",
+   "options": [
+    "Abducción excesiva de la pierna estudiada",
+    "Barrido iniciado demasiado alto en la pelvis",
+    "Rotación interna correcta, bien lograda",
+    "Rotación interna insuficiente"
+   ],
+   "answer": 3,
+   "explain": "Con buena rotación interna el trocánter menor queda por detrás del fémur y casi no se ve. Si se ve grande, faltó rotación y el cuello está acortado."
+  },
+  {
+   "id": "densitometria-009",
+   "topic": "densitometria",
+   "level": 2,
+   "q": "¿En qué pacientes se informa el Z-score en lugar del T-score?",
+   "options": [
+    "Niños, premenopáusicas y varones jóvenes",
+    "Mujeres posmenopáusicas con fractura por fragilidad",
+    "Varones mayores de 70 años con artrosis",
+    "Todo paciente con prótesis de cadera"
+   ],
+   "answer": 0,
+   "explain": "En esos grupos no se aplica la clasificación de la OMS por T-score. Un Z-score de -2,0 o menos se informa como por debajo del rango esperado para la edad."
+  },
+  {
+   "id": "densitometria-010",
+   "topic": "densitometria",
+   "level": 2,
+   "q": "Una vértebra lumbar con fractura por aplastamiento suele mostrar:",
+   "options": [
+    "DMO falsamente baja, por pérdida de hueso",
+    "DMO falsamente alta, por menor área",
+    "Área aumentada y DMO sin cambios",
+    "Ningún cambio en los valores medidos"
+   ],
+   "answer": 1,
+   "explain": "Al colapsar, el mismo mineral queda en menos área y la DMO sube. Por eso la vértebra fracturada se excluye del análisis."
+  },
+  {
+   "id": "densitometria-011",
+   "topic": "densitometria",
+   "level": 2,
+   "q": "¿Qué efecto tiene la artrosis lumbar con osteofitos sobre la DMO de columna AP?",
+   "options": [
+    "La disminuye, porque el hueso se desgasta",
+    "No la modifica si el paciente está centrado",
+    "La aumenta de manera falsa",
+    "La vuelve imposible de medir en todos los casos"
+   ],
+   "answer": 2,
+   "explain": "Osteofitos y esclerosis agregan hueso denso superpuesto en la proyección AP. La DMO sale más alta de lo real, sobre todo en adultos mayores."
+  },
+  {
+   "id": "densitometria-012",
+   "topic": "densitometria",
+   "level": 2,
+   "q": "¿Cuándo está indicado medir el antebrazo (radio 33 %)?",
+   "options": [
+    "En todo primer estudio, como parte de la rutina",
+    "Solo en pacientes pediátricos",
+    "Cuando el paciente es menor de 50 años",
+    "Si columna o cadera no son válidas"
+   ],
+   "answer": 3,
+   "explain": "El antebrazo se agrega si columna o cadera no se pueden medir o interpretar, en hiperparatiroidismo y si el paciente supera el peso de la camilla."
+  },
+  {
+   "id": "densitometria-013",
+   "topic": "densitometria",
+   "level": 1,
+   "q": "¿Qué antebrazo se elige por norma para la densitometría?",
+   "options": [
+    "El no dominante",
+    "El dominante, por ser más fuerte",
+    "Siempre el derecho, por convención",
+    "El del mismo lado de la cadera medida"
+   ],
+   "answer": 0,
+   "explain": "Se mide el no dominante, salvo fractura previa o material en ese lado. El dominante suele dar valores algo más altos."
+  },
+  {
+   "id": "densitometria-014",
+   "topic": "densitometria",
+   "level": 2,
+   "q": "Un paciente tuvo un colon por enema con bario hace 3 días. ¿Qué corresponde?",
+   "options": [
+    "Hacer el estudio con un modo de barrido lento",
+    "Postergar hasta que elimine el bario",
+    "Medir solo la columna y omitir la cadera",
+    "Hacerlo igual y restar un 10 % al resultado"
+   ],
+   "answer": 1,
+   "explain": "El bario residual en el intestino se superpone a la columna y a veces a la cadera y aumenta falsamente la DMO. Se espera en general de 7 a 14 días."
+  },
+  {
+   "id": "densitometria-015",
+   "topic": "densitometria",
+   "level": 1,
+   "q": "¿Por qué se pide no tomar el suplemento de calcio el día del estudio?",
+   "options": [
+    "Porque eleva el calcio en sangre y altera el hueso medido",
+    "Porque puede provocar náuseas en decúbito",
+    "Porque el comprimido puede taparle la columna",
+    "Porque interfiere con el fantoma del equipo"
+   ],
+   "answer": 2,
+   "explain": "Un comprimido sin disolver en el tubo digestivo queda delante de la columna lumbar y se suma a la medición como si fuera hueso."
+  },
+  {
+   "id": "densitometria-016",
+   "topic": "densitometria",
+   "level": 2,
+   "q": "¿Qué reparos sirven para numerar bien las vértebras en la imagen AP?",
+   "options": [
+    "La sínfisis del pubis y las dos cabezas femorales",
+    "El apéndice xifoides y el ombligo",
+    "Las articulaciones sacroilíacas y el cóccix",
+    "Las crestas ilíacas y las últimas costillas"
+   ],
+   "answer": 3,
+   "explain": "Las crestas ilíacas marcan el nivel L4-L5 y las últimas costillas salen de T12. Por eso el barrido tiene que incluir los dos reparos."
+  },
+  {
+   "id": "densitometria-017",
+   "topic": "densitometria",
+   "level": 3,
+   "q": "¿Cómo se calcula el mínimo cambio significativo (LSC) con 95 % de confianza?",
+   "options": [
+    "Error de precisión por 2,77",
+    "Error de precisión dividido por 2",
+    "T-score actual menos T-score previo",
+    "Valor del fantoma por 1,5 %"
+   ],
+   "answer": 0,
+   "explain": "El LSC es 2,77 veces el error de precisión del servicio. Un cambio menor que el LSC no se puede considerar real."
+  },
+  {
+   "id": "densitometria-018",
+   "topic": "densitometria",
+   "level": 3,
+   "q": "El servicio tiene un LSC de 4 % en columna. El control muestra una baja del 2 %. ¿Cómo se interpreta?",
+   "options": [
+    "Pérdida real leve que requiere tratamiento",
+    "Sin cambio significativo",
+    "Error del equipo que obliga a recalibrar",
+    "Ganancia de hueso mal calculada"
+   ],
+   "answer": 1,
+   "explain": "La diferencia es menor que el LSC, así que puede deberse solo a la variación del método. Se informa como sin cambio significativo."
+  },
+  {
+   "id": "densitometria-019",
+   "topic": "densitometria",
+   "level": 2,
+   "q": "El control diario con el fantoma falla dos veces seguidas. ¿Qué hacés?",
+   "options": [
+    "Atender igual y avisar al final del día",
+    "Reiniciar y atender si el equipo enciende sin errores",
+    "No atender y avisar al servicio técnico",
+    "Atender solo los estudios de antebrazo"
+   ],
+   "answer": 2,
+   "explain": "Si el control no pasa, los resultados no son confiables. Se repite una vez con el fantoma bien ubicado y, si vuelve a fallar, se suspenden los turnos."
+  },
+  {
+   "id": "densitometria-020",
+   "topic": "densitometria",
+   "level": 2,
+   "q": "¿Por qué el control de un paciente se hace en el mismo equipo?",
+   "options": [
+    "Porque la dosis acumulada queda registrada ahí",
+    "Porque así lo exige la obra social del paciente",
+    "Porque el T-score solo se calcula en un equipo",
+    "Porque la DMO no es comparable entre equipos"
+   ],
+   "answer": 3,
+   "explain": "Cada marca usa tecnología, calibración y algoritmos distintos. Sin calibración cruzada no se puede calcular un cambio porcentual confiable."
+  },
+  {
+   "id": "densitometria-021",
+   "topic": "densitometria",
+   "level": 3,
+   "q": "¿Cuántas vértebras evaluables hacen falta como mínimo para informar la columna lumbar?",
+   "options": [
+    "Dos",
+    "Una sola, si es L4 o L3",
+    "Tres, siempre contiguas",
+    "Las cuatro, sin excepción"
+   ],
+   "answer": 0,
+   "explain": "Se excluyen las vértebras alteradas, pero tienen que quedar al menos dos. Con una sola no se diagnostica y se recurre a otro sitio."
+  },
+  {
+   "id": "densitometria-022",
+   "topic": "densitometria",
+   "level": 3,
+   "q": "¿Qué regiones de la cadera se usan para clasificar según la OMS?",
+   "options": [
+    "Área de Ward y trocánter mayor",
+    "Cuello femoral y cadera total",
+    "Diáfisis femoral y trocánter menor",
+    "Cabeza femoral y acetábulo"
+   ],
+   "answer": 1,
+   "explain": "Se usa el T-score más bajo entre cuello femoral y cadera total. El área de Ward y el trocánter no se usan para el diagnóstico."
+  },
+  {
+   "id": "densitometria-023",
+   "topic": "densitometria",
+   "level": 2,
+   "q": "En densitometría pediátrica, ¿qué sitios se prefieren?",
+   "options": [
+    "Cadera total y cuello femoral de ambos lados",
+    "Antebrazo dominante y calcáneo",
+    "Columna lumbar y cuerpo entero sin cabeza",
+    "Columna lateral y cráneo"
+   ],
+   "answer": 2,
+   "explain": "En el niño en crecimiento la cadera es poco reproducible. Se miden columna lumbar AP y cuerpo entero excluyendo la cabeza, y se informa Z-score."
+  },
+  {
+   "id": "densitometria-024",
+   "topic": "densitometria",
+   "level": 3,
+   "q": "¿Qué mide la morfometría vertebral (VFA) hecha con el densitómetro?",
+   "options": [
+    "La DMO volumétrica de cada cuerpo vertebral",
+    "La textura trabecular de la columna lumbar",
+    "El riesgo de fractura a 10 años del paciente",
+    "La forma y altura de las vértebras"
+   ],
+   "answer": 3,
+   "explain": "La VFA es una imagen lateral de T4 a L4 para detectar deformidades por fractura vertebral, con mucha menos dosis que una radiografía de columna."
+  },
+  {
+   "id": "densitometria-025",
+   "topic": "densitometria",
+   "level": 2,
+   "q": "Sobre la dosis de una DXA de columna o cadera, ¿qué es correcto?",
+   "options": [
+    "Es muy baja, de pocos microsievert",
+    "Es similar a una tomografía de abdomen",
+    "Obliga a usar delantal plomado al paciente",
+    "Es nula, porque no usa radiación ionizante"
+   ],
+   "answer": 0,
+   "explain": "La dosis efectiva es del orden de 1 a 10 microsievert según el equipo. Usa rayos X, así que igual se justifica cada adquisición y se posterga en el embarazo."
+  },
+  {
+   "id": "dental-001",
+   "topic": "dental",
+   "level": 1,
+   "q": "En la nomenclatura FDI, ¿qué diente es el 36?",
+   "options": [
+    "Primer molar inferior izquierdo",
+    "Primer molar superior derecho",
+    "Tercer molar inferior derecho",
+    "Canino inferior izquierdo permanente"
+   ],
+   "answer": 0,
+   "explain": "El primer dígito es el cuadrante: 3 es inferior izquierdo. El segundo es la posición desde la línea media: 6 es el primer molar."
+  },
+  {
+   "id": "dental-002",
+   "topic": "dental",
+   "level": 1,
+   "q": "¿Qué plano queda paralelo al piso en una panorámica bien posicionada?",
+   "options": [
+    "El plano sagital medio de la cabeza",
+    "El plano de Frankfurt",
+    "El plano coronal que pasa por los oídos",
+    "El plano de la rama de la mandíbula"
+   ],
+   "answer": 1,
+   "explain": "El plano de Frankfurt, del borde superior del conducto auditivo al borde inferior de la órbita, se ubica horizontal. El sagital medio queda vertical."
+  },
+  {
+   "id": "dental-003",
+   "topic": "dental",
+   "level": 1,
+   "q": "¿Para qué se le pide al paciente que pegue la lengua al paladar en la panorámica?",
+   "options": [
+    "Para que no trague durante el giro del equipo",
+    "Para separar los dientes superiores de los inferiores",
+    "Para evitar la banda oscura de aire sobre los ápices",
+    "Para que la mandíbula quede hacia adelante"
+   ],
+   "answer": 2,
+   "explain": "Si la lengua queda baja, el aire entre el dorso de la lengua y el paladar forma una banda oscura que tapa los ápices de los dientes superiores."
+  },
+  {
+   "id": "dental-004",
+   "topic": "dental",
+   "level": 1,
+   "q": "¿Qué técnica es la de elección para detectar caries entre los dientes posteriores?",
+   "options": [
+    "Oclusal topográfica con receptor grande",
+    "Panorámica con programa estándar",
+    "Telerradiografía de perfil con filtro",
+    "Bitewing o aleta de mordida"
+   ],
+   "answer": 3,
+   "explain": "El bitewing muestra las coronas superiores e inferiores con los contactos abiertos y la cresta ósea, con el rayo casi perpendicular a los dientes."
+  },
+  {
+   "id": "dental-005",
+   "topic": "dental",
+   "level": 1,
+   "q": "En la técnica de paralelismo, el receptor se coloca:",
+   "options": [
+    "Paralelo al eje largo del diente",
+    "Apoyado contra la corona del diente",
+    "Paralelo al plano oclusal del maxilar",
+    "Perpendicular al eje largo del diente"
+   ],
+   "answer": 0,
+   "explain": "El receptor va paralelo al eje del diente, alejado de la corona, y el rayo central incide perpendicular a los dos. Así la deformación es mínima."
+  },
+  {
+   "id": "dental-006",
+   "topic": "dental",
+   "level": 2,
+   "q": "En la técnica de bisectriz, el rayo central se dirige perpendicular a:",
+   "options": [
+    "El eje largo del diente estudiado",
+    "La bisectriz entre diente y receptor",
+    "El plano del receptor ubicado dentro de la boca",
+    "El plano oclusal del maxilar estudiado"
+   ],
+   "answer": 1,
+   "explain": "Dirigido a la bisectriz, la imagen tiene la misma longitud que el diente. Perpendicular al diente da elongación, y perpendicular al receptor da escorzo."
+  },
+  {
+   "id": "dental-007",
+   "topic": "dental",
+   "level": 2,
+   "q": "Una periapical muestra los dientes mucho más largos que lo normal. ¿Cuál es la causa?",
+   "options": [
+    "Angulación horizontal mal orientada",
+    "Tiempo de exposición demasiado largo",
+    "Angulación vertical insuficiente",
+    "Cono demasiado cerca de la piel"
+   ],
+   "answer": 2,
+   "explain": "La elongación se produce cuando el rayo llega demasiado horizontal. Se corrige aumentando la angulación vertical."
+  },
+  {
+   "id": "dental-008",
+   "topic": "dental",
+   "level": 2,
+   "q": "En un bitewing los contactos entre premolares se ven superpuestos. ¿Qué corregís?",
+   "options": [
+    "El tiempo de exposición del equipo",
+    "La angulación vertical del cono",
+    "La distancia entre el cono y la piel",
+    "La angulación horizontal"
+   ],
+   "answer": 3,
+   "explain": "La superposición de contactos es un error de angulación horizontal. El rayo tiene que pasar por los espacios interproximales, perpendicular a la arcada."
+  },
+  {
+   "id": "dental-009",
+   "topic": "dental",
+   "level": 2,
+   "q": "Una zona clara sin imagen, de borde curvo, en un costado de la periapical corresponde a:",
+   "options": [
+    "Corte de cono",
+    "Doble exposición del receptor",
+    "Escorzo por exceso de ángulo",
+    "Receptor colocado al revés"
+   ],
+   "answer": 0,
+   "explain": "El haz no cubrió todo el receptor. Se evita centrando el cono y alineándolo con el anillo guía del posicionador."
+  },
+  {
+   "id": "dental-010",
+   "topic": "dental",
+   "level": 2,
+   "q": "Panorámica con sonrisa exagerada en V e incisivos inferiores borrosos. ¿Qué pasó?",
+   "options": [
+    "El paciente quedó con el mentón alto",
+    "El paciente quedó con el mentón bajo",
+    "El paciente giró la cabeza a un lado",
+    "El paciente no apoyó la lengua arriba"
+   ],
+   "answer": 1,
+   "explain": "Con la cabeza inclinada hacia adelante la curva oclusal se exagera y los ápices inferiores salen de la capa focal. Se corrige el plano de Frankfurt."
+  },
+  {
+   "id": "dental-011",
+   "topic": "dental",
+   "level": 2,
+   "q": "Panorámica con plano oclusal invertido y paladar duro sobre los ápices superiores. ¿Qué error es?",
+   "options": [
+    "Paciente ubicado demasiado adelante",
+    "Columna cervical encorvada",
+    "Mentón demasiado alto",
+    "Cabeza inclinada hacia un costado"
+   ],
+   "answer": 2,
+   "explain": "Con la cabeza hacia atrás la sonrisa se aplana o se invierte, el paladar se proyecta sobre los ápices y los cóndilos se van hacia los bordes."
+  },
+  {
+   "id": "dental-012",
+   "topic": "dental",
+   "level": 2,
+   "q": "En la panorámica los dientes anteriores se ven angostos y borrosos. ¿Dónde estaba el paciente?",
+   "options": [
+    "Demasiado atrás de la capa focal del equipo",
+    "Rotado hacia el lado derecho",
+    "Con el mentón demasiado bajo",
+    "Por delante de la capa focal"
+   ],
+   "answer": 3,
+   "explain": "Por delante de la capa focal los dientes anteriores se angostan. Por detrás se ensanchan. En los dos casos salen borrosos."
+  },
+  {
+   "id": "dental-013",
+   "topic": "dental",
+   "level": 2,
+   "q": "Una sombra clara en forma de pirámide en el centro de la panorámica se debe a:",
+   "options": [
+    "La columna cervical encorvada",
+    "La lengua separada del paladar",
+    "Los labios abiertos sobre el bloque",
+    "El collar tiroideo mal colocado"
+   ],
+   "answer": 0,
+   "explain": "Si el cuello no está estirado, la columna cervical atenúa el haz y se proyecta sobre la zona anterior. Paso adelante y cuello estirado."
+  },
+  {
+   "id": "dental-014",
+   "topic": "dental",
+   "level": 2,
+   "q": "¿Cómo se ve la imagen fantasma de un aro izquierdo en la panorámica?",
+   "options": [
+    "Del mismo lado, nítida y más abajo",
+    "Del lado derecho, borrosa y alta",
+    "En el centro, nítida y duplicada",
+    "Del lado derecho, nítida y bastante más abajo"
+   ],
+   "answer": 1,
+   "explain": "La imagen fantasma aparece del lado opuesto, más arriba porque el haz sube, y borrosa y agrandada porque el objeto está fuera de la capa focal."
+  },
+  {
+   "id": "dental-015",
+   "topic": "dental",
+   "level": 1,
+   "q": "¿Por qué no se usa collar tiroideo en la panorámica?",
+   "options": [
+    "Porque la tiroides no recibe radiación dispersa",
+    "Porque el paciente no puede tragar con él",
+    "Porque se interpone en el haz y tapa la imagen",
+    "Porque aumenta la dosis en los cristalinos"
+   ],
+   "answer": 2,
+   "explain": "El haz entra desde atrás y desde abajo. El collar, o un delantal muy alto, deja una sombra clara sobre la parte baja de la imagen."
+  },
+  {
+   "id": "dental-016",
+   "topic": "dental",
+   "level": 1,
+   "q": "¿Cómo muerde el paciente el bloque de la panorámica?",
+   "options": [
+    "Con los molares, en su mordida habitual",
+    "Con los labios, sin tocar con los dientes",
+    "Con los incisivos superiores por delante del bloque",
+    "Con los incisivos en la ranura"
+   ],
+   "answer": 3,
+   "explain": "La ranura del bloque ubica los incisivos superiores e inferiores dentro de la capa focal, que es más angosta en la zona anterior."
+  },
+  {
+   "id": "dental-017",
+   "topic": "dental",
+   "level": 2,
+   "q": "¿Qué ventaja principal tiene el colimador rectangular en las intraorales?",
+   "options": [
+    "Reduce mucho la dosis al paciente",
+    "Elimina el uso del posicionador",
+    "Permite usar receptores más grandes",
+    "Acorta la distancia entre foco y piel"
+   ],
+   "answer": 0,
+   "explain": "Al ajustar el haz al tamaño del receptor se irradia menos tejido. La dosis baja a menos de la mitad respecto del colimador circular."
+  },
+  {
+   "id": "dental-018",
+   "topic": "dental",
+   "level": 1,
+   "q": "Un niño no logra sostener el receptor para una periapical. ¿Quién lo sostiene?",
+   "options": [
+    "La técnica, con guantes plomados",
+    "El acompañante, con delantal plomado",
+    "El odontólogo, desde fuera de la sala",
+    "Otro técnico, sin protección por ser breve"
+   ],
+   "answer": 1,
+   "explain": "El personal expuesto por su trabajo nunca sostiene el receptor ni al paciente. Lo hace un acompañante protegido, previa pregunta por embarazo."
+  },
+  {
+   "id": "dental-019",
+   "topic": "dental",
+   "level": 2,
+   "q": "En la telerradiografía de perfil, ¿cómo se comprueba que no hay rotación?",
+   "options": [
+    "El filtro de tejidos blandos queda centrado",
+    "El plano oclusal queda paralelo al piso",
+    "Las dos olivas se ven superpuestas",
+    "El apoyo nasal toca la punta de la nariz"
+   ],
+   "answer": 2,
+   "explain": "Las olivas están en los dos conductos auditivos. Si se proyectan una sobre otra, el plano sagital medio está paralelo al receptor."
+  },
+  {
+   "id": "dental-020",
+   "topic": "dental",
+   "level": 2,
+   "q": "¿Para qué sirve el filtro en cuña del cefalostato?",
+   "options": [
+    "Para reducir la dosis en la tiroides",
+    "Para corregir la magnificación de toda la imagen",
+    "Para fijar la cabeza a la altura del nasion",
+    "Para que se vea el perfil blando"
+   ],
+   "answer": 3,
+   "explain": "El filtro atenúa el haz en la zona anterior de la cara, más delgada, para que nariz, labios y mentón no queden sobreexpuestos."
+  },
+  {
+   "id": "dental-021",
+   "topic": "dental",
+   "level": 2,
+   "q": "Al elegir el campo de visión (FOV) en una CBCT, ¿cuál es el criterio?",
+   "options": [
+    "El más chico que incluya la zona pedida",
+    "El más grande, para no repetir nunca",
+    "Siempre el de las dos arcadas completas",
+    "El que el equipo trae cargado por defecto"
+   ],
+   "answer": 0,
+   "explain": "La dosis crece con el tamaño del campo, y todo lo que queda en el volumen debe ser informado. Se elige el campo mínimo que responde al pedido."
+  },
+  {
+   "id": "dental-022",
+   "topic": "dental",
+   "level": 3,
+   "q": "¿Qué significa que el vóxel de la CBCT es isotrópico?",
+   "options": [
+    "Que su valor de gris equivale a unidades Hounsfield",
+    "Que mide lo mismo en los tres ejes",
+    "Que se adquiere en un solo giro del equipo",
+    "Que no se ve afectado por los artefactos de metal"
+   ],
+   "answer": 1,
+   "explain": "Un vóxel cúbico da la misma resolución en cualquier plano de reconstrucción. Los grises de la CBCT no son unidades Hounsfield confiables."
+  },
+  {
+   "id": "dental-023",
+   "topic": "dental",
+   "level": 3,
+   "q": "Técnica de Clark: al mover el tubo hacia mesial, el diente retenido se mueve también hacia mesial. ¿Dónde está?",
+   "options": [
+    "Por vestibular de los dientes de referencia",
+    "En el mismo plano que los dientes vecinos",
+    "Por palatino o lingual",
+    "No se puede saber con dos tomas"
+   ],
+   "answer": 2,
+   "explain": "El objeto que se desplaza en el mismo sentido que el tubo está por palatino o lingual. El que se mueve en sentido contrario está por vestibular."
+  },
+  {
+   "id": "dental-024",
+   "topic": "dental",
+   "level": 2,
+   "q": "En la panorámica, ¿qué es la zona oscura redondeada cerca de los ápices de los premolares inferiores?",
+   "options": [
+    "El conducto incisivo del maxilar",
+    "La fosa de la glándula submandibular",
+    "El agujero mandibular de la rama",
+    "El agujero mentoniano"
+   ],
+   "answer": 3,
+   "explain": "El agujero mentoniano es un reparo normal por donde sale el nervio mentoniano. Conviene reconocerlo para no tomarlo por un artefacto o una lesión."
+  },
+  {
+   "id": "dental-025",
+   "topic": "dental",
+   "level": 3,
+   "q": "Para buscar un cálculo en el conducto submandibular, ¿qué técnica intraoral se usa?",
+   "options": [
+    "Oclusal inferior transversal",
+    "Periapical de molares con bisectriz",
+    "Bitewing de molares del mismo lado afectado",
+    "Oclusal superior topográfica lateral"
+   ],
+   "answer": 0,
+   "explain": "Con el rayo perpendicular al receptor desde abajo del mentón se ve el piso de la boca. Se usa menos exposición, porque el cálculo es poco denso."
+  },
+  {
+   "id": "quirofano-001",
+   "topic": "quirofano",
+   "level": 1,
+   "q": "En la proyección de frente con el arco en C, ¿dónde conviene ubicar el tubo?",
+   "options": [
+    "Debajo de la mesa, con el receptor arriba",
+    "Arriba de la mesa, con el receptor abajo",
+    "Del lado del cirujano, en horizontal",
+    "A la misma altura que la cabeza del paciente"
+   ],
+   "answer": 0,
+   "explain": "Con el tubo abajo, la radiación dispersa se dirige sobre todo hacia el piso y las piernas, lejos del cristalino y la tiroides del equipo."
+  },
+  {
+   "id": "quirofano-002",
+   "topic": "quirofano",
+   "level": 1,
+   "q": "¿Para qué sirve la retención de la última imagen (last image hold)?",
+   "options": [
+    "Para mirar la imagen sin seguir irradiando",
+    "Para aumentar el contraste de la imagen en vivo",
+    "Para grabar una secuencia de cine completa",
+    "Para restar la máscara en estudios vasculares"
+   ],
+   "answer": 0,
+   "explain": "Al soltar el pedal queda en pantalla el último cuadro. El cirujano decide sobre esa imagen y no hace falta más radioscopia."
+  },
+  {
+   "id": "quirofano-003",
+   "topic": "quirofano",
+   "level": 1,
+   "q": "Frente al modo continuo, la radioscopia pulsada permite sobre todo:",
+   "options": [
+    "Aumentar la resolución temporal de la imagen",
+    "Eliminar la necesidad de colimar el campo",
+    "Reducir la dosis al paciente y al personal",
+    "Evitar el uso de delantal plomado en la sala"
+   ],
+   "answer": 2,
+   "explain": "El equipo emite pulsos cortos en lugar de un haz permanente. Con menos pulsos por segundo, la dosis baja."
+  },
+  {
+   "id": "quirofano-004",
+   "topic": "quirofano",
+   "level": 2,
+   "q": "Con el arco en horizontal para un perfil, ¿de qué lado hay más radiación dispersa?",
+   "options": [
+    "Del lado del receptor de imagen",
+    "Es igual a ambos lados del paciente",
+    "Del lado del tubo de rayos X",
+    "Solo hacia los pies de la mesa quirúrgica"
+   ],
+   "answer": 2,
+   "explain": "La cara del paciente por donde entra el haz es la que más dispersa. Por eso el personal se ubica del lado del receptor o lejos."
+  },
+  {
+   "id": "quirofano-005",
+   "topic": "quirofano",
+   "level": 1,
+   "q": "¿Qué distancia mínima se busca respecto del paciente durante un disparo, cuando no hace falta estar al lado?",
+   "options": [
+    "Alrededor de 50 centímetros",
+    "Alrededor de 1 metro justo",
+    "Alrededor de 10 metros o más",
+    "Alrededor de 2 metros"
+   ],
+   "answer": 3,
+   "explain": "La dosis dispersa cae con el cuadrado de la distancia. A 2 metros ya es muy baja."
+  },
+  {
+   "id": "quirofano-006",
+   "topic": "quirofano",
+   "level": 2,
+   "q": "¿Por qué conviene acercar el receptor al paciente y alejar el tubo?",
+   "options": [
+    "Aumenta el contraste porque sube el kV solo",
+    "Baja la dosis en piel y la magnificación",
+    "Evita por completo la radiación dispersa",
+    "Permite trabajar sin funda estéril en el arco"
+   ],
+   "answer": 1,
+   "explain": "Con el tubo lejos de la piel y el receptor cerca, la dosis de entrada disminuye, el campo es más amplio y la imagen se magnifica menos."
+  },
+  {
+   "id": "quirofano-007",
+   "topic": "quirofano",
+   "level": 2,
+   "q": "El movimiento orbital del arco en C es:",
+   "options": [
+    "El desplazamiento del carro paralelo a la mesa quirúrgica",
+    "El giro de la imagen en el monitor de referencia",
+    "La subida y bajada motorizada de toda la columna",
+    "El deslizamiento del arco sobre su propia curva"
+   ],
+   "answer": 3,
+   "explain": "El movimiento orbital hace correr la C sobre su curva y permite pasar de frente a perfil sin mover el carro."
+  },
+  {
+   "id": "quirofano-008",
+   "topic": "quirofano",
+   "level": 2,
+   "q": "El movimiento de wig-wag o abanico consiste en:",
+   "options": [
+    "Pivotear el arco de lado a lado sobre el eje vertical",
+    "Inclinar el haz hacia la cabeza o hacia los pies del paciente",
+    "Subir y bajar la C con el motor de la columna",
+    "Invertir la imagen de izquierda a derecha en pantalla"
+   ],
+   "answer": 0,
+   "explain": "El abanico permite recorrer un hueso largo o corregir pocos grados sin mover las ruedas."
+  },
+  {
+   "id": "quirofano-009",
+   "topic": "quirofano",
+   "level": 2,
+   "q": "En el bloqueo distal de un clavo endomedular a mano alzada, el orificio debe verse:",
+   "options": [
+    "Como un círculo perfecto",
+    "Como un óvalo de eje vertical",
+    "Como una línea fina y densa",
+    "Como dos semicírculos separados"
+   ],
+   "answer": 0,
+   "explain": "El círculo perfecto indica que el haz es perpendicular al clavo y está alineado con el orificio. Se mueve el arco, no la pierna."
+  },
+  {
+   "id": "quirofano-010",
+   "topic": "quirofano",
+   "level": 3,
+   "q": "En la osteosíntesis de cadera sobre mesa de tracción, la vista axial se obtiene con el haz:",
+   "options": [
+    "Vertical y centrado en la sínfisis del pubis",
+    "Horizontal y perpendicular al cuello femoral",
+    "Horizontal y paralelo al eje del cuello femoral",
+    "Inclinado 45 grados hacia la cabeza desde arriba"
+   ],
+   "answer": 1,
+   "explain": "El arco pasa a horizontal y se angula respecto del fémur hasta quedar perpendicular al cuello. Si no, el cuello se ve acortado."
+  },
+  {
+   "id": "quirofano-011",
+   "topic": "quirofano",
+   "level": 2,
+   "q": "En columna, un frente verdadero de una vértebra muestra:",
+   "options": [
+    "Los dos pedículos superpuestos en una sola imagen",
+    "El platillo superior como dos líneas separadas",
+    "La espinosa centrada entre los dos pedículos",
+    "La espinosa pegada al pedículo del lado del tubo"
+   ],
+   "answer": 2,
+   "explain": "La apófisis espinosa equidistante de los pedículos y el platillo superior como una sola línea indican que no hay rotación ni inclinación."
+  },
+  {
+   "id": "quirofano-012",
+   "topic": "quirofano",
+   "level": 3,
+   "q": "Para marcar el nivel en una cirugía de columna lumbar, lo más importante es que la imagen incluya:",
+   "options": [
+    "Solo la vértebra que el cirujano piensa operar",
+    "Una referencia para contar, como el sacro",
+    "Las dos crestas ilíacas y las cabezas femorales",
+    "La aguja de marcación en proyección magnificada"
+   ],
+   "answer": 1,
+   "explain": "El nivel se cuenta desde una referencia anatómica clara. Sin ella en la imagen, el riesgo de operar un nivel equivocado aumenta."
+  },
+  {
+   "id": "quirofano-013",
+   "topic": "quirofano",
+   "level": 2,
+   "q": "En la colangiografía intraoperatoria, una burbuja de aire en el catéter puede confundirse con:",
+   "options": [
+    "Un clip metálico de la arteria",
+    "Un cálculo en la vía biliar",
+    "Una fuga de contraste al abdomen",
+    "Un trocar de laparoscopía"
+   ],
+   "answer": 1,
+   "explain": "El aire da un defecto de relleno redondo igual al de un cálculo. Por eso se purga el catéter y se repite ante la duda."
+  },
+  {
+   "id": "quirofano-014",
+   "topic": "quirofano",
+   "level": 3,
+   "q": "Para que el colédoco no se superponga a la columna en la colangiografía intraoperatoria, se suele:",
+   "options": [
+    "Colocar la mesa en posición de Fowler bien alta",
+    "Inclinar la mesa hacia la izquierda del paciente",
+    "Pasar el arco a un perfil estricto de abdomen",
+    "Inclinar la mesa hacia la derecha del paciente"
+   ],
+   "answer": 3,
+   "explain": "Con una inclinación de unos 15 a 20 grados hacia la derecha, o con angulación del arco, la vía biliar se proyecta fuera de la columna."
+  },
+  {
+   "id": "quirofano-015",
+   "topic": "quirofano",
+   "level": 2,
+   "q": "Al controlar un catéter doble J, la imagen final debe mostrar:",
+   "options": [
+    "Un rulo en el riñón y otro en la vejiga",
+    "Solo el extremo proximal dentro del riñón",
+    "El catéter recto, sin curvas en los extremos",
+    "La guía metálica todavía dentro del uréter"
+   ],
+   "answer": 0,
+   "explain": "Los dos extremos enrollados, uno en el riñón y otro en la vejiga, confirman que el catéter está bien ubicado."
+  },
+  {
+   "id": "quirofano-016",
+   "topic": "quirofano",
+   "level": 2,
+   "q": "¿Por qué se hace una imagen previa sin contraste antes de una pielografía retrógrada?",
+   "options": [
+    "Porque el contraste daña el detector si no se calibra",
+    "Porque el contraste puede tapar los cálculos",
+    "Porque así se evita registrar la dosis final",
+    "Porque la guía no se ve si antes no hay imagen"
+   ],
+   "answer": 1,
+   "explain": "Un cálculo radiopaco se ve bien sin contraste y puede quedar oculto cuando la vía se llena."
+  },
+  {
+   "id": "quirofano-017",
+   "topic": "quirofano",
+   "level": 2,
+   "q": "Para la colocación de un marcapasos en la región pectoral izquierda, el arco suele entrar:",
+   "options": [
+    "Por el lado izquierdo, junto al operador",
+    "Por el lado derecho del paciente",
+    "Desde los pies, entre las piernas",
+    "Desde la cabecera, sobre la cara"
+   ],
+   "answer": 1,
+   "explain": "El arco entra por el lado contrario al implante para no molestar al operador ni comprometer el campo estéril."
+  },
+  {
+   "id": "quirofano-018",
+   "topic": "quirofano",
+   "level": 1,
+   "q": "Si creés que rozaste el campo estéril con el arco, lo correcto es:",
+   "options": [
+    "Seguir si nadie del equipo lo notó",
+    "Limpiar la zona con alcohol y continuar",
+    "Esperar al final de la cirugía para decirlo",
+    "Avisar enseguida en voz alta al equipo"
+   ],
+   "answer": 3,
+   "explain": "La contaminación se informa de inmediato para que se cambie lo necesario. Ocultarla pone en riesgo al paciente."
+  },
+  {
+   "id": "quirofano-019",
+   "topic": "quirofano",
+   "level": 1,
+   "q": "¿Qué distancia mínima se respeta respecto de una superficie estéril?",
+   "options": [
+    "Unos 5 centímetros",
+    "Unos 2 metros siempre",
+    "No hay distancia mínima",
+    "Unos 30 centímetros"
+   ],
+   "answer": 3,
+   "explain": "Mantener al menos 30 cm evita contactos accidentales. Tampoco se pasa entre dos superficies estériles."
+  },
+  {
+   "id": "quirofano-020",
+   "topic": "quirofano",
+   "level": 2,
+   "q": "¿Dónde se usa habitualmente el dosímetro personal de cuerpo entero?",
+   "options": [
+    "Debajo del delantal, a la altura del tórax",
+    "Sobre el delantal, a la altura de la cintura",
+    "En el bolsillo del ambo, del lado de afuera",
+    "Colgado del equipo, cerca del tubo de rayos"
+   ],
+   "answer": 0,
+   "explain": "Debajo del delantal mide la dosis que recibe realmente el cuerpo. Algunos servicios agregan otro sobre el delantal, en el cuello."
+  },
+  {
+   "id": "quirofano-021",
+   "topic": "quirofano",
+   "level": 3,
+   "q": "Con intensificador de imagen, usar la magnificación electrónica produce:",
+   "options": [
+    "Una reducción de la dosis en la piel del paciente",
+    "Un aumento de la dosis en la piel del paciente",
+    "Un campo de visión más amplio que el normal",
+    "La desaparición de la distorsión en los bordes"
+   ],
+   "answer": 1,
+   "explain": "Al magnificar, el equipo sube la tasa de dosis para mantener el brillo. Conviene colimar antes que magnificar."
+  },
+  {
+   "id": "quirofano-022",
+   "topic": "quirofano",
+   "level": 2,
+   "q": "Una ventaja del detector plano frente al intensificador de imagen es:",
+   "options": [
+    "Que no necesita colimación del haz",
+    "Que no emite radiación dispersa",
+    "La ausencia de distorsión geométrica",
+    "Que funciona sin generador de rayos X"
+   ],
+   "answer": 2,
+   "explain": "El detector plano da una imagen sin distorsión en cojín ni viñeteo y con mejor rango dinámico."
+  },
+  {
+   "id": "quirofano-023",
+   "topic": "quirofano",
+   "level": 1,
+   "q": "En un tórax en cama, ¿por qué se intenta sentar al paciente lo más posible?",
+   "options": [
+    "Para poder usar siempre el control automático de exposición",
+    "Para ver mejor niveles líquidos y bajar el diafragma",
+    "Para reducir a la mitad la distancia entre foco y receptor",
+    "Para evitar tener que colocar el marcador de posición"
+   ],
+   "answer": 1,
+   "explain": "Erguido, el diafragma desciende, los pulmones se expanden y el líquido y el aire se ubican donde se los puede reconocer."
+  },
+  {
+   "id": "quirofano-024",
+   "topic": "quirofano",
+   "level": 2,
+   "q": "En un tórax en cama aparecen las clavículas muy por encima de los vértices y las bases tapadas. La causa es:",
+   "options": [
+    "La grilla estaba colocada del lado equivocado",
+    "El paciente estaba en inspiración profunda",
+    "La distancia entre foco y receptor era muy larga",
+    "El rayo no estaba perpendicular al receptor"
+   ],
+   "answer": 3,
+   "explain": "Es una imagen lordótica: el haz entró angulado hacia la cabeza respecto del receptor. Se corrige con el rayo perpendicular al receptor."
+  },
+  {
+   "id": "quirofano-025",
+   "topic": "quirofano",
+   "level": 2,
+   "q": "En un paciente con asistencia respiratoria mecánica, el tórax se dispara:",
+   "options": [
+    "En cualquier momento, porque no respira solo",
+    "Al final de la espiración del respirador",
+    "Al final de la inspiración del respirador",
+    "Después de desconectar el respirador un minuto"
+   ],
+   "answer": 2,
+   "explain": "Se observa el tórax o el respirador y se dispara en el pico de la inspiración. Nunca se desconecta al paciente por cuenta propia."
+  },
+  {
+   "id": "quirofano-026",
+   "topic": "quirofano",
+   "level": 3,
+   "q": "En el adulto, la punta de un tubo endotraqueal bien ubicado se proyecta:",
+   "options": [
+    "Unos centímetros por encima de la carina",
+    "Dentro del bronquio principal derecho",
+    "A la altura de las cuerdas vocales",
+    "Por debajo de la carina, en la línea media"
+   ],
+   "answer": 0,
+   "explain": "La punta queda en la tráquea, unos 3 a 5 cm por encima de la carina. Si la ves en un bronquio, avisás al médico."
+  },
+  {
+   "id": "quirofano-027",
+   "topic": "quirofano",
+   "level": 2,
+   "q": "Para buscar aire libre en el abdomen de un paciente que no puede pararse, se usa:",
+   "options": [
+    "Decúbito lateral derecho con rayo vertical",
+    "Decúbito ventral con rayo vertical y grilla",
+    "Lateral izquierdo con rayo horizontal",
+    "Decúbito dorsal con rayo inclinado a los pies"
+   ],
+   "answer": 2,
+   "explain": "Con el lado izquierdo abajo, el aire sube y se ve entre el hígado y la pared, lejos de la cámara gástrica. El rayo tiene que ser horizontal."
+  },
+  {
+   "id": "quirofano-028",
+   "topic": "quirofano",
+   "level": 2,
+   "q": "Antes de disparar el decúbito lateral con rayo horizontal, conviene esperar con el paciente de costado:",
+   "options": [
+    "Apenas unos segundos",
+    "Al menos una hora",
+    "Entre 5 y 10 minutos",
+    "No hace falta esperar"
+   ],
+   "answer": 2,
+   "explain": "El aire necesita unos minutos para subir a la parte más alta. Si se dispara enseguida, puede no verse."
+  },
+  {
+   "id": "quirofano-029",
+   "topic": "quirofano",
+   "level": 2,
+   "q": "Para entrar a la habitación de un paciente con aislamiento aéreo por tuberculosis, usás:",
+   "options": [
+    "Barbijo de alta eficiencia tipo N95",
+    "Barbijo quirúrgico común sobre la boca",
+    "Solo guantes y camisolín descartable",
+    "Protección ocular sin ningún barbijo"
+   ],
+   "answer": 0,
+   "explain": "En el aislamiento aéreo las partículas quedan suspendidas. Hace falta un respirador de alta eficiencia bien ajustado, colocado antes de entrar."
+  },
+  {
+   "id": "quirofano-030",
+   "topic": "quirofano",
+   "level": 3,
+   "q": "En una imagen de portátil con grilla, una mitad se ve mucho más clara que la otra. Lo más probable es:",
+   "options": [
+    "Paciente en espiración durante todo el disparo",
+    "Receptor colocado demasiado cerca del paciente",
+    "Tiempo de exposición demasiado corto para el mAs",
+    "Grilla descentrada o inclinada respecto del haz"
+   ],
+   "answer": 3,
+   "explain": "Es el corte de grilla. Se corrige con el rayo perpendicular al centro de la grilla, el receptor plano y la distancia indicada."
+  },
+  {
+   "id": "pediatria-001",
+   "topic": "pediatria",
+   "level": 1,
+   "q": "¿Por qué el niño es más sensible a la radiación que el adulto?",
+   "options": [
+    "Sus tejidos crecen y tiene más años por delante",
+    "Porque sus huesos son más densos que los del adulto",
+    "Porque su piel no atenúa nada los rayos X",
+    "Porque siempre recibe una técnica más alta"
+   ],
+   "answer": 0,
+   "explain": "Las células en división son más radiosensibles y hay más tiempo de vida para que aparezca un efecto tardío."
+  },
+  {
+   "id": "pediatria-002",
+   "topic": "pediatria",
+   "level": 1,
+   "q": "ALARA significa mantener la dosis:",
+   "options": [
+    "Tan baja como sea razonablemente posible",
+    "Siempre por debajo de la mitad del límite legal",
+    "Igual a la que se usa en un adulto delgado",
+    "En cero, evitando cualquier estudio con rayos"
+   ],
+   "answer": 0,
+   "explain": "Se busca la menor dosis que permita obtener la imagen que el médico necesita."
+  },
+  {
+   "id": "pediatria-003",
+   "topic": "pediatria",
+   "level": 1,
+   "q": "La medida de protección más eficaz en radiología pediátrica es:",
+   "options": [
+    "Recortar la imagen en la pantalla al terminar",
+    "Usar siempre grilla para mejorar el contraste",
+    "Colimar con la luz al área de interés",
+    "Acercar el tubo al niño para acortar el tiempo"
+   ],
+   "answer": 2,
+   "explain": "En un cuerpo pequeño, la colimación define cuántos órganos se irradian. El recorte digital no reduce la dosis."
+  },
+  {
+   "id": "pediatria-004",
+   "topic": "pediatria",
+   "level": 2,
+   "q": "En niños, por debajo de unos 10 a 12 cm de espesor conviene trabajar:",
+   "options": [
+    "Con grilla de relación alta",
+    "Con el doble de distancia",
+    "Sin grilla antidifusora",
+    "Con control automático"
+   ],
+   "answer": 2,
+   "explain": "Con poco espesor hay poca radiación dispersa. La grilla obligaría a subir la dosis sin mejorar la imagen."
+  },
+  {
+   "id": "pediatria-005",
+   "topic": "pediatria",
+   "level": 2,
+   "q": "¿Por qué se busca el tiempo de exposición más corto posible en pediatría?",
+   "options": [
+    "Para poder bajar el kV a la mitad del habitual",
+    "Para que el detector no se sature de señal",
+    "Para que el foco grueso no se recaliente",
+    "Para evitar la borrosidad por movimiento"
+   ],
+   "answer": 3,
+   "explain": "Los niños respiran rápido y se mueven. Un tiempo mínimo congela el movimiento y evita repetir."
+  },
+  {
+   "id": "pediatria-006",
+   "topic": "pediatria",
+   "level": 2,
+   "q": "Sobre la protección gonadal de rutina en pediatría, hoy lo correcto es decir que:",
+   "options": [
+    "Es obligatoria en todas las placas sin excepción",
+    "La práctica cambió y depende del servicio",
+    "Está prohibida en todos los hospitales del país",
+    "Reemplaza a la colimación en lactantes pequeños"
+   ],
+   "answer": 1,
+   "explain": "Varias sociedades científicas recomiendan dejar de usarla de rutina, pero no todos los servicios cambiaron. Se sigue el protocolo local."
+  },
+  {
+   "id": "pediatria-007",
+   "topic": "pediatria",
+   "level": 2,
+   "q": "¿Quién es la persona preferida para sostener a un niño durante la exposición, si hace falta?",
+   "options": [
+    "La técnica de radiología, porque sabe posicionar",
+    "Una hermana mayor de 12 años, sin protección",
+    "La madre embarazada, si usa doble delantal",
+    "Un familiar adulto no embarazado, con delantal"
+   ],
+   "answer": 3,
+   "explain": "El personal de radiología no debe sostener de rutina porque su exposición se acumula. Nunca sostiene una embarazada ni un menor."
+  },
+  {
+   "id": "pediatria-008",
+   "topic": "pediatria",
+   "level": 1,
+   "q": "El dispositivo Pigg-O-Stat se usa para:",
+   "options": [
+    "Tórax erguido en lactantes y niños pequeños",
+    "Perfil de cráneo en adolescentes con trauma",
+    "Medir el espesor del abdomen antes de la placa",
+    "Proteger las gónadas en placas de pelvis"
+   ],
+   "answer": 0,
+   "explain": "Mantiene al niño sentado, con los brazos arriba y el tronco sostenido por dos valvas plásticas."
+  },
+  {
+   "id": "pediatria-009",
+   "topic": "pediatria",
+   "level": 2,
+   "q": "En un lactante que no colabora, la placa de tórax se dispara:",
+   "options": [
+    "Al final de la inspiración",
+    "Al final de la espiración",
+    "En cualquier momento del llanto",
+    "En la mitad del grito"
+   ],
+   "answer": 0,
+   "explain": "Se observa el movimiento del tórax o del abdomen. Si llora, al final del llanto hay una inspiración profunda."
+  },
+  {
+   "id": "pediatria-010",
+   "topic": "pediatria",
+   "level": 2,
+   "q": "Una inspiración adecuada en el tórax de un niño muestra sobre el diafragma al menos:",
+   "options": [
+    "4 arcos costales posteriores",
+    "8 arcos costales posteriores",
+    "12 arcos costales posteriores",
+    "10 arcos costales anteriores"
+   ],
+   "answer": 1,
+   "explain": "Unos 8 a 9 arcos posteriores, o 5 a 6 anteriores, indican buena inspiración."
+  },
+  {
+   "id": "pediatria-011",
+   "topic": "pediatria",
+   "level": 2,
+   "q": "En un lactante, una imagen en vela de barco junto al mediastino superior corresponde habitualmente a:",
+   "options": [
+    "Un artefacto del dispositivo de sujeción",
+    "Un pliegue de la sábana bajo la espalda",
+    "El timo, que es normal a esa edad",
+    "Un error de centrado del rayo central"
+   ],
+   "answer": 2,
+   "explain": "El timo es grande en lactantes y puede verse hasta los 2 o 3 años. La espiración y la rotación lo exageran."
+  },
+  {
+   "id": "pediatria-012",
+   "topic": "pediatria",
+   "level": 3,
+   "q": "Un tórax pediátrico tomado en espiración puede simular:",
+   "options": [
+    "Pulmones muy inflados y oscuros en exceso",
+    "Corazón grande y pulmones densos",
+    "Neumotórax en los dos vértices",
+    "Fracturas de los arcos costales"
+   ],
+   "answer": 1,
+   "explain": "En espiración el corazón parece agrandado, el mediastino ancho y los campos pulmonares más densos."
+  },
+  {
+   "id": "pediatria-013",
+   "topic": "pediatria",
+   "level": 2,
+   "q": "Para el perfil de cavum, el niño debe estar:",
+   "options": [
+    "Con la boca bien abierta y diciendo la letra a",
+    "Con la boca cerrada, respirando por nariz",
+    "Tragando saliva en el momento del disparo",
+    "Con el mentón apoyado contra el pecho"
+   ],
+   "answer": 1,
+   "explain": "Con la boca abierta, el llanto o la deglución, el paladar blando se eleva y el cavum parece ocupado."
+  },
+  {
+   "id": "pediatria-014",
+   "topic": "pediatria",
+   "level": 3,
+   "q": "Un niño con estridor, babeo y que se niega a acostarse llega para un perfil de cuello. ¿Qué hacés?",
+   "options": [
+    "Lo acostás con ayuda de dos adultos",
+    "Lo envolvés tipo momia en la mesa",
+    "Le pedís que abra la boca y trague",
+    "Lo dejás sentado y avisás"
+   ],
+   "answer": 3,
+   "explain": "Puede tener una obstrucción grave de la vía aérea. No se lo acuesta ni se lo altera, y el médico decide y está presente."
+  },
+  {
+   "id": "pediatria-015",
+   "topic": "pediatria",
+   "level": 3,
+   "q": "En un niño pequeño con sospecha de cuerpo extraño bronquial que no colabora, la espiración se reemplaza por:",
+   "options": [
+    "Tórax en decúbito lateral de cada lado",
+    "Tórax en posición lordótica con rayo angulado",
+    "Tórax de perfil con los brazos hacia abajo",
+    "Tórax oblicuo anterior derecho e izquierdo"
+   ],
+   "answer": 0,
+   "explain": "El pulmón que queda abajo debería perder volumen. Si sigue inflado, sugiere aire atrapado de ese lado."
+  },
+  {
+   "id": "pediatria-016",
+   "topic": "pediatria",
+   "level": 2,
+   "q": "Ante la ingesta de una moneda sin localizar, las placas deben cubrir:",
+   "options": [
+    "Solo el tórax de frente y perfil",
+    "Desde la nasofaringe hasta el ano",
+    "Solo el abdomen en decúbito dorsal",
+    "Desde el diafragma hasta el pubis"
+   ],
+   "answer": 1,
+   "explain": "El objeto puede estar en la faringe, el esófago o ya en el intestino. No deben quedar zonas sin cubrir."
+  },
+  {
+   "id": "pediatria-017",
+   "topic": "pediatria",
+   "level": 3,
+   "q": "En una placa por cuerpo extraño ingerido ves un objeto redondo con doble borde. ¿Qué corresponde?",
+   "options": [
+    "Anotarlo en la planilla y entregar la placa en el turno habitual",
+    "Avisar de inmediato al médico: puede ser una pila botón",
+    "Repetir la placa con grilla para confirmar que es una moneda",
+    "Decirle a la familia que es una moneda y que la va a eliminar"
+   ],
+   "answer": 1,
+   "explain": "El doble borde sugiere una pila botón, que puede lesionar el esófago en poco tiempo. Es una urgencia y se avisa enseguida."
+  },
+  {
+   "id": "pediatria-018",
+   "topic": "pediatria",
+   "level": 2,
+   "q": "La edad ósea se estudia por convención con una placa de:",
+   "options": [
+    "Mano y muñeca derechas, las dos de frente",
+    "Las dos manos juntas, en oblicua",
+    "Codo izquierdo de frente y de perfil",
+    "Mano y muñeca izquierdas, de frente"
+   ],
+   "answer": 3,
+   "explain": "Los atlas de referencia, como el de Greulich y Pyle, se hicieron con la mano izquierda."
+  },
+  {
+   "id": "pediatria-019",
+   "topic": "pediatria",
+   "level": 2,
+   "q": "En el espinograma de control por escoliosis, el frente se prefiere en posteroanterior porque:",
+   "options": [
+    "Magnifica menos los cuerpos vertebrales",
+    "Permite hacerlo sin quitar el calzado",
+    "Evita tener que incluir las crestas ilíacas",
+    "Reduce la dosis en mamas y tiroides"
+   ],
+   "answer": 3,
+   "explain": "Son pacientes jóvenes, en su mayoría mujeres, con controles repetidos. En posteroanterior las mamas quedan del lado de salida del haz."
+  },
+  {
+   "id": "pediatria-020",
+   "topic": "pediatria",
+   "level": 3,
+   "q": "El signo de Risser se valora en el espinograma sobre:",
+   "options": [
+    "Las crestas ilíacas",
+    "Los cuerpos vertebrales",
+    "Las cabezas femorales",
+    "Las clavículas"
+   ],
+   "answer": 0,
+   "explain": "Mide la osificación de la apófisis de la cresta ilíaca e indica la madurez del esqueleto. Por eso las crestas deben entrar completas."
+  },
+  {
+   "id": "pediatria-021",
+   "topic": "pediatria",
+   "level": 2,
+   "q": "En la regla CRITOE del codo, el primer núcleo de osificación en aparecer es:",
+   "options": [
+    "El olécranon, cerca del año",
+    "El capitellum, cerca del año",
+    "La tróclea, hacia los 3 años",
+    "La cabeza del radio, al nacer"
+   ],
+   "answer": 1,
+   "explain": "El orden es capitellum, cabeza del radio, epicóndilo interno, tróclea, olécranon y epicóndilo externo."
+  },
+  {
+   "id": "pediatria-022",
+   "topic": "pediatria",
+   "level": 3,
+   "q": "Según CRITOE, el último núcleo del codo en aparecer, hacia los 11 o 12 años, es:",
+   "options": [
+    "El epicóndilo interno o medial",
+    "La cabeza del radio proximal",
+    "El epicóndilo externo",
+    "El capitellum o cóndilo"
+   ],
+   "answer": 2,
+   "explain": "La E final corresponde al epicóndilo externo. En las niñas todos los núcleos aparecen algo antes."
+  },
+  {
+   "id": "pediatria-023",
+   "topic": "pediatria",
+   "level": 2,
+   "q": "Las radiografías comparativas del lado sano en un trauma de miembro:",
+   "options": [
+    "Se hacen siempre en menores de 10 años de edad",
+    "Se hacen solo si el médico las pide",
+    "Están prohibidas por la normativa vigente",
+    "Reemplazan al perfil del lado lesionado"
+   ],
+   "answer": 1,
+   "explain": "No son de rutina porque duplican la dosis. Sirven para resolver una duda concreta sobre una fisis o un núcleo."
+  },
+  {
+   "id": "pediatria-024",
+   "topic": "pediatria",
+   "level": 2,
+   "q": "En un niño con dolor de codo que no puede extenderlo, para el frente se debe:",
+   "options": [
+    "Extender el codo con firmeza entre dos adultos",
+    "Suspender el frente y entregar solo el perfil",
+    "Hacer el frente del codo sano en su lugar",
+    "Hacer dos frentes parciales en flexión"
+   ],
+   "answer": 3,
+   "explain": "No se fuerza la extensión. Se hace una placa con el húmero apoyado y otra con el antebrazo apoyado."
+  },
+  {
+   "id": "pediatria-025",
+   "topic": "pediatria",
+   "level": 3,
+   "q": "En las caderas del lactante, la proyección de Von Rosen se hace con las piernas en:",
+   "options": [
+    "Flexión con las plantas juntas",
+    "Aducción y rotación externa",
+    "Abducción y rotación interna",
+    "Extensión con pies paralelos"
+   ],
+   "answer": 2,
+   "explain": "Con abducción y rotación interna, el eje del fémur debería apuntar al acetábulo si la cadera está en su lugar."
+  },
+  {
+   "id": "pediatria-026",
+   "topic": "pediatria",
+   "level": 3,
+   "q": "En la pelvis del lactante para displasia, el criterio de calidad más importante es:",
+   "options": [
+    "La simetría, sin rotación ni inclinación",
+    "La visualización de las crestas ilíacas enteras",
+    "La inclusión de las rodillas en la placa",
+    "El uso de grilla para ver mejor el cartílago"
+   ],
+   "answer": 0,
+   "explain": "El médico traza líneas como las de Hilgenreiner y Perkins. Si la pelvis está rotada o inclinada, las mediciones no son válidas."
+  },
+  {
+   "id": "pediatria-027",
+   "topic": "pediatria",
+   "level": 3,
+   "q": "La serie ósea por sospecha de maltrato se realiza:",
+   "options": [
+    "Con una sola placa de todo el cuerpo del niño",
+    "Solo de la zona donde el niño dice tener dolor",
+    "Con placas separadas de cada región",
+    "Solo de cráneo y tórax para reducir la dosis"
+   ],
+   "answer": 2,
+   "explain": "Cada segmento se estudia por separado con alto detalle. Una placa única de cuerpo entero no tiene calidad suficiente."
+  },
+  {
+   "id": "pediatria-028",
+   "topic": "pediatria",
+   "level": 2,
+   "q": "Durante una serie ósea ves moretones en la espalda del niño. ¿Qué hacés?",
+   "options": [
+    "Le preguntás al adulto quién le pegó al niño",
+    "Lo comentás con tus compañeros en el pasillo",
+    "Lo informás en privado al médico",
+    "No hacés nada porque no es tu función"
+   ],
+   "answer": 2,
+   "explain": "La técnica no investiga ni confronta, pero comunica lo que observa de forma objetiva a quien corresponde."
+  },
+  {
+   "id": "pediatria-029",
+   "topic": "pediatria",
+   "level": 2,
+   "q": "El catéter arterial umbilical se reconoce en la placa porque:",
+   "options": [
+    "Baja a la pelvis y sube por la aorta",
+    "Sube directo hacia el hígado desde el ombligo",
+    "Termina siempre dentro de la aurícula derecha",
+    "Cruza a la derecha de la columna vertebral"
+   ],
+   "answer": 0,
+   "explain": "El arterial hace una curva hacia la pelvis antes de subir a la izquierda de la columna. El venoso sube derecho hacia el hígado."
+  },
+  {
+   "id": "pediatria-030",
+   "topic": "pediatria",
+   "level": 2,
+   "q": "En neonatología, para no enfriar al recién nacido durante la placa conviene:",
+   "options": [
+    "Levantar toda la cúpula de la incubadora",
+    "Apagar la incubadora durante el disparo",
+    "Sacar al bebé y llevarlo a la mesa de rayos",
+    "Abrir solo las puertas laterales"
+   ],
+   "answer": 3,
+   "explain": "El recién nacido pierde calor muy rápido. Se prepara todo antes y se usa un receptor tibio y cubierto."
   }
  ]
 }

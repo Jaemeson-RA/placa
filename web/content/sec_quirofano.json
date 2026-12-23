@@ -1,0 +1,1577 @@
+{
+ "id": "quirofano",
+ "title": "Quirófano y equipo portátil",
+ "lead": "Arco en C, asepsia, radioprotección y placas en cama: lo que tenés que saber para trabajar fuera de la sala de rayos.",
+ "tabs": [
+  {
+   "id": "bases",
+   "name": "Bases",
+   "type": "cards",
+   "items": [
+    {
+     "title": "Qué es el arco en C",
+     "body": [
+      "Es un equipo de radioscopia móvil. El tubo y el receptor de imagen están enfrentados en los extremos de un brazo con forma de C, de modo que el haz siempre queda centrado en el receptor aunque gires el arco.",
+      "Sirve para ver en tiempo real durante una cirugía o un procedimiento: reducción de fracturas, posición de implantes, catéteres, contraste en vías biliares o urinarias."
+     ],
+     "bullets": [
+      "Tubo de rayos X con colimador (diafragma tipo iris y láminas semitransparentes).",
+      "Receptor: intensificador de imagen o detector plano.",
+      "Brazo en C con frenos independientes para cada movimiento.",
+      "Carro del arco con generador, consola de control y ruedas con dirección.",
+      "Carro de monitores: imagen en vivo a un lado, imagen de referencia al otro, memoria y salida a PACS o impresora.",
+      "Pedal y disparador manual. El pedal lo puede usar el cirujano o vos, según la costumbre del servicio."
+     ]
+    },
+    {
+     "title": "Intensificador o detector plano",
+     "body": [
+      "El intensificador de imagen es un tubo de vacío que convierte los rayos X en luz y la amplifica. Da una imagen redonda, ocupa mucho lugar y deforma un poco los bordes de la imagen.",
+      "El detector plano es digital directo. Da una imagen cuadrada o rectangular, sin distorsión geométrica, con mejor rango dinámico y en general con menos dosis para la misma calidad."
+     ],
+     "bullets": [
+      "Intensificador: tamaños habituales de 23 cm (9 pulgadas) y 31 cm (12 pulgadas). Campo grande para columna, pelvis y abdomen.",
+      "Intensificador: puede mostrar distorsión en cojín o en S y viñeteo (bordes más oscuros). Las líneas rectas cerca del borde pueden verse curvas.",
+      "Detector plano: más delgado, deja más espacio libre entre tubo y receptor, lo que ayuda con pacientes grandes y mesas de tracción.",
+      "En los dos casos el receptor es frágil y caro: nunca lo uses como apoyo ni lo golpees contra la mesa."
+     ]
+    },
+    {
+     "title": "Modos de radioscopia",
+     "body": [
+      "Elegí siempre el modo que da la imagen suficiente con la menor dosis. La mayoría de los controles de posición se resuelve con un disparo corto en modo pulsado o de baja dosis."
+     ],
+     "bullets": [
+      "Continua: emisión permanente mientras pisás el pedal. Mejor resolución temporal, más dosis. Hoy se reserva para casos puntuales.",
+      "Pulsada: el equipo emite pulsos cortos (por ejemplo 15, 8, 4 o 2 por segundo). Menos pulsos, menos dosis. Es el modo de trabajo habitual.",
+      "Baja dosis: reduce la tasa de dosis a costa de más ruido. Suficiente para ver implantes metálicos y hueso en miembros.",
+      "Alta calidad o boost: más dosis para pacientes grandes o detalle fino. Usalo solo si te lo piden y por poco tiempo.",
+      "Magnificación: agranda la zona central. Con intensificador aumenta la dosis en piel; con detector plano el aumento es menor pero existe. Preferí colimar antes que magnificar.",
+      "Disparo único o radiografía digital: una imagen de mejor calidad para documentar.",
+      "Control automático de exposición o de brillo: el equipo ajusta kV y mA según lo que atraviesa. Un metal grande o el borde del paciente en el centro lo confunden."
+     ]
+    },
+    {
+     "title": "Última imagen y memoria",
+     "body": [
+      "La retención de la última imagen (last image hold) deja en pantalla el último cuadro cuando soltás el pedal. Permite que el cirujano mire y decida sin seguir irradiando. Es la herramienta de ahorro de dosis más importante del arco."
+     ],
+     "bullets": [
+      "Guardá la imagen útil en la memoria o pasala al monitor de referencia antes del siguiente disparo.",
+      "Usá el monitor de referencia para comparar: frente a la izquierda y perfil a la derecha, o antes y después.",
+      "Al final, guardá las imágenes de control definitivas y enviálas al PACS o imprimilas, según el servicio.",
+      "Algunos equipos permiten grabar secuencias (cine). Consumen más dosis: solo si el médico lo indica."
+     ]
+    },
+    {
+     "title": "Sustracción y road-map",
+     "body": [
+      "Son funciones para procedimientos vasculares. En la sustracción digital el equipo toma una imagen sin contraste (máscara) y la resta de las imágenes con contraste: quedan solo los vasos.",
+      "El road-map guarda la imagen del vaso contrastado y la superpone a la radioscopia en vivo, como un mapa para avanzar la guía o el catéter."
+     ],
+     "bullets": [
+      "El paciente y el arco no deben moverse entre la máscara y la serie. Cualquier movimiento produce artefacto de registro.",
+      "Pedí apnea si el anestesista y el estado del paciente lo permiten.",
+      "Si se movió la mesa o el arco, hay que hacer una máscara nueva."
+     ]
+    },
+    {
+     "title": "Mini arco y O-arm",
+     "body": [
+      "El mini arco es un equipo chico, de baja potencia, pensado para mano, muñeca, pie y tobillo. En muchos servicios lo maneja el propio cirujano. Emite menos radiación dispersa, pero las reglas de protección son las mismas.",
+      "El O-arm y los arcos con función 3D giran alrededor del paciente y reconstruyen cortes tipo tomografía dentro del quirófano. Se usan sobre todo en columna y con navegación. Durante el giro, todo el personal sale de la sala o se ubica detrás de un biombo plomado."
+     ]
+    },
+    {
+     "title": "Equipo rodante de radiografía",
+     "body": [
+      "El equipo portátil o rodante hace radiografías, no radioscopia. Tiene generador con baterías o capacitor, un brazo articulado con el tubo y un colimador con luz. Se usa en internación, terapia intensiva, neonatología, guardia y también en quirófano para placas de control."
+     ],
+     "bullets": [
+      "Con baterías: revisá la carga al empezar el turno y dejalo enchufado cuando termines.",
+      "Movelo con el brazo plegado y trabado. Mirá el piso: cables, zócalos, rampas y ascensores.",
+      "Frená las ruedas antes de desplegar el brazo.",
+      "El cable del disparador debe permitir alejarte al menos 2 metros. Algunos equipos tienen disparador inalámbrico.",
+      "Muchos equipos digitales llevan un detector plano inalámbrico y muestran la imagen en el momento."
+     ]
+    },
+    {
+     "title": "Receptores y grillas portátiles",
+     "body": [
+      "En cama se trabaja con chasis de radiología computada (CR) o con detector plano inalámbrico (DR). El detector es pesado, frágil y muy caro: tomalo con las dos manos y nunca lo dejes en el borde de la cama."
+     ],
+     "bullets": [
+      "Protegé el receptor con una funda o bolsa limpia en cada paciente.",
+      "Grilla portátil: mejora el contraste en pacientes gruesos (tórax de adulto grande, abdomen, pelvis, columna). Exige más mAs.",
+      "La grilla enfocada tiene una distancia de uso y un lado que mira al tubo. Si la usás al revés, descentrada o inclinada, aparece corte de grilla: una imagen clara de un lado o en los bordes.",
+      "Grillas de relación baja (6:1 u 8:1) toleran mejor los errores de alineación de la cama.",
+      "Muchos equipos digitales tienen un programa que corrige la radiación dispersa y permite trabajar sin grilla. Dependé de lo que tenga tu servicio.",
+      "Sin grilla, bajá el kV (por ejemplo 70 a 90 kV en tórax de adulto) para no perder contraste."
+     ]
+    },
+    {
+     "title": "Orientación de la imagen",
+     "body": [
+      "Antes de que empiece la cirugía, dejá la imagen orientada como el cirujano ve al paciente. Es más fácil hacerlo sobre un instrumento metálico o tu marcador que con el campo ya armado."
+     ],
+     "bullets": [
+      "Rotación: gira la imagen en el monitor. En columna y cadera, la cabeza del paciente suele ir arriba de la pantalla.",
+      "Espejo o inversión: voltea la imagen de izquierda a derecha o de arriba abajo. Se usa cuando el arco entra por el lado opuesto.",
+      "Regla práctica: si el cirujano mueve el instrumento hacia su derecha, en el monitor debe moverse hacia la derecha.",
+      "Cada vez que pasás de frente a perfil, revisá si hay que volver a girar la imagen.",
+      "No confíes en la imagen para definir el lado del paciente: el espejo lo cambia. El lado se verifica con la historia y la marca en la piel."
+     ]
+    },
+    {
+     "title": "Antes de entrar con el arco",
+     "bullets": [
+      "Confirmá con la planilla quirúrgica: paciente, cirugía, lado y horario.",
+      "Probá el equipo fuera del campo: encendido, disparo, memoria, espacio en disco y monitores.",
+      "Cargá los datos del paciente para que la dosis y las imágenes queden registradas a su nombre.",
+      "Preguntá por dónde entra el arco y dónde quiere el cirujano los monitores. Tienen que quedar frente a su vista, sin girar la cabeza.",
+      "Verificá que la mesa sea radiolúcida en la zona a estudiar y que no haya rieles, soportes o columnas de la mesa en el camino del haz.",
+      "Ensayá el frente y el perfil antes de que se coloquen los campos. Marcá en el piso con cinta la posición de las ruedas para volver al mismo lugar.",
+      "Dejá el cable de alimentación por donde no pase nadie ni cruce el paso de anestesia."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "movimientos",
+   "name": "Movimientos",
+   "type": "table",
+   "intro": "Los nombres cambian un poco según la marca y el quirófano. Lo importante es que el cirujano y vos usen las mismas palabras.",
+   "heads": ["Movimiento", "Qué hace", "Para qué se usa"],
+   "rows": [
+    ["Orbital", "El arco se desliza sobre su propia curva", "Pasar de frente a perfil sin mover el carro"],
+    ["Angulación o rotación lateral", "El arco gira sobre el eje horizontal del brazo", "Oblicuas; frente y perfil cuando el arco entra de costado"],
+    ["Inclinación craneal o caudal", "El haz se inclina hacia la cabeza o hacia los pies", "Alinear platillos vertebrales, entrada y salida de pelvis"],
+    ["Wig-wag (abanico)", "El arco pivotea de lado a lado sobre el eje vertical", "Recorrer un hueso largo o corregir pocos grados sin mover ruedas"],
+    ["Traslación horizontal", "El brazo entra o sale del carro", "Centrar hacia el lado lejano o cercano del paciente"],
+    ["Traslación vertical", "Sube o baja toda la C (motorizado)", "Acercar el receptor al paciente, pasar sobre la mesa"],
+    ["Longitudinal", "Todo el carro avanza paralelo a la mesa", "Seguir un clavo o una guía de proximal a distal"],
+    ["Entrar y salir", "El carro se acerca o se aleja de la mesa", "Liberar el campo entre un control y otro"],
+    ["Rotación de imagen", "Gira la imagen en el monitor", "Dejar la anatomía como la ve el cirujano"],
+    ["Espejo", "Invierte izquierda y derecha en el monitor", "Corregir cuando el arco entra del lado contrario"]
+   ]
+  },
+  {
+   "id": "asepsia",
+   "name": "Asepsia",
+   "type": "cards",
+   "items": [
+    {
+     "title": "Zonas del área quirúrgica",
+     "body": [
+      "El centro quirúrgico se divide según el riesgo de contaminación. Cada zona tiene su ropa y sus reglas de circulación."
+     ],
+     "bullets": [
+      "Zona no restringida (negra): ingreso, vestuarios, oficina. Ropa de calle o ambo común.",
+      "Zona semirrestringida (gris): pasillos internos, depósitos, sala de recuperación. Ambo de quirófano, gorro y cubrecalzado o calzado exclusivo.",
+      "Zona restringida (blanca): los quirófanos y las piletas de lavado. A lo anterior se agrega el barbijo, bien colocado sobre nariz y boca.",
+      "El arco y el rodante deberían quedar dentro del área. Si entran desde afuera, se limpian antes de pasar, ruedas incluidas."
+     ]
+    },
+    {
+     "title": "Vestimenta",
+     "bullets": [
+      "Ambo exclusivo de quirófano, limpio. No se sale con él a la calle.",
+      "Gorro que cubra todo el pelo, incluidas patillas y nuca.",
+      "Barbijo quirúrgico cubriendo nariz y boca. Se cambia si se humedece.",
+      "Cubrecalzado o calzado exclusivo, cerrado y lavable.",
+      "Sin anillos, pulseras ni reloj. Uñas cortas y sin esmalte, según la norma del servicio.",
+      "El delantal plomado va debajo de la ropa estéril solo en quienes se lavan. Vos lo llevás sobre el ambo. Colocátelo antes de que empiece la cirugía.",
+      "El dosímetro va debajo del delantal, a la altura del tórax, salvo que tu servicio indique otra cosa."
+     ]
+    },
+    {
+     "title": "El campo estéril",
+     "body": [
+      "Es estéril lo que está cubierto con campos estériles a la altura de la mesa: el paciente preparado, la mesa de instrumental, la parte delantera de las batas del equipo quirúrgico desde el pecho hasta la cintura y sus manos. Todo lo demás no lo es, incluida vos y el arco sin funda."
+     ],
+     "bullets": [
+      "Mantené al menos 30 cm de distancia de cualquier superficie estéril. Muchos servicios piden más.",
+      "No pases entre dos superficies estériles (por ejemplo, entre la mesa de instrumental y el paciente).",
+      "No pases el brazo ni objetos por encima del campo.",
+      "Nunca le des la espalda al campo estéril al pasar cerca: pasá mirándolo.",
+      "Lo que cuelga por debajo del borde de la mesa se considera contaminado.",
+      "Si tocaste o creés que tocaste algo estéril, avisá enseguida en voz alta. No es una falta: ocultarlo sí lo es."
+     ]
+    },
+    {
+     "title": "Funda estéril del arco",
+     "body": [
+      "El arco entra al campo cubierto con fundas estériles. La instrumentadora o el cirujano las colocan; vos ayudás desde la parte no estéril."
+     ],
+     "bullets": [
+      "Funda para el receptor, funda para el tubo y, en algunos casos, una funda larga para toda la C.",
+      "Otra opción es cubrir al paciente con un campo adicional que se despliega sobre el arco cuando pasa a perfil.",
+      "En el perfil, la mitad inferior del arco sube desde una zona no estéril. Hay que cubrirla o cambiar el campo después.",
+      "Vos tomás la funda solo por el borde que te ofrecen y tirás hacia tu lado, sin tocar la parte que queda hacia el campo.",
+      "Si la funda se rompe o se cae, avisá. Se cambia antes de volver a entrar.",
+      "Al retirar el arco, salí despacio y derecho, sin arrastrar los campos."
+     ]
+    },
+    {
+     "title": "Cómo moverte en el quirófano",
+     "bullets": [
+      "Entrá y salí lo menos posible. Cada apertura de puerta altera la presión y la limpieza del aire.",
+      "Movete despacio y por el lado no estéril, por detrás del equipo quirúrgico cuando haya lugar.",
+      "Fijate dónde están los cables, la aspiración, el electrobisturí y las tubuladuras de anestesia antes de mover el arco.",
+      "Avisá antes de mover: « entro con el arco », « paso a perfil », « salgo ».",
+      "Frená el carro cuando el arco está en posición. Soltá solo el freno del movimiento que necesitás.",
+      "Entre controles, retirá el arco lo justo para liberar el campo y dejalo listo para volver.",
+      "Cuidá la cabeza del paciente, los brazos en los apoyabrazos y las vías: el arco no debe apoyarse ni tirar de nada."
+     ]
+    },
+    {
+     "title": "Comunicación con el equipo",
+     "body": [
+      "En quirófano se habla poco, claro y en voz alta. El cirujano pide, vos repetís lo que entendiste y avisás antes de irradiar."
+     ],
+     "bullets": [
+      "Acordá el vocabulario antes de empezar: « hacia la cabeza », « hacia los pies », « hacia mí », « hacia vos », « más perfil », « un poco de oblicua ».",
+      "Usá referencias del paciente, no las tuyas: craneal, caudal, medial, lateral.",
+      "Avisá « rayos » o « disparo » antes de cada emisión, para que todos estén protegidos y nadie tenga las manos en el haz.",
+      "Decí cuando guardaste una imagen y cuál quedó en el monitor de referencia.",
+      "Si el equipo marca alarma de tiempo o se recalienta, informalo sin demora.",
+      "Si no entendiste el pedido, preguntá. Un disparo de más por adivinar es dosis para todos.",
+      "El anestesista controla la ventilación: pedile a él la apnea cuando haga falta."
+     ]
+    },
+    {
+     "title": "Verificación y lista de chequeo",
+     "body": [
+      "La lista de verificación de cirugía segura tiene tres momentos: antes de la anestesia, antes de la incisión (pausa quirúrgica) y antes de que el paciente salga del quirófano. La técnica participa cuando está en la sala."
+     ],
+     "bullets": [
+      "Identidad: nombre completo y otro dato (documento o fecha de nacimiento), contra la pulsera y la planilla.",
+      "Procedimiento y lado: derecho o izquierdo, nivel en columna. La marca en la piel la hace el cirujano.",
+      "Mujer en edad fértil: posibilidad de embarazo consultada y registrada antes de la anestesia.",
+      "Alergias, en especial al contraste yodado si se va a usar.",
+      "Equipo de rayos presente, probado y con los datos del paciente cargados.",
+      "Durante la pausa, dejá de hacer lo que estés haciendo y escuchá.",
+      "Al final: imágenes guardadas y enviadas, dosis y tiempo de radioscopia anotados."
+     ]
+    },
+    {
+     "title": "Limpieza del equipo",
+     "bullets": [
+      "Limpiá el arco y los monitores entre un paciente y otro con el desinfectante aprobado por el servicio y por el fabricante.",
+      "Prestá atención al receptor, al tubo, al pedal y a los mangos: son lo que más se toca y se salpica.",
+      "Si hay sangre o fluidos, limpiá con guantes y descartá el material en bolsa roja.",
+      "No rocíes líquido directamente sobre el equipo: humedecé el paño.",
+      "El pedal puede ir dentro de una bolsa transparente para protegerlo de líquidos del piso.",
+      "Dejá los cables enrollados, sin tocar el piso cuando sea posible."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "proteccion",
+   "name": "Radioprotección",
+   "type": "cards",
+   "items": [
+    {
+     "title": "De dónde viene la dosis del personal",
+     "body": [
+      "Nadie del equipo debería recibir el haz directo. La dosis del personal viene casi toda de la radiación dispersa que sale del paciente, sobre todo del lado por donde entra el haz.",
+      "Por eso las tres reglas son las de siempre: menos tiempo, más distancia y blindaje."
+     ],
+     "bullets": [
+      "La dispersa es mayor cuanto más grueso es el paciente y cuanto más grande es el campo.",
+      "La intensidad cae con el cuadrado de la distancia: al doble de distancia, un cuarto de la dosis.",
+      "A 2 metros del paciente la dosis dispersa es muy baja. Es la distancia a buscar siempre que no tengas que estar al lado del equipo."
+     ]
+    },
+    {
+     "title": "Tubo abajo, receptor arriba",
+     "body": [
+      "En la proyección de frente, el tubo va debajo de la mesa y el receptor arriba, lo más cerca posible del paciente."
+     ],
+     "bullets": [
+      "Con el tubo abajo, la mayor parte de la dispersa se dirige hacia el piso y las piernas, lejos de la cabeza, el cristalino y la tiroides del equipo.",
+      "El receptor pegado al paciente reduce la dosis en piel, intercepta parte de la dispersa, da un campo más amplio y menos magnificación.",
+      "Alejá el tubo del paciente: bajá la C o subí la mesa. Nunca trabajes con la piel a menos de 30 cm del foco; el separador del tubo no se quita.",
+      "El arco invertido (tubo arriba) aumenta mucho la dosis en manos, cristalino y tiroides del cirujano. Si se usa el receptor como mesa en cirugía de mano, que sea con baja dosis, colimación y tiempos mínimos, y según el criterio del servicio."
+     ]
+    },
+    {
+     "title": "En el perfil, del lado del receptor",
+     "body": [
+      "Cuando el arco pasa a horizontal, la dispersa es mucho mayor del lado del tubo, porque es la cara del paciente que recibe el haz."
+     ],
+     "bullets": [
+      "Ubicá el tubo del lado contrario al cirujano siempre que el procedimiento lo permita.",
+      "Vos y el resto del personal, del lado del receptor o lejos.",
+      "En las oblicuas vale lo mismo: alejate del lado del tubo.",
+      "En pacientes obesos y en perfil de columna lumbar o cadera, la dosis dispersa es la más alta de la jornada: máxima distancia."
+     ]
+    },
+    {
+     "title": "Reducir el tiempo y la dosis",
+     "bullets": [
+      "Disparos cortos, a pedido. No dejes el pie en el pedal mientras el cirujano piensa: para eso está la última imagen.",
+      "Modo pulsado con la menor cantidad de pulsos que sirva y modo de baja dosis cuando alcance.",
+      "Colimá al área de interés. Menos volumen irradiado es menos dispersa y mejor contraste.",
+      "Evitá la magnificación si no es necesaria.",
+      "Centrá bien antes de disparar, con el láser o las referencias externas, para no buscar con rayos.",
+      "Sacá del haz lo que no hace falta: instrumental, manos, bordes metálicos de la mesa.",
+      "Que las manos del cirujano no entren al haz directo. Los guantes plomados atenúan poco y pueden hacer que el control automático suba la dosis.",
+      "Atendé la alarma de tiempo (suele sonar a los 5 minutos acumulados) y avisá al cirujano."
+     ]
+    },
+    {
+     "title": "Elementos de protección",
+     "bullets": [
+      "Delantal plomado de 0,25 a 0,5 mm de plomo equivalente, según la normativa y el servicio. Envolvente si vas a dar la espalda al paciente.",
+      "Protector de tiroides: siempre. La tiroides es sensible y el protector es barato y cómodo.",
+      "Anteojos plomados con protección lateral para quienes trabajan cerca y muchas horas. El cristalino tiene un límite de dosis bajo.",
+      "Biombos o mamparas móviles plomadas para anestesia y circulantes cuando hay lugar.",
+      "Los delantales se cuelgan, no se doblan: el plomo se quiebra. Se controlan periódicamente bajo radioscopia o con placa.",
+      "El paciente también se protege: colimación, receptor cerca, tiempos cortos. El blindaje sobre el paciente dentro o cerca del campo puede interferir con el control automático."
+     ]
+    },
+    {
+     "title": "Dosimetría personal",
+     "bullets": [
+      "El dosímetro personal va debajo del delantal, a la altura del tórax. Mide la dosis que realmente recibe el cuerpo.",
+      "Algunos servicios agregan un segundo dosímetro sobre el delantal, a la altura del cuello, para estimar cristalino y tiroides, y uno de anillo o muñeca para quienes trabajan con las manos cerca del haz.",
+      "Es personal e intransferible. Se usa solo en el trabajo y se guarda lejos de las fuentes, junto al dosímetro de control.",
+      "Se cambia en el período que indique el proveedor (en general mensual) y los resultados se informan y se archivan.",
+      "Si tu lectura sube sin explicación, revisá tu ubicación en la sala y hablalo con el responsable de radioprotección.",
+      "Los límites de dosis los fija la autoridad regulatoria. El objetivo no es estar por debajo del límite sino tan bajo como sea razonablemente posible."
+     ]
+    },
+    {
+     "title": "Registrar tiempo y dosis",
+     "body": [
+      "Al terminar, el arco muestra el tiempo total de radioscopia y los indicadores de dosis: producto dosis por área (PDA o DAP) y, en muchos equipos, kerma en aire acumulado."
+     ],
+     "bullets": [
+      "Anotá esos valores en la planilla, el parte quirúrgico o el sistema, según el protocolo.",
+      "Sirven para comparar con los valores de referencia del servicio y para detectar procedimientos fuera de lo habitual.",
+      "En procedimientos largos sobre la misma zona (nefrolitotomía, vascular, CPRE compleja) existe riesgo de lesión en piel. Avisá al médico si el tiempo o la dosis acumulada son altos.",
+      "Cambiar un poco la angulación reparte la dosis en distintas zonas de piel."
+     ]
+    },
+    {
+     "title": "Embarazo del personal",
+     "body": [
+      "La trabajadora embarazada debe avisar al servicio en cuanto lo sabe. A partir de la declaración, las condiciones de trabajo se adaptan para que la dosis al embrión o feto sea tan baja como sea posible y no supere el límite que fija la normativa vigente para el resto del embarazo."
+     ],
+     "bullets": [
+      "El embarazo no impide trabajar con radiaciones, pero suele indicarse un puesto con menor exposición. En muchos servicios se evita la radioscopia y el equipo portátil.",
+      "Puede indicarse un dosímetro adicional a la altura del abdomen, debajo del delantal.",
+      "La decisión la toman el responsable de radioprotección y la medicina laboral, con la trabajadora.",
+      "Si otra persona del quirófano está embarazada (enfermera, instrumentadora, anestesista), se organiza para que salga o quede lejos durante los disparos."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "procedimientos",
+   "name": "Procedimientos",
+   "type": "studies",
+   "groups": [
+    {"id": "trauma", "name": "Traumatología"},
+    {"id": "columna", "name": "Columna"},
+    {"id": "urologia", "name": "Urología"},
+    {"id": "general", "name": "Cirugía general"},
+    {"id": "vascular", "name": "Vascular y otros"}
+   ],
+   "items": [
+    {
+     "id": "q-cadera-osteosintesis",
+     "group": "trauma",
+     "name": "Osteosíntesis de cadera",
+     "aka": "DHS, tornillo deslizante, clavo cefalomedular (tipo gamma o PFN)",
+     "purpose": "Controlar la reducción de una fractura del extremo proximal del fémur y la colocación del implante, con vistas de frente y axial.",
+     "indications": [
+      "Fractura intertrocantérea o pertrocantérea.",
+      "Fractura subtrocantérea.",
+      "Fractura de cuello femoral tratada con tornillos canulados."
+     ],
+     "prep": [
+      "Paciente en decúbito dorsal sobre mesa de tracción (mesa ortopédica), con poste perineal.",
+      "El pie del lado fracturado va en la bota de tracción. La pierna sana se coloca en flexión y abducción sobre una pernera, o en extensión hacia abajo (tijera), para dejar pasar el arco.",
+      "El brazo del lado operado se cruza sobre el tórax para que no tape."
+     ],
+     "materials": [
+      "Arco en C con receptor grande.",
+      "Funda estéril o campo vertical transparente (cortina) que separa el arco del campo.",
+      "Delantal y protector de tiroides para todo el equipo."
+     ],
+     "steps": [
+      "Entrá con el arco entre las piernas del paciente o por el lado sano, según la mesa y la costumbre del cirujano.",
+      "Frente: tubo abajo, receptor arriba sobre la cadera. Centrá en el cuello femoral e incluí cabeza, acetábulo, trocánteres y el fémur proximal.",
+      "Axial: llevá el arco a horizontal con el movimiento orbital. El haz debe quedar perpendicular al cuello femoral, lo que suele pedir unos 30 a 45 grados respecto del eje del fémur, y a veces una inclinación para compensar la anteversión.",
+      "Ensayá las dos vistas antes de colocar los campos y marcá el piso. Verificá que podés pasar de una a otra sin chocar con la pernera ni mover el carro.",
+      "Orientá la imagen: en el frente, la cabeza del paciente hacia arriba; en el axial, lo anterior hacia arriba.",
+      "Durante la reducción, hacé controles cortos de frente y axial. Guardá la imagen de la reducción aceptada.",
+      "Seguí la guía hacia la cabeza femoral en las dos vistas. El cirujano busca que quede centrada en la cabeza en ambas.",
+      "Controlá el fresado y la colocación del tornillo cefálico, y que la guía no avance hacia la pelvis.",
+      "En clavos: controlá el punto de entrada en el trocánter mayor, el paso del clavo por la fractura y el bloqueo distal.",
+      "Imágenes finales de frente y axial de la cadera y de todo el implante, guardadas y enviadas."
+     ],
+     "images": [
+      "Frente de cadera: reducción.",
+      "Axial de cadera: reducción.",
+      "Frente y axial con la guía en la cabeza femoral.",
+      "Frente y axial finales con el implante completo, incluida la punta distal de la placa o del clavo."
+     ],
+     "criteria": [
+      "Frente: se ve el cuello femoral desplegado, el trocánter mayor de perfil y el menor apenas visible.",
+      "Axial: cabeza, cuello y diáfisis alineados, sin superposición del trocánter mayor sobre el cuello.",
+      "La cabeza femoral completa dentro del campo, con el contorno articular visible.",
+      "El implante entero en al menos una imagen final."
+     ],
+     "errors": [
+      "Axial con el cuello acortado: el haz no está perpendicular al cuello. Corregí la angulación respecto del fémur.",
+      "La pierna sana tapa el axial: pedí que la suban o la abran más antes de vestir el campo.",
+      "El arco choca con la mesa de tracción: ensayá antes y elegí bien por dónde entrar.",
+      "Imagen girada o en espejo: orientala al inicio y revisala cada vez que cambiás de vista.",
+      "Contaminación de la parte baja del arco al pasar a perfil: usá la cortina o la funda."
+     ],
+     "protection": [
+      "El axial de cadera en un paciente grueso produce mucha dispersa. Alejate y ubicate del lado del receptor.",
+      "Colimá: en el axial el campo abierto incluye aire y satura la imagen."
+     ],
+     "tip": "Una vez que encontraste el axial perfecto, anotá los grados del arco y marcá las ruedas. Vas a volver a esa posición muchas veces."
+    },
+    {
+     "id": "q-clavo-endomedular",
+     "group": "trauma",
+     "name": "Clavo endomedular de fémur y tibia",
+     "aka": "Enclavado endomedular bloqueado, bloqueo distal a mano alzada",
+     "purpose": "Guiar la reducción cerrada de una fractura diafisaria, el paso del clavo por el canal medular y la colocación de los tornillos de bloqueo.",
+     "indications": [
+      "Fractura diafisaria de fémur.",
+      "Fractura diafisaria de tibia.",
+      "Fractura de húmero tratada con clavo (misma lógica)."
+     ],
+     "prep": [
+      "Fémur: decúbito dorsal o lateral en mesa de tracción, o dorsal en mesa radiolúcida común.",
+      "Tibia: decúbito dorsal con la rodilla flexionada sobre un soporte triangular o con la pierna colgando.",
+      "Verificá que el hueso completo, de una articulación a la otra, quede sobre zona radiolúcida."
+     ],
+     "steps": [
+      "Entrá con el arco perpendicular al miembro, por el lado contrario al cirujano.",
+      "Controlá el punto de entrada: fosa piriforme o trocánter mayor en fémur, por delante de la meseta en tibia, de frente y de perfil.",
+      "Seguí la guía por el canal hasta la fractura. Controlá en dos planos que pase al fragmento distal: una guía fuera del canal puede parecer adentro en una sola vista.",
+      "Acompañá el fresado y la entrada del clavo desplazando el carro en sentido longitudinal.",
+      "Controlá la posición final del clavo en proximal y en distal, y la longitud y rotación que pide el cirujano.",
+      "Bloqueo distal a mano alzada: poné el arco en perfil estricto del clavo, sobre los orificios distales.",
+      "Movés el arco, no la pierna, hasta que el orificio se vea como un círculo perfecto. Si se ve ovalado en sentido vertical u horizontal, corregí la angulación en ese eje.",
+      "Magnificá o colimá sobre el orificio. El cirujano apoya la punta de la mecha en el centro del círculo y luego la alinea con el haz.",
+      "Controlá cada tornillo de frente y de perfil: debe atravesar el clavo y las dos corticales.",
+      "Imágenes finales de las dos articulaciones vecinas y del foco de fractura, en dos planos."
+     ],
+     "images": [
+      "Punto de entrada, frente y perfil.",
+      "Guía pasando el foco de fractura, frente y perfil.",
+      "Clavo en posición, extremos proximal y distal.",
+      "Perfil con círculos perfectos y tornillos distales colocados.",
+      "Frente y perfil finales de todo el hueso por tramos."
+     ],
+     "criteria": [
+      "Orificios distales perfectamente redondos antes de perforar.",
+      "Cada control de la guía en dos planos perpendiculares.",
+      "Articulaciones proximal y distal documentadas al final."
+     ],
+     "errors": [
+      "Orificio ovalado: el haz no es perpendicular al clavo. Ajustá primero un eje y después el otro, con correcciones chicas.",
+      "Mover la pierna para buscar el círculo: se pierde la reducción. Se mueve el arco.",
+      "Mano del cirujano en el haz durante el bloqueo: pedí que use un portamecha o pinza larga y dispará solo cuando retire la mano.",
+      "Olvidar el control de la rodilla o la cadera al final: revisá toda la longitud del implante."
+     ],
+     "protection": [
+      "El bloqueo distal es el momento de más exposición para las manos del cirujano. Disparos únicos, colimados, nunca radioscopia continua mientras perfora.",
+      "En el perfil de fémur proximal la dispersa es alta: distancia."
+     ],
+     "tip": "Para encontrar los círculos más rápido, mirá la forma del óvalo: te dice hacia qué eje tenés que corregir. Cambiá de a 2 o 3 grados."
+    },
+    {
+     "id": "q-muneca-mano",
+     "group": "trauma",
+     "name": "Fracturas de muñeca y mano",
+     "aka": "Reducción y osteosíntesis de radio distal, clavijas de Kirschner, placa volar",
+     "purpose": "Controlar la reducción y la posición de clavijas, tornillos o placas en el radio distal, el carpo, los metacarpianos y las falanges.",
+     "prep": [
+      "Decúbito dorsal con el brazo en abducción sobre una mesa de mano radiolúcida.",
+      "Puede haber manguito de isquemia en el brazo y tracción con dediles."
+     ],
+     "materials": [
+      "Mini arco o arco en C estándar.",
+      "Funda estéril para el receptor y el tubo."
+     ],
+     "steps": [
+      "Entrá con el arco desde el extremo de la mesa de mano o en paralelo a ella, según dónde se siente el cirujano.",
+      "Frente (posteroanterior): tubo abajo, receptor arriba, la mano plana sobre la mesa.",
+      "Perfil: lo más simple es que el cirujano rote el antebrazo 90 grados. Si la reducción es inestable, se pasa el arco a horizontal y no se mueve la muñeca.",
+      "Para ver la superficie articular del radio sin superposición, el cirujano puede pedir un frente con 10 grados y un perfil con unos 20 grados de inclinación, levantando la mano o inclinando el arco.",
+      "Oblicuas a pedido para ver la estiloides radial o los tornillos distales de una placa.",
+      "Guardá frente y perfil finales."
+     ],
+     "images": [
+      "Frente de muñeca.",
+      "Perfil de muñeca.",
+      "Vistas inclinadas de la superficie articular, si se piden.",
+      "Frente y perfil finales con el material colocado."
+     ],
+     "criteria": [
+      "Perfil verdadero: radio y cúbito superpuestos, pisiforme proyectado sobre el polo distal del escafoides.",
+      "Articulación radiocarpiana incluida y centrada.",
+      "Longitud de los tornillos visible sin sobrepasar la cortical dorsal ni entrar en la articulación."
+     ],
+     "errors": [
+      "Perfil rotado: el cúbito queda por delante o por detrás del radio. Corregí la rotación del antebrazo o del arco.",
+      "Manos del cirujano en la imagen: pedí que sostenga desde los dedos del paciente y fuera del campo colimado.",
+      "Campo demasiado abierto: colimá a la muñeca."
+     ],
+     "protection": [
+      "Si se trabaja con el receptor como mesa, el tubo queda arriba y la dispersa va hacia la cara y las manos del cirujano. Baja dosis, pulsos mínimos, colimación y anteojos.",
+      "El mini arco emite menos, pero se trabaja muy cerca. Delantal y protector de tiroides igual."
+     ],
+     "tip": "Orientá la imagen con los dedos hacia arriba en el monitor antes de empezar. Es lo que casi todos los cirujanos de mano esperan."
+    },
+    {
+     "id": "q-tobillo-pie",
+     "group": "trauma",
+     "name": "Fracturas de tobillo y pie",
+     "aka": "Osteosíntesis de maléolos, tornillo de sindesmosis, calcáneo",
+     "purpose": "Controlar la reducción de los maléolos, la congruencia de la mortaja y la posición de placas y tornillos.",
+     "prep": [
+      "Decúbito dorsal con un realce bajo la nalga del lado operado, o decúbito lateral o ventral para el maléolo posterior y el calcáneo.",
+      "El pie cerca del extremo de la mesa, sobre zona radiolúcida."
+     ],
+     "steps": [
+      "Entrá con el arco por el lado contrario al cirujano o desde los pies de la mesa.",
+      "Frente de tobillo: tubo abajo, receptor arriba.",
+      "Mortaja: rotación interna de la pierna de 15 a 20 grados, o la misma angulación con el arco si no se puede rotar. Es la vista que muestra el espacio articular parejo.",
+      "Perfil: arco horizontal, con el otro pie fuera del haz. Podés elevar la pierna operada sobre un realce.",
+      "En tornillo de sindesmosis, el cirujano quiere ver la relación entre tibia y peroné en la mortaja y el recorrido del tornillo.",
+      "En calcáneo, vistas de perfil y axial (haz inclinado unos 40 grados hacia la cabeza, con el pie en flexión dorsal).",
+      "Guardá frente, mortaja y perfil finales."
+     ],
+     "images": [
+      "Frente de tobillo.",
+      "Mortaja.",
+      "Perfil.",
+      "Axial de calcáneo o vistas de pie, según el caso."
+     ],
+     "criteria": [
+      "Mortaja: espacio articular visible y uniforme en los tres lados de la cúpula del astrágalo.",
+      "Perfil: cúpula del astrágalo con un solo contorno y peroné proyectado sobre el tercio posterior de la tibia.",
+      "Incluir todo el material, sobre todo el extremo proximal de la placa del peroné."
+     ],
+     "errors": [
+      "Mortaja sin rotación suficiente: el peroné tapa el astrágalo. Agregá rotación interna.",
+      "Perfil con doble contorno del astrágalo: corregí la rotación o la inclinación del arco.",
+      "La otra pierna tapa el perfil: pedí que la bajen o elevá la operada."
+     ],
+     "tip": "Si el cirujano no puede soltar la reducción para rotar la pierna, resolvé la mortaja y el perfil solo con el arco."
+    },
+    {
+     "id": "q-hombro-humero",
+     "group": "trauma",
+     "name": "Hombro y húmero",
+     "aka": "Osteosíntesis de húmero proximal, clavo de húmero, placa",
+     "purpose": "Controlar la reducción del húmero proximal o de la diáfisis y la posición de placas, clavos y tornillos respecto de la cabeza humeral.",
+     "prep": [
+      "Posición de silla de playa (semisentado a 30 a 60 grados) con el hombro fuera del borde de la mesa, o decúbito dorsal en mesa radiolúcida.",
+      "La cabeza del paciente fijada en un cabezal. Coordiná con anestesia: su lugar y el del arco compiten."
+     ],
+     "steps": [
+      "Lo más habitual es entrar con el arco desde la cabecera, paralelo al paciente, o desde el lado contrario pasando por encima del tórax.",
+      "Ensayá antes de los campos: es una de las posiciones más incómodas para el arco.",
+      "Frente: haz anteroposterior sobre el hombro. Como el paciente está semisentado, inclinás el arco para que el haz sea perpendicular al húmero.",
+      "Segunda vista: axilar (el cirujano abduce el brazo y el haz pasa de arriba abajo por la axila) o una vista en Y de escápula girando el arco.",
+      "En muchos casos, el cirujano obtiene el segundo plano rotando el brazo en lugar de mover el arco.",
+      "Controlá que los tornillos de la cabeza no atraviesen la superficie articular, con varias rotaciones del brazo bajo radioscopia corta.",
+      "Guardá las dos vistas finales."
+     ],
+     "images": [
+      "Frente de hombro.",
+      "Axilar o en Y.",
+      "Controles en rotación interna y externa para la longitud de los tornillos.",
+      "Diáfisis y codo si se colocó un clavo largo."
+     ],
+     "criteria": [
+      "Cabeza humeral y glenoides incluidas.",
+      "Dos planos distintos de la cabeza humeral.",
+      "Extremo distal del implante documentado."
+     ],
+     "errors": [
+      "El arco choca con el cabezal o con anestesia: definí la entrada antes de empezar.",
+      "Piezas metálicas del cabezal o de la mesa sobre el hombro: corré al paciente hacia el borde o cambiá la angulación.",
+      "Solo se obtiene un plano: avisá al cirujano y buscá la axilar o la rotación del brazo."
+     ],
+     "protection": [
+      "El haz pasa cerca de la cabeza y el cuello del paciente y del anestesista. Colimá y avisá antes de disparar."
+     ],
+     "tip": "En silla de playa, pensá en el paciente, no en el piso: el frente del hombro pide el arco inclinado tanto como el respaldo."
+    },
+    {
+     "id": "q-columna-artrodesis",
+     "group": "columna",
+     "name": "Columna: artrodesis y tornillos pediculares",
+     "aka": "Instrumentación de columna, fijación transpedicular, discectomía",
+     "purpose": "Identificar el nivel vertebral correcto y guiar la colocación de tornillos pediculares, cajas intersomáticas y barras con vistas de frente y perfil verdaderos.",
+     "prep": [
+      "Decúbito ventral sobre mesa radiolúcida o marco de columna, con abdomen libre y brazos hacia adelante.",
+      "Columna cervical anterior: decúbito dorsal con el cuello en extensión y los hombros traccionados hacia los pies con cinta.",
+      "Verificá que no haya soportes metálicos de la mesa a la altura de los niveles a operar."
+     ],
+     "steps": [
+      "Entrá con el arco perpendicular a la mesa, por el lado contrario al cirujano principal.",
+      "Marcación del nivel: el cirujano coloca una aguja o un instrumento y pide un perfil. Contá las vértebras desde una referencia segura: sacro hacia arriba en lumbar, C2 hacia abajo en cervical, o la última costilla y D12.",
+      "Incluí en la imagen la referencia desde la que se cuenta. Si no entra, hacé dos imágenes solapadas y contá con el cirujano.",
+      "Guardá e identificá la imagen de marcación del nivel. Es un documento importante.",
+      "Frente verdadero de cada vértebra: inclinación craneal o caudal hasta que el platillo superior se vea como una sola línea, y angulación lateral hasta que la apófisis espinosa quede centrada entre los dos pedículos.",
+      "Perfil verdadero: platillos como una línea, bordes posteriores del cuerpo superpuestos y pedículos superpuestos.",
+      "Cada vértebra tiene su propia inclinación por la lordosis o la cifosis. Reajustá al cambiar de nivel.",
+      "Seguí la entrada del punzón y del tornillo: en el frente no debe cruzar la línea media antes de pasar el muro posterior en el perfil.",
+      "En cajas intersomáticas, perfil para la profundidad y frente para el centrado.",
+      "Imágenes finales de frente y perfil de toda la instrumentación."
+     ],
+     "images": [
+      "Perfil de marcación de nivel con la referencia incluida.",
+      "Frente verdadero y perfil verdadero de cada nivel instrumentado.",
+      "Frente y perfil finales del montaje completo."
+     ],
+     "criteria": [
+      "Frente: apófisis espinosa equidistante de los pedículos, platillo superior lineal, pedículos en la mitad superior del cuerpo.",
+      "Perfil: platillos lineales, pedículos y facetas superpuestos, sin doble contorno del muro posterior.",
+      "Nivel documentado con referencia anatómica visible."
+     ],
+     "errors": [
+      "Contar mal el nivel por no incluir el sacro o por una vértebra de transición: ampliá el campo y contá en voz alta con el cirujano.",
+      "Frente rotado: la espinosa no está en el centro. Corregí con la angulación lateral del arco, no rotando al paciente.",
+      "Platillos en doble línea: falta inclinación craneal o caudal.",
+      "En cervical baja y dorsal alta los hombros tapan el perfil: tracción de hombros, más técnica o vista de nadador.",
+      "Olvidar reajustar al pasar de L5 a S1, donde la inclinación cambia mucho."
+     ],
+     "protection": [
+      "El perfil lumbar en paciente grande es una de las proyecciones con más dispersa. Tubo del lado contrario al cirujano y distancia para el resto.",
+      "Colimá en banda sobre la columna."
+     ],
+     "tip": "Anotá los grados de frente y perfil verdaderos de cada nivel. Cuando el cirujano vuelve a un nivel, llegás directo."
+    },
+    {
+     "id": "q-vertebroplastia",
+     "group": "columna",
+     "name": "Vertebroplastia y cifoplastia",
+     "aka": "Cementación vertebral percutánea",
+     "purpose": "Guiar la aguja a través del pedículo hasta el cuerpo vertebral y vigilar la inyección de cemento para detectar fugas a tiempo.",
+     "indications": [
+      "Fractura vertebral por osteoporosis con dolor que no cede.",
+      "Lesiones tumorales del cuerpo vertebral, según indicación médica."
+     ],
+     "prep": [
+      "Decúbito ventral con realces, sedación o anestesia.",
+      "Idealmente dos arcos (uno de frente y otro de perfil) o un equipo biplano. Con un solo arco, se alterna entre las dos vistas."
+     ],
+     "steps": [
+      "Buscá el frente verdadero de la vértebra a tratar: espinosa centrada, platillos lineales, pedículos bien definidos.",
+      "El médico marca la piel sobre el pedículo. Guardá la imagen.",
+      "Seguí el avance de la aguja: de frente, la punta no debe pasar el borde medial del pedículo hasta que el perfil muestre que ya cruzó el muro posterior.",
+      "Con la aguja en el tercio anterior del cuerpo, pasá a perfil estricto para la inyección.",
+      "En cifoplastia, controlá el inflado del balón con contraste, de perfil y de frente.",
+      "Durante la inyección de cemento, radioscopia pulsada de perfil casi permanente: el médico necesita ver si el cemento va hacia atrás (canal), hacia el disco o hacia las venas.",
+      "Controles de frente intercalados para ver la distribución lateral.",
+      "Imágenes finales de frente y perfil."
+     ],
+     "images": [
+      "Frente con la marca del pedículo.",
+      "Frente y perfil con la aguja en posición.",
+      "Perfil durante el llenado.",
+      "Frente y perfil finales con el cemento."
+     ],
+     "criteria": [
+      "Perfil estricto con muro posterior en una sola línea: es la referencia para detectar fuga al canal.",
+      "Vértebra tratada centrada para evitar el efecto de paralaje."
+     ],
+     "errors": [
+      "Perfil con doble contorno del muro posterior: una fuga puede pasar inadvertida. Corregí antes de inyectar.",
+      "Vértebra en el borde del campo: el paralaje falsea la posición de la aguja. Centrá.",
+      "Demorar el cambio de vista: ensayá el paso de frente a perfil y marcá las posiciones."
+     ],
+     "protection": [
+      "Es un procedimiento de dosis alta para el operador, que trabaja pegado al campo. Tubo del lado contrario, pulsos bajos, colimación y jeringas con prolongador.",
+      "Registrá tiempo y dosis."
+     ],
+     "tip": "Durante la inyección no saques la vista del monitor ni el pie del pedal sin que te lo pidan: el médico decide cuándo parar con lo que ve."
+    },
+    {
+     "id": "q-colangiografia",
+     "group": "general",
+     "name": "Colangiografía intraoperatoria",
+     "aka": "CIO, colangiografía transcística",
+     "purpose": "Mostrar la vía biliar con contraste durante una colecistectomía para buscar cálculos, confirmar la anatomía y verificar el paso al duodeno.",
+     "indications": [
+      "Sospecha de cálculos en el colédoco.",
+      "Anatomía biliar dudosa durante la cirugía.",
+      "Uso de rutina en algunos servicios."
+     ],
+     "contra": [
+      "Antecedente de reacción al contraste yodado: avisá al cirujano y al anestesista. La decisión es médica."
+     ],
+     "prep": [
+      "Decúbito dorsal. Brazo derecho, si es posible, pegado al cuerpo o bien separado para dejar entrar el arco.",
+      "Verificá que el hipocondrio derecho quede sobre zona radiolúcida, sin la columna de la mesa debajo."
+     ],
+     "materials": [
+      "Arco en C con receptor grande y funda estéril.",
+      "Contraste yodado hidrosoluble, que el cirujano suele diluir con solución fisiológica.",
+      "Catéter de colangiografía y jeringas sin burbujas."
+     ],
+     "steps": [
+      "Entrá con el arco por la derecha del paciente o por el lado que deje libre la torre de laparoscopía.",
+      "Centrá en el hipocondrio derecho, a la altura del reborde costal, un poco a la derecha de la línea media.",
+      "Pedí que retiren del campo los instrumentos metálicos y que alejen los trocares que se puedan mover.",
+      "Hacé una imagen previa sin contraste para ajustar centrado y técnica.",
+      "Para sacar el colédoco de encima de la columna, se inclina la mesa unos 15 a 20 grados hacia la derecha del paciente o se angula el arco.",
+      "Pedí apnea al anestesista en el momento de la inyección.",
+      "Radioscopia pulsada durante el llenado. Guardá una imagen con poco contraste (los cálculos chicos se ven mejor) y otra con la vía llena.",
+      "Documentá los conductos hepáticos derecho e izquierdo, el hepático común, el colédoco completo y el pasaje de contraste al duodeno.",
+      "Si no se llenan los conductos intrahepáticos, el cirujano puede pedir posición de Trendelenburg.",
+      "Guardá y enviá las imágenes. Anotá tiempo y dosis."
+     ],
+     "images": [
+      "Previa sin contraste.",
+      "Llenado inicial con poco contraste.",
+      "Vía biliar completa: intrahepática y colédoco.",
+      "Pasaje al duodeno."
+     ],
+     "criteria": [
+      "Vía biliar entera en el campo, desde los conductos intrahepáticos hasta la papila.",
+      "Colédoco fuera de la columna.",
+      "Sin movimiento respiratorio.",
+      "Sin instrumentos superpuestos."
+     ],
+     "errors": [
+      "Burbujas de aire en el catéter: se ven como defectos redondos iguales a un cálculo. El cirujano purga y repite.",
+      "Colédoco superpuesto a la columna: inclinación de la mesa hacia la derecha o angulación del arco.",
+      "Imagen movida: coordiná la apnea.",
+      "Pinzas o trocares sobre la vía biliar: pedí que los retiren antes de inyectar.",
+      "Control automático confundido por el borde del paciente: centrá bien y colimá."
+     ],
+     "protection": [
+      "Todo el equipo usa delantal o se aleja durante la inyección.",
+      "La radioscopia es breve: no hace falta irradiar antes de que el contraste esté listo."
+     ],
+     "tip": "Probá el paso del arco con la torre de laparoscopía y los brazos del paciente antes de que empiece la cirugía. Después no hay lugar para improvisar."
+    },
+    {
+     "id": "q-cpre",
+     "group": "general",
+     "name": "CPRE",
+     "aka": "Colangiopancreatografía retrógrada endoscópica, ERCP",
+     "purpose": "Opacificar la vía biliar y el conducto pancreático desde la papila con un endoscopio, casi siempre para tratar: extraer cálculos, dilatar o colocar una prótesis.",
+     "indications": [
+      "Cálculos en el colédoco.",
+      "Obstrucción biliar por estenosis o tumor.",
+      "Fuga biliar después de una cirugía."
+     ],
+     "contra": [
+      "Posibilidad de embarazo: consultar y registrar.",
+      "Antecedente de reacción al contraste: informarlo, aunque el contraste no se inyecta en vena."
+     ],
+     "prep": [
+      "Ayuno, vía venosa y sedación o anestesia a cargo del equipo médico.",
+      "Decúbito ventral o semiprono, con la cabeza girada hacia la derecha y el brazo izquierdo hacia atrás. En algunos centros, decúbito lateral izquierdo o dorsal.",
+      "Retirá objetos metálicos del tórax y abdomen y acomodá los cables de monitoreo fuera del hipocondrio derecho."
+     ],
+     "materials": [
+      "Arco en C o mesa telecomandada.",
+      "Contraste yodado hidrosoluble.",
+      "Protección plomada para todo el personal de la sala, mamparas y faldones si están disponibles."
+     ],
+     "steps": [
+      "Ubicá el arco con el tubo debajo de la mesa y el receptor cerca del paciente, centrado en el hipocondrio derecho.",
+      "Imagen previa sin contraste: muestra el endoscopio en el duodeno, calcificaciones, clips y aire en la vía biliar.",
+      "Radioscopia pulsada a pedido mientras el endoscopista canula la papila y avanza la guía.",
+      "Durante la inyección, seguí el llenado del colédoco y de los conductos hepáticos. Guardá imágenes de llenado inicial y completo.",
+      "Si el endoscopio tapa el colédoco distal, cambiá un poco la angulación del arco.",
+      "Documentá las maniobras: esfinterotomía, balón o canastilla, cálculos extraídos, prótesis colocada.",
+      "Imagen final de vaciamiento o de la prótesis en posición.",
+      "Registrá tiempo de radioscopia y dosis."
+     ],
+     "images": [
+      "Previa.",
+      "Colangiograma con llenado inicial.",
+      "Colangiograma completo.",
+      "Pancreatograma, si se realiza.",
+      "Control final con prótesis o vía libre."
+     ],
+     "criteria": [
+      "Vía biliar completa visible, incluidos el colédoco distal y la bifurcación de los hepáticos.",
+      "Endoscopio sin superponerse a la zona de interés.",
+      "Imágenes de cada etapa guardadas."
+     ],
+     "errors": [
+      "Burbujas de aire confundidas con cálculos: se reconocen porque suben a la parte más alta. Se informa al médico y se repite.",
+      "Electrodos y cables sobre el campo: reubicalos antes de empezar.",
+      "Demasiado contraste que tapa cálculos chicos: guardá siempre la imagen de llenado inicial.",
+      "Radioscopia continua durante maniobras largas: usá pulsos bajos y última imagen."
+     ],
+     "aftercare": [
+      "El paciente queda en observación a cargo del equipo médico por el riesgo de pancreatitis, sangrado o perforación.",
+      "Enviá las imágenes y registrá la dosis."
+     ],
+     "protection": [
+      "Sala con mucho personal y tiempos largos: delantal y protector de tiroides para todos, anteojos para quienes están junto al paciente.",
+      "Tubo siempre abajo. Con tubo arriba la dosis al personal se multiplica."
+     ],
+     "tip": "Antes de empezar, preguntale al endoscopista dónde quiere el monitor. Si tiene que girar la cabeza para ver, va a pedir más radioscopia."
+    },
+    {
+     "id": "q-urologia-retrograda",
+     "group": "urologia",
+     "name": "Ureteroscopía, pielografía retrógrada y catéter doble J",
+     "aka": "Endourología, pielografía ascendente, stent ureteral",
+     "purpose": "Guiar el ascenso de guías, catéteres y del ureteroscopio por el uréter, opacificar la vía urinaria desde abajo y verificar la posición del catéter doble J.",
+     "indications": [
+      "Litiasis ureteral o renal.",
+      "Obstrucción del uréter que requiere drenaje.",
+      "Estudio de la vía urinaria cuando no se puede usar contraste endovenoso."
+     ],
+     "prep": [
+      "Posición de litotomía sobre mesa de urología o mesa radiolúcida con perneras.",
+      "Verificá que el riñón y todo el uréter del lado a tratar queden sobre zona radiolúcida.",
+      "Consultá posibilidad de embarazo y alergias antes de la anestesia."
+     ],
+     "steps": [
+      "Entrá con el arco perpendicular a la mesa, por el lado contrario a la torre de endoscopía, o usá el arco fijo de la mesa de urología.",
+      "Tubo abajo, receptor arriba sobre el abdomen.",
+      "Imagen previa sin contraste de riñón, uréter y vejiga del lado a tratar: muestra cálculos radiopacos antes de que el contraste los tape.",
+      "Seguí la guía desde la vejiga hasta la pelvis renal con disparos cortos, desplazando el carro o la mesa en sentido longitudinal.",
+      "Pielografía retrógrada: el urólogo inyecta contraste diluido por el catéter. Guardá imágenes del uréter y de la pelvis y los cálices.",
+      "Durante la ureteroscopía, radioscopia a pedido para ubicar el instrumento respecto del cálculo.",
+      "Catéter doble J: controlá que el rulo proximal quede enrollado en la pelvis renal y el rulo distal dentro de la vejiga.",
+      "Guardá la imagen final con el catéter completo. Si no entra en un campo, dos imágenes: riñón y vejiga."
+     ],
+     "images": [
+      "Previa de riñón, uréter y vejiga.",
+      "Guía en pelvis renal.",
+      "Pielografía retrógrada: uréter, pelvis y cálices.",
+      "Doble J: extremo proximal en riñón y extremo distal en vejiga."
+     ],
+     "criteria": [
+      "Extremos del catéter documentados, los dos con su rulo formado.",
+      "Vía urinaria del lado tratado visible en toda su longitud.",
+      "Imagen previa guardada."
+     ],
+     "errors": [
+      "No hacer la imagen previa: el contraste tapa los cálculos.",
+      "Perneras o soportes metálicos sobre el uréter distal: revisá la posición antes de empezar.",
+      "Documentar solo el riñón: falta el extremo vesical del doble J.",
+      "Demasiado contraste concentrado que oculta los cálculos: avisá si la imagen se satura."
+     ],
+     "protection": [
+      "El campo incluye la pelvis: colimá a la vía urinaria del lado tratado y usá pulsos bajos.",
+      "En pacientes jóvenes con litiasis repetidas, la dosis acumulada importa. Registrala."
+     ],
+     "tip": "Marcá en el piso las posiciones de riñón y de vejiga. Vas a ir y volver entre las dos varias veces."
+    },
+    {
+     "id": "q-nefrolitotomia",
+     "group": "urologia",
+     "name": "Nefrolitotomía percutánea",
+     "aka": "NLP, NLPC, acceso renal percutáneo, nefrostomía",
+     "purpose": "Guiar la punción de un cáliz renal a través de la piel, la dilatación del trayecto y la extracción de cálculos grandes del riñón.",
+     "prep": [
+      "Primer tiempo en litotomía: el urólogo coloca un catéter ureteral para inyectar contraste.",
+      "Segundo tiempo en decúbito ventral con realces, o en decúbito dorsal modificado, según la técnica del servicio.",
+      "Protegé y acomodá cables y tubuladuras al rotar al paciente."
+     ],
+     "steps": [
+      "Entrá con el arco por el lado contrario al riñón a tratar.",
+      "Imagen previa del riñón para ver el cálculo.",
+      "El urólogo opacifica la vía por el catéter ureteral con contraste o aire. Guardá la imagen de los cálices.",
+      "Punción: se trabaja con el arco vertical y luego con una angulación de unos 20 a 30 grados para calcular la profundidad de la aguja.",
+      "En la técnica de ojo de buey, el arco se alinea con el trayecto de la aguja: la aguja se ve como un punto sobre el cáliz elegido.",
+      "Seguí el paso de la guía al sistema colector y, si es posible, al uréter.",
+      "Controlá la dilatación del trayecto y la entrada de la vaina.",
+      "Al final, imagen de control para ver cálculos restantes y la posición de la nefrostomía o del doble J."
+     ],
+     "images": [
+      "Previa del riñón.",
+      "Pielografía por catéter ureteral.",
+      "Aguja en el cáliz, en dos angulaciones.",
+      "Guía en la vía urinaria.",
+      "Control final."
+     ],
+     "criteria": [
+      "Cáliz elegido bien definido y centrado.",
+      "Dos angulaciones distintas de la aguja guardadas.",
+      "Control final de todo el riñón."
+     ],
+     "errors": [
+      "Manos del urólogo en el haz durante la punción: debe sostener la aguja con una pinza o portaagujas.",
+      "Riñón que se mueve con la respiración: coordiná la apnea con anestesia para el momento de la punción.",
+      "Perder la referencia entre vertical y oblicua: anotá los grados y marcá el piso."
+     ],
+     "protection": [
+      "Es de los procedimientos urológicos con más tiempo de radioscopia. Pulsos bajos, colimación estricta y última imagen.",
+      "Avisá cuando suene la alarma de tiempo y registrá la dosis final.",
+      "Anteojos plomados y protector de tiroides para el operador."
+     ],
+     "tip": "En la punción, el urólogo necesita que la imagen no cambie mientras avanza la aguja. No toques el arco hasta que te lo pida."
+    },
+    {
+     "id": "q-marcapasos",
+     "group": "vascular",
+     "name": "Colocación de marcapasos",
+     "aka": "Implante de marcapasos definitivo, cardiodesfibrilador, recambio de generador",
+     "purpose": "Guiar el avance de los catéteres electrodo por las venas hasta la aurícula y el ventrículo derechos y documentar su posición final.",
+     "prep": [
+      "Decúbito dorsal, brazos al costado del cuerpo.",
+      "El implante suele hacerse en la región pectoral izquierda. Confirmá el lado.",
+      "Los electrodos de monitoreo se colocan fuera del área cardíaca y del hombro a operar."
+     ],
+     "steps": [
+      "Entrá con el arco por el lado contrario al del implante, perpendicular a la mesa.",
+      "Tubo abajo, receptor arriba, centrado en el tórax. El campo debe permitir ver desde la clavícula hasta el diafragma.",
+      "Radioscopia pulsada a pedido mientras avanza la guía por la vena subclavia o cefálica hacia la vena cava superior.",
+      "Seguí el electrodo ventricular hasta el ventrículo derecho (punta o tabique) y el auricular hasta la orejuela derecha.",
+      "El médico puede pedir oblicuas, anterior izquierda o derecha de unos 30 a 40 grados, para confirmar hacia dónde apunta el electrodo.",
+      "Controlá que los electrodos tengan una curva suave, sin tensión ni exceso de lazo.",
+      "Guardá la imagen final de frente con todo el sistema: generador, recorrido y puntas.",
+      "Suele pedirse una radiografía de tórax posterior para control y para descartar neumotórax."
+     ],
+     "images": [
+      "Guía en vena cava superior.",
+      "Electrodos en posición, frente.",
+      "Oblicua de control, si se pide.",
+      "Frente final con generador y electrodos."
+     ],
+     "criteria": [
+      "Puntas de los electrodos claramente visibles.",
+      "Recorrido completo desde el bolsillo hasta el corazón.",
+      "Sin cables de monitoreo superpuestos."
+     ],
+     "errors": [
+      "Entrar por el lado del implante: molestás al operador y contaminás. Entrá por el otro lado.",
+      "Electrodos de ECG sobre la silueta cardíaca: reubicalos antes de la asepsia.",
+      "Campo demasiado chico o magnificado: no se ve el recorrido completo."
+     ],
+     "protection": [
+      "El operador trabaja junto al tórax del paciente durante todo el procedimiento: pulsos bajos y colimación.",
+      "Registrá tiempo y dosis."
+     ],
+     "tip": "Dejá el arco siempre en la misma posición de frente y solo retiralo hacia atrás. Así cada control sale centrado al primer disparo."
+    },
+    {
+     "id": "q-cateteres-venosos",
+     "group": "vascular",
+     "name": "Catéteres venosos y port-a-cath",
+     "aka": "Catéter implantable con reservorio, catéter tunelizado, catéter de diálisis, PICC",
+     "purpose": "Verificar el recorrido de la guía y la posición final de la punta de un catéter venoso central.",
+     "prep": [
+      "Decúbito dorsal, a veces en leve Trendelenburg, con la cabeza girada hacia el lado contrario a la punción.",
+      "Confirmá el lado de colocación y dónde va a estar el operador."
+     ],
+     "steps": [
+      "Entrá con el arco por el lado contrario al operador.",
+      "Centrá en el tórax: cuello, vena cava superior y aurícula derecha en el campo.",
+      "Disparo corto para confirmar que la guía baja por la vena cava superior y no sube al cuello ni cruza al otro lado.",
+      "Control de la punta del catéter: en general se busca la unión entre la vena cava superior y la aurícula derecha.",
+      "Controlá todo el recorrido para descartar acodaduras, sobre todo en el paso bajo la clavícula y en el túnel.",
+      "En catéteres con reservorio, incluí el reservorio y su conexión.",
+      "Guardá la imagen final de frente."
+     ],
+     "images": [
+      "Guía en vena cava.",
+      "Catéter completo con la punta en posición.",
+      "Reservorio y conexión, si corresponde."
+     ],
+     "criteria": [
+      "Punta del catéter visible sobre la silueta cardíaca derecha o la vena cava, sin dudas.",
+      "Recorrido completo sin acodaduras.",
+      "Carina incluida en el campo como referencia."
+     ],
+     "errors": [
+      "Imagen magnificada que no muestra el recorrido: usá el campo grande.",
+      "Catéter poco radiopaco que no se distingue: subí la calidad en un disparo único en lugar de alargar la radioscopia.",
+      "Cables o broches sobre el mediastino: retiralos."
+     ],
+     "tip": "Guardá siempre una imagen con la guía y otra con el catéter final. Si después hay dudas, es la prueba de dónde quedó."
+    },
+    {
+     "id": "q-dolor-bloqueos",
+     "group": "vascular",
+     "name": "Bloqueos e infiltraciones de dolor",
+     "aka": "Bloqueo facetario, infiltración epidural, bloqueo radicular selectivo, radiofrecuencia, sacroilíaca",
+     "purpose": "Guiar una aguja hasta una articulación, un foramen o el espacio epidural para inyectar anestésico o corticoide, o para aplicar radiofrecuencia.",
+     "contra": [
+      "Posibilidad de embarazo: consultar antes de empezar.",
+      "Alergia al contraste: informar al médico. Suele usarse muy poco volumen."
+     ],
+     "prep": [
+      "Decúbito ventral con una almohada bajo el abdomen para reducir la lordosis lumbar. En cervical, la posición depende del abordaje.",
+      "Paciente despierto o con sedación leve: explicale que no debe moverse y que avise si siente dolor en la pierna."
+     ],
+     "steps": [
+      "Entrá con el arco perpendicular a la mesa, por el lado contrario al médico.",
+      "Frente verdadero del nivel: platillos alineados con inclinación craneal o caudal y espinosa centrada.",
+      "Oblicua de 25 a 45 grados hacia el lado a tratar. En lumbar aparece la figura del perrito escocés: el ojo es el pedículo, la oreja la apófisis articular superior.",
+      "El médico avanza la aguja alineada con el haz (visión en túnel): la aguja se ve como un punto. No muevas el arco durante el avance.",
+      "Perfil para controlar la profundidad de la aguja.",
+      "Inyección de una pequeña cantidad de contraste bajo radioscopia en vivo, para confirmar que se distribuye donde corresponde y no entra en un vaso.",
+      "Guardá las imágenes con contraste de frente y de perfil.",
+      "En sacroilíaca, el arco se angula hasta separar los bordes anterior y posterior de la articulación en su parte inferior."
+     ],
+     "images": [
+      "Frente verdadero del nivel.",
+      "Oblicua con la aguja en túnel.",
+      "Perfil con la profundidad de la aguja.",
+      "Frente y perfil con contraste."
+     ],
+     "criteria": [
+      "Nivel identificado y documentado.",
+      "Aguja documentada en dos planos.",
+      "Distribución del contraste guardada."
+     ],
+     "errors": [
+      "No alinear los platillos antes de la oblicua: la figura del perrito escocés no se forma bien.",
+      "Mover el arco mientras la aguja avanza: se pierde la visión en túnel.",
+      "No hacer radioscopia en vivo al inyectar contraste: una inyección dentro de un vaso solo se ve en el momento.",
+      "Confundir el lado por tener la imagen en espejo: verificá con un marcador o con el médico."
+     ],
+     "aftercare": [
+      "El paciente queda en observación un rato a cargo del equipo médico y se retira acompañado."
+     ],
+     "protection": [
+      "Procedimientos cortos pero repetidos muchas veces por jornada: la dosis del operador se acumula. Colimación, pulsos bajos y distancia.",
+      "El médico usa prolongador para inyectar sin poner las manos en el haz."
+     ],
+     "tip": "En una jornada de bloqueos vas a repetir las mismas tres posiciones con cada paciente. Anotá los grados de la primera vez y usalos de punto de partida."
+    },
+    {
+     "id": "q-cuerpo-extrano",
+     "group": "vascular",
+     "name": "Extracción de cuerpo extraño",
+     "aka": "Cuerpo extraño metálico en partes blandas, proyectil, aguja, retiro de material",
+     "purpose": "Localizar un cuerpo extraño radiopaco en dos planos y guiar al cirujano hasta él con la menor incisión posible.",
+     "prep": [
+      "Posición según la zona. La región a explorar sobre zona radiolúcida.",
+      "Revisá las radiografías previas para saber qué se busca y cuántos fragmentos hay."
+     ],
+     "steps": [
+      "Hacé una imagen de frente y otra de perfil de la zona. Una sola vista no dice a qué profundidad está.",
+      "Colocá o pedí que coloquen un marcador metálico sobre la piel (una aguja o una pinza) y repetí el disparo para relacionar el objeto con la superficie.",
+      "El cirujano puede clavar dos agujas en ángulo recto como referencia.",
+      "Durante la disección, controles cortos con la punta de la pinza cerca del objeto, en los dos planos.",
+      "Cuando lo retiran, hacé una imagen final para confirmar que no quedaron fragmentos.",
+      "Guardá las imágenes de antes y después."
+     ],
+     "images": [
+      "Frente y perfil iniciales.",
+      "Frente y perfil con marcador en piel.",
+      "Control final sin el cuerpo extraño."
+     ],
+     "criteria": [
+      "Dos planos perpendiculares en cada control.",
+      "Imagen final que documente la extracción completa."
+     ],
+     "errors": [
+      "Buscar con una sola proyección: el objeto parece cerca y está a varios centímetros de profundidad.",
+      "Radioscopia continua mientras el cirujano busca con la pinza: sus manos quedan en el haz. Disparos únicos con las manos afuera.",
+      "No tener en cuenta que vidrio fino, madera y plástico pueden no verse: avisá si no lo encontrás en la imagen previa."
+     ],
+     "protection": [
+      "Es un procedimiento que tiende a alargarse. Avisá el tiempo acumulado y proponé pausas para mirar la última imagen."
+     ],
+     "tip": "Con dos vistas y un marcador en piel el cirujano suele encontrar el objeto en minutos. Sin eso, la búsqueda puede durar toda la tarde."
+    }
+   ]
+  },
+  {
+   "id": "portatil",
+   "name": "Portátil",
+   "type": "studies",
+   "groups": [
+    {"id": "cama", "name": "Placas en cama"},
+    {"id": "neo", "name": "Neonatología"}
+   ],
+   "items": [
+    {
+     "id": "p-torax-cama",
+     "group": "cama",
+     "name": "Tórax en cama",
+     "aka": "Tórax portátil, tórax AP semisentado o en decúbito dorsal",
+     "purpose": "Controlar pulmones, pleura, silueta cardíaca y la posición de tubos y catéteres en un paciente que no puede ir a la sala de rayos.",
+     "indications": [
+      "Control diario o por cambio clínico en terapia intensiva.",
+      "Control después de colocar tubo endotraqueal, vía central, sonda o drenaje.",
+      "Paciente internado que no puede trasladarse."
+     ],
+     "prep": [
+      "Verificá el pedido y la identidad con la pulsera y con enfermería.",
+      "Higiene de manos y elementos de protección según el aislamiento indicado.",
+      "Preguntá a enfermería si podés sentar al paciente y cuánto.",
+      "Retirá del tórax lo que se pueda: broches, cables de ECG sueltos, tubuladuras, collares. Lo que no se puede retirar, corrélo hacia los costados."
+     ],
+     "materials": [
+      "Equipo rodante.",
+      "Receptor de 35 x 43 cm con funda limpia.",
+      "Grilla portátil en pacientes gruesos, si el servicio la usa.",
+      "Marcador de lado y de posición."
+     ],
+     "steps": [
+      "Presentate y explicale al paciente qué vas a hacer, aunque esté sedado.",
+      "Semisentado: levantá la cabecera todo lo que se permita. Cuanto más erguido, mejor se ven los niveles líquidos y más baja el diafragma.",
+      "Con ayuda de enfermería, incliná al paciente hacia adelante y colocá el receptor detrás de la espalda, con el borde superior unos 4 o 5 cm por encima de los hombros.",
+      "Receptor a lo largo o cruzado según el tamaño del paciente. Los senos costofrénicos tienen que entrar.",
+      "Centrá al paciente: hombros a la misma altura, sin rotación. Llevá los hombros hacia adelante y separá los brazos del tronco si puede.",
+      "Distancia foco receptor: la mayor que permita la sala, en general de 100 a 180 cm. Anotala.",
+      "Rayo central perpendicular al receptor, a la altura de D7 (unos 8 a 10 cm por debajo de la horquilla esternal). En semisentado eso pide inclinar el tubo hacia los pies.",
+      "Colimá a los campos pulmonares.",
+      "Avisá « rayos » en voz alta, verificá que no haya nadie a menos de 2 metros y alejate con el cable extendido.",
+      "Disparo en inspiración profunda. Si el paciente está ventilado, mirá el tórax o el respirador y dispará al final de la inspiración; enfermería o el kinesiólogo pueden hacer una pausa inspiratoria.",
+      "Retirá el receptor con cuidado, dejá al paciente cómodo y con la baranda levantada.",
+      "Marcá en la imagen: lado, posición (semisentado o decúbito), grados de la cabecera, distancia y hora."
+     ],
+     "images": [
+      "Tórax anteroposterior semisentado, o en decúbito dorsal si no se puede levantar."
+     ],
+     "criteria": [
+      "Vértices, senos costofrénicos y paredes laterales incluidos.",
+      "Sin rotación: extremos mediales de las clavículas a igual distancia de las apófisis espinosas.",
+      "Inspiración suficiente: al menos 8 o 9 arcos costales posteriores sobre el diafragma, según lo que pueda el paciente.",
+      "Clavículas proyectadas sobre los vértices pero no muy por encima: indica que no hay lordosis.",
+      "Se ven la tráquea, la carina y la columna a través del corazón.",
+      "Tubos y catéteres visibles en todo su recorrido.",
+      "Marcadores de lado, posición y hora presentes."
+     ],
+     "errors": [
+      "Tórax lordótico: el rayo entra desde abajo, las clavículas quedan altas y las bases se ocultan. Poné el rayo perpendicular al receptor.",
+      "Corte de grilla: una mitad más clara. Revisá centrado, distancia y que la grilla no esté inclinada.",
+      "Rotación: confunde el mediastino. Alineá hombros y pelvis antes de disparar.",
+      "Espiración: corazón más ancho y bases densas. Esperá la inspiración.",
+      "Cables y tubuladuras sobre los campos: corrélos antes.",
+      "Mentón superpuesto a los vértices: elevá el mentón.",
+      "Senos costofrénicos cortados: bajá un poco el receptor o colocalo cruzado.",
+      "No anotar la posición: el médico no puede interpretar niveles ni comparar con la placa de ayer."
+     ],
+     "aftercare": [
+      "Limpiá el receptor y el equipo antes de pasar al paciente siguiente.",
+      "Si ves un tubo o catéter en un lugar llamativo o un hallazgo que parece urgente, avisá a enfermería o al médico de la sala y hacé que la imagen llegue rápido. No das un diagnóstico: avisás."
+     ],
+     "protection": [
+      "Avisá antes de disparar y esperá a que el personal se aleje.",
+      "Delantal plomado para vos y para quien deba quedarse sosteniendo al paciente.",
+      "Colimación estricta. No irradies el abdomen sin necesidad."
+     ],
+     "tip": "Tratá de repetir cada día la misma posición, distancia y técnica en el mismo paciente. La comparación entre placas es lo que más le sirve al médico de terapia."
+    },
+    {
+     "id": "p-abdomen-cama",
+     "group": "cama",
+     "name": "Abdomen en cama",
+     "aka": "Abdomen portátil en decúbito dorsal",
+     "purpose": "Ver la distribución del gas intestinal, la posición de sondas y catéteres, y buscar signos de obstrucción en un paciente que no se puede trasladar.",
+     "prep": [
+      "Verificá identidad y pedido. En mujer en edad fértil, consultá posibilidad de embarazo con la paciente o con el médico.",
+      "Retirá de la zona objetos metálicos, bolsas colectoras superpuestas y pliegues de sábana gruesos."
+     ],
+     "materials": [
+      "Equipo rodante, receptor de 35 x 43 cm con funda y grilla portátil."
+     ],
+     "steps": [
+      "Bajá la cabecera con autorización de enfermería: paciente en decúbito dorsal, lo más plano posible.",
+      "Con ayuda, rotá al paciente en bloque y colocá el receptor con grilla debajo, a lo largo, centrado en la línea media.",
+      "Borde inferior del receptor a la altura de la sínfisis del pubis, centro a la altura de las crestas ilíacas.",
+      "Verificá que el receptor quede plano. En colchones blandos se inclina y aparece corte de grilla.",
+      "Distancia de 100 cm o la que indique la grilla. Rayo perpendicular al centro del receptor.",
+      "Colimá a los bordes de la piel.",
+      "Disparo en espiración, con apnea si el paciente colabora.",
+      "Si el pedido es por control de sonda, asegurate de incluir la zona donde debe estar la punta."
+     ],
+     "images": [
+      "Abdomen anteroposterior en decúbito dorsal.",
+      "En pacientes altos, una segunda imagen para incluir las cúpulas diafragmáticas."
+     ],
+     "criteria": [
+      "Desde las cúpulas diafragmáticas o el polo superior de los riñones hasta la sínfisis del pubis.",
+      "Flancos incluidos.",
+      "Sin rotación: alas ilíacas simétricas y apófisis espinosas centradas.",
+      "Sin movimiento: bordes del gas intestinal nítidos."
+     ],
+     "errors": [
+      "Receptor inclinado por el colchón: corte de grilla. Pedí una tabla rígida o acomodá el colchón.",
+      "Sínfisis cortada: bajá el receptor.",
+      "Flancos cortados en pacientes anchos: receptor cruzado o dos imágenes.",
+      "Movimiento respiratorio: tiempo más corto."
+     ],
+     "protection": [
+      "Avisá, alejate 2 metros y colimá. La dosis de un abdomen con grilla es bastante mayor que la de un tórax."
+     ],
+     "tip": "Para pasar el receptor por debajo, usá una bolsa lisa o la sábana de deslizamiento. Se mueve mejor y el paciente sufre menos."
+    },
+    {
+     "id": "p-rayo-horizontal",
+     "group": "cama",
+     "name": "Decúbito lateral con rayo horizontal",
+     "aka": "Abdomen o tórax en decúbito lateral, placa tangencial, decúbito dorsal con rayo horizontal",
+     "purpose": "Mostrar aire libre o niveles hidroaéreos en un paciente que no puede ponerse de pie. El aire sube y el líquido baja: por eso el rayo tiene que ser horizontal.",
+     "indications": [
+      "Sospecha de neumoperitoneo (perforación).",
+      "Niveles hidroaéreos por obstrucción intestinal.",
+      "Derrame pleural o neumotórax, en el caso del tórax."
+     ],
+     "steps": [
+      "Abdomen: colocá al paciente en decúbito lateral izquierdo (lado izquierdo abajo). El aire libre sube y queda entre el hígado y la pared, lejos de la cámara gástrica.",
+      "Dejalo en esa posición al menos 5 minutos antes del disparo, y mejor 10, para que el aire llegue a la parte más alta.",
+      "Elevá al paciente sobre una tabla o un realce firme para que el flanco de abajo no quede cortado por el colchón.",
+      "Receptor vertical con grilla, apoyado contra la espalda o el abdomen, sostenido con un soporte o almohadas, nunca con la mano.",
+      "Rayo horizontal, perpendicular al receptor, centrado unos 5 cm por encima de las crestas ilíacas para incluir el diafragma.",
+      "Asegurate de que el flanco de arriba (el derecho) quede dentro de la imagen: es donde se junta el aire.",
+      "Disparo en espiración.",
+      "Tórax en decúbito lateral: para derrame, el lado sospechoso va abajo; para neumotórax, el lado sospechoso va arriba.",
+      "Si el paciente no se puede lateralizar: decúbito dorsal con rayo horizontal lateral. El aire libre se ve debajo de la pared anterior del abdomen.",
+      "Marcá el lado y agregá una flecha o marca que indique cuál es el lado de arriba."
+     ],
+     "images": [
+      "Abdomen en decúbito lateral izquierdo con rayo horizontal.",
+      "Alternativa: decúbito dorsal con rayo horizontal."
+     ],
+     "criteria": [
+      "Flanco superior y cúpula diafragmática de ese lado incluidos.",
+      "Sin rotación.",
+      "Marca del lado de arriba presente.",
+      "Rayo realmente horizontal: los niveles se ven como líneas rectas."
+     ],
+     "errors": [
+      "Disparar apenas se lo lateraliza: el aire todavía no subió. Esperá el tiempo indicado.",
+      "Inclinar el rayo para seguir la cama: los niveles se borran. Usá un nivel o la escala del tubo.",
+      "Flanco de arriba cortado o quemado: centrá más alto y cuidá la técnica en la zona de menos espesor.",
+      "Decúbito lateral derecho por error: el aire se confunde con la cámara gástrica.",
+      "Receptor sostenido por un familiar sin protección: usá soportes."
+     ],
+     "protection": [
+      "El rayo horizontal apunta hacia la sala. Fijate qué hay detrás del receptor: otra cama, un pasillo, una pared delgada.",
+      "Orientá el haz hacia una pared exterior o usá un biombo plomado detrás del receptor.",
+      "Nadie en la dirección del haz. Los demás, a más de 2 metros y fuera de la línea del tubo."
+     ],
+     "tip": "Mientras esperás los 5 a 10 minutos con el paciente de costado, armá el equipo y el receptor. No acortes la espera: es lo que hace útil la placa."
+    },
+    {
+     "id": "p-pelvis-cadera-cama",
+     "group": "cama",
+     "name": "Pelvis y cadera en cama o camilla",
+     "aka": "Pelvis AP portátil, cadera axial con rayo horizontal",
+     "purpose": "Estudiar la pelvis y la cadera en un paciente traumatizado o recién operado sin movilizar el miembro.",
+     "steps": [
+      "Pelvis de frente: receptor con grilla debajo de la pelvis, colocado rotando al paciente en bloque con ayuda.",
+      "No rotes ni traccionés un miembro con sospecha de fractura. Si el pie está en rotación externa, dejalo así.",
+      "Borde superior del receptor por encima de las crestas ilíacas. Rayo perpendicular, centrado entre las espinas ilíacas y la sínfisis.",
+      "Axial de cadera con rayo horizontal: el paciente queda en decúbito dorsal, se eleva y flexiona la pierna sana sobre un soporte.",
+      "El receptor con grilla se apoya vertical contra la cresta ilíaca del lado afectado, paralelo al cuello femoral.",
+      "Rayo horizontal desde el lado sano, por debajo de la pierna elevada, perpendicular al cuello femoral y al receptor.",
+      "Colimá y dispará en apnea."
+     ],
+     "images": [
+      "Pelvis anteroposterior.",
+      "Cadera axial con rayo horizontal."
+     ],
+     "criteria": [
+      "Pelvis completa con ambas caderas y fémures proximales.",
+      "Axial: cabeza, cuello y trocánteres visibles, sin la otra pierna superpuesta."
+     ],
+     "errors": [
+      "Mover la pierna lesionada para lograr la rotación interna: no corresponde en trauma.",
+      "Corte de grilla en el axial por receptor mal alineado con el haz: revisá que queden perpendiculares.",
+      "Pierna sana poco elevada: tapa la cadera."
+     ],
+     "protection": [
+      "El axial usa rayo horizontal y técnica alta. Verificá hacia dónde apunta el haz y alejá al personal."
+     ],
+     "tip": "Pedí ayuda para sostener la pierna sana con un soporte o una pernera. Nadie debería sostenerla con las manos dentro de la sala sin delantal."
+    },
+    {
+     "id": "p-torax-neonato",
+     "group": "neo",
+     "name": "Tórax y toracoabdominal del recién nacido",
+     "aka": "Placa en incubadora, radiografía en neonatología",
+     "purpose": "Controlar los pulmones del recién nacido y la posición de tubos, sondas y catéteres umbilicales con la menor manipulación y la menor dosis posibles.",
+     "prep": [
+      "Higiene de manos estricta al entrar a la unidad y antes de tocar cada incubadora. Camisolín y guantes según la norma.",
+      "Coordiná con la enfermera a cargo: ella mueve y sostiene al bebé. Vos no abrís la incubadora sin avisar.",
+      "Limpiá el receptor con el desinfectante indicado y cubrilo con una funda o un pañal limpio. Si podés, entibialo.",
+      "Tené la técnica cargada y el equipo ubicado antes de abrir las puertas."
+     ],
+     "materials": [
+      "Equipo rodante, receptor chico, protector o funda.",
+      "Sin grilla.",
+      "Delantal plomado para la enfermera que sostiene."
+     ],
+     "steps": [
+      "Colocá el receptor en la bandeja de la incubadora, debajo del colchón, o directamente debajo del bebé si la incubadora no tiene bandeja.",
+      "Abrí solo las puertas laterales necesarias y el menor tiempo posible, para no enfriar al bebé.",
+      "La enfermera alinea al bebé en decúbito dorsal: cabeza derecha, hombros y caderas parejos, brazos hacia arriba o al costado.",
+      "Retirá del tórax lo que se pueda mover: cables, sensores, tubuladuras. Los sensores que no se pueden quitar, afuera del campo.",
+      "Ubicá el tubo por encima de la incubadora, perpendicular, a la mayor distancia que permita el equipo (en general 80 a 100 cm). Evitá que el orificio o los bordes de la cúpula queden en el haz.",
+      "Centrá en la línea mamilar para tórax. Para toracoabdominal, centrá entre el tórax y el ombligo.",
+      "Colimá con la luz sobre el bebé: del cuello al diafragma para tórax, hasta la pelvis si piden toracoabdominal. Las manos de la enfermera, fuera del campo.",
+      "Técnica orientativa: 55 a 65 kV y alrededor de 1 a 2 mAs, con el tiempo más corto posible, según el equipo y el peso.",
+      "Mirá el tórax y dispará al final de la inspiración.",
+      "Cerrá las puertas, retirá el receptor y avisá a la enfermera que terminaste.",
+      "Limpiá el receptor y el equipo antes de pasar a otra incubadora."
+     ],
+     "images": [
+      "Tórax anteroposterior en decúbito dorsal.",
+      "Toracoabdominal si hay catéteres umbilicales o si se pide.",
+      "Perfil con rayo horizontal a pedido, sin girar al bebé."
+     ],
+     "criteria": [
+      "Sin rotación: clavículas y costillas simétricas.",
+      "Inspiración: alrededor de 8 arcos posteriores sobre el diafragma.",
+      "Cabeza derecha: si está girada, la tráquea y el tubo endotraqueal se desplazan.",
+      "Tubos y catéteres completos en la imagen.",
+      "Colimación visible en los cuatro lados.",
+      "Sin artefactos de la incubadora."
+     ],
+     "errors": [
+      "Orificio de la cúpula sobre el tórax: aparece una imagen redonda clara que parece una lesión. Corré el tubo o al bebé.",
+      "Bebé rotado: el mediastino parece ancho. Pedí que lo alineen.",
+      "Campo abierto a todo el cuerpo sin indicación: colimá.",
+      "Manos de la enfermera en la imagen: que sostenga desde los brazos y las piernas, fuera de la luz.",
+      "Movimiento: usá el tiempo más corto y esperá a que el bebé esté tranquilo.",
+      "Puertas abiertas mucho tiempo: preparate antes."
+     ],
+     "protection": [
+      "Colimación estricta: en un cuerpo tan chico, un campo abierto irradia todo el organismo.",
+      "La enfermera que sostiene usa delantal y, si corresponde, protector de tiroides.",
+      "Avisá antes de disparar. El resto del personal se aleja 2 metros. Las incubadoras vecinas reciben muy poco, pero se avisa igual."
+     ],
+     "tip": "En neonatología, la mejor placa es la que sale bien en el primer disparo. Tomate un minuto más para alinear y colimar, no para repetir."
+    }
+   ]
+  },
+  {
+   "id": "uti",
+   "name": "UTI y aislamiento",
+   "type": "cards",
+   "items": [
+    {
+     "title": "Antes de entrar a la sala",
+     "bullets": [
+      "Revisá la lista de pedidos y ordená el recorrido: primero los pacientes sin aislamiento, al final los aislados, salvo urgencias.",
+      "Verificá la carga del equipo, el receptor y que tengas fundas, marcadores y desinfectante.",
+      "Avisá a enfermería al llegar. Ellos saben qué paciente se puede mover y cuál no.",
+      "Verificá la identidad con la pulsera y la historia. En terapia el paciente muchas veces no puede contestar.",
+      "Higiene de manos antes y después de cada paciente, aunque hayas usado guantes."
+     ]
+    },
+    {
+     "title": "Tubos y catéteres: dónde deberían verse",
+     "body": [
+      "No te toca informar la placa, pero sí saber qué se quiere ver para incluirlo en la imagen y para avisar si algo llama la atención."
+     ],
+     "bullets": [
+      "Tubo endotraqueal: la punta en la tráquea, unos centímetros por encima de la carina (en el adulto, alrededor de 3 a 5 cm). La cabeza en posición neutra: si se flexiona o se extiende, la punta se mueve.",
+      "Sonda nasogástrica: baja por el esófago en la línea media, cruza el diafragma y la punta queda en el estómago, a la izquierda. Incluí el abdomen superior.",
+      "Vía central yugular o subclavia: la punta en la vena cava superior, cerca de su unión con la aurícula derecha.",
+      "Catéter de arteria pulmonar: pasa por el corazón derecho y la punta queda en una rama de la arteria pulmonar.",
+      "Drenaje pleural: tubo grueso con una línea radiopaca interrumpida en el último orificio. Todos los orificios deben quedar dentro del tórax.",
+      "Traqueostomía: cánula en la tráquea, a media distancia entre el ostoma y la carina.",
+      "Marcapasos transitorio, balón de contrapulsación y otros dispositivos: incluí todo el recorrido.",
+      "Si un tubo parece estar en un bronquio, una sonda enrollada en el tórax o hay un hallazgo llamativo, avisá enseguida al médico o a enfermería."
+     ]
+    },
+    {
+     "title": "Mover al paciente crítico",
+     "bullets": [
+      "Nunca solo ni sola: siempre con enfermería.",
+      "Antes de mover, mirá todo lo que está conectado: tubo, vías, drenajes, sonda vesical, monitoreo.",
+      "Una persona cuida la cabeza y el tubo endotraqueal durante el movimiento.",
+      "Usá la sábana para rotar en bloque. No tires de los brazos.",
+      "Los drenajes pleurales se mantienen por debajo del nivel del tórax y no se pinzan salvo indicación.",
+      "Las bolsas colectoras no se elevan por encima del paciente.",
+      "Al terminar, dejá la cabecera como estaba, las barandas arriba y el timbre al alcance.",
+      "Cuidá tu espalda: cama a la altura correcta y ayuda suficiente."
+     ]
+    },
+    {
+     "title": "Precauciones estándar",
+     "body": [
+      "Se aplican a todos los pacientes, tengan o no una infección conocida."
+     ],
+     "bullets": [
+      "Higiene de manos con alcohol en gel o agua y jabón en los cinco momentos: antes de tocar al paciente, antes de una tarea aséptica, después del riesgo de contacto con fluidos, después de tocar al paciente y después de tocar su entorno.",
+      "Guantes si vas a tocar sangre, fluidos, mucosas o piel lesionada. Se cambian entre pacientes.",
+      "Barbijo, protección ocular y camisolín si hay riesgo de salpicaduras.",
+      "Receptor con funda nueva para cada paciente.",
+      "Limpieza del equipo y del receptor entre pacientes.",
+      "Descarte correcto de residuos y de cortopunzantes."
+     ]
+    },
+    {
+     "title": "Aislamiento de contacto",
+     "body": [
+      "Para gérmenes que se transmiten por las manos y las superficies, como bacterias multirresistentes o Clostridioides difficile."
+     ],
+     "bullets": [
+      "Camisolín y guantes antes de entrar a la habitación o al sector del paciente.",
+      "Receptor en doble bolsa.",
+      "Lo ideal es trabajar de a dos: una persona toca al paciente y coloca el receptor (sucia), la otra maneja el equipo y dispara (limpia).",
+      "Al terminar, la persona sucia sostiene la bolsa abierta y la limpia retira el receptor sin tocar el exterior de la bolsa.",
+      "Retirate los guantes y el camisolín dentro de la habitación y hacé higiene de manos al salir.",
+      "Con Clostridioides difficile, lavado con agua y jabón: el alcohol no elimina las esporas.",
+      "Limpiá el equipo, incluidas ruedas, mangos y cable del disparador."
+     ]
+    },
+    {
+     "title": "Aislamiento por gotas y aéreo",
+     "bullets": [
+      "Gotas (por ejemplo gripe o meningitis meningocócica): barbijo quirúrgico al acercarte al paciente, además de las precauciones estándar.",
+      "Aéreo (por ejemplo tuberculosis pulmonar, sarampión, varicela): barbijo de alta eficiencia tipo N95 bien ajustado, colocado antes de entrar y retirado después de salir.",
+      "La habitación de aislamiento aéreo se mantiene con la puerta cerrada.",
+      "El paciente con aislamiento aéreo o por gotas usa barbijo quirúrgico si tiene que ser trasladado.",
+      "Seguí el cartel de la puerta y las indicaciones del comité de control de infecciones de tu institución.",
+      "Aislamiento protector (paciente inmunosuprimido): acá el cuidado es para el paciente. Equipo limpio, barbijo y manos antes de entrar; es buena idea hacerlo primero en el recorrido."
+     ]
+    },
+    {
+     "title": "Limpieza del equipo rodante",
+     "bullets": [
+      "Limpiá entre pacientes las superficies que tocaste: receptor, colimador, mangos, disparador y cable.",
+      "Usá el producto aprobado por el servicio y respetá el tiempo de contacto.",
+      "Después de un paciente aislado, limpieza completa del equipo, incluidas las ruedas.",
+      "No guardes fundas usadas ni las reutilices.",
+      "El delantal plomado también se limpia.",
+      "El detector no se sumerge ni se moja: paño humedecido."
+     ]
+    },
+    {
+     "title": "Radioprotección en la sala de internación",
+     "body": [
+      "En la sala no hay paredes plomadas. La protección depende de la distancia, la colimación, la dirección del haz y el aviso."
+     ],
+     "bullets": [
+      "Avisá en voz alta antes de cada disparo: « rayos ». Esperá a que el personal se aleje.",
+      "Distancia mínima de 2 metros del paciente y del tubo para vos y para todos. Usá todo el largo del cable.",
+      "Delantal plomado puesto. Ubicate en ángulo recto respecto del haz, no detrás del paciente en la línea del rayo.",
+      "A 2 metros, la dosis que recibe el paciente de la cama vecina por un tórax es muy baja. Si las camas están más cerca y el paciente se puede mover, se lo aleja; si no, se usa un biombo o un delantal.",
+      "Familiares y visitas salen de la habitación. Embarazadas, siempre afuera.",
+      "Nadie sostiene al paciente ni el receptor con las manos si se puede evitar. Si hace falta, que sea alguien que no trabaje con radiaciones, con delantal y fuera del haz directo.",
+      "Con rayo horizontal, controlá hacia dónde apunta el haz.",
+      "Repetir una placa duplica la dosis: verificá posición, técnica y colimación antes de disparar."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "artefactos",
+   "name": "Artefactos y errores",
+   "type": "artifacts",
+   "items": [
+    {
+     "name": "Imagen girada o en espejo",
+     "look": "La anatomía aparece invertida respecto de como la ve el cirujano. El instrumento se mueve en el monitor hacia el lado contrario.",
+     "cause": "No se ajustó la rotación o el espejo al entrar, o se cambió de frente a perfil sin corregir.",
+     "fix": "Orientá la imagen antes de empezar con un objeto metálico de referencia y revisala en cada cambio de proyección."
+    },
+    {
+     "name": "Mesa o soportes en el haz",
+     "look": "Bandas densas rectas, tornillos o bordes metálicos superpuestos a la zona de interés.",
+     "cause": "La región a estudiar quedó sobre la columna de la mesa, un riel lateral, una pernera o el cabezal.",
+     "fix": "Verificá antes de la asepsia. Desplazá al paciente o la tabla de la mesa, o cambiá la angulación del arco."
+    },
+    {
+     "name": "Instrumental superpuesto",
+     "look": "Pinzas, separadores o trocares que tapan la fractura, la vía biliar o el implante.",
+     "cause": "No se despejó el campo antes del disparo.",
+     "fix": "Pedí que retiren o corran el instrumental. Si no se puede, cambiá unos grados la angulación."
+    },
+    {
+     "name": "Imagen muy clara o muy oscura por el control automático",
+     "look": "La zona de interés se ve lavada o quemada, aunque el equipo ajusta solo.",
+     "cause": "En el centro del campo hay un metal grande, o entra mucho aire por fuera del paciente.",
+     "fix": "Centrá la anatomía, colimá para sacar el aire del campo y, si el equipo lo permite, bloqueá la técnica o pasá a manual."
+    },
+    {
+     "name": "Resplandor en los bordes",
+     "look": "Zonas blancas brillantes junto al borde de un miembro que no dejan ver el hueso.",
+     "cause": "Radiación sin atenuar que llega directo al receptor alrededor de una parte delgada.",
+     "fix": "Colimá, usá las láminas semitransparentes del colimador o colocá un campo húmedo o una bolsa de suero junto al miembro."
+    },
+    {
+     "name": "Distorsión del intensificador",
+     "look": "Líneas rectas que se curvan hacia los bordes, clavos o agujas que parecen doblados, bordes más oscuros.",
+     "cause": "Distorsión geométrica propia del intensificador de imagen y viñeteo. Puede aumentar cerca de campos magnéticos.",
+     "fix": "Colocá lo que importa en el centro de la imagen. Con detector plano no ocurre."
+    },
+    {
+     "name": "Paralaje",
+     "look": "Un platillo vertebral o un orificio que se ve doble u ovalado aunque el arco parece bien puesto.",
+     "cause": "La estructura está lejos del rayo central y el haz divergente la atraviesa en diagonal.",
+     "fix": "Centrá la estructura de interés en el medio del campo antes de corregir la angulación."
+    },
+    {
+     "name": "Magnificación por receptor alejado",
+     "look": "Anatomía agrandada, campo de visión reducido y bordes menos nítidos.",
+     "cause": "El receptor quedó lejos del paciente y el tubo cerca.",
+     "fix": "Acercá el receptor al paciente y alejá el tubo. Además baja la dosis en piel."
+    },
+    {
+     "name": "Movimiento",
+     "look": "Bordes borrosos. En sustracción o road-map, contornos dobles claros y oscuros.",
+     "cause": "Respiración, movimiento del paciente, de la mesa o del arco entre la máscara y la serie.",
+     "fix": "Coordiná la apnea con anestesia, frená el carro y repetí la máscara si algo se movió."
+    },
+    {
+     "name": "Ruido excesivo",
+     "look": "Imagen granulada en la que no se distinguen los detalles finos.",
+     "cause": "Modo de baja dosis o pocos pulsos en un paciente grueso, o receptor muy alejado.",
+     "fix": "Acercá el receptor, colimá y, si no alcanza, subí un escalón la dosis solo para ese control."
+    },
+    {
+     "name": "Equipo recalentado",
+     "look": "Mensaje de temperatura en la consola. El equipo limita o bloquea la emisión.",
+     "cause": "Uso prolongado, modo de alta dosis o radioscopia continua.",
+     "fix": "Avisá al cirujano apenas aparezca la advertencia, usá pulsos bajos y dejá enfriar. No apagues el equipo: los ventiladores dejan de funcionar."
+    },
+    {
+     "name": "Corte de grilla en portátil",
+     "look": "Una mitad de la imagen más clara, o los dos bordes claros con el centro normal.",
+     "cause": "Grilla descentrada, inclinada, invertida o usada fuera de su distancia focal.",
+     "fix": "Rayo perpendicular al centro de la grilla, receptor plano, lado correcto hacia el tubo y distancia indicada en la etiqueta."
+    },
+    {
+     "name": "Tórax lordótico en cama",
+     "look": "Clavículas muy por encima de los vértices, costillas horizontales, bases tapadas por el diafragma.",
+     "cause": "Rayo dirigido hacia la cabeza respecto del receptor, o paciente recostado sobre un receptor inclinado.",
+     "fix": "Rayo perpendicular al receptor: en semisentado, inclinación del tubo hacia los pies."
+    },
+    {
+     "name": "Objetos sobre el paciente",
+     "look": "Cables, electrodos, broches, tubuladuras, pliegues de sábana o trenzas superpuestos al tórax.",
+     "cause": "No se despejó la zona antes del disparo.",
+     "fix": "Retirá lo que se pueda y corré lo demás hacia afuera. Preguntá a enfermería antes de desconectar algo."
+    },
+    {
+     "name": "Orificio de la incubadora",
+     "look": "Imagen redonda u ovalada más clara sobre el tórax o el abdomen del recién nacido.",
+     "cause": "El haz atravesó el orificio o un borde de la cúpula de la incubadora.",
+     "fix": "Desplazá el tubo o pedí a la enfermera que corra al bebé unos centímetros."
+    },
+    {
+     "name": "Doble exposición o receptor equivocado",
+     "look": "Dos imágenes superpuestas en chasis de CR, o estudio cargado a nombre de otro paciente.",
+     "cause": "Chasis no leído entre dos pacientes, o error al seleccionar al paciente en la consola.",
+     "fix": "Leé o identificá cada chasis apenas lo usás y verificá el nombre en pantalla antes de disparar."
+    },
+    {
+     "name": "Falta de marcadores",
+     "look": "Imagen sin lado, sin posición ni hora.",
+     "cause": "Apuro en la sala o marcador olvidado.",
+     "fix": "Colocá el marcador de lado en el receptor y anotá posición, distancia y hora. En terapia la hora es un dato clínico."
+    }
+   ]
+  }
+ ]
+}
