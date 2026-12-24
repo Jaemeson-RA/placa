@@ -39,7 +39,8 @@ export async function mountAtlas(view, params = {}) {
       <button class="fab" data-a="reset" aria-label="Restablecer">${ic('rotate-ccw')}</button>
     </div>
     <div id="a-ui"></div>
-    <p class="a-hint" id="a-hint">Girá con un dedo · zoom con dos · tocá una estructura</p>
+    <span class="a-or l" id="a-ol"></span><span class="a-or r" id="a-or"></span>
+    <p class="a-hint" id="a-hint">Girá con un dedo · zoom y desplazamiento con dos · doble toque para enfocar</p>
   </div>`;
   const root = $('#atlas', view), ui = $('#a-ui', root);
   let a;
@@ -58,8 +59,12 @@ export async function mountAtlas(view, params = {}) {
   a.onHistory(a.hist.length);
   a.onProgress = (id, on) => { hint.textContent = on ? 'Cargando capa…' : ''; };
 
-  const close = () => { panel = null; ui.innerHTML = ''; };
-  const sheet = (title, body) => { ui.innerHTML = `<div class="sheet"><div class="sheet-h"><h2>${title}</h2><button class="iconbtn" data-a="close" aria-label="Cerrar">${ic('x')}</button></div><div class="sheet-b">${body}</div></div>`; hint.textContent = ''; };
+  const inset = () => { const el = ui.firstElementChild, px = el && mode !== 'quiz' ? el.offsetHeight + (el.classList.contains('sheet') ? 0 : 12) : 0; a.setInset(px); px ? root.style.setProperty('--ins', px + 'px') : root.style.removeProperty('--ins'); };
+  const OR = { I: ['I', 'D', 'izquierda', 'derecha'], D: ['D', 'I', 'derecha', 'izquierda'], A: ['A', 'P', 'anterior', 'posterior'], P: ['P', 'A', 'posterior', 'anterior'] };
+  a.onView = o => { const x = OR[o], r = $('#a-or', root), l = $('#a-ol', root); if (!r) return; r.textContent = x[0]; l.textContent = x[1]; r.title = 'Lado ' + (o === 'I' || o === 'D' ? x[2] + ' del paciente' : x[2]); l.title = 'Lado ' + (o === 'I' || o === 'D' ? x[3] + ' del paciente' : x[3]); };
+  a.onView(a._o || 'I'); a.gestures = mode === 'free'; a.setInset(0);
+  const close = () => { panel = null; ui.innerHTML = ''; inset(); };
+  const sheet = (title, body) => { ui.innerHTML = `<div class="sheet"><div class="sheet-h"><h2>${title}</h2><button class="iconbtn" data-a="close" aria-label="Cerrar">${ic('x')}</button></div><div class="sheet-b">${body}</div></div>`; hint.textContent = ''; inset(); };
 
   function layersPanel() {
     panel = 'layers';
@@ -74,7 +79,7 @@ export async function mountAtlas(view, params = {}) {
     panel = 'clip';
     ui.innerHTML = `<div class="a-clip"><div class="seg">${[[null, 'Sin corte'], ['axial', 'Axial'], ['coronal', 'Coronal'], ['sagital', 'Sagital']].map(x => `<button data-c="${x[0] || ''}" class="${clipAxis === x[0] ? 'on' : ''}">${x[1]}</button>`).join('')}</div>
       ${clipAxis ? `<input id="a-ct" type="range" min="0" max="1000" value="${Math.round(clipT * 1000)}" aria-label="Posición del corte">` : `<p class="tiny muted" style="margin-top:8px">Elegí un plano para cortar el modelo, como en TC o RM.</p>`}</div>`;
-    hint.textContent = '';
+    hint.textContent = ''; inset();
   }
   function selPanel(part) {
     if (mode === 'quiz') return;
@@ -88,7 +93,7 @@ export async function mountAtlas(view, params = {}) {
         <button class="btn ghost sm" data-a="focus">${ic('focus')}Enfocar</button>
         <button class="btn ghost sm" data-a="isolate">${ic('crosshair')}Aislar</button>
         <button class="btn ghost sm" data-a="hide">${ic('eye-off')}Ocultar</button></div>`);
-    const show = k => { const el = $('#a-note', ui); if (!el) return; el.innerHTML = k === 'patho' ? bul(n.patho) : esc(n[k]); ui.querySelectorAll('[data-t]').forEach(b => b.classList.toggle('on', b.dataset.t === k)); };
+    const show = k => { const el = $('#a-note', ui); if (!el) return; el.innerHTML = k === 'patho' ? bul(n.patho) : esc(n[k]); ui.querySelectorAll('[data-t]').forEach(b => b.classList.toggle('on', b.dataset.t === k)); inset(); };
     if (tabs.length) show(tabs[0][0]);
     ui.onclick = e => { const t = e.target.closest('[data-t]'); if (t) show(t.dataset.t); };
   }
@@ -163,7 +168,7 @@ export async function mountAtlas(view, params = {}) {
     else if (act === 'reset') { a.showAll(); clipAxis = null; a.setClip(null); $('[data-a=clip]', root).classList.remove('on'); a.select(null, true); close(); a.view('anterior'); a.clearHistory(); }
     else if (act === 'showall') { a.showAll(); layersPanel(); }
     else if (act === 'tog') { const id = b.closest('.layer').dataset.l; b.innerHTML = '<i class="spin"></i>'; await a.setLayer(id, !a.layers[id].visible); if (panel === 'layers') layersPanel(); }
-    else if (act === 'focus' && sel) a.focusPart(sel);
+    else if (act === 'focus' && sel) a.spotlight(sel);
     else if (act === 'isolate' && sel) a.isolate(sel);
     else if (act === 'hide' && sel) { a.hide(sel); close(); }
   });
@@ -192,6 +197,8 @@ export async function mountAtlas(view, params = {}) {
     a.showAll(); a.setClip(null); a.select(null, true); setX(false); a.view('anterior');
   }
   if (mode !== 'free') a.clearHistory();
+  if (mode !== 'free' && a.spot) a._setSpot(null);
+  a.gestures = mode === 'free'; inset();
   if (mode !== 'free' && a.lmOn) await setMarks(false);
   lastMode = mode;
   // enlaces directos: ?sex=f cambia de modelo para esta visita, ?hide=id,id oculta piezas, ?s=id enfoca una

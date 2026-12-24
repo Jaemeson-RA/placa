@@ -137,11 +137,26 @@ export class Atlas {
     this.scene.add(new THREE.HemisphereLight(0xffffff, 0x38424f, 1.15));
     this.key = new THREE.DirectionalLight(0xffffff, 1.9);
     this.camera.add(this.key); this.key.position.set(0.6, 0.9, 1.2);
+    this.rim = new THREE.DirectionalLight(0xbcd6ff, 0.75);
+    this.camera.add(this.rim); this.rim.position.set(-0.9, 0.5, -1.2);
     this.scene.add(this.camera);
+    // sombra de contacto bajo los pies
+    const sc = document.createElement('canvas'); sc.width = sc.height = 128;
+    const sx = sc.getContext('2d'), sg = sx.createRadialGradient(64, 64, 4, 64, 64, 64);
+    sg.addColorStop(0, 'rgba(0,0,0,.5)'); sg.addColorStop(0.55, 'rgba(0,0,0,.16)'); sg.addColorStop(1, 'rgba(0,0,0,0)');
+    sx.fillStyle = sg; sx.fillRect(0, 0, 128, 128);
+    this.shadow = new THREE.Mesh(new THREE.PlaneGeometry(1.25, 0.8), new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(sc), transparent: true, depthWrite: false }));
+    this.shadow.rotation.x = -Math.PI / 2; this.shadow.position.y = -0.004; this.shadow.renderOrder = -1;
+    this.scene.add(this.shadow);
+    this.ghost = new THREE.MeshPhongMaterial({ color: 0x8ea4bb, transparent: true, opacity: 0.06, depthWrite: false, side: THREE.DoubleSide, shininess: 0 });
+    this.spot = null;      // pieza enfocada: el resto queda atenuado
+    this.gestures = true;  // doble toque para enfocar
+    this.onView = () => {};
+    this._inset = 0; this._insetTo = 0; this._o = '';
 
     const c = this.controls = new OrbitControls(this.camera, r.domElement);
-    c.target.set(0, 0.85, 0); c.enableDamping = true; c.dampingFactor = 0.12;
-    c.minDistance = 0.12; c.maxDistance = 9; c.zoomSpeed = 0.9; c.rotateSpeed = 0.75;
+    c.target.set(0, 0.85, 0); c.enableDamping = true; c.dampingFactor = 0.085; c.zoomToCursor = true;
+    c.minDistance = 0.12; c.maxDistance = 9; c.zoomSpeed = 0.95; c.rotateSpeed = 0.8; c.panSpeed = 0.9;
     c.addEventListener('change', () => this.render());
 
     this._needs = true; this._raf = 0; this._alive = true;
@@ -154,8 +169,11 @@ export class Atlas {
       if (!this.el.isConnected) return;
       if (this._tween) this._stepTween();
       this.controls.update();
+      this._clampTarget();
+      if (Math.abs(this._inset - this._insetTo) > 0.5) { this._inset += (this._insetTo - this._inset) * 0.2; this._applyInset(); }
       if (this._needs) {
         this._needs = false;
+        const o = this._orient(); if (o !== this._o) { this._o = o; this.onView(o); }
         // los reparos mantienen un tamaño constante en pantalla
         if (this.lmOn) for (const l of this.lm) l.mesh.scale.setScalar(this.camera.position.distanceTo(l.mesh.position) * (l === this.lmSel ? 0.0085 : 0.0052));
         this.renderer.render(this.scene, this.camera);
@@ -180,7 +198,28 @@ export class Atlas {
     this.renderer.domElement.style.width = '100%';
     this.renderer.domElement.style.height = '100%';
     this.camera.aspect = w / h; this.camera.updateProjectionMatrix();
+    this._applyInset();
+  }
+  // margen inferior tapado por un panel: la escena se centra en la parte visible
+  setInset(px) { this._insetTo = Math.max(0, Math.min(px || 0, (this.el.clientHeight || 1) * 0.62)); this.render(); }
+  _applyInset() {
+    const w = this.el.clientWidth || 1, h = this.el.clientHeight || 1;
+    if (this._inset < 1 && this._insetTo < 1) { this._inset = 0; this.camera.clearViewOffset(); }
+    else this.camera.setViewOffset(w, h, 0, (this._inset - Math.min(this._inset, 58)) / 2, w, h); // 58 px: barra de búsqueda
     this.render();
+  }
+  // el punto de giro no se aleja del cuerpo: el modelo nunca se pierde de vista
+  _clampTarget() {
+    const t = this.controls.target, m = 0.12, hh = this.height || 1.8;
+    const x = Math.max(-0.45 - m, Math.min(0.45 + m, t.x)), y = Math.max(-m, Math.min(hh + m, t.y)), z = Math.max(-0.2 - m, Math.min(0.2 + m, t.z));
+    if (x === t.x && y === t.y && z === t.z) return;
+    this.camera.position.x += x - t.x; this.camera.position.y += y - t.y; this.camera.position.z += z - t.z;
+    t.set(x, y, z); this.render();
+  }
+  // lado del paciente que queda a la derecha de la pantalla: I, D, A o P
+  _orient() {
+    const e = this.camera.matrixWorld.elements, x = e[0], z = e[2];
+    return Math.abs(x) >= Math.abs(z) ? (x > 0 ? 'I' : 'D') : (z > 0 ? 'A' : 'P');
   }
 
   async init(names) {
@@ -207,6 +246,7 @@ export class Atlas {
       p.off = L.sex ? L.sex !== this.sex : (this.sex === 'f' && MALE.test(p.en));
       if (p.mesh) p.mesh.visible = !p.hidden && !p.off;
     }
+    if (this.spot && this.spot.off) this._setSpot(null);
     if (this.selected && this.selected.off) this.select(null);
     for (const L of LAYERS) if (L.sex) await this.setLayer(L.id, L.sex === this.sex);
     this.render();
@@ -286,10 +326,13 @@ export class Atlas {
     m.transparent = tr; m.opacity = L.opacity; m.depthWrite = !tr; m.needsUpdate = true;
   }
   _refreshMaterials() {
-    for (const p of this.parts.values()) if (p.mesh) p.mesh.material = (p === this.selected) ? this._hiMat(p) : this._mat(p);
+    this.ghost.clippingPlanes = this.clipOn ? [this.clip] : [];
+    this.shadow.visible = !this.xray;
+    for (const p of this.parts.values()) if (p.mesh) this._assign(p);
     this.mats.forEach(m => this._applyOpacity(m, this.layers[m.userData.layer]));
     this.render();
   }
+  _assign(p) { p.mesh.material = p === this.selected ? this._hiMat(p) : (this.spot && p !== this.spot && !this.xray) ? this.ghost : this._mat(p); }
   _hiMat(part) {
     if (this.xray) {
       return new THREE.ShaderMaterial({
@@ -326,7 +369,7 @@ export class Atlas {
         g.setAttribute('position', new THREE.BufferAttribute(pos, 3));
         g.setIndex(new THREE.BufferAttribute(idx, 1));
         g.computeVertexNormals(); g.computeBoundingBox(); g.computeBoundingSphere();
-        const mesh = new THREE.Mesh(g, this._mat(part));
+        const mesh = new THREE.Mesh(g, this._mat(part)); if (this.spot && !this.xray) mesh.material = this.ghost;
         mesh.renderOrder = L.order; mesh.userData.part = part; mesh.visible = !part.hidden && !part.off;
         part.mesh = mesh; L.group.add(mesh); L.meshes.push(mesh);
       }
@@ -362,12 +405,21 @@ export class Atlas {
   // ---------- selección
   _bindPick() {
     const dom = this.renderer.domElement; let down = null;
-    dom.addEventListener('pointerdown', e => { down = { x: e.clientX, y: e.clientY, t: performance.now() }; });
+let last = null;
+    dom.addEventListener('pointerdown', e => { this._tween = null; down = { x: e.clientX, y: e.clientY, t: performance.now() }; });
     dom.addEventListener('pointerup', e => {
       if (!down) return;
       const d = Math.hypot(e.clientX - down.x, e.clientY - down.y), dt = performance.now() - down.t; down = null;
       if (d > 7 || dt > 450) return;
       const r = dom.getBoundingClientRect();
+      const now = performance.now(), dbl = this.gestures && last && now - last.t < 330 && Math.hypot(e.clientX - last.x, e.clientY - last.y) < 30;
+      last = dbl ? null : { x: e.clientX, y: e.clientY, t: now };
+      if (dbl) {
+        const part = this.pick((e.clientX - r.left) / r.width, (e.clientY - r.top) / r.height);
+        if (part) { if (this.selected !== part) this.select(part); this.spotlight(part); }
+        else if (this.spot) this.back(); else this.fit(this.bodyBox());
+        return;
+      }
       if (this.lmOn) {
         const l = this._pickLandmark(e.clientX - r.left, e.clientY - r.top, r);
         if (l) { this.select(null, true); this.selectLandmark(l); return; }
@@ -383,7 +435,7 @@ export class Atlas {
     for (const L of Object.values(this.layers)) {
       if (!L.visible || !L.loaded) continue;
       if (this.xray ? (L.id === 'piel' || L.id === 'musculos') && this.layers.esqueleto.visible : L.opacity < 0.4) continue;
-      for (const m of L.meshes) if (m.visible) objs.push(m);
+      for (const m of L.meshes) if (m.visible && m.material !== this.ghost) objs.push(m);
     }
     const hits = ray.intersectObjects(objs, false);
     for (const h of hits) {
@@ -393,7 +445,7 @@ export class Atlas {
     return null;
   }
   select(part, silent) {
-    if (this.selected && this.selected.mesh) { const o = this.selected; this.selected = null; o.mesh.material = this._mat(o); }
+    if (this.selected && this.selected.mesh) { const o = this.selected; this.selected = null; this._assign(o); }
     this.selected = part || null;
     if (part && part.mesh) part.mesh.material = this._hiMat(part);
     this.render();
@@ -406,16 +458,22 @@ export class Atlas {
     this.select(part); this.focusPart(part);
     return part;
   }
-  hide(part) { this._snap(); part.hidden = true; if (part.mesh) part.mesh.visible = false; if (this.selected === part) this.select(null); this.render(); }
+  _setSpot(part) { this.spot = part || null; this._refreshMaterials(); }
+  // enfocar: acerca la cámara y atenúa todo lo demás
+  spotlight(part) {
+    if (this.spot === part) { this.fit(this._box(part).expandByScalar(0.03)); return; }
+    this._snap(); this._setSpot(part); this.fit(this._box(part).expandByScalar(0.03));
+  }
+  hide(part) { this._snap(); if (this.spot === part) this._setSpot(null); part.hidden = true; if (part.mesh) part.mesh.visible = false; if (this.selected === part) this.select(null); this.render(); }
   isolate(part) {
-    this._snap();
+    this._snap(); this.spot = null;
     for (const p of this.parts.values()) { p.hidden = p !== part; if (p.mesh) p.mesh.visible = !p.hidden && !p.off; }
-    this.focusPart(part, true); this.render();
+    this._refreshMaterials(); this.focusPart(part, true); this.render();
   }
   // ---------- historial: Volver deshace el último enfoque, aislamiento u ocultamiento
   _snap() {
     const hidden = []; for (const p of this.parts.values()) if (p.hidden) hidden.push(p.id);
-    this.hist.push({ hidden, p: this.camera.position.clone(), c: this.controls.target.clone() });
+    this.hist.push({ hidden, spot: this.spot, p: this.camera.position.clone(), c: this.controls.target.clone() });
     if (this.hist.length > 25) this.hist.shift();
     this.onHistory(this.hist.length);
   }
@@ -424,11 +482,12 @@ export class Atlas {
     const h = this.hist.pop(); if (!h) return;
     const hid = new Set(h.hidden);
     for (const p of this.parts.values()) { p.hidden = hid.has(p.id); if (p.mesh) p.mesh.visible = !p.hidden && !p.off; }
-    this._tween = { t0: performance.now(), ms: 420, p0: this.camera.position.clone(), p1: h.p, c0: this.controls.target.clone(), c1: h.c };
+    this._setSpot(h.spot && !h.spot.off ? h.spot : null);
+    this._go(h.p, h.c);
     this.render(); this.onHistory(this.hist.length);
   }
   clearHistory() { this.hist.length = 0; this.onHistory(0); }
-  showAll() { for (const p of this.parts.values()) { p.hidden = false; if (p.mesh) p.mesh.visible = !p.off; } this.render(); }
+  showAll() { if (this.spot) this._setSpot(null); for (const p of this.parts.values()) { p.hidden = false; if (p.mesh) p.mesh.visible = !p.off; } this.render(); }
   hiddenCount() { let n = 0; for (const p of this.parts.values()) if (p.hidden && !p.off) n++; return n; }
 
   // ---------- cámara
@@ -444,18 +503,35 @@ export class Atlas {
     }
     return box.expandByScalar(f[1]);
   }
-  fit(box, dir, ms = 520) {
+  fit(box, dir) {
     const c = box.getCenter(new THREE.Vector3());
-    const rad = box.getSize(new THREE.Vector3()).length() / 2;
-    const vf = THREE.MathUtils.degToRad(this.camera.fov) / 2;
-    const hf = Math.atan(Math.tan(vf) * this.camera.aspect);
-    const dist = rad / Math.sin(Math.min(vf, hf)) * 1.02;
+    const sz = box.getSize(new THREE.Vector3()).multiplyScalar(0.5);
+    const h = this.el.clientHeight || 1, t = Math.tan(THREE.MathUtils.degToRad(this.camera.fov) / 2);
     const d = (dir ? dir.clone() : this.camera.position.clone().sub(this.controls.target)).normalize();
-    this._tween = { t0: performance.now(), ms, p0: this.camera.position.clone(), p1: c.clone().addScaledVector(d, dist), c0: this.controls.target.clone(), c1: c };
+    // extensión de la caja sobre los ejes de la cámara en su posición final
+    const rt = new THREE.Vector3(0, 1, 0).cross(d); if (rt.lengthSq() < 1e-6) rt.set(1, 0, 0); rt.normalize();
+    const up = d.clone().cross(rt), ext = v => Math.abs(v.x) * sz.x + Math.abs(v.y) * sz.y + Math.abs(v.z) * sz.z;
+    const dist = Math.max(ext(up) / (t * Math.max(0.3, (h - this._insetTo - (this._insetTo > 0 ? 58 : 0)) / h)), ext(rt) / (t * this.camera.aspect)) * 1.14 + ext(d);
+    this._go(c.clone().addScaledVector(d, dist), c);
+  }
+  // lleva la cámara a (p1, c1) girando alrededor del objetivo, sin atravesar el modelo
+  _go(p1, c1) {
+    const c0 = this.controls.target.clone(), v0 = this.camera.position.clone().sub(c0), v1 = p1.clone().sub(c1);
+    const r0 = Math.max(v0.length(), 1e-3), r1 = Math.max(v1.length(), 1e-3), d0 = v0.normalize(), d1 = v1.normalize();
+    const dot = THREE.MathUtils.clamp(d0.dot(d1), -1, 1), ang = Math.acos(dot);
+    const q = new THREE.Quaternion();
+    if (dot < -0.985 && Math.abs(d0.y) < 0.9) q.setFromAxisAngle(new THREE.Vector3(0, 1, 0), Math.PI); else q.setFromUnitVectors(d0, d1);
+    const ms = Math.min(1050, 380 + ang * 190 + Math.abs(Math.log(r1 / r0)) * 150 + c0.distanceTo(c1) * 160);
+    this._tween = { t0: performance.now(), ms, c0, c1: c1.clone(), d0, d1, q, r0, r1 };
+    this.render();
   }
   _stepTween() {
-    const w = this._tween; let k = Math.min(1, (performance.now() - w.t0) / w.ms); k = 1 - Math.pow(1 - k, 3);
-    this.camera.position.lerpVectors(w.p0, w.p1, k); this.controls.target.lerpVectors(w.c0, w.c1, k);
+    const w = this._tween; let k = Math.min(1, (performance.now() - w.t0) / w.ms);
+    const e = k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
+    const d = k >= 1 ? w.d1.clone() : w.d0.clone().applyQuaternion(new THREE.Quaternion().slerp(w.q, e));
+    const r = w.r0 * Math.pow(w.r1 / w.r0, e);
+    this.controls.target.lerpVectors(w.c0, w.c1, e);
+    this.camera.position.copy(this.controls.target).addScaledVector(d, r);
     if (k >= 1) this._tween = null; this.render();
   }
   focusPart(part, noSnap) { if (!noSnap) this._snap(); this.fit(this._box(part).expandByScalar(0.03)); }
