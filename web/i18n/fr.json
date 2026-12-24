@@ -810,5 +810,22 @@
 "{0} (reducida y en escala de grises para Placa) · {1}":"{0} (réduite et en niveaux de gris pour Placa) · {1}",
 "{0} (reducida y en escala de grises para Placa)":"{0} (réduite et en niveaux de gris pour Placa)",
 "{0} (imagen original); defecto simulado para Placa · {1}":"{0} (image d'origine) ; défaut simulé pour Placa · {1}",
-"{0} (imagen original); defecto simulado para Placa":"{0} (image d'origine) ; défaut simulé pour Placa"
+"{0} (imagen original); defecto simulado para Placa":"{0} (image d'origine) ; défaut simulé pour Placa",
+"Hola, {0}. ¿Qué repasamos hoy?":"Bonjour, {0}. On révise quoi aujourd'hui ?",
+"Hola. ¿Qué repasamos hoy?":"Bonjour. On révise quoi aujourd'hui ?",
+"Tu examen es hoy":"Ton examen, c'est aujourd'hui",
+"Falta 1 día para tu examen":"Plus qu'un jour avant ton examen",
+"Faltan {n} días para tu examen":"Plus que {n} jours avant ton examen",
+"Instalá Placa en tu teléfono":"Installe Placa sur ton téléphone",
+"En Safari: Compartir → Agregar a inicio. Después funciona sin conexión.":"Dans Safari : Partager → Sur l'écran d'accueil. Ensuite, elle fonctionne hors connexion.",
+"Placa: atlas 3D, técnica radiológica y casos para practicar.":"Placa : atlas 3D, technique radiologique et cas pratiques.",
+"Enlace copiado":"Lien copié",
+"Personalizar":"Personnaliser",
+"Tu nombre":"Ton prénom",
+"Fecha de tu examen":"Date de ton examen",
+"Tamaño del texto":"Taille du texte",
+"Grande":"Grand",
+"Muy grande":"Très grand",
+"Compartir Placa":"Partager Placa",
+"Pasale el enlace a una compañera":"Envoie le lien à une collègue"
 }

@@ -817,5 +817,22 @@
 "{0} (reducida y en escala de grises para Placa) · {1}":"{0} (downsized and converted to grayscale for Placa) · {1}",
 "{0} (reducida y en escala de grises para Placa)":"{0} (downsized and converted to grayscale for Placa)",
 "{0} (imagen original); defecto simulado para Placa · {1}":"{0} (original image); defect simulated for Placa · {1}",
-"{0} (imagen original); defecto simulado para Placa":"{0} (original image); defect simulated for Placa"
+"{0} (imagen original); defecto simulado para Placa":"{0} (original image); defect simulated for Placa",
+"Hola, {0}. ¿Qué repasamos hoy?":"Hi, {0}. What shall we review today?",
+"Hola. ¿Qué repasamos hoy?":"Hi. What shall we review today?",
+"Tu examen es hoy":"Your exam is today",
+"Falta 1 día para tu examen":"1 day until your exam",
+"Faltan {n} días para tu examen":"{n} days until your exam",
+"Instalá Placa en tu teléfono":"Install Placa on your phone",
+"En Safari: Compartir → Agregar a inicio. Después funciona sin conexión.":"In Safari: Share → Add to Home Screen. After that it works offline.",
+"Placa: atlas 3D, técnica radiológica y casos para practicar.":"Placa: 3D atlas, radiographic technique and practice cases.",
+"Enlace copiado":"Link copied",
+"Personalizar":"Personalize",
+"Tu nombre":"Your name",
+"Fecha de tu examen":"Your exam date",
+"Tamaño del texto":"Text size",
+"Grande":"Large",
+"Muy grande":"Extra large",
+"Compartir Placa":"Share Placa",
+"Pasale el enlace a una compañera":"Send the link to a colleague"
 }

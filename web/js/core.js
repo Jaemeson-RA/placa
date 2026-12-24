@@ -9,9 +9,15 @@ export const norm = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036
 export const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 export const today = () => new Date().toISOString().slice(0, 10);
 
+// ---------- tamaño del texto: escala todo lo que está en rem (textos, recuadros, botones)
+export const TEXT = { n: ['Normal', 100], g: ['Grande', 112.5], x: ['Muy grande', 125] };
+export const textSize = () => { try { return TEXT[localStorage.getItem('placa.texto')] ? localStorage.getItem('placa.texto') : 'n'; } catch { return 'n'; } };
+export const setText = k => { try { localStorage.setItem('placa.texto', k); } catch { /* sin espacio */ } document.documentElement.style.fontSize = TEXT[k][1] + '%'; };
+document.documentElement.style.fontSize = TEXT[textSize()][1] + '%';
+
 // ---------- progreso (nunca cambiar la clave: guarda el avance de Alejandra)
 const KEY = 'placa.v1';
-const base = () => ({ v: 1, theme: 'dark', q: {}, cases: {}, seen: {}, fav: {}, days: {}, atlas3d: { ok: 0, n: 0 }, cal: {}, fc: {}, notes: {} });
+const base = () => ({ v: 1, theme: 'dark', name: 'Alejandra', exam: '', q: {}, cases: {}, seen: {}, fav: {}, days: {}, atlas3d: { ok: 0, n: 0 }, cal: {}, fc: {}, notes: {} });
 export const S = (() => { try { return Object.assign(base(), JSON.parse(localStorage.getItem(KEY) || '{}')); } catch { return base(); } })();
 export const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch { /* sin espacio */ } };
 export const touchDay = () => { S.days[today()] = (S.days[today()] || 0) + 1; save(); };

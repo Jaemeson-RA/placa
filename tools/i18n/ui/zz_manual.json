@@ -75,6 +75,74 @@
 "{0} (imagen original); defecto simulado para Placa": {
 "fr": "{0} (image d'origine) ; défaut simulé pour Placa",
 "en": "{0} (original image); defect simulated for Placa"
+},
+"Hola, {0}. ¿Qué repasamos hoy?": {
+"fr": "Bonjour, {0}. On révise quoi aujourd'hui ?",
+"en": "Hi, {0}. What shall we review today?"
+},
+"Hola. ¿Qué repasamos hoy?": {
+"fr": "Bonjour. On révise quoi aujourd'hui ?",
+"en": "Hi. What shall we review today?"
+},
+"Tu examen es hoy": {
+"fr": "Ton examen, c'est aujourd'hui",
+"en": "Your exam is today"
+},
+"Falta 1 día para tu examen": {
+"fr": "Plus qu'un jour avant ton examen",
+"en": "1 day until your exam"
+},
+"Faltan {n} días para tu examen": {
+"fr": "Plus que {n} jours avant ton examen",
+"en": "{n} days until your exam"
+},
+"Instalá Placa en tu teléfono": {
+"fr": "Installe Placa sur ton téléphone",
+"en": "Install Placa on your phone"
+},
+"En Safari: Compartir → Agregar a inicio. Después funciona sin conexión.": {
+"fr": "Dans Safari : Partager → Sur l'écran d'accueil. Ensuite, elle fonctionne hors connexion.",
+"en": "In Safari: Share → Add to Home Screen. After that it works offline."
+},
+"Placa: atlas 3D, técnica radiológica y casos para practicar.": {
+"fr": "Placa : atlas 3D, technique radiologique et cas pratiques.",
+"en": "Placa: 3D atlas, radiographic technique and practice cases."
+},
+"Enlace copiado": {
+"fr": "Lien copié",
+"en": "Link copied"
+},
+"Personalizar": {
+"fr": "Personnaliser",
+"en": "Personalize"
+},
+"Tu nombre": {
+"fr": "Ton prénom",
+"en": "Your name"
+},
+"Fecha de tu examen": {
+"fr": "Date de ton examen",
+"en": "Your exam date"
+},
+"Tamaño del texto": {
+"fr": "Taille du texte",
+"en": "Text size"
+},
+"Grande": {
+"fr": "Grand",
+"en": "Large"
+},
+"Muy grande": {
+"fr": "Très grand",
+"en": "Extra large"
+},
+"Compartir Placa": {
+"fr": "Partager Placa",
+"en": "Share Placa"
+},
+"Pasale el enlace a una compañera": {
+"fr": "Envoie le lien à une collègue",
+"en": "Send the link to a colleague"
 }
 }
 }

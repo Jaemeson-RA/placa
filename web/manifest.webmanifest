@@ -1,7 +1,7 @@
 {
   "name": "Placa — Radiología",
   "short_name": "Placa",
-  "description": "Atlas 3D, técnica radiológica, protocolos y casos prácticos.",
+  "description": "Atlas 3D por capas, posiciones, protocolos, cortes de TC y RM, casos y quiz para técnicas y técnicos radiólogos. Funciona sin conexión.",
   "lang": "es-AR",
   "start_url": "./",
   "scope": "./",
@@ -10,8 +10,61 @@
   "background_color": "#0b0f14",
   "theme_color": "#0b0f14",
   "icons": [
-    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
-    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "id": "./",
+  "categories": [
+    "education",
+    "medical"
+  ],
+  "shortcuts": [
+    {
+      "name": "Atlas 3D",
+      "url": "./#/atlas",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Estudio",
+      "url": "./#/estudio",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Práctica",
+      "url": "./#/practica",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
   ]
 }

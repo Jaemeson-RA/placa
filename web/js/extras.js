@@ -75,7 +75,7 @@ export async function cardsSession(deck, { setTop, page }) {
 export function noteBlock(id) {
   const n = S.notes[id] || {}, fav = !!S.fav[id];
   const inp = (k, label, ph) => `<label class="field"><span>${label}</span><input data-n="${k}" inputmode="decimal" value="${esc(n[k] || '')}" placeholder="${ph}"></label>`;
-  return `<section class="block" id="nb"><h3>${ic('star')}Mi cuaderno</h3>
+  return `<section class="block" id="nb"><h3>${ic('notebook')}Mi cuaderno</h3>
     <button class="btn ghost block sm" id="nb-fav" aria-pressed="${fav}">${ic('star')}<span>${fav ? 'Guardada en mis incidencias' : 'Guardar en mis incidencias'}</span></button>
     <div class="f3" style="margin-top:10px">${inp('kv', 'Mi kV', 'kV')}${inp('mas', 'Mi mAs', 'mAs')}${inp('dfp', 'Mi DFP', 'cm')}</div>
     <label class="field"><span>Mis notas</span><textarea data-n="t" rows="3" placeholder="Cómo se hace en tu servicio, equipo, trucos…">${esc(n.t || '')}</textarea></label>
@@ -219,7 +219,7 @@ export async function buscar({ setTop, page, head }) {
     if (!w.length || norm(q).length < 2) { box.innerHTML = `<p class="empty">Buscá en toda la app: ${I.length} fichas, casos, términos y estructuras.</p>`; return; }
     const by = {}; let n = 0;
     for (const x of I) if (w.every(t => x.k.includes(t))) { (by[x.g] ||= []).push(x); n++; }
-    box.innerHTML = n ? Object.entries(by).map(([g, l]) => `<p class="eyebrow" style="margin:16px 0 8px">${esc(g)} · ${l.length}</p><div class="rows">${l.slice(0, 12).map(x => x.h ? row(x.h, x.t, x.s) : `<div class="row" style="display:block"><b style="font-size:14.5px;font-weight:700">${esc(x.t)}</b><p class="small muted" style="margin-top:2px">${esc(x.s)}</p></div>`).join('')}</div>`).join('') : '<p class="empty">Sin resultados. Probá con otra palabra.</p>';
+    box.innerHTML = n ? Object.entries(by).map(([g, l]) => `<p class="eyebrow" style="margin:16px 0 8px">${esc(g)} · ${l.length}</p><div class="rows">${l.slice(0, 12).map(x => x.h ? row(x.h, x.t, x.s) : `<div class="row" style="display:block"><b style="font-size:0.9062rem;font-weight:700">${esc(x.t)}</b><p class="small muted" style="margin-top:2px">${esc(x.s)}</p></div>`).join('')}</div>`).join('') : '<p class="empty">Sin resultados. Probá con otra palabra.</p>';
   };
   const inp = $('#bq'); inp.oninput = () => draw(inp.value); draw(lastQ); if (!lastQ) inp.focus();
 }

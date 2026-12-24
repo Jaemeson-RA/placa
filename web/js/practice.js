@@ -13,11 +13,11 @@ export async function practiceHub(view, page, head, cat = 'todos') {
   page(`${head('Entrenamiento', 'Práctica', 'Casos paso a paso, lectura de imágenes reales y preguntas por tema. Todo queda guardado en tu teléfono.')}
     <section class="sec"><div class="grid c2">
       <a class="tile" href="#/practica/quiz/todo"><span class="tic">${ic('shuffle')}</span><b>Quiz mixto</b><span>10 preguntas, prioriza las que fallaste</span></a>
-      <a class="tile amber" href="#/practica/examen"><span class="tic">${ic('timer')}</span><b>Simulacro de examen</b><span>Con tiempo, nota final y repaso</span></a>
-      <a class="tile ok" href="#/practica/calidad"><span class="tic">${ic('circle-check')}</span><b>Control de calidad</b><span>¿La aceptás o la repetís?</span></a>
-      <a class="tile violet" href="#/practica/3d"><span class="tic">${ic('target')}</span><b>Quiz 3D</b><span>Reconocé estructuras en el modelo</span></a>
-      <a class="tile" href="#/practica/tarjetas"><span class="tic">${ic('layers')}</span><b>Tarjetas</b><span>Repaso espaciado, cinco minutos por día</span></a>
-      <a class="tile bad" href="#/practica/quiz/errores"><span class="tic">${ic('rotate-ccw')}</span><b>Mis errores</b><span>${qs.filter(q => S.q[q.id] && !S.q[q.id].ok).length} preguntas para volver a intentar</span></a>
+      <a class="tile" href="#/practica/examen"><span class="tic">${ic('timer')}</span><b>Simulacro de examen</b><span>Con tiempo, nota final y repaso</span></a>
+      <a class="tile" href="#/practica/calidad"><span class="tic">${ic('circle-check')}</span><b>Control de calidad</b><span>¿La aceptás o la repetís?</span></a>
+      <a class="tile" href="#/practica/3d"><span class="tic">${ic('target')}</span><b>Quiz 3D</b><span>Reconocé estructuras en el modelo</span></a>
+      <a class="tile" href="#/practica/tarjetas"><span class="tic">${ic('cards')}</span><b>Tarjetas</b><span>Repaso espaciado, cinco minutos por día</span></a>
+      <a class="tile" href="#/practica/quiz/errores"><span class="tic">${ic('rotate-ccw')}</span><b>Mis errores</b><span>${qs.filter(q => S.q[q.id] && !S.q[q.id].ok).length} preguntas para volver a intentar</span></a>
     </div></section>
     <section class="sec"><div class="sec-h"><h3 class="h-md">Casos prácticos</h3><span class="tiny muted">${done}/${cases.length} resueltos</span></div>
       <div class="chips">${[['todos', 'Todos'], ...Object.entries(CATS)].map(([k, l]) => `<button class="chip ${k === cat ? 'on' : ''}" data-chip="${k}">${l}</button>`).join('')}</div>
@@ -102,7 +102,7 @@ export async function quizView(topic, { setTop, page }) {
   const end = () => {
     const p = Math.round(ok / set.length * 100);
     page(`<div class="result"><div class="ring" style="--p:${p}"><div>${p}%</div></div><h2 class="h-lg">${ok} de ${set.length} correctas</h2><p class="lead" style="margin-top:4px">${p >= 90 ? 'Excelente. Esto ya lo tenés.' : p >= 70 ? 'Muy bien. Repasá las que fallaste.' : 'A repasar: las vas a volver a ver primero.'}</p></div>
-      ${wrong.length ? `<p class="eyebrow" style="margin-bottom:8px">Para repasar</p><div class="rows">${wrong.map(q => `<div class="row" style="display:block"><b style="font-size:14px;font-weight:600">${esc(q.q)}</b><p class="small" style="color:var(--ok);margin-top:4px">${esc(q.options[q.answer])}</p><p class="small muted" style="margin-top:2px">${esc(q.explain || '')}</p></div>`).join('')}</div>` : ''}
+      ${wrong.length ? `<p class="eyebrow" style="margin-bottom:8px">Para repasar</p><div class="rows">${wrong.map(q => `<div class="row" style="display:block"><b style="font-size:0.875rem;font-weight:600">${esc(q.q)}</b><p class="small" style="color:var(--ok);margin-top:4px">${esc(q.options[q.answer])}</p><p class="small muted" style="margin-top:2px">${esc(q.explain || '')}</p></div>`).join('')}</div>` : ''}
       <div class="grid" style="grid-template-columns:1fr 1fr;margin-top:16px"><a class="btn ghost" href="#/practica">Volver</a><button class="btn" id="again">Otra ronda</button></div>`);
     $('#again').onclick = () => quizView(topic, { setTop, page });
   };
@@ -177,7 +177,7 @@ export async function examView({ setTop, page, head }) {
           <p class="lead" style="margin-top:4px">Nota ${(ok / set.length * 10).toFixed(1)} sobre 10 · ${fmt(secs)} min. ${p >= 80 ? 'Muy buen nivel.' : p >= 60 ? 'Aprobado. Mirá los temas más flojos.' : 'Todavía falta. Empezá por los temas más flojos.'}</p></div>
         <p class="eyebrow" style="margin:6px 0 8px">Por tema</p>
         <div class="rows">${Object.entries(per).sort((a, b) => a[1].ok / a[1].n - b[1].ok / b[1].n).map(([id, t]) => `<a class="row" href="#/practica/quiz/${esc(id)}"><span class="rt"><b>${esc(qz.topics.find(x => x.id === id)?.name || id)}</b><span>${t.ok} de ${t.n}</span><span class="bar" style="margin-top:6px"><i style="width:${t.ok / t.n * 100}%"></i></span></span>${ic('chevron-right', 'chev')}</a>`).join('')}</div>
-        ${wrong.length ? `<p class="eyebrow" style="margin:18px 0 8px">Para repasar (${wrong.length})</p><div class="rows">${wrong.map(({ q, a }) => `<div class="row" style="display:block"><b style="font-size:14px;font-weight:600">${esc(q.q)}</b>${a !== null ? `<p class="small" style="color:var(--bad, #e5484d);margin-top:4px">Tu respuesta: ${esc(q.options[a])}</p>` : '<p class="small muted" style="margin-top:4px">Sin responder</p>'}<p class="small" style="color:var(--ok);margin-top:4px">${esc(q.options[q.answer])}</p><p class="small muted" style="margin-top:2px">${esc(q.explain || '')}</p></div>`).join('')}</div>` : ''}
+        ${wrong.length ? `<p class="eyebrow" style="margin:18px 0 8px">Para repasar (${wrong.length})</p><div class="rows">${wrong.map(({ q, a }) => `<div class="row" style="display:block"><b style="font-size:0.875rem;font-weight:600">${esc(q.q)}</b>${a !== null ? `<p class="small" style="color:var(--bad, #e5484d);margin-top:4px">Tu respuesta: ${esc(q.options[a])}</p>` : '<p class="small muted" style="margin-top:4px">Sin responder</p>'}<p class="small" style="color:var(--ok);margin-top:4px">${esc(q.options[q.answer])}</p><p class="small muted" style="margin-top:2px">${esc(q.explain || '')}</p></div>`).join('')}</div>` : ''}
         <div class="grid" style="grid-template-columns:1fr 1fr;margin-top:16px"><a class="btn ghost" href="#/practica">Volver</a><button class="btn" id="again">Otro simulacro</button></div>`);
       $('#again').onclick = () => { setup(); $('#view').scrollTop = 0; };
       $('#view').scrollTop = 0;
@@ -253,7 +253,7 @@ export async function qualityQuiz({ setTop, page }) {
   const end = () => {
     const p = Math.round(okN / set.length * 100), wrong = set.filter((_, i) => !marks[i]);
     page(`<div class="result"><div class="ring" style="--p:${p}"><div>${p}%</div></div><h2 class="h-lg">${okN} de ${set.length} bien evaluadas</h2><p class="lead" style="margin-top:4px">${p >= 90 ? 'Excelente ojo para la calidad.' : p >= 70 ? 'Muy bien. Mirá las que se te escaparon.' : 'A repasar los ejemplos: las vas a volver a ver primero.'}</p></div>
-      ${wrong.length ? `<p class="eyebrow" style="margin-bottom:8px">Para repasar</p><div class="rows">${wrong.map(i => `<div class="row" style="display:block"><b style="font-size:14px;font-weight:600">${esc(i.part)}: ${i.ok ? 'era aceptable' : esc(def[i.defect].name.toLowerCase())}</b><p class="small muted" style="margin-top:3px">${esc(i.text)}</p></div>`).join('')}</div>` : ''}
+      ${wrong.length ? `<p class="eyebrow" style="margin-bottom:8px">Para repasar</p><div class="rows">${wrong.map(i => `<div class="row" style="display:block"><b style="font-size:0.875rem;font-weight:600">${esc(i.part)}: ${i.ok ? 'era aceptable' : esc(def[i.defect].name.toLowerCase())}</b><p class="small muted" style="margin-top:3px">${esc(i.text)}</p></div>`).join('')}</div>` : ''}
       <div class="grid" style="grid-template-columns:1fr 1fr;margin-top:16px"><a class="btn ghost" href="#/practica/calidad">Ver ejemplos</a><button class="btn" id="again">Otra ronda</button></div>`);
     $('#again').onclick = () => qualityQuiz({ setTop, page });
   };

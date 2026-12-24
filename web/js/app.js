@@ -1,10 +1,10 @@
-import { esc, ic, $, $$, norm, S, save, streak, data, images, imgSync, figure, bul, steps, prose, block, kv, row, acc, table, basicsCard, toast } from './core.js';
+import { esc, ic, $, $$, norm, S, save, streak, data, images, imgSync, figure, bul, steps, prose, block, kv, row, acc, table, basicsCard, toast, today, TEXT, textSize, setText } from './core.js';
 import { openViewer } from './viewer.js';
 import { mountAtlas } from './atlasview.js';
 import { slicesList, slicesView } from './slices.js';
 import { practiceHub, caseView, quizView, examView, qualityHub, qualityQuiz } from './practice.js';
 import { toolsHub, toolView } from './tools.js';
-import { LANG, LANGS, setLang, ready, locJson } from './i18n.js';
+import { LANG, LANGS, setLang, ready, locJson, t } from './i18n.js';
 import { cardsHub, cardsSession, cardsDue, noteBlock, bindNote, cuaderno, backup, simulador, buscar } from './extras.js';
 
 const view = $('#view'), top = $('#top'), nav = $('#nav');
@@ -14,7 +14,7 @@ let cur = '';
 
 document.documentElement.dataset.theme = S.theme;
 function setTop(title, back) {
-  top.innerHTML = `<div class="topbar">${back ? `<button class="iconbtn" data-back aria-label="Volver">${ic('chevron-left')}</button><h1>${esc(title)}</h1>` : `<div class="brand"><i>${ic('scan-line')}</i><b>${esc(title)}</b></div>`}
+  top.innerHTML = `<div class="topbar">${back ? `<button class="iconbtn" data-back aria-label="Volver">${ic('chevron-left')}</button><h1>${esc(title)}</h1>` : `<div class="brand"><i>${ic('bone')}</i><b>${esc(title)}</b></div>`}
     <button class="iconbtn" data-theme-t aria-label="Cambiar tema">${ic(S.theme === 'dark' ? 'sun' : 'moon')}</button></div>`;
 }
 top.addEventListener('click', e => {
@@ -22,6 +22,7 @@ top.addEventListener('click', e => {
   if (e.target.closest('[data-theme-t]')) { S.theme = S.theme === 'dark' ? 'light' : 'dark'; save(); document.documentElement.dataset.theme = S.theme; $('[data-theme-t]', top).innerHTML = ic(S.theme === 'dark' ? 'sun' : 'moon'); document.querySelector('meta[name=theme-color]').content = S.theme === 'dark' ? '#0b0f14' : '#f3f5f8'; }
 });
 document.addEventListener('click', e => {
+  if (e.target.closest('[data-inst-x]')) { S.instHide = 1; save(); document.getElementById('inst-tip')?.remove(); return; }
   const f = e.target.closest('[data-view]');
   if (f) { e.preventDefault(); openViewer(f.dataset.view, { title: f.dataset.title || '', hideFinding: f.dataset.blind === '1' }); }
 });
@@ -33,6 +34,21 @@ const thumb = id => { const i = imgSync(id); return i ? `<img class="thumb" src=
 const REG = { cabeza: 'Cabeza', cuello: 'Cuello', torax: 'Tórax', abdomen: 'Abdomen', columna: 'Columna', msk: 'Musculoesquelético', vascular: 'Vascular', pelvis: 'Pelvis', mama: 'Mama' };
 
 // ===================== INICIO
+const examLine = () => {
+  if (!S.exam) return '';
+  const n = Math.round((new Date(S.exam + 'T00:00') - new Date(today() + 'T00:00')) / 864e5);
+  if (!(n >= 0)) return '';
+  return `<p class="hero-ex">${ic('calendar')}<span>${n === 0 ? 'Tu examen es hoy' : n === 1 ? 'Falta 1 día para tu examen' : `Faltan ${n} días para tu examen`}</span></p>`;
+};
+const standalone = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+const installCard = () => standalone() || S.instHide ? '' : `<div class="tip" id="inst-tip">${ic('share')}<span><b>Instalá Placa en tu teléfono</b><span>En Safari: Compartir → Agregar a inicio. Después funciona sin conexión.</span></span><button class="iconbtn" data-inst-x aria-label="Cerrar">${ic('x')}</button></div>`;
+const sharePlaca = async () => {
+  const url = location.origin + location.pathname;
+  try {
+    if (navigator.share) await navigator.share({ title: 'Placa', text: t('Placa: atlas 3D, técnica radiológica y casos para practicar.'), url });
+    else { await navigator.clipboard.writeText(url); toast('Enlace copiado'); }
+  } catch { /* cancelado */ }
+};
 async function home() {
   setTop('Placa');
   const [rx, cases, quiz] = await Promise.all([data('rx'), data('cases'), data('quiz')]);
@@ -42,30 +58,31 @@ async function home() {
   const fcd = await cardsDue();
   const pr = rx?.projections; const day = pr ? pr[Math.floor(Date.now() / 864e5) % pr.length] : null;
   page(`<section class="hero"><p class="eyebrow">Radiología · estudio y práctica</p>
-      <h2 class="h-xl" style="margin-top:6px">Hola, Alejandra. ¿Qué repasamos hoy?</h2>
+      <h2 class="h-xl" style="margin-top:6px">${S.name ? `Hola, ${esc(S.name)}. ¿Qué repasamos hoy?` : 'Hola. ¿Qué repasamos hoy?'}</h2>${examLine()}
       <div class="stats"><div class="stat"><b>${streak()}</b><span>días seguidos</span></div><div class="stat"><b>${qd}</b><span>preguntas${qd ? ` · ${Math.round(qok / qd * 100)}%` : ''}</span></div><div class="stat"><b>${cd}/${ct}</b><span>casos resueltos</span></div></div></section>
     <a class="search go" href="#/buscar">${ic('search')}<span>Buscar en toda la app…</span></a>
-    <section class="sec"><div class="grid c2">
-      <a class="tile" href="#/atlas"><span class="tic">${ic('bone')}</span><b>Atlas 3D</b><span>Cuerpo por capas, rayos X y cortes</span></a>
-      <a class="tile amber" href="#/estudio/rx"><span class="tic">${ic('scan')}</span><b>Posiciones Rx</b><span>${pr ? pr.length : ''} incidencias con criterios</span></a>
-      <a class="tile violet" href="#/estudio/tc"><span class="tic">${ic('rotate-3d')}</span><b>Tomografía</b><span>Protocolos, ventanas y contraste</span></a>
-      <a class="tile ok" href="#/estudio/rm"><span class="tic">${ic('magnet')}</span><b>Resonancia</b><span>Secuencias, protocolos y seguridad</span></a>
-      <a class="tile bad" href="#/practica"><span class="tic">${ic('stethoscope')}</span><b>Casos prácticos</b><span>${ct} casos resueltos paso a paso</span></a>
-      <a class="tile" href="#/practica/quiz/todo"><span class="tic">${ic('graduation-cap')}</span><b>Quiz rápido</b><span>10 preguntas al azar${quiz ? ` de ${quiz.questions.length}` : ''}</span></a>
-    </div></section>
+    ${installCard()}
     ${day || todo ? `<section class="sec"><div class="sec-h"><h3 class="h-md">Para hoy</h3></div><div class="rows">
-      ${day ? row(`#/estudio/rx/${day.id}`, `Incidencia del día: ${day.name}`, day.centralRay, thumb(day.image) || `<span class="tic" style="width:44px;height:44px;border-radius:8px;display:grid;place-items:center;background:var(--amber-soft);color:var(--amber)">${ic('scan')}</span>`) : ''}
+      ${day ? row(`#/estudio/rx/${day.id}`, `Incidencia del día: ${day.name}`, day.centralRay, thumb(day.image) || `<span class="tic" style="width:44px;height:44px;border-radius:8px;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent)">${ic('scan')}</span>`) : ''}
       ${todo ? row(`#/practica/caso/${todo.id}`, `Caso pendiente: ${todo.title}`, todo.context, thumb(todo.image) || '') : ''}
-      ${row('#/practica/tarjetas', fcd ? `Tarjetas para hoy: ${fcd}` : 'Tarjetas de repaso', 'Rayo central, técnica y criterios, un poco cada día', `<span class="tic" style="width:44px;height:44px;border-radius:8px;display:grid;place-items:center;background:var(--violet-soft);color:var(--violet)">${ic('layers')}</span>`)}
+      ${row('#/practica/tarjetas', fcd ? `Tarjetas para hoy: ${fcd}` : 'Tarjetas de repaso', 'Rayo central, técnica y criterios, un poco cada día', `<span class="tic" style="width:44px;height:44px;border-radius:8px;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent)">${ic('cards')}</span>`)}
       ${row('#/practica/3d', 'Identificá estructuras en 3D', `${S.atlas3d.ok}/${S.atlas3d.n} aciertos hasta ahora`, `<span class="tic" style="width:44px;height:44px;border-radius:8px;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent)">${ic('target')}</span>`)}
     </div></section>` : ''}
     <section class="sec"><div class="grid c2">
-      <a class="tile violet" href="#/estudio/mamografia"><span class="tic">${ic('scan-line')}</span><b>Mamografía</b><span>Proyecciones, calidad y BI-RADS</span></a>
-      <a class="tile ok" href="#/estudio/cortes"><span class="tic">${ic('layers')}</span><b>Visor de cortes</b><span>TC y RM reales en tres planos</span></a>
+      <a class="tile" href="#/atlas"><span class="tic">${ic('bone')}</span><b>Atlas 3D</b><span>Cuerpo por capas, rayos X y cortes</span></a>
+      <a class="tile" href="#/estudio/rx"><span class="tic">${ic('scan')}</span><b>Posiciones Rx</b><span>${pr ? pr.length : ''} incidencias con criterios</span></a>
+      <a class="tile" href="#/estudio/tc"><span class="tic">${ic('rotate-3d')}</span><b>Tomografía</b><span>Protocolos, ventanas y contraste</span></a>
+      <a class="tile" href="#/estudio/rm"><span class="tic">${ic('magnet')}</span><b>Resonancia</b><span>Secuencias, protocolos y seguridad</span></a>
+      <a class="tile" href="#/practica"><span class="tic">${ic('stethoscope')}</span><b>Casos prácticos</b><span>${ct} casos resueltos paso a paso</span></a>
+      <a class="tile" href="#/practica/quiz/todo"><span class="tic">${ic('graduation-cap')}</span><b>Quiz rápido</b><span>10 preguntas al azar${quiz ? ` de ${quiz.questions.length}` : ''}</span></a>
+    </div></section>
+    <section class="sec"><div class="grid c2">
+      <a class="tile" href="#/estudio/mamografia"><span class="tic">${ic('scan-line')}</span><b>Mamografía</b><span>Proyecciones, calidad y BI-RADS</span></a>
+      <a class="tile" href="#/estudio/cortes"><span class="tic">${ic('layers')}</span><b>Visor de cortes</b><span>TC y RM reales en tres planos</span></a>
       <a class="tile" href="#/estudio/modalidades"><span class="tic">${ic('monitor')}</span><b>Modalidades</b><span>Cómo se forma cada imagen</span></a>
-      <a class="tile amber" href="#/estudio/proteccion"><span class="tic">${ic('shield')}</span><b>Radioprotección</b><span>ALARA, límites y dosis</span></a>
-      <a class="tile violet" href="#/estudio/contraste"><span class="tic">${ic('syringe')}</span><b>Contraste</b><span>Yodado, gadolinio, reacciones</span></a>
-      <a class="tile ok" href="#/mas"><span class="tic">${ic('calculator')}</span><b>Herramientas</b><span>Calculadoras de técnica</span></a>
+      <a class="tile" href="#/estudio/proteccion"><span class="tic">${ic('shield')}</span><b>Radioprotección</b><span>ALARA, límites y dosis</span></a>
+      <a class="tile" href="#/estudio/contraste"><span class="tic">${ic('syringe')}</span><b>Contraste</b><span>Yodado, gadolinio, reacciones</span></a>
+      <a class="tile" href="#/mas"><span class="tic">${ic('calculator')}</span><b>Herramientas</b><span>Calculadoras de técnica</span></a>
     </div></section>`);
 }
 
@@ -335,7 +352,7 @@ async function glosario() {
   const d = await data('glossary'); if (!d) return missing();
   setTop('Glosario', true);
   page(`${head('Estudio', 'Glosario', `${d.terms.length} términos`)}<div style="margin:14px 0"><label class="search">${ic('search')}<input id="gq" type="search" placeholder="Buscar término…"></label></div><div class="rows" id="gl"></div>`);
-  const draw = q => { const l = d.terms.filter(t => !q || norm(t.term + ' ' + t.def).includes(norm(q))); $('#gl').innerHTML = l.map(t => `<div class="row" style="display:block"><b style="font-size:14.5px;font-weight:700">${esc(t.term)}</b><p class="small muted" style="margin-top:2px">${esc(t.def)}</p></div>`).join('') || '<p class="empty">Sin resultados</p>'; };
+  const draw = q => { const l = d.terms.filter(t => !q || norm(t.term + ' ' + t.def).includes(norm(q))); $('#gl').innerHTML = l.map(t => `<div class="row" style="display:block"><b style="font-size:0.9062rem;font-weight:700">${esc(t.term)}</b><p class="small muted" style="margin-top:2px">${esc(t.def)}</p></div>`).join('') || '<p class="empty">Sin resultados</p>'; };
   draw(''); $('#gq').oninput = e => draw(e.target.value);
 }
 
@@ -357,29 +374,39 @@ async function galeria(mod = 'todas') {
   const mods = { todas: 'Todas', rx: 'Rx', tc: 'TC', rm: 'RM', mamo: 'Mamografía', eco: 'Ecografía', fluoro: 'Fluoroscopía' };
   const l = im.filter(i => i.modality !== 'equipo' && !i.qc && (mod === 'todas' || i.modality === mod));
   page(`${head('Más', 'Banco de imágenes', 'Tocá una imagen para ampliarla, invertirla o ajustar brillo y contraste.')}<div style="margin-top:12px">${chips(Object.entries(mods), mod)}</div>
-    <div class="grid c2">${l.map(i => `<button class="figure" data-view="${esc(i.id)}"><img src="${esc(i.file)}" alt="${esc(i.finding)}" loading="lazy" style="aspect-ratio:1;object-fit:cover"><span style="position:absolute;left:0;right:0;bottom:0;padding:18px 8px 7px;background:linear-gradient(transparent,#000d);color:#fff;font-size:11.5px;text-align:left;line-height:1.3">${esc((i.finding || '').slice(0, 70))}</span></button>`).join('')}</div>`);
+    <div class="grid c2">${l.map(i => `<button class="figure" data-view="${esc(i.id)}"><img src="${esc(i.file)}" alt="${esc(i.finding)}" loading="lazy" style="aspect-ratio:1;object-fit:cover"><span style="position:absolute;left:0;right:0;bottom:0;padding:18px 8px 7px;background:linear-gradient(transparent,#000d);color:#fff;font-size:0.7188rem;text-align:left;line-height:1.3">${esc((i.finding || '').slice(0, 70))}</span></button>`).join('')}</div>`);
   view.onclick = e => { const c = e.target.closest('[data-chip]'); if (c) galeria(c.dataset.chip); };
 }
 function mas() {
   setTop('Más');
   page(`${head('Herramientas y ajustes', 'Más')}
     <section class="sec"><div class="grid c2">
-      <a class="tile amber" href="#/mas/simulador"><span class="tic">${ic('sliders-horizontal')}</span><b>Simulador de exposición</b><span>kV, mAs, distancia y parrilla sobre una placa</span></a>
-      <a class="tile violet" href="#/mas/cuaderno"><span class="tic">${ic('star')}</span><b>Mi cuaderno</b><span>Mis incidencias, técnicas y notas</span></a>
+      <a class="tile" href="#/mas/simulador"><span class="tic">${ic('sliders-horizontal')}</span><b>Simulador de exposición</b><span>kV, mAs, distancia y parrilla sobre una placa</span></a>
+      <a class="tile" href="#/mas/cuaderno"><span class="tic">${ic('notebook')}</span><b>Mi cuaderno</b><span>Mis incidencias, técnicas y notas</span></a>
     </div></section>
     <section class="sec"><div class="sec-h"><h3 class="h-md">Calculadoras</h3></div>${toolsHub()}</section>
-    <section class="sec"><div class="sec-h"><h3 class="h-md">Idioma</h3></div><div class="seg" id="lang" data-raw>${Object.entries(LANGS).map(([k, n]) => `<button data-l="${k}" class="${k === LANG ? 'on' : ''}" aria-pressed="${k === LANG}" lang="${k}">${n}</button>`).join('')}</div></section>
+    <section class="sec"><div class="sec-h"><h3 class="h-md">Personalizar</h3></div><div class="card form">
+      <label class="field"><span>Tu nombre</span><input class="inp" id="nm" type="text" maxlength="24" autocomplete="given-name" value="${esc(S.name)}"></label>
+      <label class="field"><span>Fecha de tu examen</span><input class="inp" id="ex" type="date" value="${esc(S.exam)}"></label>
+      <div class="field"><span>Tamaño del texto</span><div class="seg" id="txt">${Object.entries(TEXT).map(([k, v]) => `<button data-t="${k}" class="${k === textSize() ? 'on' : ''}">${v[0]}</button>`).join('')}</div></div>
+      <div class="field" style="margin-bottom:0"><span>Idioma</span><div class="seg" id="lang" data-raw>${Object.entries(LANGS).map(([k, n]) => `<button data-l="${k}" class="${k === LANG ? 'on' : ''}" aria-pressed="${k === LANG}" lang="${k}">${n}</button>`).join('')}</div></div>
+    </div></section>
     <section class="sec"><div class="rows">
       ${row('#/buscar', 'Buscar en toda la app', 'Incidencias, protocolos, términos y estructuras')}
       ${row('#/mas/copia', 'Copia de seguridad', 'Guardar o recuperar tu avance')}
       ${row('#/mas/imagenes', 'Banco de imágenes', 'Todas las placas, cortes y secuencias de la app')}
       ${row('#/estudio/glosario', 'Glosario', 'Términos y abreviaturas')}
       ${row('#/mas/creditos', 'Créditos y licencias', 'Modelo 3D, imágenes y estudios')}
+      <button class="row" id="shr"><span class="rt"><b>Compartir Placa</b><span>Pasale el enlace a una compañera</span></span></button>
       <button class="row" id="inst"><span class="rt"><b>Instalar en el iPhone</b><span>Safari → Compartir → Agregar a inicio</span></span></button>
       <button class="row" id="rst"><span class="rt"><b style="color:var(--bad)">Borrar mi progreso</b><span>Preguntas, casos y racha</span></span></button>
     </div></section>
     <section class="sec"><div class="note">${ic('info')}<span>Material de estudio. No reemplaza los protocolos de tu servicio, la indicación médica ni las normas de la autoridad regulatoria.</span></div></section>`);
   $('#lang').onclick = e => { const b = e.target.closest('[data-l]'); if (b) setLang(b.dataset.l); };
+  $('#nm').onchange = e => { S.name = e.target.value.trim(); save(); };
+  $('#ex').onchange = e => { S.exam = e.target.value; save(); };
+  $('#txt').onclick = e => { const b = e.target.closest('[data-t]'); if (!b) return; setText(b.dataset.t); $$('#txt button').forEach(x => x.classList.toggle('on', x === b)); };
+  $('#shr').onclick = sharePlaca;
   $('#inst').onclick = () => toast('En Safari: Compartir → Agregar a inicio');
   $('#rst').onclick = () => { if (confirm('¿Borrar todo tu progreso? No se puede deshacer.')) { localStorage.removeItem('placa.v1'); location.reload(); } };
 }
