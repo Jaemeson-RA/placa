@@ -4,13 +4,20 @@
    "id": "ruido",
    "name": "Subexposición: imagen con ruido",
    "what": "Llegaron pocos fotones al detector. La imagen queda granulada (moteado cuántico) y se pierde el detalle fino y el contraste en las zonas densas. El procesado no lo recupera.",
-   "fix": "Se repite con más mAs (o más kV si la región es gruesa). Revisá el índice de exposición, la cámara del exposímetro elegida y que el centrado sea correcto."
+   "fix": "Se repite con más mAs (o más kV si la región es gruesa). Revisá el índice de exposición, la cámara del exposímetro elegida y que el centrado sea correcto.",
+   "avoid": [
+    "penetracion",
+    "grilla"
+   ]
   },
   {
    "id": "quemada",
    "name": "Sobreexposición: zonas saturadas",
    "what": "Llegó tanta radiación que el detector se saturó en las partes finas: quedan negras y sin información, y la ventana no las recupera. En digital la sobreexposición leve no se nota en la imagen, solo en el índice de exposición y en la dosis.",
-   "fix": "Se repite bajando el mAs. Ajustá la técnica al espesor real de la región y controlá el índice de exposición en cada placa."
+   "fix": "Se repite bajando el mAs. Ajustá la técnica al espesor real de la región y controlá el índice de exposición en cada placa.",
+   "avoid": [
+    "kvalto"
+   ]
   },
   {
    "id": "movimiento",
@@ -40,7 +47,32 @@
    "id": "grilla",
    "name": "Corte de grilla",
    "what": "La imagen pierde densidad y contraste porque la grilla absorbió parte del haz primario: de forma pareja si el tubo está descentrado o angulado contra las láminas, hacia los dos bordes si está fuera de la distancia focal o la grilla está invertida, y de un solo lado cuando se suman descentrado y distancia incorrecta.",
-   "fix": "Se repite alineando el rayo central con el centro de la grilla, sin angular en contra de las láminas y a la distancia que indica la grilla."
+   "fix": "Se repite alineando el rayo central con el centro de la grilla, sin angular en contra de las láminas y a la distancia que indica la grilla.",
+   "avoid": [
+    "ruido",
+    "penetracion",
+    "kvalto"
+   ]
+  },
+  {
+   "id": "penetracion",
+   "name": "Falta de penetración: kV insuficiente",
+   "what": "El haz no tuvo energía suficiente para atravesar las partes gruesas o densas. El hueso y las zonas densas quedan blancos y sin estructura: no se ve el trabeculado ni lo que hay detrás, aunque las partes finas se vean bien. Como a esas zonas del detector llegan pocos fotones, además quedan con ruido.",
+   "fix": "Se repite subiendo el kV, que es lo que da penetración. Como orientación, un 15 % más de kV equivale a duplicar el mAs en la exposición del receptor. Subir solo el mAs no resuelve la falta de penetración y aumenta la dosis.",
+   "avoid": [
+    "ruido",
+    "grilla"
+   ]
+  },
+  {
+   "id": "kvalto",
+   "name": "kV excesivo: imagen plana, sin contraste",
+   "what": "Con demasiado kV el haz atraviesa todo casi por igual y aumenta la radiación dispersa que llega al receptor. La imagen queda gris y plana: el hueso se diferencia poco de las partes blandas y se pierde el detalle fino. El procesado digital compensa una parte, pero no toda.",
+   "fix": "Se repite con el kV que corresponde a la región y al espesor. Si bajás el kV un 15 %, duplicá el mAs para mantener la exposición. Colimá ajustado y usá grilla en las regiones gruesas para reducir la radiación dispersa.",
+   "avoid": [
+    "grilla",
+    "quemada"
+   ]
   },
   {
    "id": "rotacion",
@@ -187,14 +219,6 @@
    "text": "Faltan los vértices pulmonares, una zona donde asientan lesiones que solo se ven ahí."
   },
   {
-   "id": "cal-torax-pa-artefacto",
-   "base": "rx-torax-pa-normal",
-   "part": "Tórax PA",
-   "ok": false,
-   "defect": "artefacto",
-   "text": "Una cadena con dije se superpone al mediastino superior y a los vértices."
-  },
-  {
    "id": "cal-torax-pa-doble",
    "base": "rx-torax-pa-normal",
    "part": "Tórax PA",
@@ -233,14 +257,6 @@
    "ok": false,
    "defect": "ruido",
    "text": "El perfil atraviesa más espesor que el frente: con la misma técnica queda corto y granulado."
-  },
-  {
-   "id": "cal-mano-pa-artefacto",
-   "base": "rx-mano-pa-normal",
-   "part": "Mano PA",
-   "ok": false,
-   "defect": "artefacto",
-   "text": "Un anillo tapa parte de una falange y un reloj se superpone al carpo."
   },
   {
    "id": "cal-mano-pa-quemada",
@@ -291,12 +307,116 @@
    "text": "La rótula y las partes blandas anteriores quedaron negras: no se puede valorar un derrame articular."
   },
   {
-   "id": "cal-rodilla-ap-grilla",
+   "id": "cal-rodilla-ap-penetracion",
    "base": "rx-rodilla-ap-normal",
    "part": "Rodilla AP",
    "ok": false,
+   "defect": "penetracion",
+   "text": "El fémur y la tibia quedaron blancos y sin trabeculado, con grano en el centro del hueso: faltó kV para atravesarlo."
+  },
+  {
+   "id": "cal-torax-pa-penetracion",
+   "base": "rx-torax-pa-normal",
+   "part": "Tórax PA",
+   "ok": false,
+   "defect": "penetracion",
+   "text": "El mediastino es una mancha blanca: detrás del corazón no se ven las vértebras, los vasos ni el hemidiafragma izquierdo."
+  },
+  {
+   "id": "cal-pelvis-ap-penetracion",
+   "base": "rx-pelvis-ap-normal",
+   "part": "Pelvis AP",
+   "ok": false,
+   "defect": "penetracion",
+   "text": "El sacro, las alas ilíacas y las cabezas femorales quedaron blancos y sin trabeculado: la técnica no alcanzó para una región tan gruesa."
+  },
+  {
+   "id": "cal-cervical-lat-penetracion",
+   "base": "rx-cervical-lat-normal",
+   "part": "Columna cervical lateral",
+   "ok": false,
+   "defect": "penetracion",
+   "text": "Los cuerpos vertebrales se ven blancos y planos, sin trabeculado ni corticales definidas."
+  },
+  {
+   "id": "cal-hombro-ap-penetracion",
+   "base": "rx-hombro-ap-normal",
+   "part": "Hombro AP",
+   "ok": false,
+   "defect": "penetracion",
+   "text": "La cabeza humeral y la glenoides se funden en una zona blanca: no se distingue la interlínea ni el trabeculado."
+  },
+  {
+   "id": "cal-mano-pa-kvalto",
+   "base": "rx-mano-pa-normal",
+   "part": "Mano PA",
+   "ok": false,
+   "defect": "kvalto",
+   "text": "El hueso casi no se diferencia de las partes blandas y el trabeculado se perdió: sobra kV para una región tan fina."
+  },
+  {
+   "id": "cal-rodilla-lat-kvalto",
+   "base": "rx-rodilla-lat-normal",
+   "part": "Rodilla lateral",
+   "ok": false,
+   "defect": "kvalto",
+   "text": "Toda la rodilla se ve gris y velada, sin diferencia clara entre la cortical, el hueso esponjoso y las partes blandas."
+  },
+  {
+   "id": "cal-tobillo-lat-kvalto",
+   "base": "rx-tobillo-lat-normal",
+   "part": "Tobillo lateral",
+   "ok": false,
+   "defect": "kvalto",
+   "text": "La imagen es plana: las corticales no resaltan y el trabeculado del calcáneo y del astrágalo apenas se adivina."
+  },
+  {
+   "id": "cal-codo-ap-kvalto",
+   "base": "rx-codo-ap-normal",
+   "part": "Codo AP",
+   "ok": false,
+   "defect": "kvalto",
+   "text": "El codo se ve gris y sin contraste: los bordes del hueso se confunden con las partes blandas."
+  },
+  {
+   "id": "cal-pelvis-ap-grilla-invertida",
+   "base": "rx-pelvis-ap-normal",
+   "part": "Pelvis AP",
+   "ok": false,
    "defect": "grilla",
-   "text": "Un lado de la rodilla se ve lavado y sin contraste: el tubo no estaba centrado con la grilla."
+   "text": "El centro se ve bien y los dos costados quedan pálidos y sin información: la grilla focalizada estaba colocada al revés."
+  },
+  {
+   "id": "cal-muneca-lat-ruido",
+   "base": "rx-muneca-lat-normal",
+   "part": "Muñeca lateral",
+   "ok": false,
+   "defect": "ruido",
+   "text": "El carpo se pierde en el granulado: no se pueden seguir los contornos del semilunar ni del hueso grande."
+  },
+  {
+   "id": "cal-tobillo-lat-corte-calcaneo",
+   "base": "rx-tobillo-lat-normal",
+   "part": "Tobillo lateral",
+   "ok": false,
+   "defect": "corte",
+   "text": "Falta la parte posterior del calcáneo: la proyección lateral debe incluirlo entero."
+  },
+  {
+   "id": "cal-codo-ap-movimiento",
+   "base": "rx-codo-ap-normal",
+   "part": "Codo AP",
+   "ok": false,
+   "defect": "movimiento",
+   "text": "Las corticales del húmero y del antebrazo se ven dobles y el trabeculado se borró."
+  },
+  {
+   "id": "cal-pie-ruido",
+   "base": "rx-pie-normal",
+   "part": "Pie dorsoplantar",
+   "ok": false,
+   "defect": "ruido",
+   "text": "El tarso se pierde en el granulado y no se distinguen las interlíneas."
   },
   {
    "id": "cal-tobillo-ap-movimiento",
@@ -331,14 +451,6 @@
    "text": "Los dedos desaparecieron. El pie tiene espesores muy distintos: la técnica del tarso satura el antepié."
   },
   {
-   "id": "cal-pelvis-ap-artefacto",
-   "base": "rx-pelvis-ap-normal",
-   "part": "Pelvis AP",
-   "ok": false,
-   "defect": "artefacto",
-   "text": "El cierre y el botón del pantalón se proyectan sobre la pelvis, y hay monedas en un bolsillo."
-  },
-  {
    "id": "cal-pelvis-ap-corte-lateral",
    "base": "rx-pelvis-ap-normal",
    "part": "Pelvis AP",
@@ -353,14 +465,6 @@
    "ok": false,
    "defect": "doble",
    "text": "Hay una segunda imagen superpuesta a la pelvis: el chasis ya estaba expuesto."
-  },
-  {
-   "id": "cal-cervical-lat-artefacto",
-   "base": "rx-cervical-lat-normal",
-   "part": "Columna cervical lateral",
-   "ok": false,
-   "defect": "artefacto",
-   "text": "Un aro se proyecta sobre las primeras vértebras y una cadena cruza la base del cuello."
   },
   {
    "id": "cal-cervical-lat-corte-c7",
@@ -470,6 +574,88 @@
    "real": true,
    "text": "Radiografía real. Los pliegues de la sábana, debajo del paciente, dibujan líneas que simulan opacidades reticulares del pulmón (flecha).",
    "quiz": false
+  },
+  {
+   "id": "real-mano-anillo",
+   "base": "rx-mano-pa-normal",
+   "part": "Mano de un lactante",
+   "ok": false,
+   "defect": "artefacto",
+   "real": true,
+   "text": "Radiografía real. La mano del adulto que sostiene al bebé quedó dentro del campo, con su anillo. Además de superponerse, esa persona recibió el haz directo: hay que sujetar desde fuera del campo colimado y con protección."
+  },
+  {
+   "id": "real-pelvis-cierre",
+   "base": "rx-pelvis-ap-normal",
+   "part": "Pelvis AP",
+   "ok": false,
+   "defect": "artefacto",
+   "real": true,
+   "text": "Radiografía real. El cierre del pantalón se proyecta sobre el pubis, y lo que había en el bolsillo (una cadena o llavero y otros objetos) se superpone al fémur proximal derecho."
+  },
+  {
+   "id": "real-abdomen-hebilla",
+   "part": "Abdomen AP",
+   "ok": false,
+   "defect": "artefacto",
+   "real": true,
+   "text": "Radiografía real. La hebilla del cinturón y el botón del pantalón se proyectan sobre el sacro y la pelvis."
+  },
+  {
+   "id": "real-abdomen-piercing",
+   "part": "Abdomen AP",
+   "ok": false,
+   "defect": "artefacto",
+   "real": true,
+   "text": "Radiografía real. Un piercing en el ombligo se proyecta sobre la columna lumbar."
+  },
+  {
+   "id": "real-abdomen-botones",
+   "part": "Abdomen AP",
+   "ok": false,
+   "defect": "artefacto",
+   "real": true,
+   "text": "Radiografía real. Los botones de la ropa quedaron en fila sobre la columna, desde el tórax bajo hasta la pelvis."
+  },
+  {
+   "id": "real-lactante-broches",
+   "part": "Abdomen de un lactante",
+   "ok": false,
+   "defect": "artefacto",
+   "real": true,
+   "text": "Radiografía real. Dos broches a presión de la ropa se proyectan sobre el flanco izquierdo."
+  },
+  {
+   "id": "real-pelvis-ojales",
+   "part": "Abdomen y pelvis AP",
+   "ok": false,
+   "defect": "artefacto",
+   "real": true,
+   "text": "Radiografía real. Dos piezas metálicas en forma de anillo, de la ropa, se proyectan sobre la pelvis."
+  },
+  {
+   "id": "real-lumbar-brillos",
+   "part": "Columna lumbar AP",
+   "ok": false,
+   "defect": "artefacto",
+   "real": true,
+   "text": "Radiografía real. Los brillos de la ropa dibujan un moteado denso en la parte alta del abdomen, que puede confundirse con calcificaciones. A un costado se ven además unos broches."
+  },
+  {
+   "id": "real-craneo-colgante",
+   "part": "Cráneo de frente (niño)",
+   "ok": false,
+   "defect": "artefacto",
+   "real": true,
+   "text": "Radiografía real. Un colgante quedó sobre la columna cervical y hay otros objetos metálicos pequeños a un costado del cuello."
+  },
+  {
+   "id": "real-craneo-piercing",
+   "part": "Cráneo de frente",
+   "ok": false,
+   "defect": "artefacto",
+   "real": true,
+   "text": "Radiografía real. Un piercing en la lengua se proyecta sobre la línea media, a la altura de la boca."
   }
  ]
 }

@@ -204,9 +204,9 @@ export async function qualityHub({ setTop, page, head }) {
         return acc(f.name, `<div class="grid c2">${pic(e.base, 'Bien hecha')}${pic(e.id, e.real ? 'Con defecto (real)' : 'Con defecto')}</div>
           <p class="small" style="margin-top:10px;line-height:1.5">${esc(f.what)}</p>
           <p class="small" style="margin-top:8px;line-height:1.5"><b>Cómo se corrige.</b> ${esc(f.fix)}</p>
-          ${l.length > 1 ? `<p class="eyebrow" style="margin:12px 0 6px">Más ejemplos</p><div class="grid" style="grid-template-columns:repeat(3,1fr)">${l.slice(1, 7).map(i => pic(i.id, i.part + (i.real ? ' (real)' : ''))).join('')}</div>` : ''}`, n === 0); }).join('')}
+          ${l.length > 1 ? `<p class="eyebrow" style="margin:12px 0 6px">Más ejemplos</p><div class="grid" style="grid-template-columns:repeat(3,1fr)">${l.slice(1, 13).map(i => pic(i.id, i.part + (i.real ? ' (real)' : ''))).join('')}</div>` : ''}`, n === 0); }).join('')}
     </section>
-    <section class="sec"><p class="small muted" style="line-height:1.5">Los ejemplos marcados como reales son radiografías auténticas de Wikimedia Commons: objetos olvidados, sobreexposición, rotación e inspiración insuficiente. En los demás, el defecto está simulado digitalmente sobre una radiografía real normal. Los autores figuran en <a href="#/mas/creditos">Créditos</a>.</p></section>`);
+    <section class="sec"><p class="small muted" style="line-height:1.5">Los ejemplos marcados como reales son radiografías auténticas de Wikimedia Commons: todos los de objetos olvidados y algunos de sobreexposición, rotación e inspiración insuficiente. En los demás, el defecto está simulado digitalmente sobre una radiografía real normal. Los autores figuran en <a href="#/mas/creditos">Créditos</a>.</p></section>`);
 }
 
 export async function qualityQuiz({ setTop, page }) {
@@ -226,7 +226,7 @@ export async function qualityQuiz({ setTop, page }) {
   };
   const detail = it => { const f = def[it.defect];
     return `<div class="card" style="margin-top:10px"><p class="eyebrow">${esc(f.name)}</p><p class="small" style="margin-top:6px;line-height:1.5">${esc(f.what)}</p><p class="small" style="margin-top:8px;line-height:1.5"><b>Cómo se corrige.</b> ${esc(f.fix)}</p>
-      <div style="max-width:170px;margin:12px auto 0">${pic(it.base, 'Así se ve bien hecha')}</div></div>`; };
+      ${it.base ? `<div style="max-width:170px;margin:12px auto 0">${pic(it.base, 'Así se ve bien hecha')}</div>` : ''}</div>`; };
   const draw = () => {
     const it = set[k];
     page(`<div class="prog">${set.map((_, i) => `<i class="${marks[i] === true ? 'r' : marks[i] === false ? 'w' : i === k ? 'd' : ''}"></i>`).join('')}</div>
@@ -239,7 +239,8 @@ export async function qualityQuiz({ setTop, page }) {
       const said = +b.dataset.i; lock($('#opts'), said, it.ok ? 0 : 1);
       if (it.ok) return finish(it, said === 0, explain(said === 0, said === 0 ? it.text : `Esta estaba bien hecha. ${it.text} Repetir una placa correcta es dosis de más para el paciente.`));
       if (said === 0) return finish(it, false, explain(false, `Había que repetirla. ${it.text}`) + detail(it));
-      const opts = shuffle([def[it.defect], ...shuffle(d.defects.filter(f => f.id !== it.defect)).slice(0, 3)]);
+      const no = def[it.defect].avoid || []; // defectos que se confunden con el correcto: no se ofrecen como opción
+      const opts = shuffle([def[it.defect], ...shuffle(d.defects.filter(f => f.id !== it.defect && !no.includes(f.id))).slice(0, 3)]);
       $('#fb').innerHTML = `<h3 class="h-md" style="margin-top:16px;line-height:1.4">Bien, hay que repetirla. ¿Cuál es el defecto?</h3><div id="why">${optionsHtml(opts.map(f => f.name))}</div><div id="fb2"></div>`;
       $('#why').scrollIntoView({ block: 'nearest', behavior: 'smooth' });
       $('#why').onclick = ev => {

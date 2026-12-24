@@ -162,6 +162,8 @@ export class Atlas {
     this.scene.add(this.shadow);
     this.ghost = new THREE.MeshPhongMaterial({ color: 0x8ea4bb, transparent: true, opacity: 0.06, depthWrite: false, side: THREE.DoubleSide, shininess: 0 });
     this.spot = null;      // pieza enfocada: el resto queda atenuado
+    this.quiz = false;     // quiz: sin selección al tocar, estructura resaltada con pulso
+    this._calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
     this.gestures = true;  // doble toque para enfocar
     this.onView = () => {};
     this._inset = 0; this._insetTo = 0; this._o = '';
@@ -180,6 +182,7 @@ export class Atlas {
       this._raf = requestAnimationFrame(loop);
       if (!this.el.isConnected) return;
       if (this._tween) { this._motion(); this._stepTween(); }
+      if (this.quiz && !this._calm && this.selected && this.selected.mesh && this.selected.mesh.material.emissive) { this.selected.mesh.material.emissiveIntensity = 0.95 + 0.5 * Math.sin(performance.now() / 240); this._needs = true; }
       if (this._dirtyAt && performance.now() - this._dirtyAt > 230 && !this._tween) { this._dirtyAt = 0; this._hid = false; this.onSettle(); }
       this.controls.update();
       this._clampTarget();
@@ -355,6 +358,7 @@ export class Atlas {
         transparent: true, depthWrite: false, depthTest: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide,
       });
     }
+    if (this.quiz) return new THREE.MeshStandardMaterial({ color: 0x35d0e6, emissive: 0x19b6d2, emissiveIntensity: 1, roughness: 0.4, metalness: 0, envMapIntensity: 0.6, side: THREE.DoubleSide, clippingPlanes: this.clipOn ? [this.clip] : [] });
     const c = new THREE.Color(this._color(part)).lerp(new THREE.Color(0x35d0e6), 0.45);
     return new THREE.MeshStandardMaterial({ color: c, emissive: 0x0e6f80, emissiveIntensity: 0.6, roughness: 0.35, metalness: 0, envMapIntensity: 0.9, side: THREE.DoubleSide, clippingPlanes: this.clipOn ? [this.clip] : [] });
   }
@@ -424,7 +428,7 @@ let last = null;
     dom.addEventListener('pointerup', e => {
       if (!down) return;
       const d = Math.hypot(e.clientX - down.x, e.clientY - down.y), dt = performance.now() - down.t; down = null;
-      if (d > 7 || dt > 450) return;
+      if (d > 7 || dt > 450 || this.quiz) return;
       const r = dom.getBoundingClientRect();
       const now = performance.now(), dbl = this.gestures && last && now - last.t < 330 && Math.hypot(e.clientX - last.x, e.clientY - last.y) < 30;
       last = dbl ? null : { x: e.clientX, y: e.clientY, t: now };

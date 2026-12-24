@@ -65,7 +65,7 @@ export async function mountAtlas(view, params = {}) {
   const SIDE = { fr: { I: 'G' }, en: { I: 'L', D: 'R' } }[LANG] || {};
   const OR = { I: ['I', 'D', 'izquierda', 'derecha'], D: ['D', 'I', 'derecha', 'izquierda'], A: ['A', 'P', 'anterior', 'posterior'], P: ['P', 'A', 'posterior', 'anterior'] };
   a.onView = o => { const x = OR[o], r = $('#a-or', root), l = $('#a-ol', root); if (!r) return; r.textContent = SIDE[x[0]] || x[0]; l.textContent = SIDE[x[1]] || x[1]; r.title = 'Lado ' + (o === 'I' || o === 'D' ? x[2] + ' del paciente' : x[2]); l.title = 'Lado ' + (o === 'I' || o === 'D' ? x[3] + ' del paciente' : x[3]); };
-  a.onView(a._o || 'I'); a.gestures = mode === 'free'; a.setInset(0);
+  a.onView(a._o || 'I'); a.gestures = mode === 'free'; a.quiz = mode === 'quiz'; a.ghost.opacity = a.quiz ? 0.13 : 0.06; a.setInset(0);
   // ---- etiquetas sobre las estructuras: se recalculan cuando la cámara se detiene
   const lab = $('#a-lab', root); let etq = 1;   // 1 nombres · 2 números para adivinar · 0 ocultas
   try { const v = localStorage.getItem('placa.etiquetas'); etq = v === '0' ? 0 : v === '2' ? 2 : 1; } catch (e) {}
@@ -229,7 +229,7 @@ export async function mountAtlas(view, params = {}) {
   }
   if (mode !== 'free') a.clearHistory();
   if (mode !== 'free' && a.spot) a._setSpot(null);
-  a.gestures = mode === 'free'; inset();
+  a.gestures = mode === 'free'; a.quiz = mode === 'quiz'; a.ghost.opacity = a.quiz ? 0.13 : 0.06; inset();
   if (mode !== 'free' && a.lmOn) await setMarks(false);
   lastMode = mode;
   // enlaces directos: ?sex=f cambia de modelo para esta visita, ?hide=id,id oculta piezas, ?s=id enfoca una
@@ -255,12 +255,14 @@ async function runQuiz(a, ui, hint, setX) {
     const target = pool[Math.floor(Math.random() * pool.length)];
     const others = shuffle([...new Set(pool.filter(p => baseName(p) !== baseName(target)).map(baseName))]).slice(0, 3);
     const opts = shuffle([baseName(target), ...others]);
-    a.select(target, true); a.fit(a._box(target).expandByScalar(0.14));
-    ui.innerHTML = `<div class="sheet" style="height:50%;max-height:50%"><div class="sheet-h"><h2>¿Qué estructura está resaltada?</h2><span class="badge acc">${ok}/${n}</span></div>
+    const center = () => { const b = a._box(target), sz = b.getSize(b.min.clone()); a.fit(b.expandByScalar(Math.min(0.1, Math.max(0.035, Math.max(sz.x, sz.y, sz.z) * 0.8)))); };
+    a.select(target, true); a._setSpot(target); center();
+    ui.innerHTML = `<div class="sheet" style="height:50%;max-height:50%"><div class="sheet-h"><h2>¿Qué estructura está resaltada?</h2><button class="chip" data-center aria-label="Centrar" title="Centrar" style="margin-left:auto;padding:6px 9px">${ic('focus')}</button><span class="badge acc">${ok}/${n}</span></div>
       <div class="sheet-b"><div class="chips" style="padding-bottom:4px">${Object.entries(pools).map(([k, v]) => `<button class="chip ${k === layer ? 'on' : ''}" data-pool="${k}">${v}</button>`).join('')}</div>
       <div id="q3">${opts.map(o => `<button class="q-opt" data-o="${esc(o)}"><i></i>${esc(o)}</button>`).join('')}</div></div></div>`;
     hint.textContent = '';
     ui.onclick = async e => {
+      if (e.target.closest('[data-center]')) { center(); return; }
       const pl = e.target.closest('[data-pool]'); if (pl) { layer = pl.dataset.pool; next(); return; }
       const o = e.target.closest('.q-opt'); const box = ui.querySelector('#q3');
       if (o && !box.classList.contains('locked')) {

@@ -40,6 +40,12 @@ DEFECTS = [
     ('grilla', 'Corte de grilla',
      'Un lado de la imagen pierde densidad y contraste de forma progresiva. La grilla absorbió parte del haz primario porque el tubo estaba descentrado, angulado contra las láminas o fuera de la distancia focal.',
      'Se repite alineando el rayo central con el centro de la grilla, sin angular en contra de las láminas y a la distancia que indica la grilla.'),
+    ('penetracion', 'Falta de penetración: kV insuficiente',
+     'El haz no tuvo energía suficiente para atravesar las partes gruesas o densas. El hueso y las zonas densas quedan blancos y sin estructura: no se ve el trabeculado ni lo que hay detrás, aunque las partes finas se vean bien. Como a esas zonas del detector llegan pocos fotones, además quedan con ruido.',
+     'Se repite subiendo el kV, que es lo que da penetración. Como orientación, un 15 % más de kV equivale a duplicar el mAs en la exposición del receptor. Subir solo el mAs no resuelve la falta de penetración y aumenta la dosis.'),
+    ('kvalto', 'kV excesivo: imagen plana, sin contraste',
+     'Con demasiado kV el haz atraviesa todo casi por igual y aumenta la radiación dispersa que llega al receptor. La imagen queda gris y plana: el hueso se diferencia poco de las partes blandas y se pierde el detalle fino. El procesado digital compensa una parte, pero no toda.',
+     'Se repite con el kV que corresponde a la región y al espesor. Si bajás el kV un 15 %, duplicá el mAs para mantener la exposición. Colimá ajustado y usá grilla en las regiones gruesas para reducir la radiación dispersa.'),
     ('rotacion', 'Rotación del paciente',
      'El paciente quedó girado respecto del receptor. En el tórax, las apófisis espinosas dejan de estar a la misma distancia de los extremos internos de las dos clavículas. La rotación deforma la silueta del corazón y del mediastino y hace que un pulmón se vea más oscuro que el otro.',
      'Se repite con los dos hombros y las dos caderas apoyados por igual contra el receptor. Antes de disparar, mirá al paciente desde atrás y comprobá que el plano coronal quede paralelo al detector.'),
@@ -47,6 +53,11 @@ DEFECTS = [
      'La placa se tomó sin una inspiración profunda. Se cuentan menos de nueve o diez arcos costales posteriores por encima del diafragma, el corazón parece más grande y los vasos se amontonan en las bases y simulan opacidades.',
      'Se repite en inspiración máxima sostenida. Explicá la maniobra, ensayala una vez y disparás al final de la segunda inspiración profunda.'),
 ]
+# defectos que se parecen entre sí: no se ofrecen juntos como opciones del quiz
+AVOID = {
+    'ruido': ['penetracion', 'grilla'], 'penetracion': ['ruido', 'grilla'], 'grilla': ['ruido', 'penetracion', 'kvalto'],
+    'kvalto': ['grilla', 'quemada'], 'quemada': ['kvalto'],
+}
 
 # Radiografías reales con defecto (Wikimedia Commons). Los archivos ya están en web/img/real/.
 # (id, defecto, base de comparación, parte, entra en el quiz, anotada, texto)
@@ -61,6 +72,17 @@ REAL = [
     ('real-torax-rotada', 'rotacion', 'rx-torax-pa-normal', 'Tórax PA', False, True, 'La apófisis espinosa no queda centrada entre los extremos internos de las clavículas. Además está poco inspirada y con ruido: el corazón y el botón aórtico parecen más grandes de lo que son. Las anotaciones del autor están en inglés.'),
     ('real-torax-inspiracion', 'inspiracion', 'rx-torax-pa-normal', 'Tórax AP sentado', False, True, 'Con tan poco aire, los hilios parecen agrandados y los vasos amontonados en las bases simulan opacidades. Las anotaciones del autor están en inglés.'),
     ('real-torax-lat-sabanas', 'artefacto', 'rx-torax-lat-normal', 'Tórax lateral', False, True, 'Los pliegues de la sábana, debajo del paciente, dibujan líneas que simulan opacidades reticulares del pulmón (flecha).'),
+    # sin radiografía normal de comparación en el catálogo: la base es la región
+    ('real-mano-anillo', 'artefacto', 'rx-mano-pa-normal', 'Mano de un lactante', True, False, 'La mano del adulto que sostiene al bebé quedó dentro del campo, con su anillo. Además de superponerse, esa persona recibió el haz directo: hay que sujetar desde fuera del campo colimado y con protección.'),
+    ('real-pelvis-cierre', 'artefacto', 'rx-pelvis-ap-normal', 'Pelvis AP', True, False, 'El cierre del pantalón se proyecta sobre el pubis, y lo que había en el bolsillo (una cadena o llavero y otros objetos) se superpone al fémur proximal derecho.'),
+    ('real-abdomen-hebilla', 'artefacto', '@abdomen', 'Abdomen AP', True, False, 'La hebilla del cinturón y el botón del pantalón se proyectan sobre el sacro y la pelvis.'),
+    ('real-abdomen-piercing', 'artefacto', '@abdomen', 'Abdomen AP', True, False, 'Un piercing en el ombligo se proyecta sobre la columna lumbar.'),
+    ('real-abdomen-botones', 'artefacto', '@abdomen', 'Abdomen AP', True, False, 'Los botones de la ropa quedaron en fila sobre la columna, desde el tórax bajo hasta la pelvis.'),
+    ('real-lactante-broches', 'artefacto', '@abdomen', 'Abdomen de un lactante', True, False, 'Dos broches a presión de la ropa se proyectan sobre el flanco izquierdo.'),
+    ('real-pelvis-ojales', 'artefacto', '@abdomen', 'Abdomen y pelvis AP', True, False, 'Dos piezas metálicas en forma de anillo, de la ropa, se proyectan sobre la pelvis.'),
+    ('real-lumbar-brillos', 'artefacto', '@columna', 'Columna lumbar AP', True, False, 'Los brillos de la ropa dibujan un moteado denso en la parte alta del abdomen, que puede confundirse con calcificaciones. A un costado se ven además unos broches.'),
+    ('real-craneo-colgante', 'artefacto', '@cabeza', 'Cráneo de frente (niño)', True, False, 'Un colgante quedó sobre la columna cervical y hay otros objetos metálicos pequeños a un costado del cuello.'),
+    ('real-craneo-piercing', 'artefacto', '@cabeza', 'Cráneo de frente', True, False, 'Un piercing en la lengua se proyecta sobre la línea media, a la altura de la boca.'),
 ]
 REAL_META = [
     ('real-torax-inspiracion', 'Apparent enlargement of hilum and air space opacities at lung bases due to under inspiration.jpg', 'Cerevisae', 'CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0', 'https://commons.wikimedia.org/wiki/File:Apparent_enlargement_of_hilum_and_air_space_opacities_at_lung_bases_due_to_under_inspiration.jpg'),
@@ -73,6 +95,16 @@ REAL_META = [
     ('real-torax-corpino', 'Medical X-Ray imaging PDL06 nevit.jpg', 'Nevit Dilmen', 'CC BY-SA 3.0', 'https://creativecommons.org/licenses/by-sa/3.0', 'https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_PDL06_nevit.jpg'),
     ('real-torax-cadena', 'Medical X-Ray imaging PTD06 nevit.jpg', 'Nevit Dilmen', 'CC BY-SA 3.0', 'https://creativecommons.org/licenses/by-sa/3.0', 'https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_PTD06_nevit.jpg'),
     ('real-torax-rotada', 'Normal chest radiograph which is under-inspired and is rotated.jpg', 'Cerevisae', 'CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0', 'https://commons.wikimedia.org/wiki/File:Normal_chest_radiograph_which_is_under-inspired_and_is_rotated.jpg'),
+    ('real-mano-anillo', 'Medical X-Ray imaging OCU06 nevit.jpg', 'Nevit Dilmen', 'CC BY-SA 3.0', 'https://creativecommons.org/licenses/by-sa/3.0', 'https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_OCU06_nevit.jpg'),
+    ('real-pelvis-cierre', 'Medical X-Ray imaging JKI05 nevit.jpg', 'Nevit Dilmen', 'CC BY-SA 3.0', 'https://creativecommons.org/licenses/by-sa/3.0', 'https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_JKI05_nevit.jpg'),
+    ('real-abdomen-hebilla', 'Medical X-Ray imaging OWP06 nevit.jpg', 'Nevit Dilmen', 'CC BY-SA 3.0', 'https://creativecommons.org/licenses/by-sa/3.0', 'https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_OWP06_nevit.jpg'),
+    ('real-abdomen-botones', 'Medical X-Ray imaging PDU06 nevit.jpg', 'Nevit Dilmen', 'CC BY-SA 3.0', 'https://creativecommons.org/licenses/by-sa/3.0', 'https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_PDU06_nevit.jpg'),
+    ('real-lactante-broches', 'Medical X-Ray imaging JRM05 nevit.jpg', 'Nevit Dilmen', 'CC BY-SA 3.0', 'https://creativecommons.org/licenses/by-sa/3.0', 'https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_JRM05_nevit.jpg'),
+    ('real-pelvis-ojales', 'Medical X-Ray imaging PMB06 nevit.jpg', 'Nevit Dilmen', 'CC BY-SA 3.0', 'https://creativecommons.org/licenses/by-sa/3.0', 'https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_PMB06_nevit.jpg'),
+    ('real-lumbar-brillos', 'Radiology 1300340.JPG', 'Nevit Dilmen', 'CC BY-SA 3.0', 'https://creativecommons.org/licenses/by-sa/3.0', 'https://commons.wikimedia.org/wiki/File:Radiology_1300340.JPG'),
+    ('real-craneo-colgante', 'Medical X-Ray imaging AAJ02 nevit.jpg', 'Nevit Dilmen', 'CC BY-SA 3.0', 'https://creativecommons.org/licenses/by-sa/3.0', 'https://commons.wikimedia.org/wiki/File:Medical_X-Ray_imaging_AAJ02_nevit.jpg'),
+    ('real-craneo-piercing', 'Zungenpiercing Roenten ap.jpg', 'Hellerhoff', 'CC BY-SA 3.0', 'https://creativecommons.org/licenses/by-sa/3.0', 'https://commons.wikimedia.org/wiki/File:Zungenpiercing_Roenten_ap.jpg'),
+    ('real-abdomen-piercing', 'Umbilical bar piercing.jpg', 'Dr Holland', 'Public domain', 'https://creativecommons.org/publicdomain/mark/1.0/', 'https://commons.wikimedia.org/wiki/File:Umbilical_bar_piercing.jpg'),
 ]
 
 GOOD = {
@@ -100,28 +132,37 @@ BAD = [
     ('rx-torax-pa-normal', 'movimiento', '', 'El diafragma, el borde del corazón y las costillas se ven dobles: el paciente respiró durante el disparo.'),
     ('rx-torax-pa-normal', 'corte', 'bases', 'Faltan los dos senos costofrénicos. Sin ellos no se puede descartar un derrame pleural.'),
     ('rx-torax-pa-normal', 'corte', 'vertices', 'Faltan los vértices pulmonares, una zona donde asientan lesiones que solo se ven ahí.'),
-    ('rx-torax-pa-normal', 'artefacto', '', 'Una cadena con dije se superpone al mediastino superior y a los vértices.'),
     ('rx-torax-pa-normal', 'doble', '', 'Sobre el tórax se ve una segunda imagen, la de una mano: el chasis se expuso dos veces.'),
     ('rx-torax-pa-normal', 'grilla', '', 'Un hemitórax se ve mucho más pálido y sin contraste que el otro, sin que haya una causa anatómica.'),
     ('rx-torax-lat-normal', 'movimiento', '', 'Los cuerpos vertebrales y el diafragma perdieron nitidez en toda la imagen.'),
     ('rx-torax-lat-normal', 'corte', 'bases', 'Faltan los senos costofrénicos posteriores, el lugar donde primero se junta el líquido pleural.'),
     ('rx-torax-lat-normal', 'ruido', '', 'El perfil atraviesa más espesor que el frente: con la misma técnica queda corto y granulado.'),
-    ('rx-mano-pa-normal', 'artefacto', '', 'Un anillo tapa parte de una falange y un reloj se superpone al carpo.'),
     ('rx-mano-pa-normal', 'quemada', '', 'Las falanges distales y las partes blandas desaparecieron: no se puede valorar una fractura de penacho ni un cuerpo extraño.'),
     ('rx-mano-pa-normal', 'corte', 'dedos', 'Faltan las puntas de los dedos: las falanges distales quedaron fuera del campo.'),
     ('rx-mano-pa-normal', 'movimiento', '', 'El trabeculado se borró y las corticales se ven dobles: la mano no estaba apoyada ni sujeta.'),
     ('rx-muneca-pa-normal', 'movimiento', '', 'Los huesos del carpo perdieron sus bordes. Una fractura fina de escafoides sería invisible.'),
     ('rx-rodilla-ap-normal', 'ruido', '', 'El trabeculado del fémur y de la tibia desaparece en el granulado.'),
     ('rx-rodilla-lat-normal', 'quemada', '', 'La rótula y las partes blandas anteriores quedaron negras: no se puede valorar un derrame articular.'),
-    ('rx-rodilla-ap-normal', 'grilla', '', 'Un lado de la rodilla se ve lavado y sin contraste: el tubo no estaba centrado con la grilla.'),
+    ('rx-rodilla-ap-normal', 'penetracion', '', 'El fémur y la tibia quedaron blancos y sin trabeculado, con grano en el centro del hueso: faltó kV para atravesarlo.'),
+    ('rx-torax-pa-normal', 'penetracion', '', 'El mediastino es una mancha blanca: detrás del corazón no se ven las vértebras, los vasos ni el hemidiafragma izquierdo.'),
+    ('rx-pelvis-ap-normal', 'penetracion', '', 'El sacro, las alas ilíacas y las cabezas femorales quedaron blancos y sin trabeculado: la técnica no alcanzó para una región tan gruesa.'),
+    ('rx-cervical-lat-normal', 'penetracion', '', 'Los cuerpos vertebrales se ven blancos y planos, sin trabeculado ni corticales definidas.'),
+    ('rx-hombro-ap-normal', 'penetracion', '', 'La cabeza humeral y la glenoides se funden en una zona blanca: no se distingue la interlínea ni el trabeculado.'),
+    ('rx-mano-pa-normal', 'kvalto', '', 'El hueso casi no se diferencia de las partes blandas y el trabeculado se perdió: sobra kV para una región tan fina.'),
+    ('rx-rodilla-lat-normal', 'kvalto', '', 'Toda la rodilla se ve gris y velada, sin diferencia clara entre la cortical, el hueso esponjoso y las partes blandas.'),
+    ('rx-tobillo-lat-normal', 'kvalto', '', 'La imagen es plana: las corticales no resaltan y el trabeculado del calcáneo y del astrágalo apenas se adivina.'),
+    ('rx-codo-ap-normal', 'kvalto', '', 'El codo se ve gris y sin contraste: los bordes del hueso se confunden con las partes blandas.'),
+    ('rx-pelvis-ap-normal', 'grilla', 'invertida', 'El centro se ve bien y los dos costados quedan pálidos y sin información: la grilla focalizada estaba colocada al revés.'),
+    ('rx-muneca-lat-normal', 'ruido', '', 'El carpo se pierde en el granulado: no se pueden seguir los contornos del semilunar ni del hueso grande.'),
+    ('rx-tobillo-lat-normal', 'corte', 'calcaneo', 'Falta la parte posterior del calcáneo: la proyección lateral debe incluirlo entero.'),
+    ('rx-codo-ap-normal', 'movimiento', '', 'Las corticales del húmero y del antebrazo se ven dobles y el trabeculado se borró.'),
+    ('rx-pie-normal', 'ruido', '', 'El tarso se pierde en el granulado y no se distinguen las interlíneas.'),
     ('rx-tobillo-ap-normal', 'movimiento', '', 'Los maléolos y el astrágalo se ven con doble contorno.'),
     ('rx-hombro-ap-normal', 'ruido', '', 'El hombro es una región gruesa: con técnica corta el trabeculado de la cabeza humeral se pierde en el ruido.'),
     ('rx-hombro-ap-normal', 'movimiento', '', 'El contorno de la cabeza humeral y de la clavícula está desdibujado.'),
     ('rx-pie-normal', 'quemada', '', 'Los dedos desaparecieron. El pie tiene espesores muy distintos: la técnica del tarso satura el antepié.'),
-    ('rx-pelvis-ap-normal', 'artefacto', '', 'El cierre y el botón del pantalón se proyectan sobre la pelvis, y hay monedas en un bolsillo.'),
     ('rx-pelvis-ap-normal', 'corte', 'lateral', 'Una de las caderas quedó cortada en el borde: falta el trocánter mayor de ese lado.'),
     ('rx-pelvis-ap-normal', 'doble', '', 'Hay una segunda imagen superpuesta a la pelvis: el chasis ya estaba expuesto.'),
-    ('rx-cervical-lat-normal', 'artefacto', '', 'Un aro se proyecta sobre las primeras vértebras y una cadena cruza la base del cuello.'),
     ('rx-cervical-lat-normal', 'corte', 'c7', 'No entra la unión cervicodorsal: faltan las últimas vértebras cervicales, donde se esconden lesiones graves.'),
     ('rx-codo-lat-normal', 'quemada', '', 'Las partes blandas quedaron negras: no se pueden ver las almohadillas grasas, que son el signo indirecto de fractura.'),
 ]
@@ -172,6 +213,7 @@ CROPS = {  # fracción (izq, arriba, der, abajo) que se conserva
     ('rx-mano-pa-normal', 'dedos'): (0, 0.17, 1, 1),
     ('rx-pelvis-ap-normal', 'lateral'): (0.2, 0, 1, 1),
     ('rx-cervical-lat-normal', 'c7'): (0, 0, 1, 0.5),
+    ('rx-tobillo-lat-normal', 'calcaneo'): (0, 0, 0.72, 1),
 }
 
 
@@ -179,60 +221,6 @@ def corte(im, base, suf):
     l, t, r, b = CROPS[(base, suf)]
     w, h = im.size
     return im.crop((int(l * w), int(t * h), int(r * w), int(b * h)))
-
-
-def metal(d, w, h):
-    """Devuelve utilidades para dibujar objetos metálicos (blancos) en coordenadas relativas."""
-    def dot(x, y, r, fill=250):
-        d.ellipse([x * w - r, y * h - r, x * w + r, y * h + r], fill=fill)
-
-    def chain(pts, r=2.4, step=7):
-        for (x0, y0), (x1, y1) in zip(pts, pts[1:]):
-            n = max(1, int(math.hypot((x1 - x0) * w, (y1 - y0) * h) / step))
-            for k in range(n + 1):
-                dot(x0 + (x1 - x0) * k / n, y0 + (y1 - y0) * k / n, r, 245)
-    return dot, chain
-
-
-def artefacto(im, base):
-    w, h = im.size
-    layer = Image.new('L', im.size, 0)
-    d = ImageDraw.Draw(layer)
-    dot, chain = metal(d, w, h)
-    if base == 'rx-torax-pa-normal':
-        pts = []
-        for k in range(41):
-            t = -1 + 2 * k / 40  # -1 … 1
-            pts.append((0.5 + 0.12 * t, 0.0 + 0.215 * (1 - t * t) ** 0.6))
-        chain(pts, r=2.2, step=6)
-        d.polygon([(0.5 * w, 0.215 * h), (0.478 * w, 0.25 * h), (0.5 * w, 0.275 * h), (0.522 * w, 0.25 * h)], fill=252)
-    elif base == 'rx-mano-pa-normal':
-        x, y = 0.405, 0.43  # anillo en el anular
-        d.rounded_rectangle([(x - 0.047) * w, (y - 0.013) * h, (x + 0.047) * w, (y + 0.013) * h], radius=7, fill=252)
-        cx, cy, r = 0.47 * w, 0.90 * h, 0.085 * w  # reloj en la muñeca
-        d.rectangle([0.22 * w, cy - 0.5 * r, 0.74 * w, cy + 0.5 * r], fill=70)
-        d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=250)
-        d.ellipse([cx - 0.72 * r, cy - 0.72 * r, cx + 0.72 * r, cy + 0.72 * r], fill=185)
-        d.rectangle([cx + r, cy - 5, cx + r + 9, cy + 5], fill=250)
-    elif base == 'rx-pelvis-ap-normal':
-        dot(0.5, 0.40, 13)
-        d.ellipse([0.5 * w - 7, 0.40 * h - 7, 0.5 * w + 7, 0.40 * h + 7], fill=170)
-        y = 0.43
-        while y < 0.66:  # dientes del cierre
-            d.rectangle([0.5 * w - 7, y * h, 0.5 * w - 1, y * h + 3], fill=248)
-            d.rectangle([0.5 * w + 1, y * h + 3, 0.5 * w + 7, y * h + 6], fill=248)
-            y += 7 / h
-        d.rectangle([0.5 * w - 9, 0.66 * h, 0.5 * w + 9, 0.69 * h], fill=250)
-        dot(0.17, 0.50, 17, 246)
-        dot(0.20, 0.535, 14, 240)
-        dot(0.155, 0.545, 15, 250)
-    elif base == 'rx-cervical-lat-normal':
-        cx, cy, r = 0.50 * w, 0.115 * h, 0.05 * w
-        d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=250, width=5)
-        dot(0.50, 0.115 - 0.05 * w / h, 5)
-        chain([(0.16 + 0.68 * k / 30, 0.60 + 0.05 * math.sin(math.pi * k / 30)) for k in range(31)], r=2.2, step=6)
-    layer = layer.filter(ImageFilter.GaussianBlur(0.8))
-    return img(np.maximum(arr(im), arr(layer)))
 
 
 def doble(im, base):
@@ -246,17 +234,40 @@ def doble(im, base):
     return img((0.55 * a + 0.55 * b) * 255 * 0.95)
 
 
-def grilla(im, base):
+def grilla(im, base, suf=''):
     a = arr(im)
     h, w = a.shape
-    g = np.clip((np.linspace(0, 1, w) - 0.30) / 0.70, 0, 1) ** 1.3 * 0.85
+    x = np.linspace(0, 1, w)
+    if suf == 'invertida':  # grilla focalizada al revés: se pierden los dos costados
+        g = np.clip((np.abs(x - 0.5) * 2 - 0.22) / 0.78, 0, 1) ** 1.15 * 0.94
+    else:
+        g = np.clip((x - 0.30) / 0.70, 0, 1) ** 1.3 * 0.85
     g = np.tile(g, (h, 1))
-    a = a + g * (205 - a) + RNG.normal(0, 1, a.shape) * 16 * g
-    a += 5 * np.sin(np.arange(w) * 2 * np.pi / 5)[None, :]
-    return img(a)
+    a = a + g * (200 - a) + RNG.normal(0, 1, a.shape) * 9 * g
+    # líneas de la grilla, visibles donde hay corte
+    a += (3 + 9 * g) * np.sign(np.sin(np.arange(w) * 2 * np.pi / 6))[None, :]
+    return img(a).filter(ImageFilter.GaussianBlur(0.45))
 
 
-FX = {'ruido': ruido, 'quemada': quemada, 'movimiento': movimiento, 'artefacto': artefacto, 'doble': doble, 'grilla': grilla}
+def penetracion(im, base):
+    """kV bajo: lo denso queda blanco y sin estructura, con ruido donde casi no llegan fotones."""
+    a = arr(im) / 255
+    o = 1 - (1 - a) ** 2.3
+    o = np.clip(o * 1.1, 0, 1)
+    o = o + RNG.normal(0, 1, o.shape) * 0.085 * o ** 2
+    return img(o * 255).filter(ImageFilter.GaussianBlur(0.5))
+
+
+def kvalto(im, base):
+    """kV alto: escala comprimida y velo de radiación dispersa."""
+    a = arr(im) / 255
+    o = 0.60 * a ** 0.5
+    velo = arr(img(o * 255).filter(ImageFilter.GaussianBlur(28))) / 255
+    o = o * 0.86 + velo * 0.22 + RNG.normal(0, 0.012, o.shape)
+    return img(o * 255).filter(ImageFilter.GaussianBlur(0.9))
+
+
+FX = {'ruido': ruido, 'quemada': quemada, 'movimiento': movimiento, 'doble': doble, 'penetracion': penetracion, 'kvalto': kvalto}
 
 
 def main():
@@ -268,6 +279,10 @@ def main():
     cat['images'] = [i for i in cat['images'] if not i['id'].startswith(('cal-', 'real-'))]
     by = {i['id']: i for i in cat['images']}
     names = {d[0]: d[1] for d in DEFECTS}
+    cal_path = WEB / 'content' / 'calidad.json'
+    old = json.loads(cal_path.read_text(encoding='utf-8')) if cal_path.exists() else {'defects': [], 'items': []}
+    old_def = {d['id']: d for d in old['defects']}
+    old_txt = {i['id']: i['text'] for i in old['items']}
     items = []
     for base, (part, text) in GOOD.items():
         assert base in by, base
@@ -275,7 +290,7 @@ def main():
     for base, defect, suf, text in BAD:
         src = by[base]
         im = load(base)
-        out = corte(im, base, suf) if defect == 'corte' else FX[defect](im, base)
+        out = corte(im, base, suf) if defect == 'corte' else grilla(im, base, suf) if defect == 'grilla' else FX[defect](im, base)
         iid = 'cal-' + base[3:].replace('-normal', '') + '-' + defect + ('-' + suf if suf else '')
         assert not any(i['id'] == iid for i in items), iid
         out.save(OUT / f'{iid}.jpg', quality=84, optimize=True)
@@ -289,22 +304,35 @@ def main():
         items.append({'id': iid, 'base': base, 'part': part, 'ok': False, 'defect': defect, 'text': text})
     rmeta = {m[0]: m for m in REAL_META}
     for iid, defect, base, part, quiz, annotated, text in REAL:
-        assert defect in names and base in by and iid in rmeta, iid
+        region = base[1:] if base.startswith('@') else by[base]['region']
+        base = None if base.startswith('@') else base
+        assert defect in names and iid in rmeta, iid
         _, title, author, lic, lic_url, source = rmeta[iid]
         w, h = Image.open(WEB / 'img' / 'real' / f'{iid}.jpg').size
         cat['images'].append({
             'id': iid, 'file': f'img/real/{iid}.jpg', 'w': w, 'h': h, 'modality': 'rx',
-            'region': by[base]['region'], 'normal': False, 'qc': True, 'real': True, 'annotated': annotated,
+            'region': region, 'normal': False, 'qc': True, 'real': True, 'annotated': annotated,
             'finding': f'{part}: {names[defect].lower()}. Radiografía real. {text}',
             'title': title, 'author': author + ' (reducida y en escala de grises para Placa)',
             'license': lic, 'licenseUrl': lic_url, 'source': source})
-        it = {'id': iid, 'base': base, 'part': part, 'ok': False, 'defect': defect, 'real': True, 'text': 'Radiografía real. ' + text}
+        it = {'id': iid, 'part': part, 'ok': False, 'defect': defect, 'real': True, 'text': 'Radiografía real. ' + text}
+        if base:
+            it = {'id': iid, 'base': base, **{k: v for k, v in it.items() if k != 'id'}}
         if not quiz:
             it['quiz'] = False
         items.append(it)
     cat_path.write_text(json.dumps(cat, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
-    doc = {'defects': [{'id': a, 'name': b, 'what': c, 'fix': d} for a, b, c, d in DEFECTS], 'items': items}
-    (WEB / 'content' / 'calidad.json').write_text(json.dumps(doc, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+    for it in items:  # los textos corregidos a mano en calidad.json mandan
+        it['text'] = old_txt.get(it['id'], it['text'])
+    defs = []
+    for a, b, c, d in DEFECTS:
+        o = old_def.get(a, {})
+        e = {'id': a, 'name': o.get('name', b), 'what': o.get('what', c), 'fix': o.get('fix', d)}
+        if a in AVOID:
+            e['avoid'] = AVOID[a]
+        defs.append(e)
+    doc = {'defects': defs, 'items': items}
+    cal_path.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     size = sum(f.stat().st_size for f in OUT.glob('*.jpg'))
     print(len(items), 'imágenes:', sum(i['ok'] for i in items), 'bien hechas,', sum(not i['ok'] for i in items), 'con defecto;', round(size / 1e6, 1), 'MB')
 
