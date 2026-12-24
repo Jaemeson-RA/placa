@@ -882,7 +882,7 @@
       "Con análogos de somatostatina, el médico coordina el estudio con la medicación de depósito."
      ],
      "steps": [
-      "Inyección endovenosa y espera de 45 a 90 minutos según el trazador.",
+      "Inyección endovenosa y espera de 45 a 120 minutos según el trazador.",
       "Vaciado de vejiga antes de la adquisición: muchos de estos trazadores se eliminan por orina y la vejiga llena tapa la pelvis.",
       "Adquisición PET-TC similar a la de FDG."
      ],
@@ -992,7 +992,7 @@
     ["Meckel", "Ayuno 4 a 6 h", "Inmediata, 30 a 60 min"],
     ["Ganglio centinela", "La de la cirugía", "Hasta 2 h; marca en piel"],
     ["PET-TC con FDG", "Ayuno 4 a 6 h; glucemia; sin ejercicio 24 h; abrigo; reposo", "Unos 60 minutos"],
-    ["PET con PSMA", "Sin ayuno; hidratación; vejiga vacía", "45 a 90 minutos"],
+    ["PET con PSMA", "Sin ayuno; hidratación; vejiga vacía", "45 a 120 minutos"],
     ["SPECT cerebral", "Sin estimulantes; inyección en ambiente tranquilo", "30 a 90 minutos"],
     ["DaTscan", "Bloqueo tiroideo; revisar fármacos", "3 a 6 horas"]
    ]

@@ -39,7 +39,7 @@
   {
    "id": "grilla",
    "name": "Corte de grilla",
-   "what": "Un lado de la imagen pierde densidad y contraste de forma progresiva. La grilla absorbió parte del haz primario porque el tubo estaba descentrado, angulado contra las láminas o fuera de la distancia focal.",
+   "what": "La imagen pierde densidad y contraste porque la grilla absorbió parte del haz primario: de forma pareja si el tubo está descentrado o angulado contra las láminas, hacia los dos bordes si está fuera de la distancia focal o la grilla está invertida, y de un solo lado cuando se suman descentrado y distancia incorrecta.",
    "fix": "Se repite alineando el rayo central con el centro de la grilla, sin angular en contra de las láminas y a la distancia que indica la grilla."
   },
   {

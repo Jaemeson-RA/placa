@@ -76,7 +76,7 @@
     {"term": "Filtro de reconstrucción (kernel)", "def": "Algoritmo de TC que define el compromiso entre nitidez y ruido: filtros duros para hueso y pulmón, blandos para partes blandas.", "cat": "tc"},
     {"term": "FLAIR", "def": "Secuencia de RM de inversión-recuperación que anula la señal del líquido libre (LCR) manteniendo la ponderación T2: resalta lesiones vecinas a los ventrículos y a los surcos.", "cat": "rm"},
     {"term": "Flexión", "def": "Movimiento que disminuye el ángulo de una articulación; en la columna, inclinación hacia adelante.", "cat": "anatomia"},
-    {"term": "Fluoroscopía pulsada", "def": "Emisión de rayos X en pulsos breves en lugar de forma continua. Reduce la dosis de manera casi proporcional a la frecuencia de pulsos.", "cat": "proteccion"},
+    {"term": "Fluoroscopía pulsada", "def": "Emisión de rayos X en pulsos breves en lugar de forma continua. Reduce la dosis al bajar la frecuencia de pulsos, aunque menos que en proporción, porque el equipo suele aumentar la dosis por pulso.", "cat": "proteccion"},
     {"term": "Foco (punto focal)", "def": "Zona del ánodo donde impactan los electrones. El foco fino da más detalle y soporta menos carga; el grueso permite técnicas más altas.", "cat": "fisica"},
     {"term": "Fowler (posición de)", "def": "Paciente semisentado, con la cabecera elevada entre 45° y 60° aproximadamente; el semi-Fowler es de unos 30°.", "cat": "anatomia"},
     {"term": "Frecuencia de Larmor", "def": "Frecuencia de precesión de los protones en un campo magnético: 42,58 MHz por tesla para el hidrógeno. Es la frecuencia a la que debe emitirse el pulso de RF.", "cat": "rm"},

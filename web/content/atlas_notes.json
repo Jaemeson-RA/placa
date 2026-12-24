@@ -241,7 +241,7 @@
     "=seventh cervical vertebra"
    ],
    "title": "Vértebras cervicales (C3–C7)",
-   "what": "Vértebras pequeñas con foramen transverso (paso de la arteria vertebral, habitualmente de C6 hacia arriba), apófisis unciformes y espinosas bífidas. C7 es la vértebra prominente, palpable en la base del cuello.",
+   "what": "Vértebras pequeñas con foramen transverso (paso de la arteria vertebral, habitualmente de C6 hacia arriba), apófisis unciformes y espinosas bífidas (de C3 a C6). C7, de espinosa larga y no bífida, es la vértebra prominente, palpable en la base del cuello.",
    "rx": "Frente, perfil (debe verse hasta el borde superior de T1; si no, incidencia del nadador) y oblicuas para los forámenes. En el perfil se controlan las líneas vertebral anterior, vertebral posterior y espinolaminar y las partes blandas prevertebrales.",
    "tc": "Primera elección en trauma con criterios de riesgo: detecta fracturas que la radiografía no muestra. Reconstrucciones sagitales y coronales.",
    "rm": "Médula, discos, ligamentos y raíces. Sagital T1, T2 y STIR; axial T2.",
@@ -1515,7 +1515,7 @@
    "what": "Masa ovoide de sustancia gris a cada lado del tercer ventrículo; es la principal estación de relevo de las vías sensitivas hacia la corteza. Lateralmente limita con el brazo posterior de la cápsula interna. Está irrigado por ramas perforantes de la circulación posterior.",
    "rx": null,
    "tc": "Junto con los núcleos basales es una localización típica de la hemorragia hipertensiva, que puede abrirse al sistema ventricular.",
-   "rm": "La difusión detecta los infartos lacunares agudos. La afectación bilateral de ambos tálamos sugiere causas particulares (trombosis venosa profunda, infarto de la arteria de Percheron).",
+   "rm": "La difusión detecta los infartos lacunares agudos. La afectación bilateral de ambos tálamos sugiere causas particulares (trombosis de las venas cerebrales profundas, infarto de la arteria de Percheron).",
    "patho": [
     "Hemorragia hipertensiva",
     "Infarto lacunar",

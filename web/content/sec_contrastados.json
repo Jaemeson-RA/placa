@@ -610,9 +610,9 @@
       "Placa simple de abdomen para controlar la preparación.",
       "Prepará la bolsa, mezclá bien, purgá el aire de la tubuladura y pinzá.",
       "Paciente en posición de Sims: decúbito lateral izquierdo, rodilla derecha flexionada.",
-      "Se introduce la cánula lubricada con suavidad, unos 3 a 4 cm, primero hacia el ombligo y luego hacia atrás. Según el servicio la coloca el médico, enfermería o la técnica.",
+      "Se introduce la cánula lubricada con suavidad: los primeros 3 a 4 cm hacia el ombligo y luego hacia arriba, siguiendo la curva del recto, sin pasar de 7 a 10 cm en total. Según el servicio la coloca el médico, enfermería o la técnica.",
       "El balón de retención solo se infla por indicación médica y bajo control de escopia.",
-      "Colgá la bolsa a no más de 60 a 100 cm sobre la mesa.",
+      "Colgá la bolsa a no más de 60 cm sobre la mesa.",
       "Se abre la pinza y el médico sigue la columna con escopia. Vos rotás al paciente: prono u oblicuas para el sigmoides, supino para el transverso.",
       "Si hay cólico, se pinza, se baja la bolsa y se pide respiración lenta por la boca.",
       "Placas localizadas de recto, sigmoides, ángulos y ciego. Se confirma el llenado del ciego por el reflujo al íleon o al apéndice.",
@@ -624,7 +624,7 @@
       "Abdomen simple.",
       "Recto de perfil.",
       "Sigmoides en oblicuas.",
-      "Ángulo esplénico (OAD u OPI) y ángulo hepático (OAI u OPD).",
+      "Ángulo hepático (OAD u OPI) y ángulo esplénico (OAI u OPD).",
       "Ciego localizado, con compresión.",
       "Panorámica AP o PA con colon lleno.",
       "PA axial de rectosigma, si se pide.",
@@ -1118,7 +1118,7 @@
      ],
      "prep": [
       "Dieta liviana sin residuos el día anterior y laxante suave, según el protocolo, para sacar materia y gas de encima de los riñones.",
-      "Ayuno de sólidos de 4 a 6 horas. No se indica deshidratar: puede tomar agua, salvo otra indicación.",
+      "Ayuno liviano de sólidos según el servicio (el contraste actual no lo exige). No se indica deshidratar: puede tomar agua, salvo otra indicación.",
       "Creatinina reciente.",
       "Consultar al médico la conducta con la metformina.",
       "Orinar justo antes de empezar."
@@ -1179,7 +1179,7 @@
      ],
      "protection": [
       "Colimá a la zona en las localizadas de riñones.",
-      "Protección gonadal en el varón si no tapa la zona de interés.",
+      "El blindaje gonadal ya no se recomienda de rutina: priorizá colimación y técnica, según el protocolo del servicio.",
       "En mujeres en edad fértil, confirmar ausencia de embarazo.",
       "No agregues placas que no estén pedidas."
      ],
@@ -1259,7 +1259,7 @@
      "protection": [
       "Escopia pulsada con cadencia baja y última imagen retenida guardada en lugar de placas, cuando el equipo lo permite.",
       "Colimación estricta. En niños se retira la parrilla si el equipo lo permite.",
-      "Protección testicular en el varón mientras no se estudie la uretra.",
+      "El blindaje testicular ya no se recomienda de rutina: en escopia puede subir la dosis por el control automático. Priorizá colimar.",
       "Los padres que acompañan usan delantal y no pueden estar embarazadas."
      ],
      "tip": "El estudio no termina si el paciente no orina. Cuidá el clima de la sala: poca gente, luz suave, temperatura agradable y nada de apuro."
@@ -1733,7 +1733,7 @@
       "Embarazo."
      ],
      "prep": [
-      "Ayuno de 4 horas, con buena hidratación.",
+      "Sin ayuno obligatorio por el contraste, salvo protocolo del servicio. Buena hidratación.",
       "Creatinina reciente y preguntas de rutina para contraste endovenoso.",
       "Pie abrigado o baño tibio para dilatar las venas."
      ],
@@ -1796,7 +1796,7 @@
     ["Sialografía", "Retirar prótesis dental. Enjuague bucal", "No"],
     ["Colangiografía trans-Kehr", "Controlar fiebre y dolor. Pinzar el tubo solo si se indica", "4 a 6 h"],
     ["Colangiografía intraoperatoria", "La de la cirugía", "El de la anestesia"],
-    ["Urograma excretor", "Dieta sin residuos y laxante. Creatinina. Orinar antes", "4 a 6 h de sólidos"],
+    ["Urograma excretor", "Dieta sin residuos y laxante. Creatinina. Orinar antes", "Liviano, según el servicio"],
     ["CUGM", "Urocultivo negativo. Orinar antes. Antibiótico si se indica", "No"],
     ["Uretrografía retrógrada", "Higiene. Orinar antes", "No"],
     ["Pielografía ascendente", "Urocultivo. Preparación de quirófano", "El de la anestesia"],
@@ -1805,7 +1805,7 @@
     ["Artrografía", "Preguntar anticoagulantes. Coordinar RM o TC", "No"],
     ["Mielografía", "Coagulación. Suspender medicación indicada. Hidratación", "4 a 6 h de sólidos"],
     ["Dacriocistografía", "Sin lentes de contacto ni maquillaje", "No"],
-    ["Flebografía", "Creatinina. Hidratación. Pie abrigado", "4 h"]
+    ["Flebografía", "Creatinina. Hidratación. Pie abrigado", "No, o según el servicio"]
    ]
   },
   {
@@ -2139,7 +2139,7 @@
       "Imágenes clave: llenado precoz, vejiga llena, oblicuas, uretra durante la micción, riñones durante la micción y posmiccional.",
       "En el varón, la uretra durante la micción en oblicua o perfil es obligatoria.",
       "El reflujo se gradúa de I a V según hasta dónde sube el contraste y cuánto dilata. La graduación la hace el médico, pero la imagen la tenés que tener vos.",
-      "Protegé los testículos mientras no se estudie la uretra."
+      "El blindaje testicular ya no se recomienda de rutina: la protección es colimar, cadencia baja y escopia mínima, según el protocolo del servicio."
      ]
     },
     {

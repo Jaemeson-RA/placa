@@ -109,7 +109,7 @@
       "bullets": [
         "Arterial pulmonar: ≈ 12–20 s (en la práctica, por bolus tracking sobre el tronco de la arteria pulmonar).",
         "Arterial temprana o angiográfica: ≈ 15–25 s (angio-TC; en la práctica, por bolus tracking sobre la aorta).",
-        "Arterial tardía: ≈ 25–35 s (lesiones hepáticas hipervasculares).",
+        "Arterial tardía: ≈ 30–40 s (lesiones hepáticas hipervasculares).",
         "Pancreática o parenquimatosa: ≈ 40–45 s.",
         "Portal (venosa): ≈ 65–80 s. Es la fase estándar de abdomen y pelvis.",
         "Nefrográfica: ≈ 90–100 s (realce homogéneo de corteza y médula renal).",
@@ -141,7 +141,7 @@
       "id": "indicadores-dosis",
       "title": "Indicadores de dosis: CTDIvol, DLP y niveles de referencia",
       "body": [
-        "El CTDIvol (mGy) expresa la dosis que entrega el equipo por unidad de longitud barrida, medida en un fantoma estándar (16 cm para cabeza, 32 cm para cuerpo). No es la dosis que recibe el paciente: en un paciente delgado o en un niño la dosis real es mayor que la que sugiere el CTDIvol de cuerpo. El DLP (mGy·cm) es el CTDIvol multiplicado por la longitud explorada y representa la radiación total del barrido; el DLP del estudio es la suma de todas las series.",
+        "El CTDIvol (mGy) expresa la dosis promedio en el volumen barrido, ya corregida por el pitch, medida en un fantoma estándar (16 cm para cabeza, 32 cm para cuerpo). No es la dosis que recibe el paciente: en un paciente delgado o en un niño la dosis real es mayor que la que sugiere el CTDIvol de cuerpo. El DLP (mGy·cm) es el CTDIvol multiplicado por la longitud explorada y representa la radiación total del barrido; el DLP del estudio es la suma de todas las series.",
         "Los niveles de referencia diagnósticos (NRD) son valores orientativos de CTDIvol y DLP para cada tipo de estudio, obtenidos de relevamientos de muchos centros. No son límites ni se aplican a un paciente individual: sirven para detectar protocolos que están sistemáticamente por encima de lo habitual y optimizarlos."
       ],
       "bullets": [
@@ -180,7 +180,7 @@
       ],
       "bullets": [
         "Función renal: pedir creatinina o filtrado glomerular estimado reciente en pacientes con factores de riesgo (enfermedad renal conocida, diabetes, monorreno, edad avanzada). El riesgo aumenta sobre todo con filtrado menor de 30 ml/min/1,73 m².",
-        "Metformina: en pacientes con filtrado glomerular disminuido o insuficiencia renal aguda se suspende desde el momento de la inyección y se reinicia según indicación médica (habitualmente a las 48 h con función renal controlada).",
+        "Metformina: con filtrado glomerular de 30 ml/min/1,73 m² o más y sin insuficiencia renal aguda no hace falta suspenderla; con filtrado menor de 30 o insuficiencia renal aguda se suspende desde el momento de la inyección y se reinicia según indicación médica (habitualmente a las 48 h con función renal controlada).",
         "Antecedente de reacción previa a contraste yodado: es el principal factor de riesgo. Siempre avisar al médico.",
         "Acceso venoso: catéter periférico corto 18–20 G en vena antecubital para caudales de 3–5 ml/s; 22 G solo para caudales bajos (≤ 2–2,5 ml/s). Probar con solución fisiológica.",
         "Catéteres centrales y reservorios (port): usar con bomba solo si son aptos para alta presión y según el protocolo institucional.",
@@ -834,7 +834,7 @@
         "Estudio general de órganos sólidos y retroperitoneo"
       ],
       "prep": [
-        "Ayuno de sólidos de 4–6 h según protocolo del servicio; puede tomar agua",
+        "El contraste yodado actual no exige ayuno; si el servicio lo pide, es corto y solo de sólidos (estómago vacío para el estudio). Puede y conviene tomar agua",
         "Cuestionario de contraste yodado: alergias, función renal, metformina",
         "Acceso venoso 20 G antecubital",
         "Contraste oral o agua según la indicación del servicio",
@@ -897,7 +897,7 @@
         "Evaluación vascular hepática prequirúrgica"
       ],
       "prep": [
-        "Ayuno de sólidos de 4–6 h según protocolo del servicio",
+        "Ayuno de sólidos corto solo si lo pide el servicio (estómago vacío para distenderlo con agua); el contraste yodado no lo exige",
         "Cuestionario de contraste yodado: alergias, función renal, metformina",
         "Acceso venoso 18–20 G antecubital; probar con solución fisiológica al caudal previsto",
         "Agua por boca antes del estudio (500 ml)",
@@ -963,7 +963,7 @@
         "Ictericia obstructiva en estudio"
       ],
       "prep": [
-        "Ayuno de sólidos de 4–6 h según protocolo del servicio",
+        "Ayuno de sólidos corto solo si lo pide el servicio (estómago vacío para distenderlo con agua); el contraste yodado no lo exige",
         "Cuestionario de contraste yodado: alergias, función renal, metformina",
         "Acceso venoso 18–20 G antecubital",
         "Agua por boca: 500–1000 ml en los 20–30 min previos, con el último vaso en la camilla",
@@ -1546,7 +1546,7 @@
         "Bajar el kV en pacientes pequeños reduce la dosis y mejora el contraste del yodo.",
         "Un barrido rápido puede evitar la sedación.",
         "El CTDIvol calculado con fantoma de 32 cm subestima la dosis en un niño: comparar siempre con referencias pediátricas.",
-        "El uso de protectores de bismuto o plomados sobre el paciente dentro del campo se rige por la norma del servicio: pueden interferir con la modulación automática."
+        "Los protectores de bismuto o plomados sobre el paciente dentro del campo ya no se recomiendan: interfieren con la modulación automática y agregan ruido y artefactos; la dosis se baja mejor ajustando el protocolo. Seguir la norma del servicio."
       ],
       "pitfalls": [
         "Usar parámetros de adulto.",

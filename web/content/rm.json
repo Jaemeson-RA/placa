@@ -949,7 +949,7 @@
         {"name": "Axial T2 con saturación grasa (apnea o sincronización respiratoria)", "purpose": "Detección y caracterización de lesiones"},
         {"name": "Axial DWI (b ≈ 50, 400–500 y 800) con mapa ADC", "purpose": "Detección de lesiones, sobre todo metástasis"},
         {"name": "Axial T1 3D con saturación grasa (VIBE / LAVA / THRIVE) sin contraste", "purpose": "Serie basal"},
-        {"name": "Dinámico T1 3D con saturación grasa: arterial tardía (≈ 25–35 s o por detección del bolo), portal (≈ 60–80 s) y tardía (≈ 3–5 min)", "purpose": "Patrón de realce de las lesiones: hipervascular, lavado, realce progresivo"},
+        {"name": "Dinámico T1 3D con saturación grasa: arterial tardía (≈ 30–40 s o por detección del bolo), portal (≈ 60–80 s) y tardía (≈ 3–5 min)", "purpose": "Patrón de realce de las lesiones: hipervascular, lavado, realce progresivo"},
         {"name": "Fase hepatobiliar (≈ 20 min), solo con contraste hepatoespecífico", "purpose": "Lesiones sin hepatocitos funcionantes: quedan hipointensas"}
       ],
       "contrast": "Sí: gadolinio 0,1 mmol/kg con bomba inyectora a ≈ 2 ml/s, seguido de 20 ml de solución fisiológica. Con contraste hepatoespecífico (ácido gadoxético), la dosis y el caudal son los que indica el prospecto y el protocolo del servicio.",

@@ -843,7 +843,7 @@
     "Portal venosa, a unos 65–80 segundos",
     "Excretora, a unos 5–10 minutos",
     "De equilibrio o tardía, a unos 3–5 minutos",
-    "Arterial tardía, a unos 25–35 segundos"
+    "Arterial tardía, a unos 30–40 segundos"
    ],
    "answer": 3,
    "explain": "En la arterial tardía las lesiones hipervasculares realzan mientras el parénquima hepático, que se nutre sobre todo de la porta, todavía realza poco."
@@ -3403,7 +3403,7 @@
    "q": "¿A qué altura máxima se cuelga la bolsa del enema sobre la mesa?",
    "options": [
     "Entre 20 y 30 cm",
-    "Entre 60 y 100 cm",
+    "Entre 45 y 60 cm",
     "Entre 120 y 150 cm",
     "Entre 180 y 200 cm"
    ],
@@ -5900,7 +5900,7 @@
     "Una hora de caminata rápida antes del turno"
    ],
    "answer": 2,
-   "explain": "El ayuno baja la insulina y la glucosa, que compiten con la FDG. Se permite agua sola. El ejercicio previo está desaconsejado."
+   "explain": "El ayuno mantiene baja la glucosa, que compite con la FDG, y la insulina, que la desvía al músculo. Se permite agua sola. El ejercicio previo está desaconsejado."
   },
   {
    "id": "nuclear-020",

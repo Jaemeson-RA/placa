@@ -27,7 +27,7 @@
         {"name": "Tiempo de exposición", "effect": "Tiempos cortos (con mA alto) reducen la borrosidad cinética: clave en tórax, pediatría y pacientes que no colaboran."},
         {"name": "Distancia foco-detector (DFD)", "effect": "La intensidad cae con el cuadrado de la distancia. Mayor distancia: menos magnificación y mejor nitidez. Valores habituales: 100–110 cm en mesa y 180 cm en tórax de pie (según protocolo del servicio)."},
         {"name": "Colimación", "effect": "Reducir el campo disminuye el volumen irradiado, la dosis y la radiación dispersa, y mejora el contraste. Es la medida de protección más simple y efectiva."},
-        {"name": "Parrilla antidifusora", "effect": "Se usa en regiones gruesas (en general más de 10–12 cm) o con kV altos. Obliga a aumentar el mAs. Mal centrada o inclinada produce corte de parrilla (pérdida de señal en los bordes)."},
+        {"name": "Parrilla antidifusora", "effect": "Se usa en regiones gruesas (en general más de 10–12 cm) o con kV altos. Obliga a aumentar el mAs. Mal centrada, inclinada o a una distancia incorrecta produce corte de parrilla (pérdida de señal pareja, hacia los bordes o de un solo lado, según el error)."},
         {"name": "Tamaño del foco", "effect": "El foco fino da mejor detalle (extremidades) pero soporta menos carga; el foco grueso permite más mA para regiones gruesas."}
       ],
       "density": [

@@ -1397,7 +1397,7 @@
     "Epicóndilos paralelos al receptor"
    ],
    "centralRay": "Perpendicular, ≈ 2,5 cm por debajo de la apófisis coracoides",
-   "collimation": "Al hombro: arriba las partes blandas, incluyendo la mitad lateral de la clavícula, el húmero proximal y la escápula superior",
+   "collimation": "Al hombro: arriba las partes blandas, incluyendo los dos tercios laterales de la clavícula, el húmero proximal y la escápula superior",
    "respiration": "Apnea",
    "criteria": [
     "Tubérculo mayor (troquíter) de perfil en el borde lateral",
@@ -1506,7 +1506,7 @@
    "errors": [
     {
      "issue": "Interlínea cerrada, bordes glenoideos desdoblados",
-     "fix": "Ajustar la oblicuidad: más rotación en hombros redondeados o cifóticos, menos en decúbito"
+     "fix": "Ajustar la oblicuidad: más rotación en hombros redondeados o cifóticos y también en decúbito"
     },
     {
      "issue": "Centrado lateral, con el pulmón sobre la cámara del CAE",
@@ -1514,7 +1514,7 @@
     }
    ],
    "tips": [
-    "En decúbito suele requerirse menos rotación (≈ 35°) porque la escápula ya se apoya en la mesa",
+    "En decúbito suele requerirse más rotación (más de 45°, hasta ≈ 60°) para dejar la escápula paralela al receptor; sostener hombro y cadera elevados con apoyos",
     "Palpar el borde de la escápula ayuda a estimar la rotación necesaria"
    ],
    "view3d": {
@@ -1952,7 +1952,7 @@
     },
     {
      "issue": "Exceso de rotación (aspecto de lateral)",
-     "fix": "Reducir: 30° en pie de arco alto, 40° en pie plano"
+     "fix": "Reducir: cerca de 30° en pie plano, 40–45° en pie de arco alto"
     }
    ],
    "tips": [

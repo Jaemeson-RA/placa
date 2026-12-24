@@ -1,148 +1,1188 @@
 {
-"dict": {
-"Incidencia del día: {0}": {
-"fr": "Incidence du jour : {0}",
-"en": "Projection of the day: {0}"
-},
-"Caso pendiente: {0}": {
-"fr": "Cas à faire : {0}",
-"en": "Pending case: {0}"
-},
-"Vista desde el tubo · rayo central: {0}": {
-"fr": "Vue depuis le tube · rayon directeur : {0}",
-"en": "View from the tube · central ray: {0}"
-},
-"Pregunta {n} de {n} · {0}": {
-"fr": "Question {n} sur {n} · {0}",
-"en": "Question {n} of {n} · {0}"
-},
-"Tu respuesta: {0}": {
-"fr": "Ta réponse : {0}",
-"en": "Your answer: {0}"
-},
-"{0} (real)": {
-"fr": "{0} (réel)",
-"en": "{0} (real)"
-},
-"Esta estaba bien hecha. {0} Repetir una placa correcta es dosis de más para el paciente.": {
-"fr": "Celle-ci était réussie. {0} Refaire un cliché correct, c'est une dose inutile pour le patient.",
-"en": "This one was fine. {0} Repeating a good radiograph means extra dose for the patient."
-},
-"Había que repetirla. {0}": {
-"fr": "Il fallait la refaire. {0}",
-"en": "It had to be repeated. {0}"
-},
-"Repetirla era lo correcto, pero el motivo es otro. {0}": {
-"fr": "La refaire était juste, mais pour une autre raison. {0}",
-"en": "Repeating it was right, but for a different reason. {0}"
-},
-"{0}: era aceptable": {
-"fr": "{0} : elle était acceptable",
-"en": "{0}: it was acceptable"
-},
-"Qué es": {
-"fr": "De quoi s'agit-il",
-"en": "What it is"
-},
-"TC": {
-"fr": "Scanner",
-"en": "CT"
-},
-"Quiz 3D": {
-"fr": "Quiz 3D",
-"en": "3D quiz"
-},
-"Hola, Alejandra. ¿Qué repasamos hoy?": {
-"fr": "Bonjour, Alejandra. On révise quoi aujourd'hui ?",
-"en": "Hi, Alejandra. What shall we review today?"
-},
-"Idioma": {
-"fr": "Langue",
-"en": "Language"
-},
-"{0} (reducida y en escala de grises para Placa) · {1}": {
-"fr": "{0} (réduite et en niveaux de gris pour Placa) · {1}",
-"en": "{0} (downsized and converted to grayscale for Placa) · {1}"
-},
-"{0} (reducida y en escala de grises para Placa)": {
-"fr": "{0} (réduite et en niveaux de gris pour Placa)",
-"en": "{0} (downsized and converted to grayscale for Placa)"
-},
-"{0} (imagen original); defecto simulado para Placa · {1}": {
-"fr": "{0} (image d'origine) ; défaut simulé pour Placa · {1}",
-"en": "{0} (original image); defect simulated for Placa · {1}"
-},
-"{0} (imagen original); defecto simulado para Placa": {
-"fr": "{0} (image d'origine) ; défaut simulé pour Placa",
-"en": "{0} (original image); defect simulated for Placa"
-},
-"Hola, {0}. ¿Qué repasamos hoy?": {
-"fr": "Bonjour, {0}. On révise quoi aujourd'hui ?",
-"en": "Hi, {0}. What shall we review today?"
-},
-"Hola. ¿Qué repasamos hoy?": {
-"fr": "Bonjour. On révise quoi aujourd'hui ?",
-"en": "Hi. What shall we review today?"
-},
-"Tu examen es hoy": {
-"fr": "Ton examen, c'est aujourd'hui",
-"en": "Your exam is today"
-},
-"Falta 1 día para tu examen": {
-"fr": "Plus qu'un jour avant ton examen",
-"en": "1 day until your exam"
-},
-"Faltan {n} días para tu examen": {
-"fr": "Plus que {n} jours avant ton examen",
-"en": "{n} days until your exam"
-},
-"Instalá Placa en tu teléfono": {
-"fr": "Installe Placa sur ton téléphone",
-"en": "Install Placa on your phone"
-},
-"En Safari: Compartir → Agregar a inicio. Después funciona sin conexión.": {
-"fr": "Dans Safari : Partager → Sur l'écran d'accueil. Ensuite, elle fonctionne hors connexion.",
-"en": "In Safari: Share → Add to Home Screen. After that it works offline."
-},
-"Placa: atlas 3D, técnica radiológica y casos para practicar.": {
-"fr": "Placa : atlas 3D, technique radiologique et cas pratiques.",
-"en": "Placa: 3D atlas, radiographic technique and practice cases."
-},
-"Enlace copiado": {
-"fr": "Lien copié",
-"en": "Link copied"
-},
-"Personalizar": {
-"fr": "Personnaliser",
-"en": "Personalize"
-},
-"Tu nombre": {
-"fr": "Ton prénom",
-"en": "Your name"
-},
-"Fecha de tu examen": {
-"fr": "Date de ton examen",
-"en": "Your exam date"
-},
-"Tamaño del texto": {
-"fr": "Taille du texte",
-"en": "Text size"
-},
-"Grande": {
-"fr": "Grand",
-"en": "Large"
-},
-"Muy grande": {
-"fr": "Très grand",
-"en": "Extra large"
-},
-"Compartir Placa": {
-"fr": "Partager Placa",
-"en": "Share Placa"
-},
-"Pasale el enlace a una compañera": {
-"fr": "Envoie le lien à une collègue",
-"en": "Send the link to a colleague"
-}
-}
+ "dict": {
+  "Incidencia del día: {0}": {
+   "fr": "Incidence du jour : {0}",
+   "en": "Projection of the day: {0}"
+  },
+  "Caso pendiente: {0}": {
+   "fr": "Cas à faire : {0}",
+   "en": "Pending case: {0}"
+  },
+  "Vista desde el tubo · rayo central: {0}": {
+   "fr": "Vue depuis le tube · rayon directeur : {0}",
+   "en": "View from the tube · central ray: {0}"
+  },
+  "Pregunta {n} de {n} · {0}": {
+   "fr": "Question {n} sur {n} · {0}",
+   "en": "Question {n} of {n} · {0}"
+  },
+  "Tu respuesta: {0}": {
+   "fr": "Ta réponse : {0}",
+   "en": "Your answer: {0}"
+  },
+  "{0} (real)": {
+   "fr": "{0} (réel)",
+   "en": "{0} (real)"
+  },
+  "Esta estaba bien hecha. {0} Repetir una placa correcta es dosis de más para el paciente.": {
+   "fr": "Celle-ci était réussie. {0} Refaire un cliché correct, c'est une dose inutile pour le patient.",
+   "en": "This one was fine. {0} Repeating a good radiograph means extra dose for the patient."
+  },
+  "Había que repetirla. {0}": {
+   "fr": "Il fallait la refaire. {0}",
+   "en": "It had to be repeated. {0}"
+  },
+  "Repetirla era lo correcto, pero el motivo es otro. {0}": {
+   "fr": "La refaire était juste, mais pour une autre raison. {0}",
+   "en": "Repeating it was right, but for a different reason. {0}"
+  },
+  "{0}: era aceptable": {
+   "fr": "{0} : elle était acceptable",
+   "en": "{0}: it was acceptable"
+  },
+  "Qué es": {
+   "fr": "De quoi s'agit-il",
+   "en": "What it is"
+  },
+  "TC": {
+   "fr": "Scanner",
+   "en": "CT"
+  },
+  "Quiz 3D": {
+   "fr": "Quiz 3D",
+   "en": "3D quiz"
+  },
+  "Hola, Alejandra. ¿Qué repasamos hoy?": {
+   "fr": "Bonjour, Alejandra. On révise quoi aujourd'hui ?",
+   "en": "Hi, Alejandra. What shall we review today?"
+  },
+  "Idioma": {
+   "fr": "Langue",
+   "en": "Language"
+  },
+  "{0} (reducida y en escala de grises para Placa) · {1}": {
+   "fr": "{0} (réduite et en niveaux de gris pour Placa) · {1}",
+   "en": "{0} (downsized and converted to grayscale for Placa) · {1}"
+  },
+  "{0} (reducida y en escala de grises para Placa)": {
+   "fr": "{0} (réduite et en niveaux de gris pour Placa)",
+   "en": "{0} (downsized and converted to grayscale for Placa)"
+  },
+  "{0} (imagen original); defecto simulado para Placa · {1}": {
+   "fr": "{0} (image d'origine) ; défaut simulé pour Placa · {1}",
+   "en": "{0} (original image); defect simulated for Placa · {1}"
+  },
+  "{0} (imagen original); defecto simulado para Placa": {
+   "fr": "{0} (image d'origine) ; défaut simulé pour Placa",
+   "en": "{0} (original image); defect simulated for Placa"
+  },
+  "Hola, {0}. ¿Qué repasamos hoy?": {
+   "fr": "Bonjour, {0}. On révise quoi aujourd'hui ?",
+   "en": "Hi, {0}. What shall we review today?"
+  },
+  "Hola. ¿Qué repasamos hoy?": {
+   "fr": "Bonjour. On révise quoi aujourd'hui ?",
+   "en": "Hi. What shall we review today?"
+  },
+  "Tu examen es hoy": {
+   "fr": "Ton examen, c'est aujourd'hui",
+   "en": "Your exam is today"
+  },
+  "Falta 1 día para tu examen": {
+   "fr": "Plus qu'un jour avant ton examen",
+   "en": "1 day until your exam"
+  },
+  "Faltan {n} días para tu examen": {
+   "fr": "Plus que {n} jours avant ton examen",
+   "en": "{n} days until your exam"
+  },
+  "Instalá Placa en tu teléfono": {
+   "fr": "Installe Placa sur ton téléphone",
+   "en": "Install Placa on your phone"
+  },
+  "En Safari: Compartir → Agregar a inicio. Después funciona sin conexión.": {
+   "fr": "Dans Safari : Partager → Sur l'écran d'accueil. Ensuite, elle fonctionne hors connexion.",
+   "en": "In Safari: Share → Add to Home Screen. After that it works offline."
+  },
+  "Placa: atlas 3D, técnica radiológica y casos para practicar.": {
+   "fr": "Placa : atlas 3D, technique radiologique et cas pratiques.",
+   "en": "Placa: 3D atlas, radiographic technique and practice cases."
+  },
+  "Enlace copiado": {
+   "fr": "Lien copié",
+   "en": "Link copied"
+  },
+  "Personalizar": {
+   "fr": "Personnaliser",
+   "en": "Personalize"
+  },
+  "Tu nombre": {
+   "fr": "Ton prénom",
+   "en": "Your name"
+  },
+  "Fecha de tu examen": {
+   "fr": "Date de ton examen",
+   "en": "Your exam date"
+  },
+  "Tamaño del texto": {
+   "fr": "Taille du texte",
+   "en": "Text size"
+  },
+  "Grande": {
+   "fr": "Grand",
+   "en": "Large"
+  },
+  "Muy grande": {
+   "fr": "Très grand",
+   "en": "Extra large"
+  },
+  "Compartir Placa": {
+   "fr": "Partager Placa",
+   "en": "Share Placa"
+  },
+  "Pasale el enlace a una compañera": {
+   "fr": "Envoie le lien à une collègue",
+   "en": "Send the link to a colleague"
+  },
+  "Rx · Lectura de imagen": {
+   "fr": "Rx · Lecture d'image",
+   "en": "X-ray · Image reading"
+  },
+  "Rx · Lectura de imagen · ●○○": {
+   "fr": "Rx · Lecture d'image · ●○○",
+   "en": "X-ray · Image reading · ●○○"
+  },
+  "Rx · Lectura de imagen · ●●○": {
+   "fr": "Rx · Lecture d'image · ●●○",
+   "en": "X-ray · Image reading · ●●○"
+  },
+  "Rx · Lectura de imagen · ●●●": {
+   "fr": "Rx · Lecture d'image · ●●●",
+   "en": "X-ray · Image reading · ●●●"
+  },
+  "Rx · Técnica y calidad": {
+   "fr": "Rx · Technique et qualité",
+   "en": "X-ray · Technique and quality"
+  },
+  "Rx · Técnica y calidad · ●○○": {
+   "fr": "Rx · Technique et qualité · ●○○",
+   "en": "X-ray · Technique and quality · ●○○"
+  },
+  "Rx · Técnica y calidad · ●●○": {
+   "fr": "Rx · Technique et qualité · ●●○",
+   "en": "X-ray · Technique and quality · ●●○"
+  },
+  "Rx · Técnica y calidad · ●●●": {
+   "fr": "Rx · Technique et qualité · ●●●",
+   "en": "X-ray · Technique and quality · ●●●"
+  },
+  "Rx · Seguridad": {
+   "fr": "Rx · Sécurité",
+   "en": "X-ray · Safety"
+  },
+  "Rx · Seguridad · ●○○": {
+   "fr": "Rx · Sécurité · ●○○",
+   "en": "X-ray · Safety · ●○○"
+  },
+  "Rx · Seguridad · ●●○": {
+   "fr": "Rx · Sécurité · ●●○",
+   "en": "X-ray · Safety · ●●○"
+  },
+  "Rx · Seguridad · ●●●": {
+   "fr": "Rx · Sécurité · ●●●",
+   "en": "X-ray · Safety · ●●●"
+  },
+  "Rx · Contraste": {
+   "fr": "Rx · Contraste",
+   "en": "X-ray · Contrast"
+  },
+  "Rx · Contraste · ●○○": {
+   "fr": "Rx · Contraste · ●○○",
+   "en": "X-ray · Contrast · ●○○"
+  },
+  "Rx · Contraste · ●●○": {
+   "fr": "Rx · Contraste · ●●○",
+   "en": "X-ray · Contrast · ●●○"
+  },
+  "Rx · Contraste · ●●●": {
+   "fr": "Rx · Contraste · ●●●",
+   "en": "X-ray · Contrast · ●●●"
+  },
+  "Rx · Paciente": {
+   "fr": "Rx · Patient",
+   "en": "X-ray · Patient"
+  },
+  "Rx · Paciente · ●○○": {
+   "fr": "Rx · Patient · ●○○",
+   "en": "X-ray · Patient · ●○○"
+  },
+  "Rx · Paciente · ●●○": {
+   "fr": "Rx · Patient · ●●○",
+   "en": "X-ray · Patient · ●●○"
+  },
+  "Rx · Paciente · ●●●": {
+   "fr": "Rx · Patient · ●●●",
+   "en": "X-ray · Patient · ●●●"
+  },
+  "TC · Lectura de imagen": {
+   "fr": "Scanner · Lecture d'image",
+   "en": "CT · Image reading"
+  },
+  "TC · Lectura de imagen · ●○○": {
+   "fr": "Scanner · Lecture d'image · ●○○",
+   "en": "CT · Image reading · ●○○"
+  },
+  "TC · Lectura de imagen · ●●○": {
+   "fr": "Scanner · Lecture d'image · ●●○",
+   "en": "CT · Image reading · ●●○"
+  },
+  "TC · Lectura de imagen · ●●●": {
+   "fr": "Scanner · Lecture d'image · ●●●",
+   "en": "CT · Image reading · ●●●"
+  },
+  "TC · Técnica y calidad": {
+   "fr": "Scanner · Technique et qualité",
+   "en": "CT · Technique and quality"
+  },
+  "TC · Técnica y calidad · ●○○": {
+   "fr": "Scanner · Technique et qualité · ●○○",
+   "en": "CT · Technique and quality · ●○○"
+  },
+  "TC · Técnica y calidad · ●●○": {
+   "fr": "Scanner · Technique et qualité · ●●○",
+   "en": "CT · Technique and quality · ●●○"
+  },
+  "TC · Técnica y calidad · ●●●": {
+   "fr": "Scanner · Technique et qualité · ●●●",
+   "en": "CT · Technique and quality · ●●●"
+  },
+  "TC · Seguridad": {
+   "fr": "Scanner · Sécurité",
+   "en": "CT · Safety"
+  },
+  "TC · Seguridad · ●○○": {
+   "fr": "Scanner · Sécurité · ●○○",
+   "en": "CT · Safety · ●○○"
+  },
+  "TC · Seguridad · ●●○": {
+   "fr": "Scanner · Sécurité · ●●○",
+   "en": "CT · Safety · ●●○"
+  },
+  "TC · Seguridad · ●●●": {
+   "fr": "Scanner · Sécurité · ●●●",
+   "en": "CT · Safety · ●●●"
+  },
+  "TC · Contraste": {
+   "fr": "Scanner · Contraste",
+   "en": "CT · Contrast"
+  },
+  "TC · Contraste · ●○○": {
+   "fr": "Scanner · Contraste · ●○○",
+   "en": "CT · Contrast · ●○○"
+  },
+  "TC · Contraste · ●●○": {
+   "fr": "Scanner · Contraste · ●●○",
+   "en": "CT · Contrast · ●●○"
+  },
+  "TC · Contraste · ●●●": {
+   "fr": "Scanner · Contraste · ●●●",
+   "en": "CT · Contrast · ●●●"
+  },
+  "TC · Paciente": {
+   "fr": "Scanner · Patient",
+   "en": "CT · Patient"
+  },
+  "TC · Paciente · ●○○": {
+   "fr": "Scanner · Patient · ●○○",
+   "en": "CT · Patient · ●○○"
+  },
+  "TC · Paciente · ●●○": {
+   "fr": "Scanner · Patient · ●●○",
+   "en": "CT · Patient · ●●○"
+  },
+  "TC · Paciente · ●●●": {
+   "fr": "Scanner · Patient · ●●●",
+   "en": "CT · Patient · ●●●"
+  },
+  "RM · Lectura de imagen": {
+   "fr": "IRM · Lecture d'image",
+   "en": "MRI · Image reading"
+  },
+  "RM · Lectura de imagen · ●○○": {
+   "fr": "IRM · Lecture d'image · ●○○",
+   "en": "MRI · Image reading · ●○○"
+  },
+  "RM · Lectura de imagen · ●●○": {
+   "fr": "IRM · Lecture d'image · ●●○",
+   "en": "MRI · Image reading · ●●○"
+  },
+  "RM · Lectura de imagen · ●●●": {
+   "fr": "IRM · Lecture d'image · ●●●",
+   "en": "MRI · Image reading · ●●●"
+  },
+  "RM · Técnica y calidad": {
+   "fr": "IRM · Technique et qualité",
+   "en": "MRI · Technique and quality"
+  },
+  "RM · Técnica y calidad · ●○○": {
+   "fr": "IRM · Technique et qualité · ●○○",
+   "en": "MRI · Technique and quality · ●○○"
+  },
+  "RM · Técnica y calidad · ●●○": {
+   "fr": "IRM · Technique et qualité · ●●○",
+   "en": "MRI · Technique and quality · ●●○"
+  },
+  "RM · Técnica y calidad · ●●●": {
+   "fr": "IRM · Technique et qualité · ●●●",
+   "en": "MRI · Technique and quality · ●●●"
+  },
+  "RM · Seguridad": {
+   "fr": "IRM · Sécurité",
+   "en": "MRI · Safety"
+  },
+  "RM · Seguridad · ●○○": {
+   "fr": "IRM · Sécurité · ●○○",
+   "en": "MRI · Safety · ●○○"
+  },
+  "RM · Seguridad · ●●○": {
+   "fr": "IRM · Sécurité · ●●○",
+   "en": "MRI · Safety · ●●○"
+  },
+  "RM · Seguridad · ●●●": {
+   "fr": "IRM · Sécurité · ●●●",
+   "en": "MRI · Safety · ●●●"
+  },
+  "RM · Contraste": {
+   "fr": "IRM · Contraste",
+   "en": "MRI · Contrast"
+  },
+  "RM · Contraste · ●○○": {
+   "fr": "IRM · Contraste · ●○○",
+   "en": "MRI · Contrast · ●○○"
+  },
+  "RM · Contraste · ●●○": {
+   "fr": "IRM · Contraste · ●●○",
+   "en": "MRI · Contrast · ●●○"
+  },
+  "RM · Contraste · ●●●": {
+   "fr": "IRM · Contraste · ●●●",
+   "en": "MRI · Contrast · ●●●"
+  },
+  "RM · Paciente": {
+   "fr": "IRM · Patient",
+   "en": "MRI · Patient"
+  },
+  "RM · Paciente · ●○○": {
+   "fr": "IRM · Patient · ●○○",
+   "en": "MRI · Patient · ●○○"
+  },
+  "RM · Paciente · ●●○": {
+   "fr": "IRM · Patient · ●●○",
+   "en": "MRI · Patient · ●●○"
+  },
+  "RM · Paciente · ●●●": {
+   "fr": "IRM · Patient · ●●●",
+   "en": "MRI · Patient · ●●●"
+  },
+  "Mamografía · Lectura de imagen": {
+   "fr": "Mammographie · Lecture d'image",
+   "en": "Mammography · Image reading"
+  },
+  "Mamografía · Lectura de imagen · ●○○": {
+   "fr": "Mammographie · Lecture d'image · ●○○",
+   "en": "Mammography · Image reading · ●○○"
+  },
+  "Mamografía · Lectura de imagen · ●●○": {
+   "fr": "Mammographie · Lecture d'image · ●●○",
+   "en": "Mammography · Image reading · ●●○"
+  },
+  "Mamografía · Lectura de imagen · ●●●": {
+   "fr": "Mammographie · Lecture d'image · ●●●",
+   "en": "Mammography · Image reading · ●●●"
+  },
+  "Mamografía · Técnica y calidad": {
+   "fr": "Mammographie · Technique et qualité",
+   "en": "Mammography · Technique and quality"
+  },
+  "Mamografía · Técnica y calidad · ●○○": {
+   "fr": "Mammographie · Technique et qualité · ●○○",
+   "en": "Mammography · Technique and quality · ●○○"
+  },
+  "Mamografía · Técnica y calidad · ●●○": {
+   "fr": "Mammographie · Technique et qualité · ●●○",
+   "en": "Mammography · Technique and quality · ●●○"
+  },
+  "Mamografía · Técnica y calidad · ●●●": {
+   "fr": "Mammographie · Technique et qualité · ●●●",
+   "en": "Mammography · Technique and quality · ●●●"
+  },
+  "Mamografía · Seguridad": {
+   "fr": "Mammographie · Sécurité",
+   "en": "Mammography · Safety"
+  },
+  "Mamografía · Seguridad · ●○○": {
+   "fr": "Mammographie · Sécurité · ●○○",
+   "en": "Mammography · Safety · ●○○"
+  },
+  "Mamografía · Seguridad · ●●○": {
+   "fr": "Mammographie · Sécurité · ●●○",
+   "en": "Mammography · Safety · ●●○"
+  },
+  "Mamografía · Seguridad · ●●●": {
+   "fr": "Mammographie · Sécurité · ●●●",
+   "en": "Mammography · Safety · ●●●"
+  },
+  "Mamografía · Contraste": {
+   "fr": "Mammographie · Contraste",
+   "en": "Mammography · Contrast"
+  },
+  "Mamografía · Contraste · ●○○": {
+   "fr": "Mammographie · Contraste · ●○○",
+   "en": "Mammography · Contrast · ●○○"
+  },
+  "Mamografía · Contraste · ●●○": {
+   "fr": "Mammographie · Contraste · ●●○",
+   "en": "Mammography · Contrast · ●●○"
+  },
+  "Mamografía · Contraste · ●●●": {
+   "fr": "Mammographie · Contraste · ●●●",
+   "en": "Mammography · Contrast · ●●●"
+  },
+  "Mamografía · Paciente": {
+   "fr": "Mammographie · Patient",
+   "en": "Mammography · Patient"
+  },
+  "Mamografía · Paciente · ●○○": {
+   "fr": "Mammographie · Patient · ●○○",
+   "en": "Mammography · Patient · ●○○"
+  },
+  "Mamografía · Paciente · ●●○": {
+   "fr": "Mammographie · Patient · ●●○",
+   "en": "Mammography · Patient · ●●○"
+  },
+  "Mamografía · Paciente · ●●●": {
+   "fr": "Mammographie · Patient · ●●●",
+   "en": "Mammography · Patient · ●●●"
+  },
+  "Quirófano · Lectura de imagen": {
+   "fr": "Bloc opératoire · Lecture d'image",
+   "en": "Operating room · Image reading"
+  },
+  "Quirófano · Lectura de imagen · ●○○": {
+   "fr": "Bloc opératoire · Lecture d'image · ●○○",
+   "en": "Operating room · Image reading · ●○○"
+  },
+  "Quirófano · Lectura de imagen · ●●○": {
+   "fr": "Bloc opératoire · Lecture d'image · ●●○",
+   "en": "Operating room · Image reading · ●●○"
+  },
+  "Quirófano · Lectura de imagen · ●●●": {
+   "fr": "Bloc opératoire · Lecture d'image · ●●●",
+   "en": "Operating room · Image reading · ●●●"
+  },
+  "Quirófano · Técnica y calidad": {
+   "fr": "Bloc opératoire · Technique et qualité",
+   "en": "Operating room · Technique and quality"
+  },
+  "Quirófano · Técnica y calidad · ●○○": {
+   "fr": "Bloc opératoire · Technique et qualité · ●○○",
+   "en": "Operating room · Technique and quality · ●○○"
+  },
+  "Quirófano · Técnica y calidad · ●●○": {
+   "fr": "Bloc opératoire · Technique et qualité · ●●○",
+   "en": "Operating room · Technique and quality · ●●○"
+  },
+  "Quirófano · Técnica y calidad · ●●●": {
+   "fr": "Bloc opératoire · Technique et qualité · ●●●",
+   "en": "Operating room · Technique and quality · ●●●"
+  },
+  "Quirófano · Seguridad": {
+   "fr": "Bloc opératoire · Sécurité",
+   "en": "Operating room · Safety"
+  },
+  "Quirófano · Seguridad · ●○○": {
+   "fr": "Bloc opératoire · Sécurité · ●○○",
+   "en": "Operating room · Safety · ●○○"
+  },
+  "Quirófano · Seguridad · ●●○": {
+   "fr": "Bloc opératoire · Sécurité · ●●○",
+   "en": "Operating room · Safety · ●●○"
+  },
+  "Quirófano · Seguridad · ●●●": {
+   "fr": "Bloc opératoire · Sécurité · ●●●",
+   "en": "Operating room · Safety · ●●●"
+  },
+  "Quirófano · Contraste": {
+   "fr": "Bloc opératoire · Contraste",
+   "en": "Operating room · Contrast"
+  },
+  "Quirófano · Contraste · ●○○": {
+   "fr": "Bloc opératoire · Contraste · ●○○",
+   "en": "Operating room · Contrast · ●○○"
+  },
+  "Quirófano · Contraste · ●●○": {
+   "fr": "Bloc opératoire · Contraste · ●●○",
+   "en": "Operating room · Contrast · ●●○"
+  },
+  "Quirófano · Contraste · ●●●": {
+   "fr": "Bloc opératoire · Contraste · ●●●",
+   "en": "Operating room · Contrast · ●●●"
+  },
+  "Quirófano · Paciente": {
+   "fr": "Bloc opératoire · Patient",
+   "en": "Operating room · Patient"
+  },
+  "Quirófano · Paciente · ●○○": {
+   "fr": "Bloc opératoire · Patient · ●○○",
+   "en": "Operating room · Patient · ●○○"
+  },
+  "Quirófano · Paciente · ●●○": {
+   "fr": "Bloc opératoire · Patient · ●●○",
+   "en": "Operating room · Patient · ●●○"
+  },
+  "Quirófano · Paciente · ●●●": {
+   "fr": "Bloc opératoire · Patient · ●●●",
+   "en": "Operating room · Patient · ●●●"
+  },
+  "Contrastados · Lectura de imagen": {
+   "fr": "Examens avec contraste · Lecture d'image",
+   "en": "Contrast studies · Image reading"
+  },
+  "Contrastados · Lectura de imagen · ●○○": {
+   "fr": "Examens avec contraste · Lecture d'image · ●○○",
+   "en": "Contrast studies · Image reading · ●○○"
+  },
+  "Contrastados · Lectura de imagen · ●●○": {
+   "fr": "Examens avec contraste · Lecture d'image · ●●○",
+   "en": "Contrast studies · Image reading · ●●○"
+  },
+  "Contrastados · Lectura de imagen · ●●●": {
+   "fr": "Examens avec contraste · Lecture d'image · ●●●",
+   "en": "Contrast studies · Image reading · ●●●"
+  },
+  "Contrastados · Técnica y calidad": {
+   "fr": "Examens avec contraste · Technique et qualité",
+   "en": "Contrast studies · Technique and quality"
+  },
+  "Contrastados · Técnica y calidad · ●○○": {
+   "fr": "Examens avec contraste · Technique et qualité · ●○○",
+   "en": "Contrast studies · Technique and quality · ●○○"
+  },
+  "Contrastados · Técnica y calidad · ●●○": {
+   "fr": "Examens avec contraste · Technique et qualité · ●●○",
+   "en": "Contrast studies · Technique and quality · ●●○"
+  },
+  "Contrastados · Técnica y calidad · ●●●": {
+   "fr": "Examens avec contraste · Technique et qualité · ●●●",
+   "en": "Contrast studies · Technique and quality · ●●●"
+  },
+  "Contrastados · Seguridad": {
+   "fr": "Examens avec contraste · Sécurité",
+   "en": "Contrast studies · Safety"
+  },
+  "Contrastados · Seguridad · ●○○": {
+   "fr": "Examens avec contraste · Sécurité · ●○○",
+   "en": "Contrast studies · Safety · ●○○"
+  },
+  "Contrastados · Seguridad · ●●○": {
+   "fr": "Examens avec contraste · Sécurité · ●●○",
+   "en": "Contrast studies · Safety · ●●○"
+  },
+  "Contrastados · Seguridad · ●●●": {
+   "fr": "Examens avec contraste · Sécurité · ●●●",
+   "en": "Contrast studies · Safety · ●●●"
+  },
+  "Contrastados · Contraste": {
+   "fr": "Examens avec contraste · Contraste",
+   "en": "Contrast studies · Contrast"
+  },
+  "Contrastados · Contraste · ●○○": {
+   "fr": "Examens avec contraste · Contraste · ●○○",
+   "en": "Contrast studies · Contrast · ●○○"
+  },
+  "Contrastados · Contraste · ●●○": {
+   "fr": "Examens avec contraste · Contraste · ●●○",
+   "en": "Contrast studies · Contrast · ●●○"
+  },
+  "Contrastados · Contraste · ●●●": {
+   "fr": "Examens avec contraste · Contraste · ●●●",
+   "en": "Contrast studies · Contrast · ●●●"
+  },
+  "Contrastados · Paciente": {
+   "fr": "Examens avec contraste · Patient",
+   "en": "Contrast studies · Patient"
+  },
+  "Contrastados · Paciente · ●○○": {
+   "fr": "Examens avec contraste · Patient · ●○○",
+   "en": "Contrast studies · Patient · ●○○"
+  },
+  "Contrastados · Paciente · ●●○": {
+   "fr": "Examens avec contraste · Patient · ●●○",
+   "en": "Contrast studies · Patient · ●●○"
+  },
+  "Contrastados · Paciente · ●●●": {
+   "fr": "Examens avec contraste · Patient · ●●●",
+   "en": "Contrast studies · Patient · ●●●"
+  },
+  "Densitometría · Lectura de imagen": {
+   "fr": "Densitométrie · Lecture d'image",
+   "en": "Densitometry · Image reading"
+  },
+  "Densitometría · Lectura de imagen · ●○○": {
+   "fr": "Densitométrie · Lecture d'image · ●○○",
+   "en": "Densitometry · Image reading · ●○○"
+  },
+  "Densitometría · Lectura de imagen · ●●○": {
+   "fr": "Densitométrie · Lecture d'image · ●●○",
+   "en": "Densitometry · Image reading · ●●○"
+  },
+  "Densitometría · Lectura de imagen · ●●●": {
+   "fr": "Densitométrie · Lecture d'image · ●●●",
+   "en": "Densitometry · Image reading · ●●●"
+  },
+  "Densitometría · Técnica y calidad": {
+   "fr": "Densitométrie · Technique et qualité",
+   "en": "Densitometry · Technique and quality"
+  },
+  "Densitometría · Técnica y calidad · ●○○": {
+   "fr": "Densitométrie · Technique et qualité · ●○○",
+   "en": "Densitometry · Technique and quality · ●○○"
+  },
+  "Densitometría · Técnica y calidad · ●●○": {
+   "fr": "Densitométrie · Technique et qualité · ●●○",
+   "en": "Densitometry · Technique and quality · ●●○"
+  },
+  "Densitometría · Técnica y calidad · ●●●": {
+   "fr": "Densitométrie · Technique et qualité · ●●●",
+   "en": "Densitometry · Technique and quality · ●●●"
+  },
+  "Densitometría · Seguridad": {
+   "fr": "Densitométrie · Sécurité",
+   "en": "Densitometry · Safety"
+  },
+  "Densitometría · Seguridad · ●○○": {
+   "fr": "Densitométrie · Sécurité · ●○○",
+   "en": "Densitometry · Safety · ●○○"
+  },
+  "Densitometría · Seguridad · ●●○": {
+   "fr": "Densitométrie · Sécurité · ●●○",
+   "en": "Densitometry · Safety · ●●○"
+  },
+  "Densitometría · Seguridad · ●●●": {
+   "fr": "Densitométrie · Sécurité · ●●●",
+   "en": "Densitometry · Safety · ●●●"
+  },
+  "Densitometría · Contraste": {
+   "fr": "Densitométrie · Contraste",
+   "en": "Densitometry · Contrast"
+  },
+  "Densitometría · Contraste · ●○○": {
+   "fr": "Densitométrie · Contraste · ●○○",
+   "en": "Densitometry · Contrast · ●○○"
+  },
+  "Densitometría · Contraste · ●●○": {
+   "fr": "Densitométrie · Contraste · ●●○",
+   "en": "Densitometry · Contrast · ●●○"
+  },
+  "Densitometría · Contraste · ●●●": {
+   "fr": "Densitométrie · Contraste · ●●●",
+   "en": "Densitometry · Contrast · ●●●"
+  },
+  "Densitometría · Paciente": {
+   "fr": "Densitométrie · Patient",
+   "en": "Densitometry · Patient"
+  },
+  "Densitometría · Paciente · ●○○": {
+   "fr": "Densitométrie · Patient · ●○○",
+   "en": "Densitometry · Patient · ●○○"
+  },
+  "Densitometría · Paciente · ●●○": {
+   "fr": "Densitométrie · Patient · ●●○",
+   "en": "Densitometry · Patient · ●●○"
+  },
+  "Densitometría · Paciente · ●●●": {
+   "fr": "Densitométrie · Patient · ●●●",
+   "en": "Densitometry · Patient · ●●●"
+  },
+  "Dental · Lectura de imagen": {
+   "fr": "Dentaire · Lecture d'image",
+   "en": "Dental · Image reading"
+  },
+  "Dental · Lectura de imagen · ●○○": {
+   "fr": "Dentaire · Lecture d'image · ●○○",
+   "en": "Dental · Image reading · ●○○"
+  },
+  "Dental · Lectura de imagen · ●●○": {
+   "fr": "Dentaire · Lecture d'image · ●●○",
+   "en": "Dental · Image reading · ●●○"
+  },
+  "Dental · Lectura de imagen · ●●●": {
+   "fr": "Dentaire · Lecture d'image · ●●●",
+   "en": "Dental · Image reading · ●●●"
+  },
+  "Dental · Técnica y calidad": {
+   "fr": "Dentaire · Technique et qualité",
+   "en": "Dental · Technique and quality"
+  },
+  "Dental · Técnica y calidad · ●○○": {
+   "fr": "Dentaire · Technique et qualité · ●○○",
+   "en": "Dental · Technique and quality · ●○○"
+  },
+  "Dental · Técnica y calidad · ●●○": {
+   "fr": "Dentaire · Technique et qualité · ●●○",
+   "en": "Dental · Technique and quality · ●●○"
+  },
+  "Dental · Técnica y calidad · ●●●": {
+   "fr": "Dentaire · Technique et qualité · ●●●",
+   "en": "Dental · Technique and quality · ●●●"
+  },
+  "Dental · Seguridad": {
+   "fr": "Dentaire · Sécurité",
+   "en": "Dental · Safety"
+  },
+  "Dental · Seguridad · ●○○": {
+   "fr": "Dentaire · Sécurité · ●○○",
+   "en": "Dental · Safety · ●○○"
+  },
+  "Dental · Seguridad · ●●○": {
+   "fr": "Dentaire · Sécurité · ●●○",
+   "en": "Dental · Safety · ●●○"
+  },
+  "Dental · Seguridad · ●●●": {
+   "fr": "Dentaire · Sécurité · ●●●",
+   "en": "Dental · Safety · ●●●"
+  },
+  "Dental · Contraste": {
+   "fr": "Dentaire · Contraste",
+   "en": "Dental · Contrast"
+  },
+  "Dental · Contraste · ●○○": {
+   "fr": "Dentaire · Contraste · ●○○",
+   "en": "Dental · Contrast · ●○○"
+  },
+  "Dental · Contraste · ●●○": {
+   "fr": "Dentaire · Contraste · ●●○",
+   "en": "Dental · Contrast · ●●○"
+  },
+  "Dental · Contraste · ●●●": {
+   "fr": "Dentaire · Contraste · ●●●",
+   "en": "Dental · Contrast · ●●●"
+  },
+  "Dental · Paciente": {
+   "fr": "Dentaire · Patient",
+   "en": "Dental · Patient"
+  },
+  "Dental · Paciente · ●○○": {
+   "fr": "Dentaire · Patient · ●○○",
+   "en": "Dental · Patient · ●○○"
+  },
+  "Dental · Paciente · ●●○": {
+   "fr": "Dentaire · Patient · ●●○",
+   "en": "Dental · Patient · ●●○"
+  },
+  "Dental · Paciente · ●●●": {
+   "fr": "Dentaire · Patient · ●●●",
+   "en": "Dental · Patient · ●●●"
+  },
+  "Pediatría · Lectura de imagen": {
+   "fr": "Pédiatrie · Lecture d'image",
+   "en": "Pediatrics · Image reading"
+  },
+  "Pediatría · Lectura de imagen · ●○○": {
+   "fr": "Pédiatrie · Lecture d'image · ●○○",
+   "en": "Pediatrics · Image reading · ●○○"
+  },
+  "Pediatría · Lectura de imagen · ●●○": {
+   "fr": "Pédiatrie · Lecture d'image · ●●○",
+   "en": "Pediatrics · Image reading · ●●○"
+  },
+  "Pediatría · Lectura de imagen · ●●●": {
+   "fr": "Pédiatrie · Lecture d'image · ●●●",
+   "en": "Pediatrics · Image reading · ●●●"
+  },
+  "Pediatría · Técnica y calidad": {
+   "fr": "Pédiatrie · Technique et qualité",
+   "en": "Pediatrics · Technique and quality"
+  },
+  "Pediatría · Técnica y calidad · ●○○": {
+   "fr": "Pédiatrie · Technique et qualité · ●○○",
+   "en": "Pediatrics · Technique and quality · ●○○"
+  },
+  "Pediatría · Técnica y calidad · ●●○": {
+   "fr": "Pédiatrie · Technique et qualité · ●●○",
+   "en": "Pediatrics · Technique and quality · ●●○"
+  },
+  "Pediatría · Técnica y calidad · ●●●": {
+   "fr": "Pédiatrie · Technique et qualité · ●●●",
+   "en": "Pediatrics · Technique and quality · ●●●"
+  },
+  "Pediatría · Seguridad": {
+   "fr": "Pédiatrie · Sécurité",
+   "en": "Pediatrics · Safety"
+  },
+  "Pediatría · Seguridad · ●○○": {
+   "fr": "Pédiatrie · Sécurité · ●○○",
+   "en": "Pediatrics · Safety · ●○○"
+  },
+  "Pediatría · Seguridad · ●●○": {
+   "fr": "Pédiatrie · Sécurité · ●●○",
+   "en": "Pediatrics · Safety · ●●○"
+  },
+  "Pediatría · Seguridad · ●●●": {
+   "fr": "Pédiatrie · Sécurité · ●●●",
+   "en": "Pediatrics · Safety · ●●●"
+  },
+  "Pediatría · Contraste": {
+   "fr": "Pédiatrie · Contraste",
+   "en": "Pediatrics · Contrast"
+  },
+  "Pediatría · Contraste · ●○○": {
+   "fr": "Pédiatrie · Contraste · ●○○",
+   "en": "Pediatrics · Contrast · ●○○"
+  },
+  "Pediatría · Contraste · ●●○": {
+   "fr": "Pédiatrie · Contraste · ●●○",
+   "en": "Pediatrics · Contrast · ●●○"
+  },
+  "Pediatría · Contraste · ●●●": {
+   "fr": "Pédiatrie · Contraste · ●●●",
+   "en": "Pediatrics · Contrast · ●●●"
+  },
+  "Pediatría · Paciente": {
+   "fr": "Pédiatrie · Patient",
+   "en": "Pediatrics · Patient"
+  },
+  "Pediatría · Paciente · ●○○": {
+   "fr": "Pédiatrie · Patient · ●○○",
+   "en": "Pediatrics · Patient · ●○○"
+  },
+  "Pediatría · Paciente · ●●○": {
+   "fr": "Pédiatrie · Patient · ●●○",
+   "en": "Pediatrics · Patient · ●●○"
+  },
+  "Pediatría · Paciente · ●●●": {
+   "fr": "Pédiatrie · Patient · ●●●",
+   "en": "Pediatrics · Patient · ●●●"
+  },
+  "Angiografía · Lectura de imagen": {
+   "fr": "Angiographie · Lecture d'image",
+   "en": "Angiography · Image reading"
+  },
+  "Angiografía · Lectura de imagen · ●○○": {
+   "fr": "Angiographie · Lecture d'image · ●○○",
+   "en": "Angiography · Image reading · ●○○"
+  },
+  "Angiografía · Lectura de imagen · ●●○": {
+   "fr": "Angiographie · Lecture d'image · ●●○",
+   "en": "Angiography · Image reading · ●●○"
+  },
+  "Angiografía · Lectura de imagen · ●●●": {
+   "fr": "Angiographie · Lecture d'image · ●●●",
+   "en": "Angiography · Image reading · ●●●"
+  },
+  "Angiografía · Técnica y calidad": {
+   "fr": "Angiographie · Technique et qualité",
+   "en": "Angiography · Technique and quality"
+  },
+  "Angiografía · Técnica y calidad · ●○○": {
+   "fr": "Angiographie · Technique et qualité · ●○○",
+   "en": "Angiography · Technique and quality · ●○○"
+  },
+  "Angiografía · Técnica y calidad · ●●○": {
+   "fr": "Angiographie · Technique et qualité · ●●○",
+   "en": "Angiography · Technique and quality · ●●○"
+  },
+  "Angiografía · Técnica y calidad · ●●●": {
+   "fr": "Angiographie · Technique et qualité · ●●●",
+   "en": "Angiography · Technique and quality · ●●●"
+  },
+  "Angiografía · Seguridad": {
+   "fr": "Angiographie · Sécurité",
+   "en": "Angiography · Safety"
+  },
+  "Angiografía · Seguridad · ●○○": {
+   "fr": "Angiographie · Sécurité · ●○○",
+   "en": "Angiography · Safety · ●○○"
+  },
+  "Angiografía · Seguridad · ●●○": {
+   "fr": "Angiographie · Sécurité · ●●○",
+   "en": "Angiography · Safety · ●●○"
+  },
+  "Angiografía · Seguridad · ●●●": {
+   "fr": "Angiographie · Sécurité · ●●●",
+   "en": "Angiography · Safety · ●●●"
+  },
+  "Angiografía · Contraste": {
+   "fr": "Angiographie · Contraste",
+   "en": "Angiography · Contrast"
+  },
+  "Angiografía · Contraste · ●○○": {
+   "fr": "Angiographie · Contraste · ●○○",
+   "en": "Angiography · Contrast · ●○○"
+  },
+  "Angiografía · Contraste · ●●○": {
+   "fr": "Angiographie · Contraste · ●●○",
+   "en": "Angiography · Contrast · ●●○"
+  },
+  "Angiografía · Contraste · ●●●": {
+   "fr": "Angiographie · Contraste · ●●●",
+   "en": "Angiography · Contrast · ●●●"
+  },
+  "Angiografía · Paciente": {
+   "fr": "Angiographie · Patient",
+   "en": "Angiography · Patient"
+  },
+  "Angiografía · Paciente · ●○○": {
+   "fr": "Angiographie · Patient · ●○○",
+   "en": "Angiography · Patient · ●○○"
+  },
+  "Angiografía · Paciente · ●●○": {
+   "fr": "Angiographie · Patient · ●●○",
+   "en": "Angiography · Patient · ●●○"
+  },
+  "Angiografía · Paciente · ●●●": {
+   "fr": "Angiographie · Patient · ●●●",
+   "en": "Angiography · Patient · ●●●"
+  },
+  "Medicina nuclear · Lectura de imagen": {
+   "fr": "Médecine nucléaire · Lecture d'image",
+   "en": "Nuclear medicine · Image reading"
+  },
+  "Medicina nuclear · Lectura de imagen · ●○○": {
+   "fr": "Médecine nucléaire · Lecture d'image · ●○○",
+   "en": "Nuclear medicine · Image reading · ●○○"
+  },
+  "Medicina nuclear · Lectura de imagen · ●●○": {
+   "fr": "Médecine nucléaire · Lecture d'image · ●●○",
+   "en": "Nuclear medicine · Image reading · ●●○"
+  },
+  "Medicina nuclear · Lectura de imagen · ●●●": {
+   "fr": "Médecine nucléaire · Lecture d'image · ●●●",
+   "en": "Nuclear medicine · Image reading · ●●●"
+  },
+  "Medicina nuclear · Técnica y calidad": {
+   "fr": "Médecine nucléaire · Technique et qualité",
+   "en": "Nuclear medicine · Technique and quality"
+  },
+  "Medicina nuclear · Técnica y calidad · ●○○": {
+   "fr": "Médecine nucléaire · Technique et qualité · ●○○",
+   "en": "Nuclear medicine · Technique and quality · ●○○"
+  },
+  "Medicina nuclear · Técnica y calidad · ●●○": {
+   "fr": "Médecine nucléaire · Technique et qualité · ●●○",
+   "en": "Nuclear medicine · Technique and quality · ●●○"
+  },
+  "Medicina nuclear · Técnica y calidad · ●●●": {
+   "fr": "Médecine nucléaire · Technique et qualité · ●●●",
+   "en": "Nuclear medicine · Technique and quality · ●●●"
+  },
+  "Medicina nuclear · Seguridad": {
+   "fr": "Médecine nucléaire · Sécurité",
+   "en": "Nuclear medicine · Safety"
+  },
+  "Medicina nuclear · Seguridad · ●○○": {
+   "fr": "Médecine nucléaire · Sécurité · ●○○",
+   "en": "Nuclear medicine · Safety · ●○○"
+  },
+  "Medicina nuclear · Seguridad · ●●○": {
+   "fr": "Médecine nucléaire · Sécurité · ●●○",
+   "en": "Nuclear medicine · Safety · ●●○"
+  },
+  "Medicina nuclear · Seguridad · ●●●": {
+   "fr": "Médecine nucléaire · Sécurité · ●●●",
+   "en": "Nuclear medicine · Safety · ●●●"
+  },
+  "Medicina nuclear · Contraste": {
+   "fr": "Médecine nucléaire · Contraste",
+   "en": "Nuclear medicine · Contrast"
+  },
+  "Medicina nuclear · Contraste · ●○○": {
+   "fr": "Médecine nucléaire · Contraste · ●○○",
+   "en": "Nuclear medicine · Contrast · ●○○"
+  },
+  "Medicina nuclear · Contraste · ●●○": {
+   "fr": "Médecine nucléaire · Contraste · ●●○",
+   "en": "Nuclear medicine · Contrast · ●●○"
+  },
+  "Medicina nuclear · Contraste · ●●●": {
+   "fr": "Médecine nucléaire · Contraste · ●●●",
+   "en": "Nuclear medicine · Contrast · ●●●"
+  },
+  "Medicina nuclear · Paciente": {
+   "fr": "Médecine nucléaire · Patient",
+   "en": "Nuclear medicine · Patient"
+  },
+  "Medicina nuclear · Paciente · ●○○": {
+   "fr": "Médecine nucléaire · Patient · ●○○",
+   "en": "Nuclear medicine · Patient · ●○○"
+  },
+  "Medicina nuclear · Paciente · ●●○": {
+   "fr": "Médecine nucléaire · Patient · ●●○",
+   "en": "Nuclear medicine · Patient · ●●○"
+  },
+  "Medicina nuclear · Paciente · ●●●": {
+   "fr": "Médecine nucléaire · Patient · ●●●",
+   "en": "Nuclear medicine · Patient · ●●●"
+  },
+  "Radioterapia · Lectura de imagen": {
+   "fr": "Radiothérapie · Lecture d'image",
+   "en": "Radiation therapy · Image reading"
+  },
+  "Radioterapia · Lectura de imagen · ●○○": {
+   "fr": "Radiothérapie · Lecture d'image · ●○○",
+   "en": "Radiation therapy · Image reading · ●○○"
+  },
+  "Radioterapia · Lectura de imagen · ●●○": {
+   "fr": "Radiothérapie · Lecture d'image · ●●○",
+   "en": "Radiation therapy · Image reading · ●●○"
+  },
+  "Radioterapia · Lectura de imagen · ●●●": {
+   "fr": "Radiothérapie · Lecture d'image · ●●●",
+   "en": "Radiation therapy · Image reading · ●●●"
+  },
+  "Radioterapia · Técnica y calidad": {
+   "fr": "Radiothérapie · Technique et qualité",
+   "en": "Radiation therapy · Technique and quality"
+  },
+  "Radioterapia · Técnica y calidad · ●○○": {
+   "fr": "Radiothérapie · Technique et qualité · ●○○",
+   "en": "Radiation therapy · Technique and quality · ●○○"
+  },
+  "Radioterapia · Técnica y calidad · ●●○": {
+   "fr": "Radiothérapie · Technique et qualité · ●●○",
+   "en": "Radiation therapy · Technique and quality · ●●○"
+  },
+  "Radioterapia · Técnica y calidad · ●●●": {
+   "fr": "Radiothérapie · Technique et qualité · ●●●",
+   "en": "Radiation therapy · Technique and quality · ●●●"
+  },
+  "Radioterapia · Seguridad": {
+   "fr": "Radiothérapie · Sécurité",
+   "en": "Radiation therapy · Safety"
+  },
+  "Radioterapia · Seguridad · ●○○": {
+   "fr": "Radiothérapie · Sécurité · ●○○",
+   "en": "Radiation therapy · Safety · ●○○"
+  },
+  "Radioterapia · Seguridad · ●●○": {
+   "fr": "Radiothérapie · Sécurité · ●●○",
+   "en": "Radiation therapy · Safety · ●●○"
+  },
+  "Radioterapia · Seguridad · ●●●": {
+   "fr": "Radiothérapie · Sécurité · ●●●",
+   "en": "Radiation therapy · Safety · ●●●"
+  },
+  "Radioterapia · Contraste": {
+   "fr": "Radiothérapie · Contraste",
+   "en": "Radiation therapy · Contrast"
+  },
+  "Radioterapia · Contraste · ●○○": {
+   "fr": "Radiothérapie · Contraste · ●○○",
+   "en": "Radiation therapy · Contrast · ●○○"
+  },
+  "Radioterapia · Contraste · ●●○": {
+   "fr": "Radiothérapie · Contraste · ●●○",
+   "en": "Radiation therapy · Contrast · ●●○"
+  },
+  "Radioterapia · Contraste · ●●●": {
+   "fr": "Radiothérapie · Contraste · ●●●",
+   "en": "Radiation therapy · Contrast · ●●●"
+  },
+  "Radioterapia · Paciente": {
+   "fr": "Radiothérapie · Patient",
+   "en": "Radiation therapy · Patient"
+  },
+  "Radioterapia · Paciente · ●○○": {
+   "fr": "Radiothérapie · Patient · ●○○",
+   "en": "Radiation therapy · Patient · ●○○"
+  },
+  "Radioterapia · Paciente · ●●○": {
+   "fr": "Radiothérapie · Patient · ●●○",
+   "en": "Radiation therapy · Patient · ●●○"
+  },
+  "Radioterapia · Paciente · ●●●": {
+   "fr": "Radiothérapie · Patient · ●●●",
+   "en": "Radiation therapy · Patient · ●●●"
+  },
+  "General · Lectura de imagen": {
+   "fr": "Général · Lecture d'image",
+   "en": "General · Image reading"
+  },
+  "General · Lectura de imagen · ●○○": {
+   "fr": "Général · Lecture d'image · ●○○",
+   "en": "General · Image reading · ●○○"
+  },
+  "General · Lectura de imagen · ●●○": {
+   "fr": "Général · Lecture d'image · ●●○",
+   "en": "General · Image reading · ●●○"
+  },
+  "General · Lectura de imagen · ●●●": {
+   "fr": "Général · Lecture d'image · ●●●",
+   "en": "General · Image reading · ●●●"
+  },
+  "General · Técnica y calidad": {
+   "fr": "Général · Technique et qualité",
+   "en": "General · Technique and quality"
+  },
+  "General · Técnica y calidad · ●○○": {
+   "fr": "Général · Technique et qualité · ●○○",
+   "en": "General · Technique and quality · ●○○"
+  },
+  "General · Técnica y calidad · ●●○": {
+   "fr": "Général · Technique et qualité · ●●○",
+   "en": "General · Technique and quality · ●●○"
+  },
+  "General · Técnica y calidad · ●●●": {
+   "fr": "Général · Technique et qualité · ●●●",
+   "en": "General · Technique and quality · ●●●"
+  },
+  "General · Seguridad": {
+   "fr": "Général · Sécurité",
+   "en": "General · Safety"
+  },
+  "General · Seguridad · ●○○": {
+   "fr": "Général · Sécurité · ●○○",
+   "en": "General · Safety · ●○○"
+  },
+  "General · Seguridad · ●●○": {
+   "fr": "Général · Sécurité · ●●○",
+   "en": "General · Safety · ●●○"
+  },
+  "General · Seguridad · ●●●": {
+   "fr": "Général · Sécurité · ●●●",
+   "en": "General · Safety · ●●●"
+  },
+  "General · Contraste": {
+   "fr": "Général · Contraste",
+   "en": "General · Contrast"
+  },
+  "General · Contraste · ●○○": {
+   "fr": "Général · Contraste · ●○○",
+   "en": "General · Contrast · ●○○"
+  },
+  "General · Contraste · ●●○": {
+   "fr": "Général · Contraste · ●●○",
+   "en": "General · Contrast · ●●○"
+  },
+  "General · Contraste · ●●●": {
+   "fr": "Général · Contraste · ●●●",
+   "en": "General · Contrast · ●●●"
+  },
+  "General · Paciente": {
+   "fr": "Général · Patient",
+   "en": "General · Patient"
+  },
+  "General · Paciente · ●○○": {
+   "fr": "Général · Patient · ●○○",
+   "en": "General · Patient · ●○○"
+  },
+  "General · Paciente · ●●○": {
+   "fr": "Général · Patient · ●●○",
+   "en": "General · Patient · ●●○"
+  },
+  "General · Paciente · ●●●": {
+   "fr": "Général · Patient · ●●●",
+   "en": "General · Patient · ●●●"
+  }
+ }
 }
