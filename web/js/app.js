@@ -27,7 +27,8 @@ document.addEventListener('click', e => {
   if (f) { e.preventDefault(); openViewer(f.dataset.view, { title: f.dataset.title || '', hideFinding: f.dataset.blind === '1' }); }
 });
 
-const page = html => { view.classList.remove('flush'); view.innerHTML = `<div class="page">${html}</div>`; };
+let entering = false;
+const page = html => { view.classList.remove('flush'); view.innerHTML = `<div class="page${entering ? ' enter' : ''}">${html}</div>`; entering = false; };
 const head = (eyebrow, title, lead) => `<p class="eyebrow">${esc(eyebrow)}</p><h2 class="h-xl" style="margin:4px 0 6px">${esc(title)}</h2>${lead ? `<p class="lead">${esc(lead)}</p>` : ''}`;
 const chips = (items, on) => `<div class="chips">${items.map(([k, l]) => `<button class="chip ${k === on ? 'on' : ''}" data-chip="${esc(k)}">${esc(l)}</button>`).join('')}</div>`;
 const thumb = id => { const i = imgSync(id); return i ? `<img class="thumb" src="${esc(i.file)}" alt="" loading="lazy">` : ''; };
@@ -419,6 +420,8 @@ async function route() {
   scrolls[cur] = view.scrollTop; const key = location.hash; const back = scrolls[key]; cur = key;
   view.onclick = null;
   $$('a', nav).forEach(a => a.classList.toggle('on', a.dataset.k === (seg[0] || '')));
+  const ni = NAV.findIndex(n => n[0] === (seg[0] || '')); nav.classList.toggle('none', ni < 0); if (ni >= 0) nav.style.setProperty('--i', ni);
+  entering = true;
   await images();
   const [a, b, c, d] = seg;
   if (!a) await home();
