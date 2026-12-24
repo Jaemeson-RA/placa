@@ -52,6 +52,9 @@ const TINT = [
   [/thalamus|caudate|putamen|pallidus|amygdala|hippocampus/, 0xb98f8a], [/diaphragm/, 0xb9655a],
 ];
 
+// rugosidad por capa: hueso mate, órganos y vasos con brillo húmedo
+const ROUGH = { piel: 0.7, musculos: 0.52, esqueleto: 0.62, ligamentos: 0.5, organos: 0.36, mujer: 0.36, vasos: 0.3, nervioso: 0.46 };
+
 const XRAY_GAIN = { piel: 0.16, musculos: 0.05, esqueleto: 1.0, ligamentos: 0.1, organos: 0.3, mujer: 0.3, vasos: 0.5, nervioso: 0.32 };
 
 const XRAY_VS = `
@@ -128,14 +131,22 @@ export class Atlas {
     const r = this.renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance' });
     r.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
     r.localClippingEnabled = true;
+    r.toneMapping = THREE.NeutralToneMapping; r.toneMappingExposure = 1.05;
     el.appendChild(r.domElement);
     r.domElement.style.touchAction = 'none';
 
     this.scene = new THREE.Scene();
     this.camera = new THREE.PerspectiveCamera(32, 1, 0.02, 30);
     this.camera.position.set(0, 0.95, 4.6);
-    this.scene.add(new THREE.HemisphereLight(0xffffff, 0x38424f, 1.15));
-    this.key = new THREE.DirectionalLight(0xffffff, 1.9);
+    this.scene.add(new THREE.HemisphereLight(0xffffff, 0x38424f, 0.5));
+    // entorno de estudio (cúpula clara arriba, oscura abajo) para los reflejos de los materiales
+    const pm = new THREE.PMREMGenerator(r), es = new THREE.Scene();
+    es.add(new THREE.Mesh(new THREE.SphereGeometry(5, 24, 16), new THREE.ShaderMaterial({ side: THREE.BackSide,
+      vertexShader: 'varying vec3 p; void main(){ p = position; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
+      fragmentShader: 'varying vec3 p; void main(){ vec3 n = normalize(p); float t = n.y * .5 + .5; vec3 c = mix(vec3(.07,.09,.12), vec3(1.0,1.0,1.06), smoothstep(.2,.95,t)); c += vec3(1.6) * smoothstep(.86,.97, dot(n, normalize(vec3(.5,.6,.6)))); gl_FragColor = vec4(c, 1.0); }' })));
+    this.scene.environment = pm.fromScene(es, 0.05).texture; pm.dispose();
+    this.onMove = () => {}; this.onSettle = () => {}; this._dirtyAt = 0; this._hid = false;
+    this.key = new THREE.DirectionalLight(0xffffff, 2.1);
     this.camera.add(this.key); this.key.position.set(0.6, 0.9, 1.2);
     this.rim = new THREE.DirectionalLight(0xbcd6ff, 0.75);
     this.camera.add(this.rim); this.rim.position.set(-0.9, 0.5, -1.2);
@@ -157,7 +168,7 @@ export class Atlas {
     const c = this.controls = new OrbitControls(this.camera, r.domElement);
     c.target.set(0, 0.85, 0); c.enableDamping = true; c.dampingFactor = 0.085; c.zoomToCursor = true;
     c.minDistance = 0.12; c.maxDistance = 9; c.zoomSpeed = 0.95; c.rotateSpeed = 0.8; c.panSpeed = 0.9;
-    c.addEventListener('change', () => this.render());
+    c.addEventListener('change', () => { this._motion(); this.render(); });
 
     this._needs = true; this._raf = 0; this._alive = true;
     this._ro = new ResizeObserver(() => this.resize()); this._ro.observe(el);
@@ -167,7 +178,8 @@ export class Atlas {
       if (!this._alive) return;
       this._raf = requestAnimationFrame(loop);
       if (!this.el.isConnected) return;
-      if (this._tween) this._stepTween();
+      if (this._tween) { this._motion(); this._stepTween(); }
+      if (this._dirtyAt && performance.now() - this._dirtyAt > 230 && !this._tween) { this._dirtyAt = 0; this._hid = false; this.onSettle(); }
       this.controls.update();
       this._clampTarget();
       if (Math.abs(this._inset - this._insetTo) > 0.5) { this._inset += (this._insetTo - this._inset) * 0.2; this._applyInset(); }
@@ -190,7 +202,8 @@ export class Atlas {
     this.renderer.dispose(); this.renderer.domElement.remove();
   }
 
-  render() { this._needs = true; }
+  render() { this._needs = true; this._dirtyAt = performance.now(); }
+  _motion() { if (!this._hid) { this._hid = true; this.onMove(); } }
 
   resize() {
     const w = this.el.clientWidth || 1, h = this.el.clientHeight || 1;
@@ -311,7 +324,7 @@ export class Atlas {
           transparent: true, depthWrite: false, depthTest: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide,
         });
       } else {
-        m = new THREE.MeshPhongMaterial({ color: this._color(part), shininess: part.layer === 'esqueleto' ? 22 : 12, specular: 0x222222, side: THREE.DoubleSide });
+        m = new THREE.MeshStandardMaterial({ color: this._color(part), roughness: ROUGH[part.layer] ?? 0.5, metalness: 0, envMapIntensity: 0.85, side: THREE.DoubleSide });
       }
       m.userData.layer = part.layer;
       this.mats.set(key, m);
@@ -342,7 +355,7 @@ export class Atlas {
       });
     }
     const c = new THREE.Color(this._color(part)).lerp(new THREE.Color(0x35d0e6), 0.45);
-    return new THREE.MeshPhongMaterial({ color: c, emissive: 0x0e6f80, emissiveIntensity: 0.55, shininess: 30, side: THREE.DoubleSide, clippingPlanes: this.clipOn ? [this.clip] : [] });
+    return new THREE.MeshStandardMaterial({ color: c, emissive: 0x0e6f80, emissiveIntensity: 0.6, roughness: 0.35, metalness: 0, envMapIntensity: 0.9, side: THREE.DoubleSide, clippingPlanes: this.clipOn ? [this.clip] : [] });
   }
 
   // ---------- capas
@@ -489,6 +502,31 @@ let last = null;
   clearHistory() { this.hist.length = 0; this.onHistory(0); }
   showAll() { if (this.spot) this._setSpot(null); for (const p of this.parts.values()) { p.hidden = false; if (p.mesh) p.mesh.visible = !p.off; } this.render(); }
   hiddenCount() { let n = 0; for (const p of this.parts.values()) if (p.hidden && !p.off) n++; return n; }
+
+  // ---------- etiquetas: estructuras visibles, de mayor a menor tamaño en pantalla
+  labels(max = 24) {
+    if (this.xray || this.spot) return [];
+    const w = this.el.clientWidth || 1, h = this.el.clientHeight || 1, cam = this.camera, v = new THREE.Vector3();
+    const f = h / (2 * Math.tan(THREE.MathUtils.degToRad(cam.fov) / 2)), out = [];
+    for (const L of Object.values(this.layers)) {
+      if (!L.visible || !L.loaded || L.opacity < 0.4 || L.id === 'piel') continue;
+      for (const m of L.meshes) {
+        if (!m.visible) continue;
+        const bs = m.geometry.boundingSphere; v.copy(bs.center);
+        if (this.clipOn && this.clip.distanceToPoint(v) < 0) continue;
+        const r = bs.radius / v.distanceTo(cam.position) * f;
+        if (r < 15 || r > w * 0.6) continue;
+        v.project(cam); if (v.z > 1) continue;
+        const x = (v.x * 0.5 + 0.5) * w, y = (-v.y * 0.5 + 0.5) * h;
+        if (x < 20 || x > w - 20 || y < 66 || y > h - this._insetTo - 34) continue;
+        out.push({ part: m.userData.part, x, y, r });
+      }
+    }
+    out.sort((a, b) => b.r - a.r);
+    const res = [];
+    for (const o of out.slice(0, max * 2)) { if (this.pick(o.x / w, o.y / h) === o.part) res.push(o); if (res.length >= max) break; }
+    return res;
+  }
 
   // ---------- cámara
   _box(part) { return new THREE.Box3(new THREE.Vector3(...part.mn), new THREE.Vector3(part.mn[0] + part.sz[0], part.mn[1] + part.sz[1], part.mn[2] + part.sz[2])); }

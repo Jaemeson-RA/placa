@@ -36,10 +36,11 @@ export async function mountAtlas(view, params = {}) {
       <button class="fab" data-a="xray" aria-label="Modo rayos X">${ic('radiation')}</button>
       <button class="fab" data-a="clip" aria-label="Plano de corte">${ic('slice')}</button>
       <button class="fab" data-a="marks" aria-label="Reparos óseos">${ic('target')}</button>
+      <button class="fab" data-a="tags" aria-label="Etiquetas">${ic('tag')}</button>
       <button class="fab" data-a="reset" aria-label="Restablecer">${ic('rotate-ccw')}</button>
     </div>
     <div id="a-ui"></div>
-    <span class="a-or l" id="a-ol"></span><span class="a-or r" id="a-or"></span>
+    <div class="a-lab mv" id="a-lab"></div><span class="a-or l" id="a-ol"></span><span class="a-or r" id="a-or"></span>
     <p class="a-hint" id="a-hint">Girá con un dedo · zoom y desplazamiento con dos · doble toque para enfocar</p>
   </div>`;
   const root = $('#atlas', view), ui = $('#a-ui', root);
@@ -63,6 +64,29 @@ export async function mountAtlas(view, params = {}) {
   const OR = { I: ['I', 'D', 'izquierda', 'derecha'], D: ['D', 'I', 'derecha', 'izquierda'], A: ['A', 'P', 'anterior', 'posterior'], P: ['P', 'A', 'posterior', 'anterior'] };
   a.onView = o => { const x = OR[o], r = $('#a-or', root), l = $('#a-ol', root); if (!r) return; r.textContent = x[0]; l.textContent = x[1]; r.title = 'Lado ' + (o === 'I' || o === 'D' ? x[2] + ' del paciente' : x[2]); l.title = 'Lado ' + (o === 'I' || o === 'D' ? x[3] + ' del paciente' : x[3]); };
   a.onView(a._o || 'I'); a.gestures = mode === 'free'; a.setInset(0);
+  // ---- etiquetas sobre las estructuras: se recalculan cuando la cámara se detiene
+  const lab = $('#a-lab', root); let etq = true;
+  try { etq = localStorage.getItem('placa.etiquetas') !== '0'; } catch (e) {}
+  const drawLabels = () => {
+    if (!lab.isConnected) return;
+    lab.innerHTML = '';
+    if (!etq || mode !== 'free') return;
+    const W = root.clientWidth, placed = [];
+    for (const k of a.labels(24)) {
+      if (placed.length >= 8) break;
+      if (k.part === a.selected) continue;
+      const el = document.createElement('button'); el.className = 'a-tag'; el.dataset.pid = k.part.id;
+      const left = k.x < W / 2; if (left) el.classList.add('l');
+      el.innerHTML = `<i></i><span>${esc(k.part.name)}</span>`; lab.appendChild(el);
+      const tw = el.offsetWidth, th = el.offsetHeight, x = left ? k.x - tw + 8 : k.x - 8, y = k.y - th / 2;
+      if (x < 58 || x + tw > W - 60 || placed.some(q => x < q.x + q.w + 5 && x + tw + 5 > q.x && y < q.y + q.h + 4 && y + th + 4 > q.y)) { el.remove(); continue; }
+      el.style.transform = `translate(${Math.round(x)}px,${Math.round(y)}px)`; placed.push({ x, y, w: tw, h: th });
+    }
+    lab.classList.remove('mv');
+  };
+  a.onMove = () => lab.classList.add('mv');
+  a.onSettle = drawLabels;
+  $('[data-a=tags]', root).classList.toggle('on', etq);
   const close = () => { panel = null; ui.innerHTML = ''; inset(); };
   const sheet = (title, body) => { ui.innerHTML = `<div class="sheet"><div class="sheet-h"><h2>${title}</h2><button class="iconbtn" data-a="close" aria-label="Cerrar">${ic('x')}</button></div><div class="sheet-b">${body}</div></div>`; hint.textContent = ''; inset(); };
 
@@ -142,6 +166,7 @@ export async function mountAtlas(view, params = {}) {
       return;
     }
     if (!e.target.closest('.a-top')) root.querySelector('.a-results')?.remove();
+    const tg = e.target.closest('.a-tag'); if (tg) { const pt = a.parts.get(tg.dataset.pid); if (pt) a.select(pt); return; }
     const v = e.target.closest('[data-v]'); if (v) { a.view(v.dataset.v); return; }
     const sx = e.target.closest('[data-sex]');
     if (sx) {
@@ -165,6 +190,7 @@ export async function mountAtlas(view, params = {}) {
     else if (act === 'layers') panel === 'layers' ? close() : layersPanel();
     else if (act === 'clip') panel === 'clip' ? close() : clipPanel();
     else if (act === 'xray') setX(!a.xray);
+    else if (act === 'tags') { etq = !etq; b.classList.toggle('on', etq); try { localStorage.setItem('placa.etiquetas', etq ? '1' : '0'); } catch (err) {} drawLabels(); }
     else if (act === 'reset') { a.showAll(); clipAxis = null; a.setClip(null); $('[data-a=clip]', root).classList.remove('on'); a.select(null, true); close(); a.view('anterior'); a.clearHistory(); }
     else if (act === 'showall') { a.showAll(); layersPanel(); }
     else if (act === 'tog') { const id = b.closest('.layer').dataset.l; b.innerHTML = '<i class="spin"></i>'; await a.setLayer(id, !a.layers[id].visible); if (panel === 'layers') layersPanel(); }
