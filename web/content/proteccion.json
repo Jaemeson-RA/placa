@@ -151,7 +151,7 @@
         "El embarazo no obliga a dejar de trabajar con radiaciones, pero sí a garantizar que el embrión o feto reciba una protección comparable a la de un miembro del público. La protección adicional comienza cuando la trabajadora declara el embarazo, por eso conviene informarlo cuanto antes al empleador y al responsable de protección radiológica."
       ],
       "bullets": [
-        "Criterio ICRP 103: a partir de la declaración, las condiciones de trabajo deben asegurar que la dosis adicional al embrión o feto no supere aproximadamente 1 mSv en lo que resta del embarazo. Normas anteriores lo expresaban como 2 mSv en la superficie del abdomen; verificar con el responsable de protección radiológica cuál es el texto vigente aplicable a la instalación.",
+        "Criterio ICRP 103: a partir de la declaración, las condiciones de trabajo deben asegurar que la dosis adicional al embrión o feto no supere aproximadamente 1 mSv en lo que resta del embarazo. En los servicios de rayos X de la Argentina (Ley 17.557) el criterio que sigue publicado como vigente es de 2 mSv en la superficie del abdomen durante el resto del embarazo, con 0,5 mSv por mes (la Resolución 273/86 lo expresa como 2 mSv de dosis total en el feto hasta el parto); verificar con el responsable de protección radiológica cuál es el texto aplicable a la instalación.",
         "Se revisa el puesto de trabajo: en radiología general, mamografía, densitometría y TC, trabajando detrás de las barreras, la dosis habitual es compatible con ese criterio.",
         "Es habitual, y razonable, reasignar a la trabajadora fuera de las tareas con mayor exposición potencial: fluoroscopía, quirófano con arco en C, hemodinamia, portátiles y manipulación de radiofármacos. La normativa laboral y los convenios pueden establecer condiciones adicionales.",
         "Suele indicarse un dosímetro adicional a la altura del abdomen, debajo del delantal, con lectura mensual.",
@@ -200,7 +200,7 @@
     {"who": "Trabajador ocupacionalmente expuesto", "quantity": "Dosis equivalente en cristalino", "limit": "20 mSv/año promediados en 5 años, sin superar 50 mSv en un solo año (valor recomendado por la ICRP desde 2011; antes era 150 mSv/año)"},
     {"who": "Trabajador ocupacionalmente expuesto", "quantity": "Dosis equivalente en piel", "limit": "500 mSv/año (promediada sobre 1 cm² de la zona más expuesta)"},
     {"who": "Trabajador ocupacionalmente expuesto", "quantity": "Dosis equivalente en extremidades (manos y pies)", "limit": "500 mSv/año"},
-    {"who": "Trabajadora embarazada (embrión o feto)", "quantity": "Dosis equivalente adicional al embrión o feto", "limit": "≈ 1 mSv en lo que resta del embarazo, desde la declaración (criterio ICRP 103; normas anteriores: 2 mSv en la superficie del abdomen)"},
+    {"who": "Trabajadora embarazada (embrión o feto)", "quantity": "Dosis equivalente adicional al embrión o feto", "limit": "≈ 1 mSv en lo que resta del embarazo, desde la declaración (criterio ICRP 103; en servicios de rayos X de la Argentina: 2 mSv en la superficie del abdomen durante el resto del embarazo)"},
     {"who": "Aprendices y estudiantes de 16 a 18 años", "quantity": "Dosis efectiva", "limit": "6 mSv/año"},
     {"who": "Aprendices y estudiantes de 16 a 18 años", "quantity": "Dosis equivalente en cristalino / piel y extremidades", "limit": "Cristalino: 20 mSv/año en las normas internacionales actuales (50 mSv/año en ICRP 103 original); piel y extremidades: 150 mSv/año"},
     {"who": "Público", "quantity": "Dosis efectiva", "limit": "1 mSv/año"},

@@ -450,7 +450,7 @@
      "steps": [
       "Inyección endovenosa.",
       "Imagen temprana a los 10 a 15 minutos: cuello y tórax superior, porque puede haber glándulas ectópicas en el mediastino.",
-      "Imagen tardía a las 2 a 3 horas, en la misma posición.",
+      "Imagen tardía entre 1,5 y 2,5 horas después de la inyección, en la misma posición.",
       "El MIBI se lava más rápido de la tiroides que del adenoma: lo que persiste en la tardía es sospechoso.",
       "SPECT-TC para ubicar el foco en profundidad.",
       "Alternativa: técnica de sustracción con un segundo trazador tiroideo."
@@ -982,7 +982,7 @@
     ["Ventriculograma", "Sin preparación", "Tras marcar los glóbulos rojos"],
     ["Tiroides con Tc-99m", "Sin yodo ni contraste previos; medicación según médico", "15 a 20 minutos"],
     ["Captación de yodo", "Igual; ayuno de unas horas", "2 a 6 h y 24 h"],
-    ["Paratiroides", "Sin preparación", "10 a 15 min y 2 a 3 h"],
+    ["Paratiroides", "Sin preparación", "10 a 15 min y 1,5 a 2,5 h"],
     ["Radiorrenograma", "Hidratación; orinar antes", "Inmediata, dinámica 20 a 30 min"],
     ["DMSA", "Hidratación", "2 a 4 horas"],
     ["V/Q pulmonar", "Sin ayuno; Rx de tórax reciente", "Inmediata"],

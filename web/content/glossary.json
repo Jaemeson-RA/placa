@@ -99,7 +99,7 @@
     {"term": "Kerma", "def": "Energía cinética transferida por los fotones a las partículas cargadas por unidad de masa. Se mide en Gy; en aire es la magnitud que informan los equipos.", "cat": "proteccion"},
     {"term": "Kilovoltaje (kV)", "def": "Diferencia de potencial entre cátodo y ánodo. Determina la energía máxima y la penetración del haz, e influye en el contraste.", "cat": "fisica"},
     {"term": "Lesión renal aguda poscontraste", "def": "Deterioro de la función renal en las 48–72 horas posteriores a la administración de contraste yodado. El riesgo se evalúa con la TFGe.", "cat": "contraste"},
-    {"term": "Línea de los 5 gauss", "def": "Límite (0,5 mT) alrededor del resonador a partir del cual el campo puede afectar a marcapasos y otros dispositivos; define la zona de acceso controlado.", "cat": "rm"},
+    {"term": "Línea de los 5 gauss", "def": "Límite clásico (0,5 mT) alrededor del resonador a partir del cual el campo puede afectar a marcapasos y otros dispositivos; define la zona de acceso controlado. La norma IEC actual y el manual ACR 2024 usan la línea de 9 gauss (0,9 mT).", "cat": "rm"},
     {"term": "Línea infraorbitomeatal (LIOM)", "def": "Línea que une el borde inferior de la órbita con el conducto auditivo externo. Forma un ángulo de ≈ 7° con la línea orbitomeatal.", "cat": "anatomia"},
     {"term": "Línea interpupilar", "def": "Línea que une ambas pupilas. Debe quedar perpendicular al receptor en el perfil de cráneo y paralela en las proyecciones frontales.", "cat": "anatomia"},
     {"term": "Línea orbitomeatal (LOM)", "def": "Línea que une el ángulo externo del ojo con el conducto auditivo externo. Es la referencia clásica para las proyecciones de cráneo.", "cat": "anatomia"},

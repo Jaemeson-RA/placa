@@ -1168,7 +1168,7 @@
     "No ingresarlo hasta verificar que el sistema es RM condicional y que se cumplen sus condiciones"
    ],
    "answer": 3,
-   "explain": "Un marcapasos es una contraindicación salvo que el generador y los cables sean RM condicionales, verificados con documentación. Aun así requiere el circuito institucional: programación previa por cardiología y monitoreo."
+   "explain": "Sin verificar no entra: hay que confirmar con documentación que el generador y los cables son RM condicionales y cumplir sus condiciones, con programación previa por cardiología y monitoreo. Un sistema no condicional ya no es una contraindicación absoluta, pero solo se estudia si el médico lo indica y la institución tiene un protocolo específico con cardiología."
   },
   {
    "id": "pro-001",
@@ -2274,7 +2274,7 @@
     "Un kV demasiado bajo, que reduce la atenuación del yodo dentro de los vasos"
    ],
    "answer": 1,
-   "explain": "Una inspiración profunda con Valsalva aumenta el retorno de sangre no opacificada desde la cava inferior e interrumpe la columna de contraste. Se indica una inspiración suave, sin pujar."
+   "explain": "Una inspiración profunda justo antes de adquirir, sobre todo si el paciente puja (Valsalva), hace entrar sangre no opacificada de la cava inferior al corazón derecho e interrumpe la columna de contraste. Se indica una inspiración suave, sin pujar."
   },
   {
    "id": "pac-001",

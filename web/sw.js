@@ -1,5 +1,5 @@
 // Caché sin conexión. Subir VERSION en cada publicación.
-const VERSION = 'placa-18';
+const VERSION = 'placa-19';
 const SHELL = ['./', 'index.html', 'css/app.css', 'manifest.webmanifest',
   'js/app.js', 'js/core.js', 'js/icons.js', 'js/viewer.js', 'js/atlas.js', 'js/atlasview.js', 'js/practice.js', 'js/tools.js', 'js/slices.js', 'js/extras.js', 'js/i18n.js',
   'vendor/three.module.min.js', 'vendor/OrbitControls.js', 'icons/icon.svg', 'icons/icon-180.png'];

@@ -941,7 +941,7 @@
       ],
       "coil": "Bobina de cuerpo (torso) multicanal combinada con la bobina de columna",
       "position": "Decúbito supino, pies primero o cabeza primero según el equipo, brazos elevados por encima de la cabeza (o a los costados, separados del cuerpo con almohadillas). Sensor o faja respiratoria colocados. Acceso venoso conectado a la bomba inyectora antes de empezar.",
-      "center": "Centrado en el apéndice xifoides (borde costal inferior)",
+      "center": "Centrado en el apéndice xifoides (extremo inferior del esternón)",
       "sequences": [
         {"name": "Localizador en tres planos en apnea", "purpose": "Programación"},
         {"name": "Coronal y axial T2 single-shot (HASTE / SSFSE)", "purpose": "Visión general rápida; quistes, vía biliar, líquido libre"},
@@ -985,7 +985,7 @@
       ],
       "coil": "Bobina de cuerpo (torso) multicanal combinada con la bobina de columna",
       "position": "Decúbito supino, brazos elevados o a los costados separados del cuerpo. Sensor o faja respiratoria colocados.",
-      "center": "Centrado en el apéndice xifoides (borde costal inferior)",
+      "center": "Centrado en el apéndice xifoides (extremo inferior del esternón)",
       "sequences": [
         {"name": "Localizador en tres planos en apnea", "purpose": "Programación"},
         {"name": "Coronal y axial T2 single-shot (HASTE / SSFSE)", "purpose": "Anatomía; ubicación de la vía biliar y del páncreas para programar la colangio"},

@@ -772,7 +772,7 @@
       "Porque es rápida y muestra la isquemia desde los primeros minutos"
      ],
      "answer": 3,
-     "explain": "Dura menos de un minuto y es la secuencia más sensible para el infarto agudo. Si el paciente se agita y hay que cortar el estudio, lo más importante ya está adquirido."
+     "explain": "Dura alrededor de un minuto y es la secuencia más sensible para el infarto agudo. Si el paciente se agita y hay que cortar el estudio, lo más importante ya está adquirido."
     }
    ],
    "takeaway": "Protocolo de ACV: difusión primero, y siempre con su mapa ADC. Brillante en DWI y oscuro en ADC es isquemia aguda.",
@@ -3624,7 +3624,7 @@
       "Un efecto normal de la anestesia local en la ingle"
      ],
      "answer": 2,
-     "explain": "Bradicardia, sudor e hipotensión pueden ser vagales o por sangrado. En los dos casos se avisa urgente y se controlan los signos vitales."
+     "explain": "Palidez, sudor y pulso lento orientan a una reacción vagal. En un sangrado importante lo habitual es el pulso rápido, aunque a veces también se enlentece. No te toca distinguirlos: se avisa urgente y se controlan los signos vitales."
     },
     {
      "q": "Controlado el sangrado, ¿qué indicación le reforzás?",
@@ -3693,7 +3693,7 @@
   },
   {
    "id": "nuclear-oseo-mancha",
-   "title": "La mancha en la pelvis",
+   "title": "La mancha en el muslo",
    "cat": "tecnica",
    "level": 1,
    "modality": "mn",

@@ -1147,7 +1147,7 @@
    "test": "Análisis de repeticiones y rechazos",
    "freq": "Trimestral",
    "who": "Técnica/o",
-   "detail": "Se cuentan las imágenes repetidas o rechazadas, clasificadas por causa, sobre el total de exposiciones. Sirve para detectar necesidades de capacitación o fallas del equipo. Hay que investigar si la tasa cambia de forma marcada respecto del período anterior."
+   "detail": "Se cuentan las imágenes repetidas o rechazadas, clasificadas por causa, sobre el total de exposiciones. Sirve para detectar necesidades de capacitación o fallas del equipo. La frecuencia trimestral es la de la MQSA y del manual analógico del ACR (1999); en el manual de mamografía digital del ACR (2018) este análisis es opcional y se hace según necesidad. Hay que investigar si la tasa cambia de forma marcada respecto del período anterior."
   },
   {
    "test": "Impresora y negatoscopio, si se imprime en película",
