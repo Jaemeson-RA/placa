@@ -4,6 +4,7 @@ import { mountAtlas } from './atlasview.js';
 import { slicesList, slicesView } from './slices.js';
 import { practiceHub, caseView, quizView, examView, qualityHub, qualityQuiz } from './practice.js';
 import { toolsHub, toolView } from './tools.js';
+import { cardsHub, cardsSession, cardsDue, noteBlock, bindNote, cuaderno, backup, simulador, buscar } from './extras.js';
 
 const view = $('#view'), top = $('#top'), nav = $('#nav');
 const NAV = [['', 'Inicio', 'house'], ['atlas', 'Atlas 3D', 'bone'], ['estudio', 'Estudio', 'book-open'], ['practica', 'Práctica', 'clipboard-check'], ['mas', 'Más', 'ellipsis']];
@@ -37,10 +38,12 @@ async function home() {
   const qd = Object.keys(S.q).length, qok = Object.values(S.q).filter(x => x.ok).length;
   const cd = Object.keys(S.cases).length, ct = cases?.cases.length || 0;
   const todo = cases?.cases.find(c => !S.cases[c.id]);
+  const fcd = await cardsDue();
   const pr = rx?.projections; const day = pr ? pr[Math.floor(Date.now() / 864e5) % pr.length] : null;
   page(`<section class="hero"><p class="eyebrow">Radiología · estudio y práctica</p>
       <h2 class="h-xl" style="margin-top:6px">Hola, Alejandra. ¿Qué repasamos hoy?</h2>
       <div class="stats"><div class="stat"><b>${streak()}</b><span>días seguidos</span></div><div class="stat"><b>${qd}</b><span>preguntas${qd ? ` · ${Math.round(qok / qd * 100)}%` : ''}</span></div><div class="stat"><b>${cd}/${ct}</b><span>casos resueltos</span></div></div></section>
+    <a class="search go" href="#/buscar">${ic('search')}<span>Buscar en toda la app…</span></a>
     <section class="sec"><div class="grid c2">
       <a class="tile" href="#/atlas"><span class="tic">${ic('bone')}</span><b>Atlas 3D</b><span>Cuerpo por capas, rayos X y cortes</span></a>
       <a class="tile amber" href="#/estudio/rx"><span class="tic">${ic('scan')}</span><b>Posiciones Rx</b><span>${pr ? pr.length : ''} incidencias con criterios</span></a>
@@ -52,6 +55,7 @@ async function home() {
     ${day || todo ? `<section class="sec"><div class="sec-h"><h3 class="h-md">Para hoy</h3></div><div class="rows">
       ${day ? row(`#/estudio/rx/${day.id}`, `Incidencia del día: ${day.name}`, day.centralRay, thumb(day.image) || `<span class="tic" style="width:44px;height:44px;border-radius:8px;display:grid;place-items:center;background:var(--amber-soft);color:var(--amber)">${ic('scan')}</span>`) : ''}
       ${todo ? row(`#/practica/caso/${todo.id}`, `Caso pendiente: ${todo.title}`, todo.context, thumb(todo.image) || '') : ''}
+      ${row('#/practica/tarjetas', fcd ? `Tarjetas para hoy: ${fcd}` : 'Tarjetas de repaso', 'Rayo central, técnica y criterios, un poco cada día', `<span class="tic" style="width:44px;height:44px;border-radius:8px;display:grid;place-items:center;background:var(--violet-soft);color:var(--violet)">${ic('layers')}</span>`)}
       ${row('#/practica/3d', 'Identificá estructuras en 3D', `${S.atlas3d.ok}/${S.atlas3d.n} aciertos hasta ahora`, `<span class="tic" style="width:44px;height:44px;border-radius:8px;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent)">${ic('target')}</span>`)}
     </div></section>` : ''}
     <section class="sec"><div class="grid c2">
@@ -140,7 +144,9 @@ async function rxDetail(id) {
     ${block('Errores frecuentes', (p.errors || []).map(e => `<div class="fix"><b>${esc(e.issue)}</b><span>${esc(e.fix)}</span></div>`).join(''), 'triangle-alert', 'amber')}
     ${block('En la práctica', bul(p.tips), 'zap')}
     ${block('Indicaciones', bul(p.indications), 'list')}
+    ${noteBlock(p.id)}
     <div class="grid" style="grid-template-columns:1fr 1fr;margin-top:18px">${pv ? `<a class="btn ghost sm" href="#/estudio/rx/${pv.id}">${ic('chevron-left')}<span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(pv.name)}</span></a>` : '<span></span>'}${nx ? `<a class="btn ghost sm" href="#/estudio/rx/${nx.id}"><span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(nx.name)}</span>${ic('chevron-right')}</a>` : ''}</div>`);
+  bindNote(p.id);
 }
 
 const artifacts = list => `<div class="rows">${(list || []).map(a => acc(a.name, `${a.look ? `<p class="small"><b>Cómo se ve: </b>${esc(a.look)}</p>` : ''}<p class="small" style="margin-top:6px"><b>Causa: </b>${esc(a.cause)}</p><p class="small" style="margin-top:6px"><b>Cómo corregirlo: </b>${esc(a.fix)}</p>`)).join('')}</div>`;
@@ -356,8 +362,14 @@ async function galeria(mod = 'todas') {
 function mas() {
   setTop('Más');
   page(`${head('Herramientas y ajustes', 'Más')}
-    <section class="sec">${toolsHub()}</section>
+    <section class="sec"><div class="grid c2">
+      <a class="tile amber" href="#/mas/simulador"><span class="tic">${ic('sliders-horizontal')}</span><b>Simulador de exposición</b><span>kV, mAs, distancia y parrilla sobre una placa</span></a>
+      <a class="tile violet" href="#/mas/cuaderno"><span class="tic">${ic('star')}</span><b>Mi cuaderno</b><span>Mis incidencias, técnicas y notas</span></a>
+    </div></section>
+    <section class="sec"><div class="sec-h"><h3 class="h-md">Calculadoras</h3></div>${toolsHub()}</section>
     <section class="sec"><div class="rows">
+      ${row('#/buscar', 'Buscar en toda la app', 'Incidencias, protocolos, términos y estructuras')}
+      ${row('#/mas/copia', 'Copia de seguridad', 'Guardar o recuperar tu avance')}
       ${row('#/mas/imagenes', 'Banco de imágenes', 'Todas las placas, cortes y secuencias de la app')}
       ${row('#/estudio/glosario', 'Glosario', 'Términos y abreviaturas')}
       ${row('#/mas/creditos', 'Créditos y licencias', 'Modelo 3D, imágenes y estudios')}
@@ -401,13 +413,18 @@ async function route() {
     else if (b === 'examen') { await examView({ setTop, page, head }); }
     else if (b === 'caso') { await caseView(c, { setTop, page }); }
     else if (b === 'quiz') { await quizView(c, { setTop, page }); }
+    else if (b === 'tarjetas') { c ? await cardsSession(c, { setTop, page }) : await cardsHub({ setTop, page, head }); }
     else if (b === 'calidad') { c === 'quiz' ? await qualityQuiz({ setTop, page }) : await qualityHub({ setTop, page, head }); }
     else if (b === '3d') { setTop('Quiz 3D', true); await mountAtlas(view, { mode: 'quiz' }); }
   }
+  else if (a === 'buscar') await buscar({ setTop, page, head });
   else if (a === 'mas') {
     if (!b) mas();
     else if (b === 'tool') toolView(c, { setTop, page, head });
     else if (b === 'creditos') await creditos();
+    else if (b === 'simulador') await simulador({ setTop, page, head });
+    else if (b === 'cuaderno') await cuaderno({ setTop, page, head });
+    else if (b === 'copia') backup({ setTop, page, head });
     else if (b === 'imagenes') await galeria();
   }
   else missing();

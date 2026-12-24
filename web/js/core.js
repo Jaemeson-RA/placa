@@ -10,7 +10,7 @@ export const today = () => new Date().toISOString().slice(0, 10);
 
 // ---------- progreso (nunca cambiar la clave: guarda el avance de Alejandra)
 const KEY = 'placa.v1';
-const base = () => ({ v: 1, theme: 'dark', q: {}, cases: {}, seen: {}, fav: {}, days: {}, atlas3d: { ok: 0, n: 0 }, cal: {} });
+const base = () => ({ v: 1, theme: 'dark', q: {}, cases: {}, seen: {}, fav: {}, days: {}, atlas3d: { ok: 0, n: 0 }, cal: {}, fc: {}, notes: {} });
 export const S = (() => { try { return Object.assign(base(), JSON.parse(localStorage.getItem(KEY) || '{}')); } catch { return base(); } })();
 export const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch { /* sin espacio */ } };
 export const touchDay = () => { S.days[today()] = (S.days[today()] || 0) + 1; save(); };

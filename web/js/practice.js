@@ -16,6 +16,8 @@ export async function practiceHub(view, page, head, cat = 'todos') {
       <a class="tile amber" href="#/practica/examen"><span class="tic">${ic('timer')}</span><b>Simulacro de examen</b><span>Con tiempo, nota final y repaso</span></a>
       <a class="tile ok" href="#/practica/calidad"><span class="tic">${ic('circle-check')}</span><b>Control de calidad</b><span>¿La aceptás o la repetís?</span></a>
       <a class="tile violet" href="#/practica/3d"><span class="tic">${ic('target')}</span><b>Quiz 3D</b><span>Reconocé estructuras en el modelo</span></a>
+      <a class="tile" href="#/practica/tarjetas"><span class="tic">${ic('layers')}</span><b>Tarjetas</b><span>Repaso espaciado, cinco minutos por día</span></a>
+      <a class="tile bad" href="#/practica/quiz/errores"><span class="tic">${ic('rotate-ccw')}</span><b>Mis errores</b><span>${qs.filter(q => S.q[q.id] && !S.q[q.id].ok).length} preguntas para volver a intentar</span></a>
     </div></section>
     <section class="sec"><div class="sec-h"><h3 class="h-md">Casos prácticos</h3><span class="tiny muted">${done}/${cases.length} resueltos</span></div>
       <div class="chips">${[['todos', 'Todos'], ...Object.entries(CATS)].map(([k, l]) => `<button class="chip ${k === cat ? 'on' : ''}" data-chip="${k}">${l}</button>`).join('')}</div>
@@ -72,9 +74,10 @@ export async function caseView(id, { setTop, page }) {
 
 export async function quizView(topic, { setTop, page }) {
   const qz = await data('quiz'); const t = qz?.topics.find(x => x.id === topic);
-  setTop(t ? t.name : 'Quiz mixto', true);
+  setTop(t ? t.name : topic === 'errores' ? 'Mis errores' : 'Quiz mixto', true);
   if (!qz) return page('<p class="empty">Las preguntas todavía no están disponibles.</p>');
-  const pool = qz.questions.filter(q => topic === 'todo' || !topic || q.topic === topic);
+  const pool = qz.questions.filter(q => topic === 'errores' ? S.q[q.id] && !S.q[q.id].ok : topic === 'todo' || !topic || q.topic === topic);
+  if (!pool.length) return page('<p class="empty">No tenés preguntas falladas para repasar.</p><a class="btn ghost block" href="#/practica">Volver a Práctica</a>');
   // prioridad: falladas, luego nunca vistas, luego las dominadas hace más tiempo
   const score = q => { const s = S.q[q.id]; return !s ? 1 : s.ok ? 2 + (s.d || 0) / 1e13 : 0; };
   const set = shuffle(pool).sort((a, b) => score(a) - score(b)).slice(0, 10).map(q => { const order = shuffle(q.options.map((_, i) => i)); return { ...q, options: order.map(i => q.options[i]), answer: order.indexOf(q.answer) }; });

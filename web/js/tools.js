@@ -57,6 +57,7 @@ const TOOLS = {
 };
 const ORDER = ['kv15', 'masdist', 'inverso', 'mas', 'magn', 'ventana', 'tfg', 'contraste'];
 
+export const toolList = () => [...ORDER.map(k => ({ name: TOOLS[k].name, sub: TOOLS[k].sub, href: '#/mas/tool/' + k })), { name: 'Simulador de exposición', sub: 'kV, mAs, distancia y parrilla', href: '#/mas/simulador' }];
 export const toolsHub = () => `<div class="grid c2">${ORDER.map(k => `<a class="tile" href="#/mas/tool/${k}"><span class="tic">${ic(TOOLS[k].icon)}</span><b>${esc(TOOLS[k].name)}</b><span>${esc(TOOLS[k].sub)}</span></a>`).join('')}</div>`;
 
 export async function toolView(id, { setTop, page, head }) {
