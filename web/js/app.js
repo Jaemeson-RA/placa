@@ -2,7 +2,8 @@ import { esc, ic, $, $$, norm, S, save, streak, data, images, imgSync, figure, b
 import { openViewer } from './viewer.js';
 import { mountAtlas } from './atlasview.js';
 import { slicesList, slicesView } from './slices.js';
-import { practiceHub, caseView, quizView, examView, qualityHub, qualityQuiz } from './practice.js';
+import { practiceHub, caseView, quizView, examView, qualityHub, qualityQuiz, reviewToday } from './practice.js';
+import { incidenciasQuiz, calculoQuiz } from './drills.js';
 import { toolsHub, toolView } from './tools.js';
 import { LANG, LANGS, setLang, ready, locJson, t } from './i18n.js';
 import { cardsHub, cardsSession, cardsDue, noteBlock, bindNote, cuaderno, backup, simulador, buscar } from './extras.js';
@@ -56,33 +57,25 @@ async function home() {
   const qd = Object.keys(S.q).length, qok = Object.values(S.q).filter(x => x.ok).length;
   const cd = Object.keys(S.cases).length, ct = cases?.cases.length || 0;
   const todo = cases?.cases.find(c => !S.cases[c.id]);
-  const fcd = await cardsDue();
+  const fcd = await cardsDue(); const rv = reviewToday(quiz?.questions);
   const pr = rx?.projections; const day = pr ? pr[Math.floor(Date.now() / 864e5) % pr.length] : null;
   page(`<section class="hero"><p class="eyebrow">Radiología · estudio y práctica</p>
       <h2 class="h-xl" style="margin-top:6px">${S.name ? `Hola, ${esc(S.name)}. ¿Qué repasamos hoy?` : 'Hola. ¿Qué repasamos hoy?'}</h2>${examLine()}
       <div class="stats"><div class="stat"><b>${streak()}</b><span>días seguidos</span></div><div class="stat"><b>${qd}</b><span>preguntas${qd ? ` · ${Math.round(qok / qd * 100)}%` : ''}</span></div><div class="stat"><b>${cd}/${ct}</b><span>casos resueltos</span></div></div></section>
     <a class="search go" href="#/buscar">${ic('search')}<span>Buscar en toda la app…</span></a>
     ${installCard()}
-    ${day || todo ? `<section class="sec"><div class="sec-h"><h3 class="h-md">Para hoy</h3></div><div class="rows">
+    ${`<section class="sec"><div class="sec-h"><h3 class="h-md">Para hoy</h3></div><div class="rows">
+      ${row('#/practica/hoy', rv.n ? `Repaso de hoy: ${rv.n} preguntas` : 'Repaso de hoy: estás al día', 'Primero, lo que fallaste', `<span class="tic" style="width:44px;height:44px;border-radius:8px;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent)">${ic('calendar')}</span>`)}
       ${day ? row(`#/estudio/rx/${day.id}`, `Incidencia del día: ${day.name}`, day.centralRay, thumb(day.image) || `<span class="tic" style="width:44px;height:44px;border-radius:8px;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent)">${ic('scan')}</span>`) : ''}
       ${todo ? row(`#/practica/caso/${todo.id}`, `Caso pendiente: ${todo.title}`, todo.context, thumb(todo.image) || '') : ''}
       ${row('#/practica/tarjetas', fcd ? `Tarjetas para hoy: ${fcd}` : 'Tarjetas de repaso', 'Rayo central, técnica y criterios, un poco cada día', `<span class="tic" style="width:44px;height:44px;border-radius:8px;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent)">${ic('cards')}</span>`)}
-      ${row('#/practica/3d', 'Identificá estructuras en 3D', `${S.atlas3d.ok}/${S.atlas3d.n} aciertos hasta ahora`, `<span class="tic" style="width:44px;height:44px;border-radius:8px;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent)">${ic('target')}</span>`)}
-    </div></section>` : ''}
-    <section class="sec"><div class="grid c2">
+    </div></section>`}
+    <section class="sec"><div class="sec-h"><h3 class="h-md">Estudiar</h3><a class="tiny" href="#/estudio" style="color:var(--accent);font-weight:600">Ver todo</a></div><div class="grid c2">
       <a class="tile" href="#/atlas"><span class="tic">${ic('bone')}</span><b>Atlas 3D</b><span>Cuerpo por capas, rayos X y cortes</span></a>
       <a class="tile" href="#/estudio/rx"><span class="tic">${ic('scan')}</span><b>Posiciones Rx</b><span>${pr ? pr.length : ''} incidencias con criterios</span></a>
-      <a class="tile" href="#/estudio/tc"><span class="tic">${ic('rotate-3d')}</span><b>Tomografía</b><span>Protocolos, ventanas y contraste</span></a>
-      <a class="tile" href="#/estudio/rm"><span class="tic">${ic('magnet')}</span><b>Resonancia</b><span>Secuencias, protocolos y seguridad</span></a>
-      <a class="tile" href="#/practica"><span class="tic">${ic('stethoscope')}</span><b>Casos prácticos</b><span>${ct} casos resueltos paso a paso</span></a>
-      <a class="tile" href="#/practica/quiz/todo"><span class="tic">${ic('graduation-cap')}</span><b>Quiz rápido</b><span>10 preguntas al azar${quiz ? ` de ${quiz.questions.length}` : ''}</span></a>
-    </div></section>
-    <section class="sec"><div class="grid c2">
       <a class="tile" href="#/estudio/mamografia"><span class="tic">${ic('scan-line')}</span><b>Mamografía</b><span>Proyecciones, calidad y BI-RADS</span></a>
       <a class="tile" href="#/estudio/cortes"><span class="tic">${ic('layers')}</span><b>Visor de cortes</b><span>TC y RM reales en tres planos</span></a>
-      <a class="tile" href="#/estudio/modalidades"><span class="tic">${ic('monitor')}</span><b>Modalidades</b><span>Cómo se forma cada imagen</span></a>
-      <a class="tile" href="#/estudio/proteccion"><span class="tic">${ic('shield')}</span><b>Radioprotección</b><span>ALARA, límites y dosis</span></a>
-      <a class="tile" href="#/estudio/contraste"><span class="tic">${ic('syringe')}</span><b>Contraste</b><span>Yodado, gadolinio, reacciones</span></a>
+      <a class="tile" href="#/practica"><span class="tic">${ic('stethoscope')}</span><b>Casos prácticos</b><span>${ct} casos resueltos paso a paso</span></a>
       <a class="tile" href="#/mas"><span class="tic">${ic('calculator')}</span><b>Herramientas</b><span>Calculadoras de técnica</span></a>
     </div></section>`);
 }
@@ -281,7 +274,7 @@ async function mamografia(tab = 'bases', id) {
   };
   page(`${head('Estudio', 'Mamografía', 'Técnica, posicionamiento, calidad y lectura básica para preparar el examen.')}
     <div style="margin-top:12px">${chips(MAMO_TABS, body[tab] ? tab : 'bases')}</div>${(body[tab] || body.bases)()}
-    <section class="sec"><div class="grid" style="grid-template-columns:1fr 1fr"><a class="btn ghost sm" href="#/practica/quiz/mamografia">${ic('clipboard-check')}Preguntas</a><a class="btn ghost sm" href="#/practica">${ic('stethoscope')}Casos</a></div></section>`);
+    <section class="sec"><div class="grid" style="grid-template-columns:1fr 1fr"><a class="btn ghost sm" href="#/practica/quiz/mamografia">${ic('clipboard-check')}Preguntas</a><a class="btn ghost sm" href="#/practica">${ic('stethoscope')}Casos</a></div><a class="btn block" style="margin-top:10px" href="#/practica/examen/mamografia">${ic('timer')}Simulacro de mamografía</a></section>`);
   view.onclick = e => { const c = e.target.closest('[data-chip]'); if (c) location.replace('#/estudio/mamografia/' + c.dataset.chip); };
 }
 // ---------- secciones genéricas (content/sec_<id>.json)
@@ -443,7 +436,10 @@ async function route() {
   }
   else if (a === 'practica') {
     if (!b) { setTop('Práctica'); await practiceHub(view, page, head); }
-    else if (b === 'examen') { await examView({ setTop, page, head }); }
+    else if (b === 'examen') { await examView({ setTop, page, head }, c); }
+    else if (b === 'hoy') { await quizView('hoy', { setTop, page }); }
+    else if (b === 'incidencias') { await incidenciasQuiz({ setTop, page }); }
+    else if (b === 'calculo') { await calculoQuiz({ setTop, page }); }
     else if (b === 'caso') { await caseView(c, { setTop, page }); }
     else if (b === 'quiz') { await quizView(c, { setTop, page }); }
     else if (b === 'tarjetas') { c ? await cardsSession(c, { setTop, page }) : await cardsHub({ setTop, page, head }); }

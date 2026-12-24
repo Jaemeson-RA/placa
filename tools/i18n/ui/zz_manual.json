@@ -1187,6 +1187,170 @@
   "Los ejemplos marcados como reales son radiografías auténticas de Wikimedia Commons: todos los de objetos olvidados y algunos de sobreexposición, rotación e inspiración insuficiente. En los demás, el defecto está simulado digitalmente sobre una radiografía real normal. Los autores figuran en": {
    "fr": "Les exemples marqués comme réels sont d'authentiques radiographies de Wikimedia Commons : tous ceux d'objets oubliés et certains de surexposition, de rotation et d'inspiration insuffisante. Pour les autres, le défaut est simulé numériquement sur une radiographie réelle normale. Les auteurs figurent dans",
    "en": "Examples marked as real are authentic radiographs from Wikimedia Commons: all those with forgotten objects and some with overexposure, rotation and poor inspiration. In the others, the flaw is digitally simulated on a real normal radiograph. Authors are listed in"
+  },
+  "Entrenamientos": {
+   "fr": "Entraînements",
+   "en": "Training"
+  },
+  "Estudiar": {
+   "fr": "Étudier",
+   "en": "Study"
+  },
+  "Ver todo": {
+   "fr": "Tout voir",
+   "en": "See all"
+  },
+  "Estás al día": {
+   "fr": "Tu es à jour",
+   "en": "You're all caught up"
+  },
+  "Reintentar errores": {
+   "fr": "Reprendre les erreurs",
+   "en": "Retry mistakes"
+  },
+  "Repaso de hoy": {
+   "fr": "Révision du jour",
+   "en": "Today's review"
+  },
+  "Simulacro de mamografía": {
+   "fr": "Examen blanc de mammographie",
+   "en": "Mammography mock exam"
+  },
+  "Abrir la ficha": {
+   "fr": "Ouvrir la fiche",
+   "en": "Open the sheet"
+  },
+  "Estás al día. Volvé mañana.": {
+   "fr": "Tu es à jour. Reviens demain.",
+   "en": "You're all caught up. Come back tomorrow."
+  },
+  "{n} preguntas: {n} para repasar y {n} nuevas": {
+   "fr": "{n} questions : {n} à réviser et {n} nouvelles",
+   "en": "{n} questions: {n} to review and {n} new"
+  },
+  "{n} preguntas nuevas": {
+   "fr": "{n} nouvelles questions",
+   "en": "{n} new questions"
+  },
+  "Repaso espaciado, cinco minutos por día": {
+   "fr": "Répétition espacée, cinq minutes par jour",
+   "en": "Spaced repetition, five minutes a day"
+  },
+  "Con tiempo, nota final y repaso": {
+   "fr": "Chronométré, avec note finale et correction",
+   "en": "Timed, with a final score and review"
+  },
+  "¿La aceptás o la repetís?": {
+   "fr": "Tu l'acceptes ou tu la refais ?",
+   "en": "Accept it or repeat it?"
+  },
+  "Reconocé la placa y ubicá el rayo central": {
+   "fr": "Reconnais le cliché et place le rayon central",
+   "en": "Recognise the image and place the central ray"
+  },
+  "kV, mAs, distancia y magnificación": {
+   "fr": "kV, mAs, distance et agrandissement",
+   "en": "kV, mAs, distance and magnification"
+  },
+  "Reconocé estructuras en el modelo": {
+   "fr": "Reconnais les structures sur le modèle",
+   "en": "Recognise structures on the model"
+  },
+  "10 preguntas de todos los temas": {
+   "fr": "10 questions sur tous les thèmes",
+   "en": "10 questions from every topic"
+  },
+  "Repaso de hoy: {n} preguntas": {
+   "fr": "Révision du jour : {n} questions",
+   "en": "Today's review: {n} questions"
+  },
+  "Repaso de hoy: estás al día": {
+   "fr": "Révision du jour : tu es à jour",
+   "en": "Today's review: all caught up"
+  },
+  "No te queda nada para repasar hoy. Volvé mañana.": {
+   "fr": "Il ne te reste rien à réviser aujourd'hui. Reviens demain.",
+   "en": "Nothing left to review today. Come back tomorrow."
+  },
+  "Cálculo de técnica": {
+   "fr": "Calcul de technique",
+   "en": "Technique maths"
+  },
+  "¿Qué incidencia es esta?": {
+   "fr": "De quelle incidence s'agit-il ?",
+   "en": "Which projection is this?"
+  },
+  "¿Dónde va el rayo central?": {
+   "fr": "Où passe le rayon central ?",
+   "en": "Where does the central ray go?"
+  },
+  "A repasar: probá otra ronda.": {
+   "fr": "À revoir : essaie une autre série.",
+   "en": "Needs review: try another round."
+  },
+  "Este entrenamiento todavía no está disponible.": {
+   "fr": "Cet entraînement n'est pas encore disponible.",
+   "en": "This training is not available yet."
+  },
+  "Técnica de {0} kV y {1} mAs. Subís el kV un 15 % y querés mantener la exposición del receptor. ¿Qué técnica queda?": {
+   "fr": "Technique de {0} kV et {1} mAs. Tu augmentes le kV de 15 % et tu veux garder la même exposition du récepteur. Quelle technique obtiens-tu ?",
+   "en": "Technique of {0} kV and {1} mAs. You raise the kV by 15% and want to keep the same receptor exposure. What is the new technique?"
+  },
+  "Un 15 % más de kV equivale a duplicar la exposición: para mantenerla, el mAs baja a la mitad. El kV nuevo es {0} × 1,15.": {
+   "fr": "15 % de kV en plus équivaut à doubler l'exposition : pour la garder, le mAs est divisé par deux. Le nouveau kV vaut {0} × 1,15.",
+   "en": "A 15% increase in kV is equivalent to doubling the exposure: to keep it, the mAs is halved. The new kV is {0} × 1.15."
+  },
+  "Técnica de {0} kV y {1} mAs. Bajás el kV un 15 % para ganar contraste y querés mantener la exposición del receptor. ¿Qué técnica queda?": {
+   "fr": "Technique de {0} kV et {1} mAs. Tu baisses le kV de 15 % pour gagner en contraste et tu veux garder la même exposition du récepteur. Quelle technique obtiens-tu ?",
+   "en": "Technique of {0} kV and {1} mAs. You lower the kV by 15% to gain contrast and want to keep the same receptor exposure. What is the new technique?"
+  },
+  "Un 15 % menos de kV reduce la exposición a la mitad: para mantenerla, el mAs se duplica. El kV nuevo es {0} × 0,85.": {
+   "fr": "15 % de kV en moins divise l'exposition par deux : pour la garder, le mAs est doublé. Le nouveau kV vaut {0} × 0,85.",
+   "en": "A 15% decrease in kV halves the exposure: to keep it, the mAs is doubled. The new kV is {0} × 0.85."
+  },
+  "Con {0} mAs a {1} cm la placa sale bien. Tenés que hacerla a {2} cm. ¿Qué mAs mantiene la misma exposición?": {
+   "fr": "Avec {0} mAs à {1} cm, le cliché est bon. Tu dois le refaire à {2} cm. Quel mAs garde la même exposition ?",
+   "en": "With {0} mAs at {1} cm the image is fine. You have to take it at {2} cm. Which mAs keeps the same exposure?"
+  },
+  "El mAs cambia con el cuadrado de la relación de distancias: mAs₂ = mAs₁ × (d₂/d₁)². El factor acá es {0}.": {
+   "fr": "Le mAs varie avec le carré du rapport des distances : mAs₂ = mAs₁ × (d₂/d₁)². Ici, le facteur vaut {0}.",
+   "en": "The mAs changes with the square of the distance ratio: mAs₂ = mAs₁ × (d₂/d₁)². The factor here is {0}."
+  },
+  "A 1 m de la fuente la tasa de dosis es de {0} µSv/h. ¿Cuánto es a {1} m?": {
+   "fr": "À 1 m de la source, le débit de dose est de {0} µSv/h. Combien vaut-il à {1} m ?",
+   "en": "At 1 m from the source the dose rate is {0} µSv/h. What is it at {1} m?"
+  },
+  "La intensidad cae con el cuadrado de la distancia: I₂ = I₁ × (d₁/d₂)². El factor acá es {0}.": {
+   "fr": "L'intensité diminue avec le carré de la distance : I₂ = I₁ × (d₁/d₂)². Ici, le facteur vaut {0}.",
+   "en": "Intensity falls with the square of the distance: I₂ = I₁ × (d₁/d₂)². The factor here is {0}."
+  },
+  "Exponés con {0} mA durante {1} ms. ¿Cuántos mAs son?": {
+   "fr": "Tu exposes avec {0} mA pendant {1} ms. Combien de mAs cela fait-il ?",
+   "en": "You expose with {0} mA for {1} ms. How many mAs is that?"
+  },
+  "mAs = mA × tiempo en segundos. Acá el tiempo es de {0} s.": {
+   "fr": "mAs = mA × temps en secondes. Ici, le temps est de {0} s.",
+   "en": "mAs = mA × time in seconds. Here the time is {0} s."
+  },
+  "Necesitás {0} mAs y elegís {1} mA. ¿Qué tiempo de exposición corresponde?": {
+   "fr": "Il te faut {0} mAs et tu choisis {1} mA. Quel temps d'exposition faut-il ?",
+   "en": "You need {0} mAs and choose {1} mA. What exposure time does that take?"
+  },
+  "Tiempo = mAs ÷ mA. El resultado sale en segundos: multiplicalo por 1000 para pasarlo a milisegundos.": {
+   "fr": "Temps = mAs ÷ mA. Le résultat est en secondes : multiplie-le par 1000 pour l'avoir en millisecondes.",
+   "en": "Time = mAs ÷ mA. The result is in seconds: multiply by 1000 to get milliseconds."
+  },
+  "DFP de {0} cm y el objeto está a {1} cm del receptor. ¿Cuál es el factor de magnificación?": {
+   "fr": "Distance foyer-récepteur de {0} cm, et l'objet est à {1} cm du récepteur. Quel est le facteur d'agrandissement ?",
+   "en": "SID of {0} cm and the object is {1} cm from the receptor. What is the magnification factor?"
+  },
+  "Magnificación = DFP ÷ distancia foco-objeto. La distancia foco-objeto es la DFP menos la distancia objeto-receptor: acá, {0} cm.": {
+   "fr": "Agrandissement = distance foyer-récepteur ÷ distance foyer-objet. La distance foyer-objet est la distance foyer-récepteur moins la distance objet-récepteur : ici, {0} cm.",
+   "en": "Magnification = SID ÷ source-object distance. The source-object distance is the SID minus the object-receptor distance: here, {0} cm."
+  },
+  "Primero, lo que fallaste": {
+   "fr": "D'abord ce que tu as raté",
+   "en": "What you missed comes first"
   }
  }
 }

@@ -5,19 +5,36 @@ const CATS = { lectura: 'Lectura de imagen', tecnica: 'Técnica y calidad', segu
 const MOD = { rx: 'Rx', tc: 'TC', rm: 'RM', mamo: 'Mamografía', fluoro: 'Quirófano', est: 'Contrastados', dmo: 'Densitometría', dental: 'Dental', ped: 'Pediatría', angio: 'Angiografía', mn: 'Medicina nuclear', rt: 'Radioterapia', general: 'General' };
 const L = 'ABCDE';
 
+// ---------- repaso espaciado de preguntas: un error vuelve al día siguiente; cada acierto la aleja más
+const GAPQ = [0, 1, 3, 7, 16, 35], HOY = 12;
+const mark = (q, good) => { const s = S.q[q.id] || { n: 0 }; S.q[q.id] = { ok: good, n: s.n + 1, d: Date.now(), b: good ? Math.min((s.b ?? (s.ok ? 3 : 0)) + 1, 5) : 0 }; };
+const dueQ = q => { const s = S.q[q.id]; return !!s && s.d < new Date().setHours(0, 0, 0, 0) - (GAPQ[s.ok ? (s.b ?? 3) : 1] - 1) * 864e5; };
+const todaySet = qs => {
+  const dq = qs.filter(dueQ).sort((a, b) => (S.q[a.id].ok - S.q[b.id].ok) || (S.q[a.id].d - S.q[b.id].d));
+  const fresh = shuffle(qs.filter(q => !S.q[q.id]));
+  const nd = Math.min(dq.length, Math.max(8, HOY - fresh.length));
+  return [...dq.slice(0, nd), ...fresh.slice(0, HOY - nd)];
+};
+// cuántas preguntas trae el repaso de hoy y cuántas de ellas son repaso (no nuevas)
+export const reviewToday = qs => { const l = todaySet(qs || []); return { n: l.length, due: l.filter(q => S.q[q.id]).length }; };
+
 export async function practiceHub(view, page, head, cat = 'todos') {
   const [cs, qz] = await Promise.all([data('cases'), data('quiz')]);
   const cases = cs?.cases || [], qs = qz?.questions || [], topics = qz?.topics || [];
   const list = cases.filter(c => cat === 'todos' || c.cat === cat);
-  const done = cases.filter(c => S.cases[c.id]).length;
+  const done = cases.filter(c => S.cases[c.id]).length, rv = reviewToday(qs);
   page(`${head('Entrenamiento', 'Práctica', 'Casos paso a paso, lectura de imágenes reales y preguntas por tema. Todo queda guardado en tu teléfono.')}
-    <section class="sec"><div class="grid c2">
-      <a class="tile" href="#/practica/quiz/todo"><span class="tic">${ic('shuffle')}</span><b>Quiz mixto</b><span>10 preguntas, prioriza las que fallaste</span></a>
+    <section class="sec"><div class="rows">
+      <a class="row" href="#/practica/hoy"><span class="tic" style="width:44px;height:44px;border-radius:8px;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent)">${ic('calendar')}</span><span class="rt"><b>Repaso de hoy</b><span>${rv.n ? (rv.due ? `${rv.n} preguntas: ${rv.due} para repasar y ${rv.n - rv.due} nuevas` : `${rv.n} preguntas nuevas`) : 'Estás al día. Volvé mañana.'}</span></span>${ic('chevron-right', 'chev')}</a>
+      <a class="row" href="#/practica/tarjetas"><span class="tic" style="width:44px;height:44px;border-radius:8px;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent)">${ic('cards')}</span><span class="rt"><b>Tarjetas</b><span>Repaso espaciado, cinco minutos por día</span></span>${ic('chevron-right', 'chev')}</a>
+    </div></section>
+    <section class="sec"><div class="sec-h"><h3 class="h-md">Entrenamientos</h3></div><div class="grid c2">
       <a class="tile" href="#/practica/examen"><span class="tic">${ic('timer')}</span><b>Simulacro de examen</b><span>Con tiempo, nota final y repaso</span></a>
       <a class="tile" href="#/practica/calidad"><span class="tic">${ic('circle-check')}</span><b>Control de calidad</b><span>¿La aceptás o la repetís?</span></a>
+      <a class="tile" href="#/practica/incidencias"><span class="tic">${ic('crosshair')}</span><b>Incidencias</b><span>Reconocé la placa y ubicá el rayo central</span></a>
+      <a class="tile" href="#/practica/calculo"><span class="tic">${ic('calculator')}</span><b>Cálculo de técnica</b><span>kV, mAs, distancia y magnificación</span></a>
       <a class="tile" href="#/practica/3d"><span class="tic">${ic('target')}</span><b>Quiz 3D</b><span>Reconocé estructuras en el modelo</span></a>
-      <a class="tile" href="#/practica/tarjetas"><span class="tic">${ic('cards')}</span><b>Tarjetas</b><span>Repaso espaciado, cinco minutos por día</span></a>
-      <a class="tile" href="#/practica/quiz/errores"><span class="tic">${ic('rotate-ccw')}</span><b>Mis errores</b><span>${qs.filter(q => S.q[q.id] && !S.q[q.id].ok).length} preguntas para volver a intentar</span></a>
+      <a class="tile" href="#/practica/quiz/todo"><span class="tic">${ic('shuffle')}</span><b>Quiz mixto</b><span>10 preguntas de todos los temas</span></a>
     </div></section>
     <section class="sec"><div class="sec-h"><h3 class="h-md">Casos prácticos</h3><span class="tiny muted">${done}/${cases.length} resueltos</span></div>
       <div class="chips">${[['todos', 'Todos'], ...Object.entries(CATS)].map(([k, l]) => `<button class="chip ${k === cat ? 'on' : ''}" data-chip="${k}">${l}</button>`).join('')}</div>
@@ -31,12 +48,12 @@ export async function practiceHub(view, page, head, cat = 'todos') {
   view.onclick = e => { const c = e.target.closest('[data-chip]'); if (c) { const y = view.scrollTop; practiceHub(view, page, head, c.dataset.chip).then(() => view.scrollTop = y); } };
 }
 
-function optionsHtml(opts) { return opts.map((o, i) => `<button class="q-opt" data-i="${i}"><i>${L[i]}</i><span>${esc(o)}</span></button>`).join(''); }
-function lock(box, picked, answer) {
+export function optionsHtml(opts) { return opts.map((o, i) => `<button class="q-opt" data-i="${i}"><i>${L[i]}</i><span>${esc(o)}</span></button>`).join(''); }
+export function lock(box, picked, answer) {
   box.classList.add('locked');
   box.querySelectorAll('.q-opt').forEach(b => { const i = +b.dataset.i; if (i === answer) b.classList.add('right'); else if (i === picked) b.classList.add('wrong'); else b.classList.add('dim'); });
 }
-const explain = (good, text) => `<div class="explain ${good ? 'ok' : 'bad'}"><b class="t">${ic(good ? 'circle-check' : 'circle-x')}${good ? 'Correcto' : 'No es esa'}</b>${esc(text || '')}</div>`;
+export const explain = (good, text) => `<div class="explain ${good ? 'ok' : 'bad'}"><b class="t">${ic(good ? 'circle-check' : 'circle-x')}${good ? 'Correcto' : 'No es esa'}</b>${esc(text || '')}</div>`;
 
 export async function caseView(id, { setTop, page }) {
   const cs = await data('cases'); const c = cs?.cases.find(x => x.id === id);
@@ -74,13 +91,15 @@ export async function caseView(id, { setTop, page }) {
 
 export async function quizView(topic, { setTop, page }) {
   const qz = await data('quiz'); const t = qz?.topics.find(x => x.id === topic);
-  setTop(t ? t.name : topic === 'errores' ? 'Mis errores' : 'Quiz mixto', true);
+  const hoy = topic === 'hoy'; setTop(t ? t.name : topic === 'errores' ? 'Mis errores' : hoy ? 'Repaso de hoy' : 'Quiz mixto', true);
   if (!qz) return page('<p class="empty">Las preguntas todavía no están disponibles.</p>');
-  const pool = qz.questions.filter(q => topic === 'errores' ? S.q[q.id] && !S.q[q.id].ok : topic === 'todo' || !topic || q.topic === topic);
+  const pool = qz.questions.filter(q => topic === 'errores' ? S.q[q.id] && !S.q[q.id].ok : topic === 'todo' || hoy || !topic || q.topic === topic);
   if (!pool.length) return page('<p class="empty">No tenés preguntas falladas para repasar.</p><a class="btn ghost block" href="#/practica">Volver a Práctica</a>');
   // prioridad: falladas, luego nunca vistas, luego las dominadas hace más tiempo
   const score = q => { const s = S.q[q.id]; return !s ? 1 : s.ok ? 2 + (s.d || 0) / 1e13 : 0; };
-  const set = shuffle(pool).sort((a, b) => score(a) - score(b)).slice(0, 10).map(q => { const order = shuffle(q.options.map((_, i) => i)); return { ...q, options: order.map(i => q.options[i]), answer: order.indexOf(q.answer) }; });
+  const base = hoy ? shuffle(todaySet(pool)) : shuffle(pool).sort((a, b) => score(a) - score(b)).slice(0, 10);
+  if (hoy && !base.length) return page('<div class="result"><h2 class="h-lg">Estás al día</h2><p class="lead" style="margin-top:4px">No te queda nada para repasar hoy. Volvé mañana.</p></div><div class="grid" style="grid-template-columns:1fr 1fr;margin-top:16px"><a class="btn ghost" href="#/practica">Volver</a><a class="btn" href="#/practica/quiz/todo">Quiz mixto</a></div>');
+  const set = base.map(q => { const order = shuffle(q.options.map((_, i) => i)); return { ...q, options: order.map(i => q.options[i]), answer: order.indexOf(q.answer) }; });
   let k = 0, ok = 0; const marks = [], wrong = [];
   const draw = () => {
     const q = set[k];
@@ -92,7 +111,7 @@ export async function quizView(topic, { setTop, page }) {
     $('#opts').onclick = e => {
       const b = e.target.closest('.q-opt'); if (!b || $('#opts').classList.contains('locked')) return;
       const good = +b.dataset.i === q.answer; marks[k] = good; if (good) ok++; else wrong.push(q);
-      const s = S.q[q.id] || { n: 0 }; S.q[q.id] = { ok: good, n: s.n + 1, d: Date.now() }; save(); touchDay();
+      mark(q, good); save(); touchDay();
       lock($('#opts'), +b.dataset.i, q.answer);
       $('#fb').innerHTML = explain(good, q.explain) + `<div class="sticky-b"><button class="btn block" id="nx">${k + 1 < set.length ? 'Siguiente' : 'Ver resultado'} ${ic('arrow-right')}</button></div>`;
       $('#nx').onclick = () => { k++; k < set.length ? draw() : end(); $('#view').scrollTop = 0; };
@@ -103,8 +122,8 @@ export async function quizView(topic, { setTop, page }) {
     const p = Math.round(ok / set.length * 100);
     page(`<div class="result"><div class="ring" style="--p:${p}"><div>${p}%</div></div><h2 class="h-lg">${ok} de ${set.length} correctas</h2><p class="lead" style="margin-top:4px">${p >= 90 ? 'Excelente. Esto ya lo tenés.' : p >= 70 ? 'Muy bien. Repasá las que fallaste.' : 'A repasar: las vas a volver a ver primero.'}</p></div>
       ${wrong.length ? `<p class="eyebrow" style="margin-bottom:8px">Para repasar</p><div class="rows">${wrong.map(q => `<div class="row" style="display:block"><b style="font-size:0.875rem;font-weight:600">${esc(q.q)}</b><p class="small" style="color:var(--ok);margin-top:4px">${esc(q.options[q.answer])}</p><p class="small muted" style="margin-top:2px">${esc(q.explain || '')}</p></div>`).join('')}</div>` : ''}
-      <div class="grid" style="grid-template-columns:1fr 1fr;margin-top:16px"><a class="btn ghost" href="#/practica">Volver</a><button class="btn" id="again">Otra ronda</button></div>`);
-    $('#again').onclick = () => quizView(topic, { setTop, page });
+      <div class="grid" style="grid-template-columns:1fr 1fr;margin-top:16px"><a class="btn ghost" href="#/practica">Volver</a>${hoy && wrong.length ? '<a class="btn" href="#/practica/quiz/errores">Reintentar errores</a>' : '<button class="btn" id="again">Otra ronda</button>'}</div>`);
+    if ($('#again')) $('#again').onclick = () => quizView(topic, { setTop, page });
   };
   if (!set.length) return page('<p class="empty">No hay preguntas en este tema.</p>');
   draw();
@@ -112,24 +131,24 @@ export async function quizView(topic, { setTop, page }) {
 
 // ---------- simulacro de examen: con tiempo, sin corrección hasta el final
 let examTimer = 0;
-export async function examView({ setTop, page, head }) {
+export async function examView({ setTop, page, head }, preset) {
   clearInterval(examTimer);
-  const qz = await data('quiz'); setTop('Simulacro de examen', true);
+  const qz = await data('quiz'); const mamo = preset === 'mamografia'; const title = mamo ? 'Simulacro de mamografía' : 'Simulacro de examen'; setTop(title, true);
   if (!qz) return page('<p class="empty">Las preguntas todavía no están disponibles.</p>');
   const topics = qz.topics.filter(t => qz.questions.some(q => q.topic === t.id));
-  const cfg = { n: 30, topics: new Set(topics.map(t => t.id)), timed: true };
+  const cfg = mamo ? { n: 40, topics: new Set(['mamografia']), timed: true } : { n: 30, topics: new Set(topics.map(t => t.id)), timed: true };
   const fmt = s => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
   const setup = () => {
     const hist = (S.exams || []).slice(-5).reverse();
     const avail = qz.questions.filter(q => cfg.topics.has(q.topic)).length;
-    page(`${head('Práctica', 'Simulacro de examen', 'Respondés todo sin ver las correcciones. Al final tenés la nota, el detalle por tema y el repaso de los errores.')}
+    page(`${head('Práctica', title, 'Respondés todo sin ver las correcciones. Al final tenés la nota, el detalle por tema y el repaso de los errores.')}
       <section class="sec"><p class="eyebrow" style="margin-bottom:8px">Cantidad de preguntas</p>
-        <div class="chips">${[20, 30, 40, 60].map(n => `<button class="chip ${cfg.n === n ? 'on' : ''}" data-n="${n}">${n}</button>`).join('')}</div></section>
+        <div class="chips">${(mamo ? [20, 30, 40] : [20, 30, 40, 60]).map(n => `<button class="chip ${cfg.n === n ? 'on' : ''}" data-n="${n}">${n}</button>`).join('')}</div></section>
       <section class="sec"><p class="eyebrow" style="margin-bottom:8px">Tiempo</p>
         <div class="chips"><button class="chip ${cfg.timed ? 'on' : ''}" data-t="1">1 minuto por pregunta</button><button class="chip ${cfg.timed ? '' : 'on'}" data-t="0">Sin límite</button></div></section>
-      <section class="sec"><div class="sec-h"><p class="eyebrow">Temas</p><button class="chip" data-all="1">${cfg.topics.size === topics.length ? 'Quitar todos' : 'Marcar todos'}</button></div>
+      ${mamo ? '' : `<section class="sec"><div class="sec-h"><p class="eyebrow">Temas</p><button class="chip" data-all="1">${cfg.topics.size === topics.length ? 'Quitar todos' : 'Marcar todos'}</button></div>
         <div class="chips" style="flex-wrap:wrap;overflow:visible;margin-top:8px">${topics.map(t => `<button class="chip ${cfg.topics.has(t.id) ? 'on' : ''}" data-tp="${esc(t.id)}">${esc(t.name)}</button>`).join('')}</div>
-        <p class="tiny muted" style="margin-top:8px">${avail} preguntas disponibles en los temas elegidos.</p></section>
+        <p class="tiny muted" style="margin-top:8px">${avail} preguntas disponibles en los temas elegidos.</p></section>`}
       <div class="sticky-b"><button class="btn block" id="go" ${avail ? '' : 'disabled'}>Empezar ${ic('arrow-right')}</button></div>
       ${hist.length ? `<section class="sec"><p class="eyebrow" style="margin-bottom:8px">Últimos simulacros</p><div class="rows">${hist.map(h => `<div class="row"><span class="rt"><b>${h.ok} de ${h.n} · ${Math.round(h.ok / h.n * 100)}%</b><span>${new Date(h.d).toLocaleDateString('es-AR')} · ${fmt(h.s || 0)} min</span></span><span class="badge ${h.ok / h.n >= 0.6 ? 'ok' : 'acc'}">${(h.ok / h.n * 10).toFixed(1)}</span></div>`).join('')}</div></section>` : ''}`);
     const v = $('#view');
@@ -170,7 +189,7 @@ export async function examView({ setTop, page, head }) {
       clearInterval(examTimer);
       const secs = Math.floor((Date.now() - t0) / 1000); let ok = 0; const per = {};
       set.forEach((q, i) => { const good = ans[i] === q.answer; if (good) ok++; const t = per[q.topic] ||= { ok: 0, n: 0 }; t.n++; if (good) t.ok++;
-        if (ans[i] !== null) { const s = S.q[q.id] || { n: 0 }; S.q[q.id] = { ok: good, n: s.n + 1, d: Date.now() }; } });
+        if (ans[i] !== null) mark(q, good); });
       S.exams = [...(S.exams || []), { d: Date.now(), n: set.length, ok, s: secs }].slice(-20); save(); touchDay();
       const p = Math.round(ok / set.length * 100); const wrong = set.map((q, i) => ({ q, a: ans[i] })).filter(x => x.a !== x.q.answer);
       page(`<div class="result"><div class="ring" style="--p:${p}"><div>${p}%</div></div><h2 class="h-lg">${ok} de ${set.length} correctas</h2>
