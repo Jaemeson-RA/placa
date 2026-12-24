@@ -1,0 +1,1013 @@
+{
+ "dict": {
+  "Inverso del cuadrado": {
+   "fr": "Inverse du carré",
+   "en": "Inverse square law"
+  },
+  "Intensidad o dosis al cambiar la distancia": {
+   "fr": "Intensité ou dose quand la distance change",
+   "en": "Intensity or dose when distance changes"
+  },
+  "La intensidad del haz es inversamente proporcional al cuadrado de la distancia a la fuente: al duplicar la distancia, la intensidad cae a la cuarta parte.": {
+   "fr": "L'intensité du faisceau est inversement proportionnelle au carré de la distance à la source : si la distance double, l'intensité est divisée par quatre.",
+   "en": "Beam intensity is inversely proportional to the square of the distance from the source: doubling the distance cuts the intensity to one quarter."
+  },
+  "Intensidad inicial (I₁)": {
+   "fr": "Intensité initiale (I₁)",
+   "en": "Initial intensity (I₁)"
+  },
+  "Distancia inicial (cm)": {
+   "fr": "Distance initiale (cm)",
+   "en": "Initial distance (cm)"
+  },
+  "Distancia nueva (cm)": {
+   "fr": "Nouvelle distance (cm)",
+   "en": "New distance (cm)"
+  },
+  "{n} % de la intensidad inicial · I₂ = I₁ × (d₁/d₂)²": {
+   "fr": "{n} % de l'intensité initiale · I₂ = I₁ × (d₁/d₂)²",
+   "en": "{n}% of initial intensity · I₂ = I₁ × (d₁/d₂)²"
+  },
+  "mAs según la DFP": {
+   "fr": "mAs selon la DFF",
+   "en": "mAs by SID"
+  },
+  "Mantener la exposición al cambiar la distancia": {
+   "fr": "Garder l'exposition quand la distance change",
+   "en": "Keep exposure when distance changes"
+  },
+  "Para conservar la misma exposición en el receptor cuando cambia la distancia foco-película, el mAs se ajusta con el cuadrado de la relación de distancias.": {
+   "fr": "Pour conserver la même exposition au récepteur quand la distance foyer-film change, on ajuste les mAs avec le carré du rapport des distances.",
+   "en": "To keep the same receptor exposure when the source-to-image distance changes, adjust mAs by the square of the distance ratio."
+  },
+  "mAs original": {
+   "fr": "mAs d'origine",
+   "en": "Original mAs"
+  },
+  "DFP original (cm)": {
+   "fr": "DFF d'origine (cm)",
+   "en": "Original SID (cm)"
+  },
+  "DFP nueva (cm)": {
+   "fr": "Nouvelle DFF (cm)",
+   "en": "New SID (cm)"
+  },
+  "Regla del 15 %": {
+   "fr": "Règle des 15 %",
+   "en": "15% rule"
+  },
+  "Compensar kV y mAs": {
+   "fr": "Compenser kV et mAs",
+   "en": "Balance kV and mAs"
+  },
+  "Aumentar el kV un 15 % duplica aproximadamente la exposición en el receptor: para mantenerla, se baja el mAs a la mitad. Sirve para reducir dosis o tiempo de exposición; el contraste de la imagen disminuye al subir el kV.": {
+   "fr": "Augmenter les kV de 15 % double à peu près l'exposition au récepteur : pour la maintenir, on divise les mAs par deux. Utile pour réduire la dose ou le temps de pose ; le contraste de l'image diminue quand les kV montent.",
+   "en": "Raising kV by 15% roughly doubles receptor exposure: to keep it the same, halve the mAs. This helps reduce dose or exposure time; image contrast decreases as kV goes up."
+  },
+  "kV actual": {
+   "fr": "kV actuels",
+   "en": "Current kV"
+  },
+  "mAs actual": {
+   "fr": "mAs actuels",
+   "en": "Current mAs"
+  },
+  "Cambio": {
+   "fr": "Changement",
+   "en": "Change"
+  },
+  "Subir kV 15 % y bajar mAs a la mitad": {
+   "fr": "kV +15 % et mAs divisés par 2",
+   "en": "kV +15% and halve mAs"
+  },
+  "Bajar kV 15 % y duplicar mAs": {
+   "fr": "kV −15 % et mAs doublés",
+   "en": "kV −15% and double mAs"
+  },
+  "Menos dosis al paciente y menos contraste": {
+   "fr": "Moins de dose au patient et moins de contraste",
+   "en": "Less patient dose and less contrast"
+  },
+  "Más contraste y más dosis al paciente": {
+   "fr": "Plus de contraste et plus de dose au patient",
+   "en": "More contrast and more patient dose"
+  },
+  "mA × tiempo": {
+   "fr": "mA × temps",
+   "en": "mA × time"
+  },
+  "mAs, mA y tiempo de exposición": {
+   "fr": "mAs, mA et temps de pose",
+   "en": "mAs, mA and exposure time"
+  },
+  "El mAs es el producto de la corriente del tubo por el tiempo. A igual mAs, un tiempo más corto reduce la borrosidad por movimiento.": {
+   "fr": "Les mAs sont le produit du courant du tube par le temps. À mAs égaux, un temps plus court réduit le flou cinétique.",
+   "en": "mAs is tube current multiplied by time. At the same mAs, a shorter time reduces motion blur."
+  },
+  "Tiempo (ms)": {
+   "fr": "Temps (ms)",
+   "en": "Time (ms)"
+  },
+  "mAs deseado (opcional)": {
+   "fr": "mAs souhaités (facultatif)",
+   "en": "Target mAs (optional)"
+  },
+  "Para {n} mAs con {n} mA: {n} ms": {
+   "fr": "Pour {n} mAs à {n} mA : {n} ms",
+   "en": "For {n} mAs at {n} mA: {n} ms"
+  },
+  "Magnificación": {
+   "fr": "Agrandissement",
+   "en": "Magnification"
+  },
+  "Factor de aumento y tamaño real": {
+   "fr": "Facteur d'agrandissement et taille réelle",
+   "en": "Magnification factor and true size"
+  },
+  "El factor de magnificación es la distancia foco-película dividida por la distancia foco-objeto. Se reduce alejando el tubo o acercando la zona de interés al receptor.": {
+   "fr": "Le facteur d'agrandissement est la distance foyer-film divisée par la distance foyer-objet. On le réduit en éloignant le tube ou en rapprochant la zone d'intérêt du récepteur.",
+   "en": "The magnification factor is the source-to-image distance divided by the source-to-object distance. Reduce it by moving the tube farther away or the area of interest closer to the receptor."
+  },
+  "DFP (cm)": {
+   "fr": "DFF (cm)",
+   "en": "SID (cm)"
+  },
+  "Distancia objeto-receptor (cm)": {
+   "fr": "Distance objet-récepteur (cm)",
+   "en": "Object-to-receptor distance (cm)"
+  },
+  "Tamaño medido en la imagen (mm, opcional)": {
+   "fr": "Taille mesurée sur l'image (mm, facultatif)",
+   "en": "Size measured on image (mm, optional)"
+  },
+  "Tamaño real ≈ {n} mm": {
+   "fr": "Taille réelle ≈ {n} mm",
+   "en": "True size ≈ {n} mm"
+  },
+  "La imagen se ve un {n} % más grande que el objeto": {
+   "fr": "L'image paraît {n} % plus grande que l'objet",
+   "en": "The image looks {n}% larger than the object"
+  },
+  "TFGe (CKD-EPI 2021)": {
+   "fr": "DFGe (CKD-EPI 2021)",
+   "en": "eGFR (CKD-EPI 2021)"
+  },
+  "Función renal antes del contraste": {
+   "fr": "Fonction rénale avant le contraste",
+   "en": "Kidney function before contrast"
+  },
+  "Tasa de filtrado glomerular estimada a partir de la creatinina sérica, la edad y el sexo (ecuación CKD-EPI 2021, sin coeficiente de raza). La decisión de inyectar es siempre médica.": {
+   "fr": "Débit de filtration glomérulaire estimé à partir de la créatinine sérique, de l'âge et du sexe (équation CKD-EPI 2021, sans coefficient ethnique). La décision d'injecter est toujours médicale.",
+   "en": "Glomerular filtration rate estimated from serum creatinine, age and sex (CKD-EPI 2021 equation, no race coefficient). The decision to inject is always a medical one."
+  },
+  "Creatinina (mg/dl)": {
+   "fr": "Créatinine (mg/dl)",
+   "en": "Creatinine (mg/dL)"
+  },
+  "Edad (años)": {
+   "fr": "Âge (ans)",
+   "en": "Age (years)"
+  },
+  "Sexo": {
+   "fr": "Sexe",
+   "en": "Sex"
+  },
+  "Mujer": {
+   "fr": "Femme",
+   "en": "Female"
+  },
+  "Varón": {
+   "fr": "Homme",
+   "en": "Male"
+  },
+  "Sin riesgo aumentado por función renal en la mayoría de las guías": {
+   "fr": "Pas de sur-risque rénal selon la plupart des recommandations",
+   "en": "No increased kidney-related risk under most guidelines"
+  },
+  "Zona de precaución: avisar al médico antes de inyectar": {
+   "fr": "Zone de prudence : préviens le médecin avant d'injecter",
+   "en": "Caution zone: alert the physician before injecting"
+  },
+  "Riesgo aumentado: no inyectar sin indicación médica expresa": {
+   "fr": "Risque accru : n'injecte pas sans indication médicale expresse",
+   "en": "Increased risk: do not inject without explicit medical order"
+  },
+  "{n} ml/min/{n} m²": {
+   "fr": "{n} ml/min/{n} m²",
+   "en": "{n} mL/min/{n} m²"
+  },
+  "Dosis de contraste": {
+   "fr": "Dose de contraste",
+   "en": "Contrast dose"
+  },
+  "Volumen por peso y tiempo de inyección": {
+   "fr": "Volume selon le poids et durée d'injection",
+   "en": "Volume by weight and injection time"
+  },
+  "Cálculo orientativo del volumen según el peso. Respetá siempre el protocolo del servicio, la concentración del producto y la indicación médica.": {
+   "fr": "Calcul indicatif du volume selon le poids. Respecte toujours le protocole du service, la concentration du produit et la prescription médicale.",
+   "en": "Indicative volume calculation based on weight. Always follow department protocol, product concentration and the medical order."
+  },
+  "Peso (kg)": {
+   "fr": "Poids (kg)",
+   "en": "Weight (kg)"
+  },
+  "Contraste": {
+   "fr": "Contraste",
+   "en": "Contrast"
+  },
+  "Yodado · 1,5 ml/kg": {
+   "fr": "Iodé · 1,5 ml/kg",
+   "en": "Iodinated · 1.5 mL/kg"
+  },
+  "Yodado · 1,2 ml/kg": {
+   "fr": "Iodé · 1,2 ml/kg",
+   "en": "Iodinated · 1.2 mL/kg"
+  },
+  "Yodado · 2 ml/kg": {
+   "fr": "Iodé · 2 ml/kg",
+   "en": "Iodinated · 2 mL/kg"
+  },
+  "Gadolinio 0,5 M · 0,2 ml/kg": {
+   "fr": "Gadolinium 0,5 M · 0,2 ml/kg",
+   "en": "Gadolinium 0.5 M · 0.2 mL/kg"
+  },
+  "Gadobutrol 1 M · 0,1 ml/kg": {
+   "fr": "Gadobutrol 1 M · 0,1 ml/kg",
+   "en": "Gadobutrol 1 M · 0.1 mL/kg"
+  },
+  "Tope (ml)": {
+   "fr": "Maximum (ml)",
+   "en": "Max (mL)"
+  },
+  "Caudal (ml/s)": {
+   "fr": "Débit (ml/s)",
+   "en": "Flow rate (mL/s)"
+  },
+  "{n} ml": {
+   "fr": "{n} ml",
+   "en": "{n} mL"
+  },
+  "Inyección en ≈ {n} s a {n} ml/s": {
+   "fr": "Injection en ≈ {n} s à {n} ml/s",
+   "en": "Injection in ≈ {n} s at {n} mL/s"
+  },
+  "Inyección en ≈ {n} s a {n} ml/s · limitado por el tope": {
+   "fr": "Injection en ≈ {n} s à {n} ml/s · limité au maximum",
+   "en": "Injection in ≈ {n} s at {n} mL/s · capped at max"
+  },
+  "Ventana de TC": {
+   "fr": "Fenêtrage TDM",
+   "en": "CT window"
+  },
+  "Nivel y ancho sobre la escala Hounsfield": {
+   "fr": "Niveau et largeur sur l'échelle de Hounsfield",
+   "en": "Level and width on the Hounsfield scale"
+  },
+  "Simulador de exposición": {
+   "fr": "Simulateur d'exposition",
+   "en": "Exposure simulator"
+  },
+  "kV, mAs, distancia y parrilla": {
+   "fr": "kV, mAs, distance et grille",
+   "en": "kV, mAs, distance and grid"
+  },
+  "Herramientas": {
+   "fr": "Outils",
+   "en": "Tools"
+  },
+  "Herramienta": {
+   "fr": "Outil",
+   "en": "Tool"
+  },
+  "Herramienta no encontrada.": {
+   "fr": "Outil introuvable.",
+   "en": "Tool not found."
+  },
+  "Cálculo de apoyo para el estudio. Verificá siempre con el protocolo de tu servicio.": {
+   "fr": "Calcul d'aide à la révision. Vérifie toujours avec le protocole de ton service.",
+   "en": "Study aid calculation. Always check against your department protocol."
+  },
+  "Cerebro": {
+   "fr": "Cerveau",
+   "en": "Brain"
+  },
+  "Pulmón": {
+   "fr": "Poumon",
+   "en": "Lung"
+  },
+  "Mediastino": {
+   "fr": "Médiastin",
+   "en": "Mediastinum"
+  },
+  "Hueso": {
+   "fr": "Os",
+   "en": "Bone"
+  },
+  "Aire": {
+   "fr": "Air",
+   "en": "Air"
+  },
+  "Grasa": {
+   "fr": "Graisse",
+   "en": "Fat"
+  },
+  "Agua": {
+   "fr": "Eau",
+   "en": "Water"
+  },
+  "Partes blandas": {
+   "fr": "Parties molles",
+   "en": "Soft tissue"
+  },
+  "Sangre aguda": {
+   "fr": "Sang frais",
+   "en": "Acute blood"
+  },
+  "Hueso esponjoso": {
+   "fr": "Os spongieux",
+   "en": "Cancellous bone"
+  },
+  "Hueso cortical": {
+   "fr": "Os cortical",
+   "en": "Cortical bone"
+  },
+  "El nivel (WL) es el centro de la ventana y el ancho (WW) el rango de unidades Hounsfield repartido entre negro y blanco. Todo lo que queda por debajo se ve negro; por encima, blanco.": {
+   "fr": "Le niveau (WL) est le centre de la fenêtre et la largeur (WW) la plage d'unités Hounsfield répartie entre le noir et le blanc. Tout ce qui est en dessous apparaît noir ; au-dessus, blanc.",
+   "en": "The level (WL) is the center of the window and the width (WW) is the range of Hounsfield units spread from black to white. Everything below it looks black; everything above it, white."
+  },
+  "Nivel (WL):": {
+   "fr": "Niveau (WL) :",
+   "en": "Level (WL):"
+  },
+  "Ancho (WW):": {
+   "fr": "Largeur (WW) :",
+   "en": "Width (WW):"
+  },
+  "UH": {
+   "fr": "UH",
+   "en": "HU"
+  },
+  "{n} a {n} UH": {
+   "fr": "{n} à {n} UH",
+   "en": "{n} to {n} HU"
+  },
+  "Ventana estrecha: mucho contraste entre tejidos de densidad parecida": {
+   "fr": "Fenêtre étroite : fort contraste entre tissus de densité proche",
+   "en": "Narrow window: high contrast between tissues of similar density"
+  },
+  "Ventana ancha: se ven estructuras de densidades muy distintas, con menos contraste entre ellas": {
+   "fr": "Fenêtre large : des densités très différentes sont visibles, avec moins de contraste entre elles",
+   "en": "Wide window: very different densities are visible, with less contrast between them"
+  },
+  "Ventana intermedia": {
+   "fr": "Fenêtre intermédiaire",
+   "en": "Intermediate window"
+  },
+  "Tejido": {
+   "fr": "Tissu",
+   "en": "Tissue"
+  },
+  "Se ve": {
+   "fr": "Aspect",
+   "en": "Appears"
+  },
+  "negro": {
+   "fr": "noir",
+   "en": "black"
+  },
+  "blanco": {
+   "fr": "blanc",
+   "en": "white"
+  },
+  "gris": {
+   "fr": "gris",
+   "en": "gray"
+  },
+  "Ampliar imagen": {
+   "fr": "Agrandir l'image",
+   "en": "Enlarge image"
+  },
+  "Ponderación": {
+   "fr": "Pondération",
+   "en": "Weighting"
+  },
+  "Visor de imagen": {
+   "fr": "Visionneuse d'image",
+   "en": "Image viewer"
+  },
+  "Invertir": {
+   "fr": "Inverser",
+   "en": "Invert"
+  },
+  "Restablecer": {
+   "fr": "Réinitialiser",
+   "en": "Reset"
+  },
+  "Cerrar": {
+   "fr": "Fermer",
+   "en": "Close"
+  },
+  "Brillo": {
+   "fr": "Luminosité",
+   "en": "Brightness"
+  },
+  "Hígado": {
+   "fr": "Foie",
+   "en": "Liver"
+  },
+  "Sagital": {
+   "fr": "Sagittal",
+   "en": "Sagittal"
+  },
+  "Tomografía": {
+   "fr": "Scanner",
+   "en": "CT"
+  },
+  "Resonancia": {
+   "fr": "IRM",
+   "en": "MRI"
+  },
+  "Visor de cortes": {
+   "fr": "Visionneuse de coupes",
+   "en": "Slice viewer"
+  },
+  "Estudio": {
+   "fr": "Étude",
+   "en": "Study"
+  },
+  "Los estudios todavía no están disponibles.": {
+   "fr": "Les examens ne sont pas encore disponibles.",
+   "en": "The exams are not available yet."
+  },
+  "Estudios reales para recorrer corte por corte en los tres planos, con la ventana que elijas.": {
+   "fr": "Des examens réels à parcourir coupe par coupe dans les trois plans, avec la fenêtre de ton choix.",
+   "en": "Real exams to scroll slice by slice in all three planes, with the window you choose."
+  },
+  "Cada estudio se descarga la primera vez que lo abrís ({n} MB).": {
+   "fr": "Chaque examen se télécharge à sa première ouverture ({n} Mo).",
+   "en": "Each exam downloads the first time you open it ({n} MB)."
+  },
+  "Cada estudio se descarga la primera vez que lo abrís ({n} MB, {n} MB).": {
+   "fr": "Chaque examen se télécharge à sa première ouverture ({n} Mo, {n} Mo).",
+   "en": "Each exam downloads the first time you open it ({n} MB, {n} MB)."
+  },
+  "Cada estudio se descarga la primera vez que lo abrís ({n} MB, {n} MB, {n} MB).": {
+   "fr": "Chaque examen se télécharge à sa première ouverture ({n} Mo, {n} Mo, {n} Mo).",
+   "en": "Each exam downloads the first time you open it ({n} MB, {n} MB, {n} MB)."
+  },
+  "Cada estudio se descarga la primera vez que lo abrís ({n} MB, {n} MB, {n} MB, {n} MB).": {
+   "fr": "Chaque examen se télécharge à sa première ouverture ({n} Mo, {n} Mo, {n} Mo, {n} Mo).",
+   "en": "Each exam downloads the first time you open it ({n} MB, {n} MB, {n} MB, {n} MB)."
+  },
+  "Cada estudio se descarga la primera vez que lo abrís ({n} MB, {n} MB, {n} MB, {n} MB, {n} MB).": {
+   "fr": "Chaque examen se télécharge à sa première ouverture ({n} Mo, {n} Mo, {n} Mo, {n} Mo, {n} Mo).",
+   "en": "Each exam downloads the first time you open it ({n} MB, {n} MB, {n} MB, {n} MB, {n} MB)."
+  },
+  "Cada estudio se descarga la primera vez que lo abrís ({n} MB, {n} MB, {n} MB, {n} MB, {n} MB, {n} MB).": {
+   "fr": "Chaque examen se télécharge à sa première ouverture ({n} Mo, {n} Mo, {n} Mo, {n} Mo, {n} Mo, {n} Mo).",
+   "en": "Each exam downloads the first time you open it ({n} MB, {n} MB, {n} MB, {n} MB, {n} MB, {n} MB)."
+  },
+  "Cada estudio se descarga la primera vez que lo abrís ({n} MB, {n} MB, {n} MB, {n} MB, {n} MB, {n} MB, {n} MB).": {
+   "fr": "Chaque examen se télécharge à sa première ouverture ({n} Mo, {n} Mo, {n} Mo, {n} Mo, {n} Mo, {n} Mo, {n} Mo).",
+   "en": "Each exam downloads the first time you open it ({n} MB, {n} MB, {n} MB, {n} MB, {n} MB, {n} MB, {n} MB)."
+  },
+  "Cada estudio se descarga la primera vez que lo abrís ({n} MB, {n} MB, {n} MB, {n} MB, {n} MB, {n} MB, {n} MB, {n} MB).": {
+   "fr": "Chaque examen se télécharge à sa première ouverture ({n} Mo, {n} Mo, {n} Mo, {n} Mo, {n} Mo, {n} Mo, {n} Mo, {n} Mo).",
+   "en": "Each exam downloads the first time you open it ({n} MB, {n} MB, {n} MB, {n} MB, {n} MB, {n} MB, {n} MB, {n} MB)."
+  },
+  "Estudio no encontrado.": {
+   "fr": "Examen introuvable.",
+   "en": "Exam not found."
+  },
+  "Descargando estudio…": {
+   "fr": "Téléchargement de l'examen…",
+   "en": "Downloading exam…"
+  },
+  "Descargando estudio… {n} %": {
+   "fr": "Téléchargement de l'examen… {n} %",
+   "en": "Downloading exam… {n}%"
+  },
+  "Corte": {
+   "fr": "Coupe",
+   "en": "Slice"
+  },
+  "Recorrer": {
+   "fr": "Défiler",
+   "en": "Scroll"
+  },
+  "Ventana": {
+   "fr": "Fenêtre",
+   "en": "Window"
+  },
+  "Fuente:": {
+   "fr": "Source :",
+   "en": "Source:"
+  },
+  "Vóxel {n} × {n} × {n} mm · {n} × {n} × {n}. Estudio anonimizado y reducido para el teléfono: sirve para estudiar anatomía y ventanas, no para diagnóstico.": {
+   "fr": "Voxel {n} × {n} × {n} mm · {n} × {n} × {n}. Examen anonymisé et réduit pour le téléphone : il sert à étudier l'anatomie et le fenêtrage, pas au diagnostic.",
+   "en": "Voxel {n} × {n} × {n} mm · {n} × {n} × {n}. Anonymized exam, downsized for phones: for studying anatomy and windowing, not for diagnosis."
+  },
+  "Este visor necesita una versión más nueva de Safari (16.4 o posterior).": {
+   "fr": "Cette visionneuse nécessite une version plus récente de Safari (16.4 ou ultérieure).",
+   "en": "This viewer needs a newer version of Safari (16.4 or later)."
+  },
+  "No se pudo descargar el estudio. Revisá la conexión.": {
+   "fr": "Impossible de télécharger l'examen. Vérifie ta connexion.",
+   "en": "Could not download the exam. Check your connection."
+  },
+  "Deslizá el dedo hacia arriba o abajo sobre la imagen para recorrer los cortes. Tocá un punto para medir.": {
+   "fr": "Fais glisser le doigt vers le haut ou le bas sur l'image pour parcourir les coupes. Touche un point pour mesurer.",
+   "en": "Swipe up or down on the image to scroll through the slices. Tap a point to measure."
+  },
+  "Deslizá en horizontal para el ancho (WW) y en vertical para el nivel (WL).": {
+   "fr": "Glisse à l'horizontale pour la largeur (WW) et à la verticale pour le niveau (WL).",
+   "en": "Swipe horizontally for width (WW) and vertically for level (WL)."
+  },
+  "Der": {
+   "fr": "D",
+   "en": "R"
+  },
+  "Izq": {
+   "fr": "G",
+   "en": "L"
+  },
+  "Sagital {n}/{n}": {
+   "fr": "Sagittal {n}/{n}",
+   "en": "Sagittal {n}/{n}"
+  },
+  "Brillo {n} · Contraste {n}": {
+   "fr": "Luminosité {n} · Contraste {n}",
+   "en": "Brightness {n} · Contrast {n}"
+  },
+  "{n} UH · aire": {
+   "fr": "{n} UH · air",
+   "en": "{n} HU · air"
+  },
+  "{n} UH · pulmón": {
+   "fr": "{n} UH · poumon",
+   "en": "{n} HU · lung"
+  },
+  "{n} UH · grasa": {
+   "fr": "{n} UH · graisse",
+   "en": "{n} HU · fat"
+  },
+  "{n} UH · líquido": {
+   "fr": "{n} UH · liquide",
+   "en": "{n} HU · fluid"
+  },
+  "{n} UH · partes blandas": {
+   "fr": "{n} UH · parties molles",
+   "en": "{n} HU · soft tissue"
+  },
+  "{n} UH · realce o hueso esponjoso": {
+   "fr": "{n} UH · rehaussement ou os spongieux",
+   "en": "{n} HU · enhancement or cancellous bone"
+  },
+  "{n} UH · hueso o contraste denso": {
+   "fr": "{n} UH · os ou contraste dense",
+   "en": "{n} HU · bone or dense contrast"
+  },
+  "Señal {n}": {
+   "fr": "Signal {n}",
+   "en": "Signal {n}"
+  },
+  "Piel": {
+   "fr": "Peau",
+   "en": "Skin"
+  },
+  "Mostrar u ocultar Piel": {
+   "fr": "Afficher ou masquer : Peau",
+   "en": "Show or hide Skin"
+  },
+  "Opacidad de Piel": {
+   "fr": "Opacité : Peau",
+   "en": "Skin opacity"
+  },
+  "Músculos": {
+   "fr": "Muscles",
+   "en": "Muscles"
+  },
+  "Mostrar u ocultar Músculos": {
+   "fr": "Afficher ou masquer : Muscles",
+   "en": "Show or hide Muscles"
+  },
+  "Opacidad de Músculos": {
+   "fr": "Opacité : Muscles",
+   "en": "Muscles opacity"
+  },
+  "Esqueleto": {
+   "fr": "Squelette",
+   "en": "Skeleton"
+  },
+  "Mostrar u ocultar Esqueleto": {
+   "fr": "Afficher ou masquer : Squelette",
+   "en": "Show or hide Skeleton"
+  },
+  "Opacidad de Esqueleto": {
+   "fr": "Opacité : Squelette",
+   "en": "Skeleton opacity"
+  },
+  "Ligamentos": {
+   "fr": "Ligaments",
+   "en": "Ligaments"
+  },
+  "Mostrar u ocultar Ligamentos": {
+   "fr": "Afficher ou masquer : Ligaments",
+   "en": "Show or hide Ligaments"
+  },
+  "Opacidad de Ligamentos": {
+   "fr": "Opacité : Ligaments",
+   "en": "Ligaments opacity"
+  },
+  "Órganos": {
+   "fr": "Organes",
+   "en": "Organs"
+  },
+  "Mostrar u ocultar Órganos": {
+   "fr": "Afficher ou masquer : Organes",
+   "en": "Show or hide Organs"
+  },
+  "Opacidad de Órganos": {
+   "fr": "Opacité : Organes",
+   "en": "Organs opacity"
+  },
+  "Órganos femeninos": {
+   "fr": "Organes féminins",
+   "en": "Female organs"
+  },
+  "Mostrar u ocultar Órganos femeninos": {
+   "fr": "Afficher ou masquer : Organes féminins",
+   "en": "Show or hide Female organs"
+  },
+  "Opacidad de Órganos femeninos": {
+   "fr": "Opacité : Organes féminins",
+   "en": "Female organs opacity"
+  },
+  "Corazón y vasos": {
+   "fr": "Cœur et vaisseaux",
+   "en": "Heart and vessels"
+  },
+  "Mostrar u ocultar Corazón y vasos": {
+   "fr": "Afficher ou masquer : Cœur et vaisseaux",
+   "en": "Show or hide Heart and vessels"
+  },
+  "Opacidad de Corazón y vasos": {
+   "fr": "Opacité : Cœur et vaisseaux",
+   "en": "Heart and vessels opacity"
+  },
+  "Encéfalo": {
+   "fr": "Encéphale",
+   "en": "Brain"
+  },
+  "Mostrar u ocultar Encéfalo": {
+   "fr": "Afficher ou masquer : Encéphale",
+   "en": "Show or hide Brain"
+  },
+  "Opacidad de Encéfalo": {
+   "fr": "Opacité : Encéphale",
+   "en": "Brain opacity"
+  },
+  "Músculo": {
+   "fr": "Muscle",
+   "en": "Muscle"
+  },
+  "Cartílago": {
+   "fr": "Cartilage",
+   "en": "Cartilage"
+  },
+  "Disco intervertebral": {
+   "fr": "Disque intervertébral",
+   "en": "Intervertebral disc"
+  },
+  "Ligamento": {
+   "fr": "Ligament",
+   "en": "Ligament"
+  },
+  "Diente": {
+   "fr": "Dent",
+   "en": "Tooth"
+  },
+  "Aparato respiratorio": {
+   "fr": "Appareil respiratoire",
+   "en": "Respiratory system"
+  },
+  "Aparato digestivo": {
+   "fr": "Appareil digestif",
+   "en": "Digestive system"
+  },
+  "Aparato urinario": {
+   "fr": "Appareil urinaire",
+   "en": "Urinary system"
+  },
+  "Aparato genital": {
+   "fr": "Appareil génital",
+   "en": "Reproductive system"
+  },
+  "Mama": {
+   "fr": "Sein",
+   "en": "Breast"
+  },
+  "Sistema endocrino": {
+   "fr": "Système endocrinien",
+   "en": "Endocrine system"
+  },
+  "Sistema linfático": {
+   "fr": "Système lymphatique",
+   "en": "Lymphatic system"
+  },
+  "Órganos de los sentidos": {
+   "fr": "Organes des sens",
+   "en": "Sense organs"
+  },
+  "Otro": {
+   "fr": "Autre",
+   "en": "Other"
+  },
+  "Arteria": {
+   "fr": "Artère",
+   "en": "Artery"
+  },
+  "Vena": {
+   "fr": "Veine",
+   "en": "Vein"
+  },
+  "Corazón": {
+   "fr": "Cœur",
+   "en": "Heart"
+  },
+  "Sistema nervioso central": {
+   "fr": "Système nerveux central",
+   "en": "Central nervous system"
+  },
+  "Cargando modelo 3D…": {
+   "fr": "Chargement du modèle 3D…",
+   "en": "Loading 3D model…"
+  },
+  "Volver a la vista anterior": {
+   "fr": "Revenir à la vue précédente",
+   "en": "Back to previous view"
+  },
+  "Buscar estructura…": {
+   "fr": "Chercher une structure…",
+   "en": "Search structure…"
+  },
+  "DER": {
+   "fr": "DR",
+   "en": "RT"
+  },
+  "IZQ": {
+   "fr": "GA",
+   "en": "LT"
+  },
+  "Capas": {
+   "fr": "Couches",
+   "en": "Layers"
+  },
+  "Modo rayos X": {
+   "fr": "Mode rayons X",
+   "en": "X-ray mode"
+  },
+  "Plano de corte": {
+   "fr": "Plan de coupe",
+   "en": "Cutting plane"
+  },
+  "Reparos óseos": {
+   "fr": "Repères osseux",
+   "en": "Bony landmarks"
+  },
+  "Etiquetas": {
+   "fr": "Étiquettes",
+   "en": "Labels"
+  },
+  "Girá con un dedo · zoom y desplazamiento con dos · doble toque para enfocar": {
+   "fr": "Tourne avec un doigt · zoom et déplacement à deux · double toucher pour cibler",
+   "en": "Rotate with one finger · zoom and pan with two · double-tap to focus"
+  },
+  "No se pudo cargar el modelo 3D.": {
+   "fr": "Impossible de charger le modèle 3D.",
+   "en": "Could not load the 3D model."
+  },
+  "Cargando capa…": {
+   "fr": "Chargement de la couche…",
+   "en": "Loading layer…"
+  },
+  "I": {
+   "fr": "G",
+   "en": "L"
+  },
+  "D": {
+   "fr": "D",
+   "en": "R"
+  },
+  "Lado izquierda del paciente": {
+   "fr": "Côté gauche du patient",
+   "en": "Patient's left side"
+  },
+  "Lado derecha del paciente": {
+   "fr": "Côté droit du patient",
+   "en": "Patient's right side"
+  },
+  "Lado anterior": {
+   "fr": "Face antérieure",
+   "en": "Anterior side"
+  },
+  "Lado posterior": {
+   "fr": "Face postérieure",
+   "en": "Posterior side"
+  },
+  "Hombre": {
+   "fr": "Homme",
+   "en": "Male"
+  },
+  "{n} estructuras": {
+   "fr": "{n} structures",
+   "en": "{n} structures"
+  },
+  "Mostrar las {n} estructuras ocultas": {
+   "fr": "Afficher les {n} structures masquées",
+   "en": "Show the {n} hidden structures"
+  },
+  "Modelo: BodyParts3D © The Database Center for Life Science, CC BY-SA 2.1 Japón. Ligamentos y articulaciones: Z-Anatomy, CC BY-SA 4.0. Órganos femeninos: HuBMAP CCF 3D Reference Object Library, CC BY 4.0.": {
+   "fr": "Modèle : BodyParts3D © The Database Center for Life Science, CC BY-SA 2.1 Japon. Ligaments et articulations : Z-Anatomy, CC BY-SA 4.0. Organes féminins : HuBMAP CCF 3D Reference Object Library, CC BY 4.0.",
+   "en": "Model: BodyParts3D © The Database Center for Life Science, CC BY-SA 2.1 Japan. Ligaments and joints: Z-Anatomy, CC BY-SA 4.0. Female organs: HuBMAP CCF 3D Reference Object Library, CC BY 4.0."
+  },
+  "Modelo: BodyParts3D © The Database Center for Life Science, CC BY-SA 2.1 Japón. Ligamentos y articulaciones: Z-Anatomy, CC BY-SA 4.0. Órganos femeninos: HuBMAP CCF 3D Reference Object Library, CC BY 4.0. En el modelo «Mujer», el esqueleto, los músculos y la piel siguen siendo los del modelo base masculino, y la ubicación de los órganos femeninos es aproximada.": {
+   "fr": "Modèle : BodyParts3D © The Database Center for Life Science, CC BY-SA 2.1 Japon. Ligaments et articulations : Z-Anatomy, CC BY-SA 4.0. Organes féminins : HuBMAP CCF 3D Reference Object Library, CC BY 4.0. Dans le modèle « Femme », le squelette, les muscles et la peau restent ceux du modèle de base masculin, et la position des organes féminins est approximative.",
+   "en": "Model: BodyParts3D © The Database Center for Life Science, CC BY-SA 2.1 Japan. Ligaments and joints: Z-Anatomy, CC BY-SA 4.0. Female organs: HuBMAP CCF 3D Reference Object Library, CC BY 4.0. In the “Female” model, the skeleton, muscles and skin are still those of the male base model, and the position of the female organs is approximate."
+  },
+  "Sin corte": {
+   "fr": "Sans coupe",
+   "en": "No cut"
+  },
+  "Posición del corte": {
+   "fr": "Position de la coupe",
+   "en": "Cut position"
+  },
+  "Elegí un plano para cortar el modelo, como en TC o RM.": {
+   "fr": "Choisis un plan pour couper le modèle, comme en TDM ou en IRM.",
+   "en": "Pick a plane to cut the model, as in CT or MRI."
+  },
+  "Qué es": {
+   "fr": "Définition",
+   "en": "Overview"
+  },
+  "Rx": {
+   "fr": "Rx",
+   "en": "X-ray"
+  },
+  "TC": {
+   "fr": "TDM",
+   "en": "CT"
+  },
+  "RM": {
+   "fr": "IRM",
+   "en": "MRI"
+  },
+  "Patología": {
+   "fr": "Pathologie",
+   "en": "Pathology"
+  },
+  "Enfocar": {
+   "fr": "Cibler",
+   "en": "Focus"
+  },
+  "Aislar": {
+   "fr": "Isoler",
+   "en": "Isolate"
+  },
+  "Ocultar": {
+   "fr": "Masquer",
+   "en": "Hide"
+  },
+  "Reparo óseo": {
+   "fr": "Repère osseux",
+   "en": "Bony landmark"
+  },
+  "Nivel C3": {
+   "fr": "Niveau C3",
+   "en": "Level C3"
+  },
+  "Nivel C5": {
+   "fr": "Niveau C5",
+   "en": "Level C5"
+  },
+  "Nivel C7–T1": {
+   "fr": "Niveau C7–T1",
+   "en": "Level C7–T1"
+  },
+  "Nivel L2–L3": {
+   "fr": "Niveau L2–L3",
+   "en": "Level L2–L3"
+  },
+  "Nivel L4–L5": {
+   "fr": "Niveau L4–L5",
+   "en": "Level L4–L5"
+  },
+  "Nivel S1–S2": {
+   "fr": "Niveau S1–S2",
+   "en": "Level S1–S2"
+  },
+  "Nivel T2–T3": {
+   "fr": "Niveau T2–T3",
+   "en": "Level T2–T3"
+  },
+  "Nivel T4–T5": {
+   "fr": "Niveau T4–T5",
+   "en": "Level T4–T5"
+  },
+  "Nivel T7": {
+   "fr": "Niveau T7",
+   "en": "Level T7"
+  },
+  "Nivel T9–T10": {
+   "fr": "Niveau T9–T10",
+   "en": "Level T9–T10"
+  },
+  "Nivel cóccix": {
+   "fr": "Niveau coccyx",
+   "en": "Level coccyx"
+  },
+  "Ver el hueso": {
+   "fr": "Voir l'os",
+   "en": "View bone"
+  },
+  "Tocá un punto naranja para ver el reparo": {
+   "fr": "Touche un point orange pour voir le repère",
+   "en": "Tap an orange dot to see the landmark"
+  },
+  "Reparo": {
+   "fr": "Repère",
+   "en": "Landmark"
+  },
+  "Sin resultados": {
+   "fr": "Aucun résultat",
+   "en": "No results"
+  },
+  "Etiquetas ocultas": {
+   "fr": "Étiquettes masquées",
+   "en": "Labels hidden"
+  },
+  "Etiquetas con nombre": {
+   "fr": "Étiquettes avec noms",
+   "en": "Named labels"
+  },
+  "Números: pensá el nombre y tocá para verlo": {
+   "fr": "Numéros : trouve le nom, puis touche pour le voir",
+   "en": "Numbers: recall the name, then tap to see it"
+  },
+  "Ficha": {
+   "fr": "Fiche",
+   "en": "Details"
+  },
+  "Huesos": {
+   "fr": "Os",
+   "en": "Bones"
+  },
+  "¿Qué estructura está resaltada?": {
+   "fr": "Quelle structure est surlignée ?",
+   "en": "Which structure is highlighted?"
+  },
+  "Siguiente": {
+   "fr": "Suivant",
+   "en": "Next"
+  }
+ },
+ "code": [
+  {
+   "file": "js/atlasview.js",
+   "line": 65,
+   "source": "'Lado ' + (o === 'I' || o === 'D' ? x[2] + ' del paciente' : x[2])",
+   "fr": "Côté {0} du patient",
+   "en": "Patient's {0} side"
+  },
+  {
+   "file": "js/atlasview.js",
+   "line": 65,
+   "source": "'Lado ' + (o === 'I' || o === 'D' ? x[3] + ' del paciente' : x[3])",
+   "fr": "Côté {0} du patient",
+   "en": "Patient's {0} side"
+  },
+  {
+   "file": "js/atlasview.js",
+   "line": 130,
+   "source": "`Nivel ${esc(l.level)}`",
+   "fr": "Niveau {0}",
+   "en": "Level {0}"
+  },
+  {
+   "file": "js/atlasview.js",
+   "line": 217,
+   "source": "`Vista desde el tubo · rayo central: ${esc(pr.centralRay || '')}`",
+   "fr": "Vue depuis le tube · rayon directeur : {0}",
+   "en": "View from the tube · central ray: {0}"
+  },
+  {
+   "file": "js/slices.js",
+   "line": 56,
+   "source": "`Fuente: ... ${esc(m.credit || '')} · ${esc(m.license || '')}` (branche sans m.source)",
+   "fr": "Source : {0} · {1}",
+   "en": "Source: {0} · {1}"
+  }
+ ]
+}

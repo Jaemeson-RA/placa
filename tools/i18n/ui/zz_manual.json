@@ -1,0 +1,80 @@
+{
+"dict": {
+"Incidencia del día: {0}": {
+"fr": "Incidence du jour : {0}",
+"en": "Projection of the day: {0}"
+},
+"Caso pendiente: {0}": {
+"fr": "Cas à faire : {0}",
+"en": "Pending case: {0}"
+},
+"Vista desde el tubo · rayo central: {0}": {
+"fr": "Vue depuis le tube · rayon directeur : {0}",
+"en": "View from the tube · central ray: {0}"
+},
+"Pregunta {n} de {n} · {0}": {
+"fr": "Question {n} sur {n} · {0}",
+"en": "Question {n} of {n} · {0}"
+},
+"Tu respuesta: {0}": {
+"fr": "Ta réponse : {0}",
+"en": "Your answer: {0}"
+},
+"{0} (real)": {
+"fr": "{0} (réel)",
+"en": "{0} (real)"
+},
+"Esta estaba bien hecha. {0} Repetir una placa correcta es dosis de más para el paciente.": {
+"fr": "Celle-ci était réussie. {0} Refaire un cliché correct, c'est une dose inutile pour le patient.",
+"en": "This one was fine. {0} Repeating a good radiograph means extra dose for the patient."
+},
+"Había que repetirla. {0}": {
+"fr": "Il fallait la refaire. {0}",
+"en": "It had to be repeated. {0}"
+},
+"Repetirla era lo correcto, pero el motivo es otro. {0}": {
+"fr": "La refaire était juste, mais pour une autre raison. {0}",
+"en": "Repeating it was right, but for a different reason. {0}"
+},
+"{0}: era aceptable": {
+"fr": "{0} : elle était acceptable",
+"en": "{0}: it was acceptable"
+},
+"Qué es": {
+"fr": "De quoi s'agit-il",
+"en": "What it is"
+},
+"TC": {
+"fr": "Scanner",
+"en": "CT"
+},
+"Quiz 3D": {
+"fr": "Quiz 3D",
+"en": "3D quiz"
+},
+"Hola, Alejandra. ¿Qué repasamos hoy?": {
+"fr": "Bonjour, Alejandra. On révise quoi aujourd'hui ?",
+"en": "Hi, Alejandra. What shall we review today?"
+},
+"Idioma": {
+"fr": "Langue",
+"en": "Language"
+},
+"{0} (reducida y en escala de grises para Placa) · {1}": {
+"fr": "{0} (réduite et en niveaux de gris pour Placa) · {1}",
+"en": "{0} (downsized and converted to grayscale for Placa) · {1}"
+},
+"{0} (reducida y en escala de grises para Placa)": {
+"fr": "{0} (réduite et en niveaux de gris pour Placa)",
+"en": "{0} (downsized and converted to grayscale for Placa)"
+},
+"{0} (imagen original); defecto simulado para Placa · {1}": {
+"fr": "{0} (image d'origine) ; défaut simulé pour Placa · {1}",
+"en": "{0} (original image); defect simulated for Placa · {1}"
+},
+"{0} (imagen original); defecto simulado para Placa": {
+"fr": "{0} (image d'origine) ; défaut simulé pour Placa",
+"en": "{0} (original image); defect simulated for Placa"
+}
+}
+}

@@ -1,5 +1,6 @@
 // Pantalla del atlas 3D (exploración libre, vista de incidencia y quiz de identificación)
 import { esc, ic, $, norm, data, S, save, touchDay, shuffle, bul, toast } from './core.js';
+import { LANG } from './i18n.js';
 import { Atlas, SYS, LAYERS } from './atlas.js';
 
 let atlas = null, host = null, ready = null, notes = [], lastMode = 'free';
@@ -61,8 +62,9 @@ export async function mountAtlas(view, params = {}) {
   a.onProgress = (id, on) => { hint.textContent = on ? 'Cargando capa…' : ''; };
 
   const inset = () => { const el = ui.firstElementChild, px = el && mode !== 'quiz' ? el.offsetHeight + (el.classList.contains('sheet') ? 0 : 12) : 0; a.setInset(px); px ? root.style.setProperty('--ins', px + 'px') : root.style.removeProperty('--ins'); };
+  const SIDE = { fr: { I: 'G' }, en: { I: 'L', D: 'R' } }[LANG] || {};
   const OR = { I: ['I', 'D', 'izquierda', 'derecha'], D: ['D', 'I', 'derecha', 'izquierda'], A: ['A', 'P', 'anterior', 'posterior'], P: ['P', 'A', 'posterior', 'anterior'] };
-  a.onView = o => { const x = OR[o], r = $('#a-or', root), l = $('#a-ol', root); if (!r) return; r.textContent = x[0]; l.textContent = x[1]; r.title = 'Lado ' + (o === 'I' || o === 'D' ? x[2] + ' del paciente' : x[2]); l.title = 'Lado ' + (o === 'I' || o === 'D' ? x[3] + ' del paciente' : x[3]); };
+  a.onView = o => { const x = OR[o], r = $('#a-or', root), l = $('#a-ol', root); if (!r) return; r.textContent = SIDE[x[0]] || x[0]; l.textContent = SIDE[x[1]] || x[1]; r.title = 'Lado ' + (o === 'I' || o === 'D' ? x[2] + ' del paciente' : x[2]); l.title = 'Lado ' + (o === 'I' || o === 'D' ? x[3] + ' del paciente' : x[3]); };
   a.onView(a._o || 'I'); a.gestures = mode === 'free'; a.setInset(0);
   // ---- etiquetas sobre las estructuras: se recalculan cuando la cámara se detiene
   const lab = $('#a-lab', root); let etq = 1;   // 1 nombres · 2 números para adivinar · 0 ocultas
@@ -245,7 +247,7 @@ async function runQuiz(a, ui, hint, setX) {
   const pools = { esqueleto: 'Huesos', ligamentos: 'Ligamentos', organos: 'Órganos', vasos: 'Corazón y vasos', musculos: 'Músculos', nervioso: 'Encéfalo' };
   if (a.sex === 'f') pools.mujer = 'Órganos femeninos';
   let layer = 'esqueleto', n = 0, ok = 0;
-  const baseName = p => p.name.replace(/\s+(derech[oa]|izquierd[oa])\b/i, '');
+  const baseName = p => p.name.replace(/\s+(derech[oa]|izquierd[oa]|droite?|gauche)\b/i, '').replace(/^(right|left)\s+(\w)/i, (_, s, c) => c.toUpperCase());
   async function next() {
     for (const id of Object.keys(pools)) await a.setLayer(id, id === layer, 1);
     await a.setLayer('piel', true, 0.12);

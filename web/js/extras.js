@@ -1,6 +1,7 @@
 // Tarjetas de repaso espaciado, cuaderno personal, simulador de exposición, buscador y copia de seguridad
 import { esc, ic, $, $$, norm, data, images, S, save, touchDay, today, row, toast, shuffle } from './core.js';
 import { toolList } from './tools.js';
+import { LOCALE } from './i18n.js';
 
 S.fc ||= {}; S.notes ||= {}; S.fav ||= {};
 
@@ -130,7 +131,7 @@ export function backup({ setTop, page, head }) {
 // ===================== SIMULADOR DE EXPOSICIÓN
 const REF = { torax: { kv: 120, mas: 3, d: 180, g: 1 }, msup: { kv: 55, mas: 3, d: 100, g: 0 }, minf: { kv: 62, mas: 5, d: 100, g: 0 }, pelvis: { kv: 75, mas: 20, d: 100, g: 1 }, columna: { kv: 75, mas: 16, d: 150, g: 1 }, abdomen: { kv: 75, mas: 25, d: 100, g: 1 } };
 const SIM = { 'rx-torax-pa-normal': 'Tórax PA', 'rx-mano-pa-normal': 'Mano PA', 'rx-rodilla-ap-normal': 'Rodilla AP', 'rx-pelvis-ap-normal': 'Pelvis AP', 'rx-cervical-lat-normal': 'Cervical lateral' };
-const num = (n, d = 1) => n.toLocaleString('es-AR', { maximumFractionDigits: d });
+const num = (n, d = 1) => n.toLocaleString(LOCALE, { maximumFractionDigits: d });
 export async function simulador({ setTop, page, head }, pick) {
   setTop('Simulador', true);
   const im = await images(); const list = Object.keys(SIM).map(id => im[id]).filter(Boolean);

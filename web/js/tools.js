@@ -1,7 +1,8 @@
 // Calculadoras de técnica
 import { esc, ic, $, $$, data } from './core.js';
+import { LOCALE } from './i18n.js';
 
-const fmt = (n, d = 1) => Number.isFinite(n) ? n.toLocaleString('es-AR', { maximumFractionDigits: d, minimumFractionDigits: 0 }) : '—';
+const fmt = (n, d = 1) => Number.isFinite(n) ? n.toLocaleString(LOCALE, { maximumFractionDigits: d, minimumFractionDigits: 0 }) : '—';
 const f = (id, label, val, attrs = '') => `<label class="field"><span>${esc(label)}</span><input id="${id}" type="number" inputmode="decimal" value="${val}" ${attrs}></label>`;
 const v = id => parseFloat(String($('#' + id).value).replace(',', '.'));
 

@@ -1,4 +1,5 @@
 import { ICONS } from './icons.js';
+import { LANG } from './i18n.js';
 
 export const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 export const ic = (n, cls = '') => `<svg class="ic ${cls}" viewBox="0 0 24 24" aria-hidden="true">${ICONS[n] || ''}</svg>`;
@@ -25,7 +26,9 @@ export const streak = () => {
 const cache = {};
 export async function data(name) {
   if (!(name in cache)) {
-    cache[name] = fetch(`content/${name}.json`).then(r => r.ok ? r.json() : null).catch(() => null);
+    const es = () => fetch(`content/${name}.json`).then(r => r.ok ? r.json() : null).catch(() => null);
+    // otro idioma: content/<idioma>/; si falta el archivo, queda el original en español
+    cache[name] = LANG === 'es' ? es() : fetch(`content/${LANG}/${name}.json`).then(r => r.ok ? r.json() : es()).catch(es);
   }
   return cache[name];
 }

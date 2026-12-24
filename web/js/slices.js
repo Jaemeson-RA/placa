@@ -1,9 +1,10 @@
 // Visor de cortes: estudios reales de TC y RM en los tres planos, con ventana ajustable
 import { esc, ic, $, $$ } from './core.js';
+import { locJson } from './i18n.js';
 
 let INDEX = null;
 const VOLS = new Map();
-const index = async () => INDEX || (INDEX = await fetch('vol/index.json').then(r => r.ok ? r.json() : { volumes: [] }).catch(() => ({ volumes: [] })));
+const index = async () => INDEX || (INDEX = await locJson('vol_index', 'vol/index.json').catch(() => null) || { volumes: [] });
 
 async function load(meta, onProgress) {
   if (VOLS.has(meta.id)) return VOLS.get(meta.id);
@@ -87,6 +88,7 @@ export async function slicesView(id, { setTop, page, head }) {
     if (st.plane === 'axial') { let o = k * ny * nx; for (let n = g.w * g.h; i < n; i++, o++) { let c = (vol[o] - lo) * sc; c = c < 0 ? 0 : c > 255 ? 255 : c | 0; px[i] = 0xff000000 | c << 16 | c << 8 | c; } }
     else for (let v = 0; v < g.h; v++) for (let u = 0; u < g.w; u++, i++) { let c = (sample(u, v, k) - lo) * sc; c = c < 0 ? 0 : c > 255 ? 255 : c | 0; px[i] = 0xff000000 | c << 16 | c << 8 | c; }
     ctx.putImageData(img, 0, 0);
+    if (!$('#sl-pos')) return;
     $('#sl-pos').textContent = `${PLANES[st.plane]} ${k + 1}/${g.n}`;
     $('#sl-win').textContent = isTC ? `WL ${Math.round(st.wl)} · WW ${Math.round(st.ww)}` : `Brillo ${Math.round(st.wl)} · Contraste ${Math.round(st.ww)}`;
   };

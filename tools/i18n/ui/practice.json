@@ -1,0 +1,1364 @@
+{
+ "dict": {
+  "Lectura de imagen": {
+   "fr": "Lecture d'image",
+   "en": "Image reading"
+  },
+  "Técnica y calidad": {
+   "fr": "Technique et qualité",
+   "en": "Technique and quality"
+  },
+  "Seguridad": {
+   "fr": "Sécurité",
+   "en": "Safety"
+  },
+  "Contraste": {
+   "fr": "Contraste",
+   "en": "Contrast"
+  },
+  "Paciente": {
+   "fr": "Patient",
+   "en": "Patient"
+  },
+  "Rx": {
+   "fr": "Rx",
+   "en": "X-ray"
+  },
+  "TC": {
+   "fr": "Scanner",
+   "en": "CT"
+  },
+  "RM": {
+   "fr": "IRM",
+   "en": "MRI"
+  },
+  "Mamografía": {
+   "fr": "Mammographie",
+   "en": "Mammography"
+  },
+  "Quirófano": {
+   "fr": "Bloc opératoire",
+   "en": "Operating room"
+  },
+  "Contrastados": {
+   "fr": "Examens avec contraste",
+   "en": "Contrast studies"
+  },
+  "Densitometría": {
+   "fr": "Densitométrie",
+   "en": "Densitometry"
+  },
+  "Dental": {
+   "fr": "Dentaire",
+   "en": "Dental"
+  },
+  "Pediatría": {
+   "fr": "Pédiatrie",
+   "en": "Pediatrics"
+  },
+  "Angiografía": {
+   "fr": "Angiographie",
+   "en": "Angiography"
+  },
+  "Medicina nuclear": {
+   "fr": "Médecine nucléaire",
+   "en": "Nuclear medicine"
+  },
+  "Radioterapia": {
+   "fr": "Radiothérapie",
+   "en": "Radiation therapy"
+  },
+  "General": {
+   "fr": "Général",
+   "en": "General"
+  },
+  "Todos": {
+   "fr": "Tous",
+   "en": "All"
+  },
+  "Entrenamiento": {
+   "fr": "Entraînement",
+   "en": "Training"
+  },
+  "Práctica": {
+   "fr": "Pratique",
+   "en": "Practice"
+  },
+  "Casos paso a paso, lectura de imágenes reales y preguntas por tema. Todo queda guardado en tu teléfono.": {
+   "fr": "Cas pas à pas, lecture d'images réelles et questions par thème. Tout est enregistré sur ton téléphone.",
+   "en": "Step-by-step cases, real image reading and questions by topic. Everything is saved on your phone."
+  },
+  "Quiz mixto": {
+   "fr": "Quiz mixte",
+   "en": "Mixed quiz"
+  },
+  "10 preguntas, prioriza las que fallaste": {
+   "fr": "10 questions, priorité à tes erreurs",
+   "en": "10 questions, missed ones first"
+  },
+  "Simulacro de examen": {
+   "fr": "Examen blanc",
+   "en": "Mock exam"
+  },
+  "Con tiempo, nota final y repaso": {
+   "fr": "Chronométré, note et correction",
+   "en": "Timed, final score and review"
+  },
+  "Control de calidad": {
+   "fr": "Contrôle qualité",
+   "en": "Quality control"
+  },
+  "¿La aceptás o la repetís?": {
+   "fr": "Tu l'acceptes ou tu la refais ?",
+   "en": "Accept it or repeat it?"
+  },
+  "Quiz 3D": {
+   "fr": "Quiz 3D",
+   "en": "3D quiz"
+  },
+  "Reconocé estructuras en el modelo": {
+   "fr": "Reconnais les structures du modèle",
+   "en": "Identify structures on the model"
+  },
+  "Tarjetas": {
+   "fr": "Cartes",
+   "en": "Flashcards"
+  },
+  "Repaso espaciado, cinco minutos por día": {
+   "fr": "Répétition espacée, 5 min par jour",
+   "en": "Spaced review, five minutes a day"
+  },
+  "Mis errores": {
+   "fr": "Mes erreurs",
+   "en": "My mistakes"
+  },
+  "{n} preguntas para volver a intentar": {
+   "fr": "{n} questions à retenter",
+   "en": "{n} questions to retry"
+  },
+  "Casos prácticos": {
+   "fr": "Cas pratiques",
+   "en": "Practice cases"
+  },
+  "{n}/{n} resueltos": {
+   "fr": "{n}/{n} résolus",
+   "en": "{n}/{n} solved"
+  },
+  "Sin casos en esta categoría": {
+   "fr": "Aucun cas dans cette catégorie",
+   "en": "No cases in this category"
+  },
+  "Preguntas por tema": {
+   "fr": "Questions par thème",
+   "en": "Questions by topic"
+  },
+  "{n} preguntas": {
+   "fr": "{n} questions",
+   "en": "{n} questions"
+  },
+  "{n}/{n} dominadas": {
+   "fr": "{n}/{n} maîtrisées",
+   "en": "{n}/{n} mastered"
+  },
+  "Correcto": {
+   "fr": "Correct",
+   "en": "Correct"
+  },
+  "No es esa": {
+   "fr": "Ce n'est pas ça",
+   "en": "Not that one"
+  },
+  "Caso práctico": {
+   "fr": "Cas pratique",
+   "en": "Practice case"
+  },
+  "Caso no encontrado.": {
+   "fr": "Cas introuvable.",
+   "en": "Case not found."
+  },
+  "Ampliar imagen": {
+   "fr": "Agrandir l'image",
+   "en": "Enlarge image"
+  },
+  "Imagen del caso": {
+   "fr": "Image du cas",
+   "en": "Case image"
+  },
+  "Tocá la imagen para ampliarla y ajustar brillo y contraste.": {
+   "fr": "Touche l'image pour l'agrandir et régler luminosité et contraste.",
+   "en": "Tap the image to enlarge it and adjust brightness and contrast."
+  },
+  "Pregunta {n} de {n}": {
+   "fr": "Question {n} sur {n}",
+   "en": "Question {n} of {n}"
+  },
+  "Siguiente": {
+   "fr": "Suivant",
+   "en": "Next"
+  },
+  "Ver cierre del caso": {
+   "fr": "Voir la conclusion",
+   "en": "See case wrap-up"
+  },
+  "Para llevarte": {
+   "fr": "À retenir",
+   "en": "Takeaway"
+  },
+  "Repasar el tema": {
+   "fr": "Revoir le thème",
+   "en": "Review the topic"
+  },
+  "Abrir la sección de estudio": {
+   "fr": "Ouvrir la section d'étude",
+   "en": "Open the study section"
+  },
+  "Repasar la ficha": {
+   "fr": "Revoir la fiche",
+   "en": "Review the sheet"
+  },
+  "Todos los casos": {
+   "fr": "Tous les cas",
+   "en": "All cases"
+  },
+  "Otro caso": {
+   "fr": "Autre cas",
+   "en": "Another case"
+  },
+  "Las preguntas todavía no están disponibles.": {
+   "fr": "Les questions ne sont pas encore disponibles.",
+   "en": "Questions are not available yet."
+  },
+  "No tenés preguntas falladas para repasar.": {
+   "fr": "Tu n'as aucune question ratée à revoir.",
+   "en": "You have no missed questions to review."
+  },
+  "Volver a Práctica": {
+   "fr": "Retour à Pratique",
+   "en": "Back to Practice"
+  },
+  "Imagen de la pregunta": {
+   "fr": "Image de la question",
+   "en": "Question image"
+  },
+  "Ver resultado": {
+   "fr": "Voir le résultat",
+   "en": "See results"
+  },
+  "{n} de {n} correctas": {
+   "fr": "{n} sur {n} correctes",
+   "en": "{n} of {n} correct"
+  },
+  "Excelente. Esto ya lo tenés.": {
+   "fr": "Excellent. C'est acquis.",
+   "en": "Excellent. You've got this."
+  },
+  "Muy bien. Repasá las que fallaste.": {
+   "fr": "Très bien. Revois celles que tu as ratées.",
+   "en": "Very good. Review the ones you missed."
+  },
+  "A repasar: las vas a volver a ver primero.": {
+   "fr": "À revoir : tu les reverras en premier.",
+   "en": "Needs review: you'll see these first."
+  },
+  "Para repasar": {
+   "fr": "À revoir",
+   "en": "To review"
+  },
+  "Volver": {
+   "fr": "Retour",
+   "en": "Back"
+  },
+  "Otra ronda": {
+   "fr": "Nouvelle série",
+   "en": "Another round"
+  },
+  "No hay preguntas en este tema.": {
+   "fr": "Aucune question dans ce thème.",
+   "en": "No questions in this topic."
+  },
+  "Respondés todo sin ver las correcciones. Al final tenés la nota, el detalle por tema y el repaso de los errores.": {
+   "fr": "Tu réponds à tout sans voir les corrections. À la fin : ta note, le détail par thème et la revue des erreurs.",
+   "en": "Answer everything without seeing corrections. At the end you get your score, a breakdown by topic and a review of mistakes."
+  },
+  "Cantidad de preguntas": {
+   "fr": "Nombre de questions",
+   "en": "Number of questions"
+  },
+  "Tiempo": {
+   "fr": "Temps",
+   "en": "Time"
+  },
+  "1 minuto por pregunta": {
+   "fr": "1 minute par question",
+   "en": "1 minute per question"
+  },
+  "Sin límite": {
+   "fr": "Sans limite",
+   "en": "No limit"
+  },
+  "Temas": {
+   "fr": "Thèmes",
+   "en": "Topics"
+  },
+  "Quitar todos": {
+   "fr": "Tout décocher",
+   "en": "Clear all"
+  },
+  "Marcar todos": {
+   "fr": "Tout cocher",
+   "en": "Select all"
+  },
+  "{n} preguntas disponibles en los temas elegidos.": {
+   "fr": "{n} questions disponibles dans les thèmes choisis.",
+   "en": "{n} questions available in the selected topics."
+  },
+  "Empezar": {
+   "fr": "Commencer",
+   "en": "Start"
+  },
+  "Últimos simulacros": {
+   "fr": "Derniers examens blancs",
+   "en": "Recent mock exams"
+  },
+  "{n} de {n} · {n}": {
+   "fr": "{n} sur {n} · {n}",
+   "en": "{n} of {n} · {n}"
+  },
+  "Anterior": {
+   "fr": "Précédent",
+   "en": "Previous"
+  },
+  "Entregar": {
+   "fr": "Rendre",
+   "en": "Submit"
+  },
+  "Entregar ahora": {
+   "fr": "Rendre maintenant",
+   "en": "Submit now"
+  },
+  "Te quedan {n} sin responder. ¿Entregar igual?": {
+   "fr": "Il te reste {n} questions sans réponse. Rendre quand même ?",
+   "en": "You still have {n} unanswered. Submit anyway?"
+  },
+  "Nota {n} sobre {n} · {n}:{n} min. Muy buen nivel.": {
+   "fr": "Note {n} sur {n} · {n}:{n} min. Très bon niveau.",
+   "en": "Score {n} out of {n} · {n}:{n} min. Very strong level."
+  },
+  "Nota {n} sobre {n} · {n}:{n} min. Aprobado. Mirá los temas más flojos.": {
+   "fr": "Note {n} sur {n} · {n}:{n} min. Réussi. Revois tes thèmes les plus faibles.",
+   "en": "Score {n} out of {n} · {n}:{n} min. Passed. Check your weakest topics."
+  },
+  "Nota {n} sobre {n} · {n}:{n} min. Todavía falta. Empezá por los temas más flojos.": {
+   "fr": "Note {n} sur {n} · {n}:{n} min. Pas encore. Commence par tes thèmes les plus faibles.",
+   "en": "Score {n} out of {n} · {n}:{n} min. Not there yet. Start with your weakest topics."
+  },
+  "Por tema": {
+   "fr": "Par thème",
+   "en": "By topic"
+  },
+  "{n} de {n}": {
+   "fr": "{n} sur {n}",
+   "en": "{n} of {n}"
+  },
+  "Para repasar ({n})": {
+   "fr": "À revoir ({n})",
+   "en": "To review ({n})"
+  },
+  "Sin responder": {
+   "fr": "Sans réponse",
+   "en": "Unanswered"
+  },
+  "Otro simulacro": {
+   "fr": "Nouvel examen blanc",
+   "en": "Another mock exam"
+  },
+  "Radiografía": {
+   "fr": "Radiographie",
+   "en": "Radiograph"
+  },
+  "Este entrenamiento todavía no está disponible.": {
+   "fr": "Cet entraînement n'est pas encore disponible.",
+   "en": "This training is not available yet."
+  },
+  "Antes de enviar una radiografía hay que decidir si sirve. Mirá los ejemplos y después practicá: ¿la aceptás o la repetís?": {
+   "fr": "Avant d'envoyer une radiographie, il faut décider si elle est exploitable. Regarde les exemples puis entraîne-toi : tu l'acceptes ou tu la refais ?",
+   "en": "Before sending a radiograph, you have to decide if it is usable. Look at the examples, then practice: accept it or repeat it?"
+  },
+  "Empezar: 10 radiografías": {
+   "fr": "Commencer : 10 radiographies",
+   "en": "Start: 10 radiographs"
+  },
+  "{n} de {n} radiografías bien evaluadas": {
+   "fr": "{n} radiographies sur {n} bien évaluées",
+   "en": "{n} of {n} radiographs judged correctly"
+  },
+  "{n} radiografías: {n} bien hechas y {n} con defecto": {
+   "fr": "{n} radiographies : {n} réussies et {n} avec défaut",
+   "en": "{n} radiographs: {n} good and {n} flawed"
+  },
+  "Ejemplos: bien y mal": {
+   "fr": "Exemples : bon et mauvais",
+   "en": "Examples: good and bad"
+  },
+  "{n} defectos": {
+   "fr": "{n} défauts",
+   "en": "{n} flaws"
+  },
+  "Bien hecha": {
+   "fr": "Réussie",
+   "en": "Good"
+  },
+  "Con defecto (real)": {
+   "fr": "Avec défaut (réel)",
+   "en": "Flawed (real)"
+  },
+  "Con defecto": {
+   "fr": "Avec défaut",
+   "en": "Flawed"
+  },
+  "Cómo se corrige.": {
+   "fr": "Comment corriger.",
+   "en": "How to fix it."
+  },
+  "Más ejemplos": {
+   "fr": "Plus d'exemples",
+   "en": "More examples"
+  },
+  "Los ejemplos marcados como reales son radiografías auténticas de Wikimedia Commons: objetos olvidados, sobreexposición, rotación e inspiración insuficiente. En los demás, el defecto está simulado digitalmente sobre una radiografía real normal. Los autores figuran en": {
+   "fr": "Les exemples marqués comme réels sont d'authentiques radiographies de Wikimedia Commons : objets oubliés, surexposition, rotation et inspiration insuffisante. Pour les autres, le défaut est simulé numériquement sur une radiographie réelle normale. Les auteurs figurent dans",
+   "en": "Examples marked as real are authentic radiographs from Wikimedia Commons: forgotten objects, overexposure, rotation and poor inspiration. In the others, the flaw is digitally simulated on a real normal radiograph. Authors are listed in"
+  },
+  "Créditos": {
+   "fr": "Crédits",
+   "en": "Credits"
+  },
+  "Así se ve bien hecha": {
+   "fr": "Voici la version réussie",
+   "en": "How it looks done right"
+  },
+  "Radiografía {n} de {n}": {
+   "fr": "Radiographie {n} sur {n}",
+   "en": "Radiograph {n} of {n}"
+  },
+  "Tocá la imagen para ampliarla antes de decidir.": {
+   "fr": "Touche l'image pour l'agrandir avant de décider.",
+   "en": "Tap the image to enlarge it before deciding."
+  },
+  "¿Qué hacés con esta radiografía?": {
+   "fr": "Que fais-tu de cette radiographie ?",
+   "en": "What do you do with this radiograph?"
+  },
+  "La acepto: sirve para informar": {
+   "fr": "Je l'accepte : elle est interprétable",
+   "en": "Accept: good enough to report"
+  },
+  "La repito: tiene un defecto": {
+   "fr": "Je la refais : elle a un défaut",
+   "en": "Repeat: it has a flaw"
+  },
+  "Bien, hay que repetirla. ¿Cuál es el defecto?": {
+   "fr": "Oui, il faut la refaire. Quel est le défaut ?",
+   "en": "Right, it must be repeated. What is the flaw?"
+  },
+  "{n} de {n} bien evaluadas": {
+   "fr": "{n} sur {n} bien évaluées",
+   "en": "{n} of {n} judged correctly"
+  },
+  "Excelente ojo para la calidad.": {
+   "fr": "Excellent œil pour la qualité.",
+   "en": "Excellent eye for quality."
+  },
+  "Muy bien. Mirá las que se te escaparon.": {
+   "fr": "Très bien. Regarde celles qui t'ont échappé.",
+   "en": "Very good. Check the ones you missed."
+  },
+  "A repasar los ejemplos: las vas a volver a ver primero.": {
+   "fr": "Revois les exemples : tu reverras celles-ci en premier.",
+   "en": "Review the examples: you'll see these first."
+  },
+  "Ver ejemplos": {
+   "fr": "Voir les exemples",
+   "en": "See examples"
+  },
+  "Rayo central": {
+   "fr": "Rayon directeur",
+   "en": "Central ray"
+  },
+  "Dónde se centra cada incidencia": {
+   "fr": "Où centrer chaque incidence",
+   "en": "Where to center each projection"
+  },
+  "Técnica de cada incidencia": {
+   "fr": "Constantes par incidence",
+   "en": "Technique per projection"
+  },
+  "DFP, kV, mAs, respiración y receptor": {
+   "fr": "DFF, kV, mAs, respiration et récepteur",
+   "en": "SID, kV, mAs, breathing and receptor"
+  },
+  "Criterios de calidad": {
+   "fr": "Critères de qualité",
+   "en": "Quality criteria"
+  },
+  "Qué tiene que mostrar una placa bien hecha": {
+   "fr": "Ce qu'un bon cliché doit montrer",
+   "en": "What a good radiograph must show"
+  },
+  "Para qué sirve cada proyección": {
+   "fr": "À quoi sert chaque incidence",
+   "en": "What each projection is for"
+  },
+  "Glosario": {
+   "fr": "Glossaire",
+   "en": "Glossary"
+  },
+  "Términos y abreviaturas": {
+   "fr": "Termes et abréviations",
+   "en": "Terms and abbreviations"
+  },
+  "¿Qué significa?": {
+   "fr": "Que signifie ce terme ?",
+   "en": "What does it mean?"
+  },
+  "¿Para qué sirve esta proyección?": {
+   "fr": "À quoi sert cette incidence ?",
+   "en": "What is this projection for?"
+  },
+  "¿Dónde va el rayo central?": {
+   "fr": "Où va le rayon directeur ?",
+   "en": "Where does the central ray go?"
+  },
+  "DFP, kV, mAs y respiración": {
+   "fr": "DFF, kV, mAs et respiration",
+   "en": "SID, kV, mAs and breathing"
+  },
+  "DFP": {
+   "fr": "DFF",
+   "en": "SID"
+  },
+  "Respiración": {
+   "fr": "Respiration",
+   "en": "Breathing"
+  },
+  "Receptor": {
+   "fr": "Récepteur",
+   "en": "Receptor"
+  },
+  "¿Qué criterios de calidad tiene que cumplir?": {
+   "fr": "Quels critères de qualité doit-il remplir ?",
+   "en": "Which quality criteria must it meet?"
+  },
+  "{n} para hoy · {n} nuevas · {n}/{n} dominadas": {
+   "fr": "{n} du jour · {n} nouvelles · {n}/{n} maîtrisées",
+   "en": "{n} due · {n} new · {n}/{n} mastered"
+  },
+  "Tarjetas de repaso": {
+   "fr": "Cartes de révision",
+   "en": "Review flashcards"
+  },
+  "Mirás la pregunta, pensás la respuesta y das vuelta la tarjeta. Las que te cuestan vuelven pronto; las que sabés, cada vez más espaciadas.": {
+   "fr": "Lis la question, pense à la réponse et retourne la carte. Les difficiles reviennent vite ; celles que tu sais, de plus en plus espacées.",
+   "en": "Read the question, think of the answer and flip the card. Hard ones come back soon; the ones you know, further and further apart."
+  },
+  "Cada sesión trae hasta 15 tarjetas: primero las que tocan hoy, después algunas nuevas. Con cinco minutos por día alcanza.": {
+   "fr": "Chaque séance compte jusqu'à 15 cartes : d'abord celles du jour, puis quelques nouvelles. Cinq minutes par jour suffisent.",
+   "en": "Each session has up to 15 cards: today's due ones first, then a few new ones. Five minutes a day is enough."
+  },
+  "No hay tarjetas para hoy en este mazo. Volvé mañana.": {
+   "fr": "Aucune carte à revoir aujourd'hui dans ce paquet. Reviens demain.",
+   "en": "No cards due today in this deck. Come back tomorrow."
+  },
+  "Ver los otros mazos": {
+   "fr": "Voir les autres paquets",
+   "en": "See other decks"
+  },
+  "Sesión terminada": {
+   "fr": "Séance terminée",
+   "en": "Session complete"
+  },
+  "{n} de {n} sabidas": {
+   "fr": "{n} sur {n} sues",
+   "en": "{n} of {n} known"
+  },
+  "Repetiste {n} hasta que salieron. Las próximas aparecen solas el día que toca.": {
+   "fr": "Tu en as répété {n} jusqu'à les réussir. Les prochaines apparaîtront d'elles-mêmes le jour prévu.",
+   "en": "You repeated {n} until you got them. The next ones show up on their own when due."
+  },
+  "Ninguna para repetir. Las próximas aparecen solas el día que toca.": {
+   "fr": "Aucune à répéter. Les prochaines apparaîtront d'elles-mêmes le jour prévu.",
+   "en": "None to repeat. The next ones show up on their own when due."
+  },
+  "Mazos": {
+   "fr": "Paquets",
+   "en": "Decks"
+  },
+  "Otra sesión": {
+   "fr": "Nouvelle séance",
+   "en": "New session"
+  },
+  "Tarjeta {n} de {n}": {
+   "fr": "Carte {n} sur {n}",
+   "en": "Card {n} of {n}"
+  },
+  "Tarjeta {n} de {n} · nueva": {
+   "fr": "Carte {n} sur {n} · nouvelle",
+   "en": "Card {n} of {n} · new"
+  },
+  "Tocá para ver la respuesta": {
+   "fr": "Touche pour voir la réponse",
+   "en": "Tap to see the answer"
+  },
+  "Abrir la ficha completa": {
+   "fr": "Ouvrir la fiche complète",
+   "en": "Open the full sheet"
+  },
+  "Otra vez": {
+   "fr": "À revoir",
+   "en": "Again"
+  },
+  "Con esfuerzo": {
+   "fr": "Avec effort",
+   "en": "Hard"
+  },
+  "La sabía": {
+   "fr": "Je savais",
+   "en": "Knew it"
+  },
+  "Mi cuaderno": {
+   "fr": "Mon carnet",
+   "en": "My notebook"
+  },
+  "Guardada en mis incidencias": {
+   "fr": "Dans mes incidences",
+   "en": "Saved to my projections"
+  },
+  "Guardar en mis incidencias": {
+   "fr": "Ajouter à mes incidences",
+   "en": "Save to my projections"
+  },
+  "Mi kV": {
+   "fr": "Mes kV",
+   "en": "My kV"
+  },
+  "Mi mAs": {
+   "fr": "Mes mAs",
+   "en": "My mAs"
+  },
+  "Mi DFP": {
+   "fr": "Ma DFF",
+   "en": "My SID"
+  },
+  "Mis notas": {
+   "fr": "Mes notes",
+   "en": "My notes"
+  },
+  "Cómo se hace en tu servicio, equipo, trucos…": {
+   "fr": "Pratique du service, appareil, astuces…",
+   "en": "How your department does it, equipment, tips…"
+  },
+  "Se guarda solo, en tu teléfono. Lo encontrás todo junto en Más → Mi cuaderno.": {
+   "fr": "Enregistrement automatique sur ton téléphone. Tu retrouves tout dans Plus → Mon carnet.",
+   "en": "Saves automatically on your phone. Find it all under More → My notebook."
+  },
+  "Más": {
+   "fr": "Plus",
+   "en": "More"
+  },
+  "Tus incidencias guardadas, la técnica que usás en tu servicio y tus notas. Se cargan desde la ficha de cada incidencia.": {
+   "fr": "Tes incidences enregistrées, les constantes de ton service et tes notes. Tout se saisit depuis la fiche de chaque incidence.",
+   "en": "Your saved projections, the technique your department uses and your notes. Add them from each projection's sheet."
+  },
+  "Mis incidencias": {
+   "fr": "Mes incidences",
+   "en": "My projections"
+  },
+  "Todavía no guardaste ninguna. Abrí una incidencia y tocá «Guardar en mis incidencias»: sirve para armar tu rutina del día.": {
+   "fr": "Tu n'en as encore enregistré aucune. Ouvre une incidence et touche « Ajouter à mes incidences » : pratique pour préparer ta routine du jour.",
+   "en": "You haven't saved any yet. Open a projection and tap \"Save to my projections\": it helps you build your daily routine."
+  },
+  "Mi tabla de técnicas": {
+   "fr": "Mon tableau de constantes",
+   "en": "My technique chart"
+  },
+  "Incidencia": {
+   "fr": "Incidence",
+   "en": "Projection"
+  },
+  "Anotá el kV, el mAs y la distancia que usás con tu equipo en cada incidencia y acá se arma tu tabla.": {
+   "fr": "Note les kV, les mAs et la distance que tu utilises avec ton appareil pour chaque incidence : ton tableau se construit ici.",
+   "en": "Enter the kV, mAs and distance you use on your equipment for each projection, and your chart builds up here."
+  },
+  "Sin notas por ahora.": {
+   "fr": "Pas encore de notes.",
+   "en": "No notes yet."
+  },
+  "Ir a las incidencias": {
+   "fr": "Aller aux incidences",
+   "en": "Go to projections"
+  },
+  "Copia de seguridad": {
+   "fr": "Sauvegarde",
+   "en": "Backup"
+  },
+  "Tu avance vive solo en este teléfono. Guardá una copia cada tanto, o usala para pasar todo a otro dispositivo.": {
+   "fr": "Ta progression n'existe que sur ce téléphone. Fais une sauvegarde de temps en temps, ou utilise-la pour tout transférer sur un autre appareil.",
+   "en": "Your progress lives only on this phone. Save a backup now and then, or use it to move everything to another device."
+  },
+  "Guardar una copia": {
+   "fr": "Créer une sauvegarde",
+   "en": "Save a backup"
+  },
+  "Descarga un archivo con tus preguntas, casos, tarjetas, racha y cuaderno.": {
+   "fr": "Télécharge un fichier avec tes questions, cas, cartes, série et carnet.",
+   "en": "Downloads a file with your questions, cases, flashcards, streak and notebook."
+  },
+  "Descargar copia": {
+   "fr": "Télécharger",
+   "en": "Download backup"
+  },
+  "Recuperar una copia": {
+   "fr": "Restaurer une sauvegarde",
+   "en": "Restore a backup"
+  },
+  "Reemplaza el avance de este teléfono por el del archivo que elijas.": {
+   "fr": "Remplace la progression de ce téléphone par celle du fichier choisi.",
+   "en": "Replaces the progress on this phone with the one in the file you choose."
+  },
+  "Elegir archivo": {
+   "fr": "Choisir un fichier",
+   "en": "Choose file"
+  },
+  "Copia descargada": {
+   "fr": "Sauvegarde téléchargée",
+   "en": "Backup downloaded"
+  },
+  "¿Reemplazar el avance de este teléfono por el de la copia?": {
+   "fr": "Remplacer la progression de ce téléphone par celle de la sauvegarde ?",
+   "en": "Replace the progress on this phone with the backup?"
+  },
+  "Copia recuperada": {
+   "fr": "Sauvegarde restaurée",
+   "en": "Backup restored"
+  },
+  "Ese archivo no es una copia de Placa": {
+   "fr": "Ce fichier n'est pas une sauvegarde Placa",
+   "en": "That file is not a Placa backup"
+  },
+  "Tórax PA": {
+   "fr": "Thorax PA",
+   "en": "PA chest"
+  },
+  "Mano PA": {
+   "fr": "Main PA",
+   "en": "PA hand"
+  },
+  "Rodilla AP": {
+   "fr": "Genou AP",
+   "en": "AP knee"
+  },
+  "Pelvis AP": {
+   "fr": "Bassin AP",
+   "en": "AP pelvis"
+  },
+  "Cervical lateral": {
+   "fr": "Cervical profil",
+   "en": "Lateral C-spine"
+  },
+  "Simulador": {
+   "fr": "Simulateur",
+   "en": "Simulator"
+  },
+  "El simulador todavía no está disponible.": {
+   "fr": "Le simulateur n'est pas encore disponible.",
+   "en": "The simulator is not available yet."
+  },
+  "Herramienta": {
+   "fr": "Outil",
+   "en": "Tool"
+  },
+  "Simulador de exposición": {
+   "fr": "Simulateur d'exposition",
+   "en": "Exposure simulator"
+  },
+  "Cambiá la técnica y mirá qué le pasa a la imagen, al indicador de exposición y a la dosis.": {
+   "fr": "Change les constantes et observe l'image, l'indice d'exposition et la dose.",
+   "en": "Change the technique and watch what happens to the image, exposure indicator and dose."
+  },
+  "Distancia foco-receptor": {
+   "fr": "Distance foyer-récepteur",
+   "en": "Source-image distance"
+  },
+  "Parrilla": {
+   "fr": "Grille",
+   "en": "Grid"
+  },
+  "Técnica de referencia": {
+   "fr": "Constantes de référence",
+   "en": "Reference technique"
+  },
+  "Regla del 15 %": {
+   "fr": "Règle des 15 %",
+   "en": "15% rule"
+  },
+  "Modelo simplificado para estudiar: regla del 15 % para el kV, ley del inverso del cuadrado para la distancia y factor de parrilla ≈ 4. En digital el brillo se corrige solo: lo que delata la técnica es el ruido, el contraste y el indicador de exposición.": {
+   "fr": "Modèle simplifié pour réviser : règle des 15 % pour les kV, loi de l'inverse du carré pour la distance et facteur de grille ≈ 4. En numérique, la luminosité se corrige seule : ce qui trahit les constantes, c'est le bruit, le contraste et l'indice d'exposition.",
+   "en": "Simplified study model: 15% rule for kV, inverse square law for distance and grid factor ≈ 4. In digital imaging brightness corrects itself: noise, contrast and the exposure indicator are what reveal the technique."
+  },
+  "Con parrilla": {
+   "fr": "Avec grille",
+   "en": "With grid"
+  },
+  "Sin parrilla": {
+   "fr": "Sans grille",
+   "en": "No grid"
+  },
+  "Exposición correcta": {
+   "fr": "Exposition correcte",
+   "en": "Correct exposure"
+  },
+  "Muy subexpuesta: se repite": {
+   "fr": "Très sous-exposé : à refaire",
+   "en": "Severely underexposed: repeat"
+  },
+  "Subexpuesta: aparece ruido": {
+   "fr": "Sous-exposé : du bruit apparaît",
+   "en": "Underexposed: noise appears"
+  },
+  "Muy sobreexpuesta": {
+   "fr": "Très surexposé",
+   "en": "Severely overexposed"
+  },
+  "Sobreexpuesta: dosis de más": {
+   "fr": "Surexposé : dose excessive",
+   "en": "Overexposed: excess dose"
+  },
+  "+15 % de kV y la mitad de mAs": {
+   "fr": "+15 % de kV et moitié des mAs",
+   "en": "+15% kV and half the mAs"
+  },
+  "Buscar": {
+   "fr": "Rechercher",
+   "en": "Search"
+  },
+  "Incidencia, protocolo, término, estructura…": {
+   "fr": "Incidence, protocole, terme, structure…",
+   "en": "Projection, protocol, term, structure…"
+  },
+  "Buscá en toda la app: {n} fichas, casos, términos y estructuras.": {
+   "fr": "Cherche dans toute l'appli : {n} fiches, cas, termes et structures.",
+   "en": "Search the whole app: {n} sheets, cases, terms and structures."
+  },
+  "Sin resultados. Probá con otra palabra.": {
+   "fr": "Aucun résultat. Essaie un autre mot.",
+   "en": "No results. Try another word."
+  },
+  "Ver la estructura en el modelo": {
+   "fr": "Voir la structure sur le modèle",
+   "en": "View the structure on the model"
+  },
+  "Dosis al paciente × {n} respecto de la referencia ({n} kV · {n} mAs · {n} cm).": {
+   "fr": "Dose patient × {n} par rapport à la référence ({n} kV · {n} mAs · {n} cm).",
+   "en": "Patient dose × {n} relative to reference ({n} kV · {n} mAs · {n} cm)."
+  },
+  "Dosis al paciente × {n} respecto de la referencia ({n} kV · {n} mAs · {n} cm). Con parrilla hay que subir el mAs unas 4 veces.": {
+   "fr": "Dose patient × {n} par rapport à la référence ({n} kV · {n} mAs · {n} cm). Avec grille, il faut environ 4 fois plus de mAs.",
+   "en": "Patient dose × {n} relative to reference ({n} kV · {n} mAs · {n} cm). With a grid, mAs must go up about 4 times."
+  },
+  "Dosis al paciente × {n} respecto de la referencia ({n} kV · {n} mAs · {n} cm). Sin parrilla la radiación dispersa lava el contraste.": {
+   "fr": "Dose patient × {n} par rapport à la référence ({n} kV · {n} mAs · {n} cm). Sans grille, le rayonnement diffusé délave le contraste.",
+   "en": "Patient dose × {n} relative to reference ({n} kV · {n} mAs · {n} cm). Without a grid, scatter washes out contrast."
+  },
+  "Dosis al paciente × {n} respecto de la referencia ({n} kV · {n} mAs · {n} cm). La imagen se ve bien igual: por eso hay que mirar el indicador.": {
+   "fr": "Dose patient × {n} par rapport à la référence ({n} kV · {n} mAs · {n} cm). L'image paraît quand même bonne : d'où l'intérêt de vérifier l'indice.",
+   "en": "Patient dose × {n} relative to reference ({n} kV · {n} mAs · {n} cm). The image still looks fine: that's why you check the indicator."
+  },
+  "Dosis al paciente × {n} respecto de la referencia ({n} kV · {n} mAs · {n} cm). Más kV: menos contraste y menos dosis a igual exposición.": {
+   "fr": "Dose patient × {n} par rapport à la référence ({n} kV · {n} mAs · {n} cm). Plus de kV : moins de contraste et moins de dose à exposition égale.",
+   "en": "Patient dose × {n} relative to reference ({n} kV · {n} mAs · {n} cm). More kV: less contrast and less dose at equal exposure."
+  },
+  "Dosis al paciente × {n} respecto de la referencia ({n} kV · {n} mAs · {n} cm). Menos kV: más contraste, pero más dosis para llegar a la misma exposición.": {
+   "fr": "Dose patient × {n} par rapport à la référence ({n} kV · {n} mAs · {n} cm). Moins de kV : plus de contraste, mais plus de dose pour la même exposition.",
+   "en": "Patient dose × {n} relative to reference ({n} kV · {n} mAs · {n} cm). Less kV: more contrast, but more dose to reach the same exposure."
+  },
+  "Incidencias · {n}": {
+   "fr": "Incidences · {n}",
+   "en": "Projections · {n}"
+  },
+  "Tomografía · {n}": {
+   "fr": "Scanner · {n}",
+   "en": "CT · {n}"
+  },
+  "Resonancia · {n}": {
+   "fr": "IRM · {n}",
+   "en": "MRI · {n}"
+  },
+  "Mamografía · {n}": {
+   "fr": "Mammographie · {n}",
+   "en": "Mammography · {n}"
+  },
+  "Secciones · {n}": {
+   "fr": "Sections · {n}",
+   "en": "Sections · {n}"
+  },
+  "Casos prácticos · {n}": {
+   "fr": "Cas pratiques · {n}",
+   "en": "Practice cases · {n}"
+  },
+  "Herramientas · {n}": {
+   "fr": "Outils · {n}",
+   "en": "Tools · {n}"
+  },
+  "Glosario · {n}": {
+   "fr": "Glossaire · {n}",
+   "en": "Glossary · {n}"
+  },
+  "Atlas 3D · {n}": {
+   "fr": "Atlas 3D · {n}",
+   "en": "3D atlas · {n}"
+  },
+  "Rx · Lectura de imagen": {
+   "fr": "Rx · Lecture d'image",
+   "en": "X-ray · Image reading"
+  },
+  "Rx · Lectura de imagen · ●●○": {
+   "fr": "Rx · Lecture d'image · ●●○",
+   "en": "X-ray · Image reading · ●●○"
+  },
+  "Pediatría · Lectura de imagen": {
+   "fr": "Pédiatrie · Lecture d'image",
+   "en": "Pediatrics · Image reading"
+  },
+  "Pediatría · Lectura de imagen · ●○○": {
+   "fr": "Pédiatrie · Lecture d'image · ●○○",
+   "en": "Pediatrics · Image reading · ●○○"
+  },
+  "Rx · Lectura de imagen · ●○○": {
+   "fr": "Rx · Lecture d'image · ●○○",
+   "en": "X-ray · Image reading · ●○○"
+  },
+  "TC · Lectura de imagen": {
+   "fr": "Scanner · Lecture d'image",
+   "en": "CT · Image reading"
+  },
+  "TC · Lectura de imagen · ●●○": {
+   "fr": "Scanner · Lecture d'image · ●●○",
+   "en": "CT · Image reading · ●●○"
+  },
+  "TC · Lectura de imagen · ●●●": {
+   "fr": "Scanner · Lecture d'image · ●●●",
+   "en": "CT · Image reading · ●●●"
+  },
+  "TC · Lectura de imagen · ●○○": {
+   "fr": "Scanner · Lecture d'image · ●○○",
+   "en": "CT · Image reading · ●○○"
+  },
+  "RM · Lectura de imagen": {
+   "fr": "IRM · Lecture d'image",
+   "en": "MRI · Image reading"
+  },
+  "RM · Lectura de imagen · ●●●": {
+   "fr": "IRM · Lecture d'image · ●●●",
+   "en": "MRI · Image reading · ●●●"
+  },
+  "Rx · Técnica y calidad": {
+   "fr": "Rx · Technique et qualité",
+   "en": "X-ray · Technique and quality"
+  },
+  "Rx · Técnica y calidad · ●○○": {
+   "fr": "Rx · Technique et qualité · ●○○",
+   "en": "X-ray · Technique and quality · ●○○"
+  },
+  "Rx · Técnica y calidad · ●●○": {
+   "fr": "Rx · Technique et qualité · ●●○",
+   "en": "X-ray · Technique and quality · ●●○"
+  },
+  "TC · Seguridad": {
+   "fr": "Scanner · Sécurité",
+   "en": "CT · Safety"
+  },
+  "TC · Seguridad · ●●○": {
+   "fr": "Scanner · Sécurité · ●●○",
+   "en": "CT · Safety · ●●○"
+  },
+  "Quirófano · Seguridad": {
+   "fr": "Bloc opératoire · Sécurité",
+   "en": "Operating room · Safety"
+  },
+  "Quirófano · Seguridad · ●●○": {
+   "fr": "Bloc opératoire · Sécurité · ●●○",
+   "en": "Operating room · Safety · ●●○"
+  },
+  "RM · Seguridad": {
+   "fr": "IRM · Sécurité",
+   "en": "MRI · Safety"
+  },
+  "RM · Seguridad · ●●○": {
+   "fr": "IRM · Sécurité · ●●○",
+   "en": "MRI · Safety · ●●○"
+  },
+  "RM · Seguridad · ●○○": {
+   "fr": "IRM · Sécurité · ●○○",
+   "en": "MRI · Safety · ●○○"
+  },
+  "Rx · Seguridad": {
+   "fr": "Rx · Sécurité",
+   "en": "X-ray · Safety"
+  },
+  "Rx · Seguridad · ●●○": {
+   "fr": "Rx · Sécurité · ●●○",
+   "en": "X-ray · Safety · ●●○"
+  },
+  "TC · Contraste": {
+   "fr": "Scanner · Contraste",
+   "en": "CT · Contrast"
+  },
+  "TC · Contraste · ●●●": {
+   "fr": "Scanner · Contraste · ●●●",
+   "en": "CT · Contrast · ●●●"
+  },
+  "TC · Contraste · ●●○": {
+   "fr": "Scanner · Contraste · ●●○",
+   "en": "CT · Contrast · ●●○"
+  },
+  "General · Paciente": {
+   "fr": "Général · Patient",
+   "en": "General · Patient"
+  },
+  "General · Paciente · ●○○": {
+   "fr": "Général · Patient · ●○○",
+   "en": "General · Patient · ●○○"
+  },
+  "Rx · Paciente": {
+   "fr": "Rx · Patient",
+   "en": "X-ray · Patient"
+  },
+  "Rx · Paciente · ●●●": {
+   "fr": "Rx · Patient · ●●●",
+   "en": "X-ray · Patient · ●●●"
+  },
+  "RM · Paciente": {
+   "fr": "IRM · Patient",
+   "en": "MRI · Patient"
+  },
+  "RM · Paciente · ●○○": {
+   "fr": "IRM · Patient · ●○○",
+   "en": "MRI · Patient · ●○○"
+  },
+  "TC · Técnica y calidad": {
+   "fr": "Scanner · Technique et qualité",
+   "en": "CT · Technique and quality"
+  },
+  "TC · Técnica y calidad · ●●●": {
+   "fr": "Scanner · Technique et qualité · ●●●",
+   "en": "CT · Technique and quality · ●●●"
+  },
+  "Mamografía · Técnica y calidad": {
+   "fr": "Mammographie · Technique et qualité",
+   "en": "Mammography · Technique and quality"
+  },
+  "Mamografía · Técnica y calidad · ●●○": {
+   "fr": "Mammographie · Technique et qualité · ●●○",
+   "en": "Mammography · Technique and quality · ●●○"
+  },
+  "Mamografía · Técnica y calidad · ●○○": {
+   "fr": "Mammographie · Technique et qualité · ●○○",
+   "en": "Mammography · Technique and quality · ●○○"
+  },
+  "Mamografía · Paciente": {
+   "fr": "Mammographie · Patient",
+   "en": "Mammography · Patient"
+  },
+  "Mamografía · Paciente · ●○○": {
+   "fr": "Mammographie · Patient · ●○○",
+   "en": "Mammography · Patient · ●○○"
+  },
+  "Mamografía · Técnica y calidad · ●●●": {
+   "fr": "Mammographie · Technique et qualité · ●●●",
+   "en": "Mammography · Technique and quality · ●●●"
+  },
+  "Contrastados · Contraste": {
+   "fr": "Examens avec contraste · Contraste",
+   "en": "Contrast studies · Contrast"
+  },
+  "Contrastados · Contraste · ●●○": {
+   "fr": "Examens avec contraste · Contraste · ●●○",
+   "en": "Contrast studies · Contrast · ●●○"
+  },
+  "Contrastados · Seguridad": {
+   "fr": "Examens avec contraste · Sécurité",
+   "en": "Contrast studies · Safety"
+  },
+  "Contrastados · Seguridad · ●●○": {
+   "fr": "Examens avec contraste · Sécurité · ●●○",
+   "en": "Contrast studies · Safety · ●●○"
+  },
+  "Contrastados · Paciente": {
+   "fr": "Examens avec contraste · Patient",
+   "en": "Contrast studies · Patient"
+  },
+  "Contrastados · Paciente · ●○○": {
+   "fr": "Examens avec contraste · Patient · ●○○",
+   "en": "Contrast studies · Patient · ●○○"
+  },
+  "Contrastados · Técnica y calidad": {
+   "fr": "Examens avec contraste · Technique et qualité",
+   "en": "Contrast studies · Technique and quality"
+  },
+  "Contrastados · Técnica y calidad · ●●○": {
+   "fr": "Examens avec contraste · Technique et qualité · ●●○",
+   "en": "Contrast studies · Technique and quality · ●●○"
+  },
+  "Contrastados · Técnica y calidad · ●●●": {
+   "fr": "Examens avec contraste · Technique et qualité · ●●●",
+   "en": "Contrast studies · Technique and quality · ●●●"
+  },
+  "Densitometría · Paciente": {
+   "fr": "Densitométrie · Patient",
+   "en": "Densitometry · Patient"
+  },
+  "Densitometría · Paciente · ●○○": {
+   "fr": "Densitométrie · Patient · ●○○",
+   "en": "Densitometry · Patient · ●○○"
+  },
+  "Densitometría · Técnica y calidad": {
+   "fr": "Densitométrie · Technique et qualité",
+   "en": "Densitometry · Technique and quality"
+  },
+  "Densitometría · Técnica y calidad · ●●○": {
+   "fr": "Densitométrie · Technique et qualité · ●●○",
+   "en": "Densitometry · Technique and quality · ●●○"
+  },
+  "Densitometría · Técnica y calidad · ●●●": {
+   "fr": "Densitométrie · Technique et qualité · ●●●",
+   "en": "Densitometry · Technique and quality · ●●●"
+  },
+  "Densitometría · Seguridad": {
+   "fr": "Densitométrie · Sécurité",
+   "en": "Densitometry · Safety"
+  },
+  "Densitometría · Seguridad · ●●○": {
+   "fr": "Densitométrie · Sécurité · ●●○",
+   "en": "Densitometry · Safety · ●●○"
+  },
+  "Dental · Técnica y calidad": {
+   "fr": "Dentaire · Technique et qualité",
+   "en": "Dental · Technique and quality"
+  },
+  "Dental · Técnica y calidad · ●○○": {
+   "fr": "Dentaire · Technique et qualité · ●○○",
+   "en": "Dental · Technique and quality · ●○○"
+  },
+  "Dental · Seguridad": {
+   "fr": "Dentaire · Sécurité",
+   "en": "Dental · Safety"
+  },
+  "Dental · Seguridad · ●●○": {
+   "fr": "Dentaire · Sécurité · ●●○",
+   "en": "Dental · Safety · ●●○"
+  },
+  "Dental · Técnica y calidad · ●●○": {
+   "fr": "Dentaire · Technique et qualité · ●●○",
+   "en": "Dental · Technique and quality · ●●○"
+  },
+  "Dental · Seguridad · ●●●": {
+   "fr": "Dentaire · Sécurité · ●●●",
+   "en": "Dental · Safety · ●●●"
+  },
+  "Quirófano · Técnica y calidad": {
+   "fr": "Bloc opératoire · Technique et qualité",
+   "en": "Operating room · Technique and quality"
+  },
+  "Quirófano · Técnica y calidad · ●●○": {
+   "fr": "Bloc opératoire · Technique et qualité · ●●○",
+   "en": "Operating room · Technique and quality · ●●○"
+  },
+  "Quirófano · Contraste": {
+   "fr": "Bloc opératoire · Contraste",
+   "en": "Operating room · Contrast"
+  },
+  "Quirófano · Contraste · ●●○": {
+   "fr": "Bloc opératoire · Contraste · ●●○",
+   "en": "Operating room · Contrast · ●●○"
+  },
+  "Quirófano · Seguridad · ●●●": {
+   "fr": "Bloc opératoire · Sécurité · ●●●",
+   "en": "Operating room · Safety · ●●●"
+  },
+  "Quirófano · Técnica y calidad · ●○○": {
+   "fr": "Bloc opératoire · Technique et qualité · ●○○",
+   "en": "Operating room · Technique and quality · ●○○"
+  },
+  "Pediatría · Técnica y calidad": {
+   "fr": "Pédiatrie · Technique et qualité",
+   "en": "Pediatrics · Technique and quality"
+  },
+  "Pediatría · Técnica y calidad · ●○○": {
+   "fr": "Pédiatrie · Technique et qualité · ●○○",
+   "en": "Pediatrics · Technique and quality · ●○○"
+  },
+  "Pediatría · Técnica y calidad · ●●○": {
+   "fr": "Pédiatrie · Technique et qualité · ●●○",
+   "en": "Pediatrics · Technique and quality · ●●○"
+  },
+  "Pediatría · Paciente": {
+   "fr": "Pédiatrie · Patient",
+   "en": "Pediatrics · Patient"
+  },
+  "Pediatría · Paciente · ●●○": {
+   "fr": "Pédiatrie · Patient · ●●○",
+   "en": "Pediatrics · Patient · ●●○"
+  },
+  "Pediatría · Paciente · ●●●": {
+   "fr": "Pédiatrie · Patient · ●●●",
+   "en": "Pediatrics · Patient · ●●●"
+  },
+  "Pediatría · Seguridad": {
+   "fr": "Pédiatrie · Sécurité",
+   "en": "Pediatrics · Safety"
+  },
+  "Pediatría · Seguridad · ●●●": {
+   "fr": "Pédiatrie · Sécurité · ●●●",
+   "en": "Pediatrics · Safety · ●●●"
+  },
+  "Angiografía · Técnica y calidad": {
+   "fr": "Angiographie · Technique et qualité",
+   "en": "Angiography · Technique and quality"
+  },
+  "Angiografía · Técnica y calidad · ●●○": {
+   "fr": "Angiographie · Technique et qualité · ●●○",
+   "en": "Angiography · Technique and quality · ●●○"
+  },
+  "Angiografía · Seguridad": {
+   "fr": "Angiographie · Sécurité",
+   "en": "Angiography · Safety"
+  },
+  "Angiografía · Seguridad · ●●●": {
+   "fr": "Angiographie · Sécurité · ●●●",
+   "en": "Angiography · Safety · ●●●"
+  },
+  "Angiografía · Paciente": {
+   "fr": "Angiographie · Patient",
+   "en": "Angiography · Patient"
+  },
+  "Angiografía · Paciente · ●○○": {
+   "fr": "Angiographie · Patient · ●○○",
+   "en": "Angiography · Patient · ●○○"
+  },
+  "Medicina nuclear · Paciente": {
+   "fr": "Médecine nucléaire · Patient",
+   "en": "Nuclear medicine · Patient"
+  },
+  "Medicina nuclear · Paciente · ●●○": {
+   "fr": "Médecine nucléaire · Patient · ●●○",
+   "en": "Nuclear medicine · Patient · ●●○"
+  },
+  "Medicina nuclear · Técnica y calidad": {
+   "fr": "Médecine nucléaire · Technique et qualité",
+   "en": "Nuclear medicine · Technique and quality"
+  },
+  "Medicina nuclear · Técnica y calidad · ●○○": {
+   "fr": "Médecine nucléaire · Technique et qualité · ●○○",
+   "en": "Nuclear medicine · Technique and quality · ●○○"
+  },
+  "Medicina nuclear · Seguridad": {
+   "fr": "Médecine nucléaire · Sécurité",
+   "en": "Nuclear medicine · Safety"
+  },
+  "Medicina nuclear · Seguridad · ●●○": {
+   "fr": "Médecine nucléaire · Sécurité · ●●○",
+   "en": "Nuclear medicine · Safety · ●●○"
+  },
+  "Radioterapia · Técnica y calidad": {
+   "fr": "Radiothérapie · Technique et qualité",
+   "en": "Radiation therapy · Technique and quality"
+  },
+  "Radioterapia · Técnica y calidad · ●●○": {
+   "fr": "Radiothérapie · Technique et qualité · ●●○",
+   "en": "Radiation therapy · Technique and quality · ●●○"
+  },
+  "Radioterapia · Seguridad": {
+   "fr": "Radiothérapie · Sécurité",
+   "en": "Radiation therapy · Safety"
+  },
+  "Radioterapia · Seguridad · ●●○": {
+   "fr": "Radiothérapie · Sécurité · ●●○",
+   "en": "Radiation therapy · Safety · ●●○"
+  },
+  "Radioterapia · Técnica y calidad · ●●●": {
+   "fr": "Radiothérapie · Technique et qualité · ●●●",
+   "en": "Radiation therapy · Technique and quality · ●●●"
+  }
+ },
+ "code": [
+  {
+   "file": "js/practice.js",
+   "line": 26,
+   "source": "`${esc(MOD[c.modality] || '')} · ${esc(CATS[c.cat] || '')} · ${'●'.repeat(c.level || 1)}…`",
+   "fr": "{0} · {1} · {2}",
+   "en": "{0} · {1} · {2}"
+  },
+  {
+   "file": "js/practice.js",
+   "line": 49,
+   "source": "`${esc(MOD[c.modality] || '')} · ${esc(CATS[c.cat] || '')}`",
+   "fr": "{0} · {1}",
+   "en": "{0} · {1}"
+  },
+  {
+   "file": "js/practice.js",
+   "line": 88,
+   "source": "`Pregunta ${k + 1} de ${set.length} · ${topic.name}`",
+   "fr": "Question {0} sur {1} · {2}",
+   "en": "Question {0} of {1} · {2}"
+  },
+  {
+   "file": "js/practice.js",
+   "line": 180,
+   "source": "`Tu respuesta: ${esc(q.options[a])}`",
+   "fr": "Ta réponse : {0}",
+   "en": "Your answer: {0}"
+  },
+  {
+   "file": "js/practice.js",
+   "line": 207,
+   "source": "i.part + (i.real ? ' (real)' : '')",
+   "fr": "{0} (réel)",
+   "en": "{0} (real)"
+  },
+  {
+   "file": "js/practice.js",
+   "line": 240,
+   "source": "`Esta estaba bien hecha. ${it.text} Repetir una placa correcta es dosis de más para el paciente.`",
+   "fr": "Celle-ci était réussie. {0} Refaire un cliché correct, c'est une dose inutile pour le patient.",
+   "en": "This one was fine. {0} Repeating a good radiograph means extra dose for the patient."
+  },
+  {
+   "file": "js/practice.js",
+   "line": 241,
+   "source": "`Había que repetirla. ${it.text}`",
+   "fr": "Il fallait la refaire. {0}",
+   "en": "It had to be repeated. {0}"
+  },
+  {
+   "file": "js/practice.js",
+   "line": 248,
+   "source": "`Repetirla era lo correcto, pero el motivo es otro. ${it.text}`",
+   "fr": "La refaire était juste, mais pour une autre raison. {0}",
+   "en": "Repeating it was right, but for a different reason. {0}"
+  },
+  {
+   "file": "js/practice.js",
+   "line": 256,
+   "source": "`${esc(i.part)}: era aceptable` (i.ok)",
+   "fr": "{0} : elle était acceptable",
+   "en": "{0}: it was acceptable"
+  },
+  {
+   "file": "js/practice.js",
+   "line": 256,
+   "source": "`${esc(i.part)}: ${esc(def[i.defect].name.toLowerCase())}`",
+   "fr": "{0} : {1}",
+   "en": "{0}: {1}"
+  }
+ ]
+}

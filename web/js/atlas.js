@@ -1,6 +1,7 @@
 // Atlas 3D por capas — modelo BodyParts3D (CC BY-SA 2.1 JP) + ligamentos de Z-Anatomy (CC BY-SA 4.0)
 // + órganos femeninos de HuBMAP CCF 3D Reference Object Library (CC BY 4.0), capa 'mujer'
 import * as THREE from 'three';
+import { locJson } from './i18n.js';
 import { OrbitControls } from '../vendor/OrbitControls.js';
 
 export const LAYERS = [
@@ -269,7 +270,7 @@ export class Atlas {
   async loadLandmarks() {
     if (this._lmLoaded) return this.lm;
     this._lmLoaded = true;
-    try { this.lm = (await (await fetch('model/landmarks.json')).json()).landmarks || []; } catch (e) { this.lm = []; }
+    try { this.lm = (await locJson('landmarks', 'model/landmarks.json')).landmarks || []; } catch (e) { this.lm = []; }
     const g = new THREE.SphereGeometry(1, 16, 12);
     this.lmMat = new THREE.MeshBasicMaterial({ color: 0xffb224 });
     this.lmHi = new THREE.MeshBasicMaterial({ color: 0xffffff });

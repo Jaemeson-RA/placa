@@ -4,6 +4,7 @@ import { mountAtlas } from './atlasview.js';
 import { slicesList, slicesView } from './slices.js';
 import { practiceHub, caseView, quizView, examView, qualityHub, qualityQuiz } from './practice.js';
 import { toolsHub, toolView } from './tools.js';
+import { LANG, LANGS, setLang, ready, locJson } from './i18n.js';
 import { cardsHub, cardsSession, cardsDue, noteBlock, bindNote, cuaderno, backup, simulador, buscar } from './extras.js';
 
 const view = $('#view'), top = $('#top'), nav = $('#nav');
@@ -342,7 +343,7 @@ async function glosario() {
 async function creditos() {
   setTop('Créditos', true);
   const im = Object.values(await images()).filter(i => !i.qc || i.real);
-  const vols = (await data('../vol/index'))?.volumes || [];
+  const vols = (await locJson('vol_index', 'vol/index.json').catch(() => null))?.volumes || [];
   page(`${head('Más', 'Créditos y licencias')}
     <section class="sec"><div class="card"><h3 class="h-md">Modelo anatómico 3D</h3><p class="small muted" style="margin-top:6px">BodyParts3D, © The Database Center for Life Science, bajo licencia CC Atribución-CompartirIgual 2.1 Japón. Las mallas fueron simplificadas y agrupadas por capas para esta aplicación; la versión derivada se comparte bajo la misma licencia.</p><p class="small muted" style="margin-top:8px">Capa de ligamentos y articulaciones: Z-Anatomy (Gauthier Kervyn y colaboradores, a partir de BodyParts3D), bajo licencia CC Atribución-CompartirIgual 4.0. Las mallas fueron alineadas con el modelo y simplificadas; la versión derivada se comparte bajo la misma licencia. <a href="https://github.com/Z-Anatomy/Models-of-human-anatomy" target="_blank" rel="noopener">Fuente</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener">Licencia</a></p><p class="small muted" style="margin-top:6px">Órganos femeninos (modelo «Mujer»): HuBMAP CCF 3D Reference Object Library, Visible Human Female (Human Reference Atlas, HuBMAP Consortium), bajo licencia CC Atribución 4.0. Las mallas fueron alineadas con el modelo base y simplificadas; su ubicación es aproximada. <a href="https://github.com/hubmapconsortium/ccf-3d-reference-object-library" target="_blank" rel="noopener">Fuente</a> · <a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="noopener">Licencia</a></p><p class="small" style="margin-top:6px"><a href="https://creativecommons.org/licenses/by-sa/2.1/jp/deed.es" target="_blank" rel="noopener">Ver la licencia</a></p></div></section>
     ${vols.length ? `<section class="sec"><div class="sec-h"><h3 class="h-md">Estudios del visor de cortes (${vols.length})</h3></div><div class="rows">${vols.map(v => `<a class="row" href="${esc(v.source)}" target="_blank" rel="noopener"><span class="rt"><b>${esc(v.title)}</b><span>${esc(v.credit || '')} · ${esc(v.license || '')}</span><span>${esc(v.citation || '')}</span></span></a>`).join('')}</div><p class="tiny muted" style="margin-top:8px">Estudios anonimizados y reducidos para el teléfono. Sirven para estudiar anatomía y ventanas, no para diagnóstico.</p></section>` : ''}
@@ -367,6 +368,7 @@ function mas() {
       <a class="tile violet" href="#/mas/cuaderno"><span class="tic">${ic('star')}</span><b>Mi cuaderno</b><span>Mis incidencias, técnicas y notas</span></a>
     </div></section>
     <section class="sec"><div class="sec-h"><h3 class="h-md">Calculadoras</h3></div>${toolsHub()}</section>
+    <section class="sec"><div class="sec-h"><h3 class="h-md">Idioma</h3></div><div class="seg" id="lang" data-raw>${Object.entries(LANGS).map(([k, n]) => `<button data-l="${k}" class="${k === LANG ? 'on' : ''}" aria-pressed="${k === LANG}" lang="${k}">${n}</button>`).join('')}</div></section>
     <section class="sec"><div class="rows">
       ${row('#/buscar', 'Buscar en toda la app', 'Incidencias, protocolos, términos y estructuras')}
       ${row('#/mas/copia', 'Copia de seguridad', 'Guardar o recuperar tu avance')}
@@ -377,6 +379,7 @@ function mas() {
       <button class="row" id="rst"><span class="rt"><b style="color:var(--bad)">Borrar mi progreso</b><span>Preguntas, casos y racha</span></span></button>
     </div></section>
     <section class="sec"><div class="note">${ic('info')}<span>Material de estudio. No reemplaza los protocolos de tu servicio, la indicación médica ni las normas de la autoridad regulatoria.</span></div></section>`);
+  $('#lang').onclick = e => { const b = e.target.closest('[data-l]'); if (b) setLang(b.dataset.l); };
   $('#inst').onclick = () => toast('En Safari: Compartir → Agregar a inicio');
   $('#rst').onclick = () => { if (confirm('¿Borrar todo tu progreso? No se puede deshacer.')) { localStorage.removeItem('placa.v1'); location.reload(); } };
 }
@@ -432,6 +435,7 @@ async function route() {
 }
 
 nav.innerHTML = NAV.map(([k, l, i]) => `<a href="#/${k}" data-k="${k}">${ic(i)}${l}</a>`).join('');
+await ready;
 window.addEventListener('hashchange', route);
 route();
 if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});

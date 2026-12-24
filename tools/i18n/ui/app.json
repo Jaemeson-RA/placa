@@ -1,0 +1,1188 @@
+{
+ "dict": {
+  "Placa — Atlas y práctica de radiología": {
+   "fr": "Placa : atlas et pratique de radiologie",
+   "en": "Placa: Radiology Atlas and Practice"
+  },
+  "Atlas 3D por capas, modalidades, posiciones, protocolos y casos prácticos para técnicas radiólogas.": {
+   "fr": "Atlas 3D par couches, modalités, positions, protocoles et cas pratiques pour les manipulatrices en radiologie.",
+   "en": "Layered 3D atlas, modalities, positioning, protocols and practice cases for radiologic technologists."
+  },
+  "Secciones": {
+   "fr": "Sections",
+   "en": "Sections"
+  },
+  "Inicio": {
+   "fr": "Accueil",
+   "en": "Home"
+  },
+  "Atlas 3D": {
+   "fr": "Atlas 3D",
+   "en": "3D Atlas"
+  },
+  "Estudio": {
+   "fr": "Étude",
+   "en": "Study"
+  },
+  "Práctica": {
+   "fr": "Pratique",
+   "en": "Practice"
+  },
+  "Más": {
+   "fr": "Plus",
+   "en": "More"
+  },
+  "Volver": {
+   "fr": "Retour",
+   "en": "Back"
+  },
+  "Cambiar tema": {
+   "fr": "Changer de thème",
+   "en": "Change theme"
+  },
+  "Cabeza": {
+   "fr": "Tête",
+   "en": "Head"
+  },
+  "Cuello": {
+   "fr": "Cou",
+   "en": "Neck"
+  },
+  "Tórax": {
+   "fr": "Thorax",
+   "en": "Chest"
+  },
+  "Columna": {
+   "fr": "Rachis",
+   "en": "Spine"
+  },
+  "Musculoesquelético": {
+   "fr": "Ostéo-articulaire",
+   "en": "Musculoskeletal"
+  },
+  "Vascular": {
+   "fr": "Vasculaire",
+   "en": "Vascular"
+  },
+  "Pelvis": {
+   "fr": "Bassin",
+   "en": "Pelvis"
+  },
+  "Mama": {
+   "fr": "Sein",
+   "en": "Breast"
+  },
+  "Radiología · estudio y práctica": {
+   "fr": "Radiologie · étude et pratique",
+   "en": "Radiology · study and practice"
+  },
+  "Hola, Alejandra. ¿Qué repasamos hoy?": {
+   "fr": "Salut Alejandra. On révise quoi aujourd'hui ?",
+   "en": "Hi, Alejandra. What are we reviewing today?"
+  },
+  "días seguidos": {
+   "fr": "jours d'affilée",
+   "en": "day streak"
+  },
+  "preguntas": {
+   "fr": "questions",
+   "en": "questions"
+  },
+  "preguntas · {n}": {
+   "fr": "questions · {n}",
+   "en": "questions · {n}"
+  },
+  "casos resueltos": {
+   "fr": "cas résolus",
+   "en": "cases solved"
+  },
+  "Buscar en toda la app…": {
+   "fr": "Chercher dans toute l'appli…",
+   "en": "Search the whole app…"
+  },
+  "Cuerpo por capas, rayos X y cortes": {
+   "fr": "Corps en couches, rayons X et coupes",
+   "en": "Layered body, X-rays and slices"
+  },
+  "Posiciones Rx": {
+   "fr": "Positions Rx",
+   "en": "X-ray positioning"
+  },
+  "incidencias con criterios": {
+   "fr": "incidences avec critères",
+   "en": "projections with criteria"
+  },
+  "{n} incidencias con criterios": {
+   "fr": "{n} incidences avec critères",
+   "en": "{n} projections with criteria"
+  },
+  "Tomografía": {
+   "fr": "Scanner",
+   "en": "CT"
+  },
+  "Protocolos, ventanas y contraste": {
+   "fr": "Protocoles, fenêtres et contraste",
+   "en": "Protocols, windows and contrast"
+  },
+  "Resonancia": {
+   "fr": "IRM",
+   "en": "MRI"
+  },
+  "Secuencias, protocolos y seguridad": {
+   "fr": "Séquences, protocoles et sécurité",
+   "en": "Sequences, protocols and safety"
+  },
+  "Casos prácticos": {
+   "fr": "Cas pratiques",
+   "en": "Practice cases"
+  },
+  "{n} casos resueltos paso a paso": {
+   "fr": "{n} cas résolus pas à pas",
+   "en": "{n} step-by-step solved cases"
+  },
+  "Quiz rápido": {
+   "fr": "Quiz rapide",
+   "en": "Quick quiz"
+  },
+  "10 preguntas al azar": {
+   "fr": "10 questions au hasard",
+   "en": "10 random questions"
+  },
+  "{n} preguntas al azar de {n}": {
+   "fr": "{n} questions au hasard sur {n}",
+   "en": "{n} random questions out of {n}"
+  },
+  "Para hoy": {
+   "fr": "Pour aujourd'hui",
+   "en": "For today"
+  },
+  "Tarjetas para hoy: {n}": {
+   "fr": "Cartes du jour : {n}",
+   "en": "Cards due today: {n}"
+  },
+  "Tarjetas de repaso": {
+   "fr": "Cartes de révision",
+   "en": "Review flashcards"
+  },
+  "Rayo central, técnica y criterios, un poco cada día": {
+   "fr": "Rayon directeur, constantes et critères, un peu chaque jour",
+   "en": "Central ray, technique and criteria, a little every day"
+  },
+  "Identificá estructuras en 3D": {
+   "fr": "Identifie des structures en 3D",
+   "en": "Identify structures in 3D"
+  },
+  "{n}/{n} aciertos hasta ahora": {
+   "fr": "{n}/{n} bonnes réponses jusqu'ici",
+   "en": "{n}/{n} correct so far"
+  },
+  "Mamografía": {
+   "fr": "Mammographie",
+   "en": "Mammography"
+  },
+  "Proyecciones, calidad y BI-RADS": {
+   "fr": "Incidences, qualité et BI-RADS",
+   "en": "Projections, quality and BI-RADS"
+  },
+  "Visor de cortes": {
+   "fr": "Visionneuse de coupes",
+   "en": "Slice viewer"
+  },
+  "TC y RM reales en tres planos": {
+   "fr": "Vrais scanners et IRM en trois plans",
+   "en": "Real CT and MRI in three planes"
+  },
+  "Modalidades": {
+   "fr": "Modalités",
+   "en": "Modalities"
+  },
+  "Cómo se forma cada imagen": {
+   "fr": "Comment se forme chaque image",
+   "en": "How each image is formed"
+  },
+  "Radioprotección": {
+   "fr": "Radioprotection",
+   "en": "Radiation safety"
+  },
+  "ALARA, límites y dosis": {
+   "fr": "ALARA, limites et doses",
+   "en": "ALARA, limits and doses"
+  },
+  "Contraste": {
+   "fr": "Contraste",
+   "en": "Contrast"
+  },
+  "Yodado, gadolinio, reacciones": {
+   "fr": "Iode, gadolinium, réactions",
+   "en": "Iodinated, gadolinium, reactions"
+  },
+  "Herramientas": {
+   "fr": "Outils",
+   "en": "Tools"
+  },
+  "Calculadoras de técnica": {
+   "fr": "Calculateurs de constantes",
+   "en": "Technique calculators"
+  },
+  "Biblioteca": {
+   "fr": "Bibliothèque",
+   "en": "Library"
+  },
+  "Fichas de consulta rápida, pensadas para repasar antes de un estudio o de un examen.": {
+   "fr": "Fiches de consultation rapide, pour réviser avant un examen ou un contrôle.",
+   "en": "Quick reference sheets to review before a procedure or a test."
+  },
+  "Por modalidad": {
+   "fr": "Par modalité",
+   "en": "By modality"
+  },
+  "Modalidades de imagen": {
+   "fr": "Modalités d'imagerie",
+   "en": "Imaging modalities"
+  },
+  "Cómo se forma cada imagen: panorama general": {
+   "fr": "Comment se forme chaque image : vue d'ensemble",
+   "en": "How each image is formed: an overview"
+  },
+  "Radiología convencional": {
+   "fr": "Radiologie conventionnelle",
+   "en": "Conventional radiography"
+  },
+  "Incidencias: posición, rayo central y criterios de calidad": {
+   "fr": "Incidences : position, rayon directeur et critères de qualité",
+   "en": "Projections: positioning, central ray and quality criteria"
+  },
+  "Tomografía computada": {
+   "fr": "Tomodensitométrie",
+   "en": "Computed tomography"
+  },
+  "Protocolos, ventanas, fases de contraste, artefactos": {
+   "fr": "Protocoles, fenêtres, phases d'injection, artéfacts",
+   "en": "Protocols, windows, contrast phases, artifacts"
+  },
+  "Resonancia magnética": {
+   "fr": "Imagerie par résonance magnétique",
+   "en": "Magnetic resonance imaging"
+  },
+  "Secuencias, protocolos, seguridad y artefactos": {
+   "fr": "Séquences, protocoles, sécurité et artéfacts",
+   "en": "Sequences, protocols, safety and artifacts"
+  },
+  "Proyecciones, compresión, calidad, BI-RADS y control de calidad": {
+   "fr": "Incidences, compression, qualité, BI-RADS et contrôle qualité",
+   "en": "Projections, compression, quality, BI-RADS and quality control"
+  },
+  "Para todas las áreas": {
+   "fr": "Pour tous les domaines",
+   "en": "For all areas"
+  },
+  "Estudios reales de TC y RM en los tres planos, con ventanas": {
+   "fr": "Vrais examens de scanner et d'IRM dans les trois plans, avec fenêtrage",
+   "en": "Real CT and MRI studies in all three planes, with windowing"
+  },
+  "Principios, límites de dosis y dosis típicas": {
+   "fr": "Principes, limites de dose et doses typiques",
+   "en": "Principles, dose limits and typical doses"
+  },
+  "Medios de contraste": {
+   "fr": "Produits de contraste",
+   "en": "Contrast media"
+  },
+  "Yodado, gadolinio, bario, reacciones y extravasación": {
+   "fr": "Iode, gadolinium, baryum, réactions et extravasation",
+   "en": "Iodinated, gadolinium, barium, reactions and extravasation"
+  },
+  "Atención al paciente": {
+   "fr": "Prise en charge du patient",
+   "en": "Patient care"
+  },
+  "Identificación, movilización, pediatría, hallazgos críticos": {
+   "fr": "Identification, mobilisation, pédiatrie, résultats critiques",
+   "en": "Identification, patient handling, pediatrics, critical findings"
+  },
+  "Glosario": {
+   "fr": "Glossaire",
+   "en": "Glossary"
+  },
+  "Términos y abreviaturas de uso diario": {
+   "fr": "Termes et abréviations du quotidien",
+   "en": "Everyday terms and abbreviations"
+  },
+  "Qué energía usa cada una, cómo se forma la imagen y cuál es tu rol.": {
+   "fr": "Quelle énergie utilise chacune, comment se forme l'image et quel est ton rôle.",
+   "en": "What energy each one uses, how the image is formed and what your role is."
+  },
+  "Modalidad": {
+   "fr": "Modalité",
+   "en": "Modality"
+  },
+  "Radiación ionizante": {
+   "fr": "Rayonnement ionisant",
+   "en": "Ionizing radiation"
+  },
+  "Sin radiación ionizante": {
+   "fr": "Sans rayonnement ionisant",
+   "en": "No ionizing radiation"
+  },
+  "Cómo se forma la imagen": {
+   "fr": "Comment se forme l'image",
+   "en": "How the image is formed"
+  },
+  "Equipo": {
+   "fr": "Équipement",
+   "en": "Equipment"
+  },
+  "Componente": {
+   "fr": "Composant",
+   "en": "Component"
+  },
+  "Función": {
+   "fr": "Fonction",
+   "en": "Function"
+  },
+  "Parámetros que manejás": {
+   "fr": "Paramètres que tu règles",
+   "en": "Parameters you control"
+  },
+  "Parámetro": {
+   "fr": "Paramètre",
+   "en": "Parameter"
+  },
+  "Efecto": {
+   "fr": "Effet",
+   "en": "Effect"
+  },
+  "Cómo se ven los tejidos": {
+   "fr": "Aspect des tissus",
+   "en": "How tissues look"
+  },
+  "Tejido": {
+   "fr": "Tissu",
+   "en": "Tissue"
+  },
+  "Aspecto": {
+   "fr": "Aspect",
+   "en": "Appearance"
+  },
+  "Indicaciones típicas": {
+   "fr": "Indications typiques",
+   "en": "Typical indications"
+  },
+  "Fortalezas": {
+   "fr": "Points forts",
+   "en": "Strengths"
+  },
+  "Limitaciones": {
+   "fr": "Limites",
+   "en": "Limitations"
+  },
+  "Tu rol": {
+   "fr": "Ton rôle",
+   "en": "Your role"
+  },
+  "Seguridad": {
+   "fr": "Sécurité",
+   "en": "Safety"
+  },
+  "Dosis orientativa": {
+   "fr": "Dose indicative",
+   "en": "Approximate dose"
+  },
+  "Incidencias": {
+   "fr": "Incidences",
+   "en": "Projections"
+  },
+  "{n} proyecciones con posición, rayo central y criterios de calidad.": {
+   "fr": "{n} incidences avec position, rayon directeur et critères de qualité.",
+   "en": "{n} projections with positioning, central ray and quality criteria."
+  },
+  "Buscar incidencia…": {
+   "fr": "Chercher une incidence…",
+   "en": "Search projections…"
+  },
+  "Todas": {
+   "fr": "Toutes",
+   "en": "All"
+  },
+  "Vista": {
+   "fr": "Vue",
+   "en": "Viewed"
+  },
+  "Sin resultados": {
+   "fr": "Aucun résultat",
+   "en": "No results"
+  },
+  "Valores de técnica orientativos para adulto de contextura media en sistema digital. Seguí siempre el protocolo de tu servicio.": {
+   "fr": "Constantes indicatives pour un adulte de corpulence moyenne en système numérique. Suis toujours le protocole de ton service.",
+   "en": "Approximate technique values for an average-build adult on a digital system. Always follow your department's protocol."
+  },
+  "Rayo central": {
+   "fr": "Rayon directeur",
+   "en": "Central ray"
+  },
+  "Receptor": {
+   "fr": "Récepteur",
+   "en": "Receptor"
+  },
+  "DFP": {
+   "fr": "DFF",
+   "en": "SID"
+  },
+  "Respiración": {
+   "fr": "Respiration",
+   "en": "Breathing"
+  },
+  "Colimación": {
+   "fr": "Collimation",
+   "en": "Collimation"
+  },
+  "Ver en 3D desde el tubo": {
+   "fr": "Voir en 3D depuis le tube",
+   "en": "View in 3D from the tube"
+  },
+  "Posición del paciente": {
+   "fr": "Position du patient",
+   "en": "Patient position"
+  },
+  "Criterios de calidad": {
+   "fr": "Critères de qualité",
+   "en": "Quality criteria"
+  },
+  "Errores frecuentes": {
+   "fr": "Erreurs fréquentes",
+   "en": "Common errors"
+  },
+  "En la práctica": {
+   "fr": "En pratique",
+   "en": "In practice"
+  },
+  "Indicaciones": {
+   "fr": "Indications",
+   "en": "Indications"
+  },
+  "Cómo se ve:": {
+   "fr": "Aspect :",
+   "en": "Appearance:"
+  },
+  "Causa:": {
+   "fr": "Cause :",
+   "en": "Cause:"
+  },
+  "Cómo corregirlo:": {
+   "fr": "Comment corriger :",
+   "en": "How to fix it:"
+  },
+  "Protocolo de TC ·": {
+   "fr": "Protocole scanner ·",
+   "en": "CT protocol ·"
+  },
+  "Posición": {
+   "fr": "Position",
+   "en": "Position"
+  },
+  "Topograma": {
+   "fr": "Topogramme",
+   "en": "Scout"
+  },
+  "Rango de barrido": {
+   "fr": "Champ d'exploration",
+   "en": "Scan range"
+  },
+  "Volumen": {
+   "fr": "Volume",
+   "en": "Volume"
+  },
+  "Caudal": {
+   "fr": "Débit",
+   "en": "Flow rate"
+  },
+  "Acceso": {
+   "fr": "Voie d'abord",
+   "en": "Access"
+  },
+  "Lavado salino": {
+   "fr": "Rinçage au sérum",
+   "en": "Saline flush"
+  },
+  "Fase": {
+   "fr": "Phase",
+   "en": "Phase"
+  },
+  "Retardo": {
+   "fr": "Délai",
+   "en": "Delay"
+  },
+  "Sin contraste endovenoso": {
+   "fr": "Sans injection intraveineuse",
+   "en": "No IV contrast"
+  },
+  "Parámetros": {
+   "fr": "Paramètres",
+   "en": "Parameters"
+  },
+  "Espesor": {
+   "fr": "Épaisseur",
+   "en": "Thickness"
+  },
+  "Filtro (kernel)": {
+   "fr": "Filtre (kernel)",
+   "en": "Filter (kernel)"
+  },
+  "Reconstrucciones": {
+   "fr": "Reconstructions",
+   "en": "Reconstructions"
+  },
+  "Ventanas": {
+   "fr": "Fenêtres",
+   "en": "Windows"
+  },
+  "Ventana": {
+   "fr": "Fenêtre",
+   "en": "Window"
+  },
+  "Nivel": {
+   "fr": "Niveau",
+   "en": "Level"
+  },
+  "Ancho": {
+   "fr": "Largeur",
+   "en": "Width"
+  },
+  "Preparación": {
+   "fr": "Préparation",
+   "en": "Preparation"
+  },
+  "Cuidado con": {
+   "fr": "Attention à",
+   "en": "Watch out for"
+  },
+  "Valores orientativos: cada equipo y cada servicio tienen su protocolo.": {
+   "fr": "Valeurs indicatives : chaque appareil et chaque service a son protocole.",
+   "en": "Approximate values: every scanner and department has its own protocol."
+  },
+  "Uso": {
+   "fr": "Usage",
+   "en": "Use"
+  },
+  "Probar la ventana en la escala Hounsfield": {
+   "fr": "Tester la fenêtre sur l'échelle de Hounsfield",
+   "en": "Try the window on the Hounsfield scale"
+  },
+  "Protocolos": {
+   "fr": "Protocoles",
+   "en": "Protocols"
+  },
+  "Fundamentos": {
+   "fr": "Bases",
+   "en": "Fundamentals"
+  },
+  "Artefactos": {
+   "fr": "Artéfacts",
+   "en": "Artifacts"
+  },
+  "Protocolo de RM ·": {
+   "fr": "Protocole IRM ·",
+   "en": "MRI protocol ·"
+  },
+  "Bobina": {
+   "fr": "Antenne",
+   "en": "Coil"
+  },
+  "Centrado": {
+   "fr": "Centrage",
+   "en": "Centering"
+  },
+  "Duración": {
+   "fr": "Durée",
+   "en": "Duration"
+  },
+  "Secuencias": {
+   "fr": "Séquences",
+   "en": "Sequences"
+  },
+  "Secuencia": {
+   "fr": "Séquence",
+   "en": "Sequence"
+  },
+  "Para qué": {
+   "fr": "Utilité",
+   "en": "Purpose"
+  },
+  "Antes de entrar a la sala: cuestionario de seguridad completo y firmado.": {
+   "fr": "Avant d'entrer dans la salle : questionnaire de sécurité rempli et signé.",
+   "en": "Before entering the room: safety questionnaire completed and signed."
+  },
+  "Ver seguridad en RM": {
+   "fr": "Voir la sécurité en IRM",
+   "en": "See MRI safety"
+  },
+  "Imágenes: Wikimedia Commons (ver Créditos).": {
+   "fr": "Images : Wikimedia Commons (voir Crédits).",
+   "en": "Images: Wikimedia Commons (see Credits)."
+  },
+  "Líquido": {
+   "fr": "Liquide",
+   "en": "Fluid"
+  },
+  "Grasa": {
+   "fr": "Graisse",
+   "en": "Fat"
+  },
+  "Sustancia blanca": {
+   "fr": "Substance blanche",
+   "en": "White matter"
+  },
+  "Otros": {
+   "fr": "Autres",
+   "en": "Other"
+  },
+  "El imán está siempre encendido. Nada ni nadie entra a la sala sin cribado, aunque el equipo no esté adquiriendo.": {
+   "fr": "L'aimant est toujours actif. Rien ni personne n'entre dans la salle sans dépistage, même hors acquisition.",
+   "en": "The magnet is always on. Nothing and no one enters the room without screening, even when the scanner is not acquiring."
+  },
+  "Zonas": {
+   "fr": "Zones",
+   "en": "Zones"
+  },
+  "Zona": {
+   "fr": "Zone",
+   "en": "Zone"
+  },
+  "Descripción": {
+   "fr": "Description",
+   "en": "Description"
+  },
+  "Etiquetas de los dispositivos": {
+   "fr": "Étiquetage des dispositifs",
+   "en": "Device safety labels"
+  },
+  "Etiqueta": {
+   "fr": "Étiquette",
+   "en": "Label"
+  },
+  "Significado": {
+   "fr": "Signification",
+   "en": "Meaning"
+  },
+  "Cuestionario de cribado": {
+   "fr": "Questionnaire de dépistage",
+   "en": "Screening questionnaire"
+  },
+  "Implantes y situaciones": {
+   "fr": "Implants et situations",
+   "en": "Implants and situations"
+  },
+  "Emergencias": {
+   "fr": "Urgences",
+   "en": "Emergencies"
+  },
+  "Quién": {
+   "fr": "Qui",
+   "en": "Who"
+  },
+  "Magnitud": {
+   "fr": "Grandeur",
+   "en": "Quantity"
+  },
+  "Límite": {
+   "fr": "Limite",
+   "en": "Limit"
+  },
+  "Equivale a": {
+   "fr": "Équivaut à",
+   "en": "Equivalent to"
+  },
+  "Dosis efectivas típicas publicadas; varían según equipo, técnica y paciente.": {
+   "fr": "Doses efficaces typiques publiées ; elles varient selon l'appareil, la technique et le patient.",
+   "en": "Typical published effective doses; they vary with equipment, technique and patient."
+  },
+  "Principios": {
+   "fr": "Principes",
+   "en": "Principles"
+  },
+  "Límites de dosis": {
+   "fr": "Limites de dose",
+   "en": "Dose limits"
+  },
+  "Dosis típicas": {
+   "fr": "Doses typiques",
+   "en": "Typical doses"
+  },
+  "Bases": {
+   "fr": "Bases",
+   "en": "Basics"
+  },
+  "Proyecciones": {
+   "fr": "Incidences",
+   "en": "Projections"
+  },
+  "Calidad": {
+   "fr": "Qualité",
+   "en": "Quality"
+  },
+  "Hallazgos": {
+   "fr": "Signes",
+   "en": "Findings"
+  },
+  "Casos especiales": {
+   "fr": "Cas particuliers",
+   "en": "Special cases"
+  },
+  "Control de calidad": {
+   "fr": "Contrôle qualité",
+   "en": "Quality control"
+  },
+  "Proyección básica": {
+   "fr": "Incidence de base",
+   "en": "Basic projection"
+  },
+  "Proyección complementaria": {
+   "fr": "Incidence complémentaire",
+   "en": "Supplementary view"
+  },
+  "Haz y angulación": {
+   "fr": "Faisceau et angulation",
+   "en": "Beam and angulation"
+  },
+  "Posicionamiento": {
+   "fr": "Positionnement",
+   "en": "Positioning"
+  },
+  "Compresión": {
+   "fr": "Compression",
+   "en": "Compression"
+  },
+  "Básicas": {
+   "fr": "De base",
+   "en": "Basic"
+  },
+  "Complementarias": {
+   "fr": "Complémentaires",
+   "en": "Supplementary"
+  },
+  "Ver la anatomía de la mama en 3D": {
+   "fr": "Voir l'anatomie du sein en 3D",
+   "en": "View breast anatomy in 3D"
+  },
+  "Categorías": {
+   "fr": "Catégories",
+   "en": "Categories"
+  },
+  "Conducta:": {
+   "fr": "Conduite à tenir :",
+   "en": "Management:"
+  },
+  "Densidad mamaria": {
+   "fr": "Densité mammaire",
+   "en": "Breast density"
+  },
+  "Tipo": {
+   "fr": "Type",
+   "en": "Type"
+  },
+  "Patrón": {
+   "fr": "Aspect",
+   "en": "Pattern"
+  },
+  "Frecuencia": {
+   "fr": "Fréquence",
+   "en": "Frequency"
+  },
+  "Responsable": {
+   "fr": "Responsable",
+   "en": "Responsible"
+  },
+  "Técnica, posicionamiento, calidad y lectura básica para preparar el examen.": {
+   "fr": "Technique, positionnement, qualité et lecture de base pour préparer l'examen.",
+   "en": "Technique, positioning, quality and basic reading to prepare for your exam."
+  },
+  "Preguntas": {
+   "fr": "Questions",
+   "en": "Questions"
+  },
+  "Casos": {
+   "fr": "Cas",
+   "en": "Cases"
+  },
+  "Para qué sirve": {
+   "fr": "À quoi ça sert",
+   "en": "What it is for"
+  },
+  "Contraindicaciones y precauciones": {
+   "fr": "Contre-indications et précautions",
+   "en": "Contraindications and precautions"
+  },
+  "Equipo y materiales": {
+   "fr": "Équipement et matériel",
+   "en": "Equipment and supplies"
+  },
+  "Procedimiento": {
+   "fr": "Déroulement",
+   "en": "Procedure"
+  },
+  "Imágenes que se obtienen": {
+   "fr": "Images obtenues",
+   "en": "Images obtained"
+  },
+  "Después del estudio": {
+   "fr": "Après l'examen",
+   "en": "After the exam"
+  },
+  "La indicación y la premedicación las define el médico; vos preparás, controlás y detectás.": {
+   "fr": "L'indication et la prémédication relèvent du médecin ; toi, tu prépares, tu surveilles et tu repères.",
+   "en": "The physician decides the indication and premedication; you prepare, monitor and detect."
+  },
+  "Contraste yodado": {
+   "fr": "Contraste iodé",
+   "en": "Iodinated contrast"
+  },
+  "Qué es": {
+   "fr": "De quoi s'agit-il",
+   "en": "What it is"
+  },
+  "Antes de inyectar, preguntá": {
+   "fr": "Avant d'injecter, demande",
+   "en": "Before injecting, ask"
+  },
+  "Función renal": {
+   "fr": "Fonction rénale",
+   "en": "Renal function"
+  },
+  "Metformina": {
+   "fr": "Metformine",
+   "en": "Metformin"
+  },
+  "Accesos y caudales": {
+   "fr": "Voies d'abord et débits",
+   "en": "Access and flow rates"
+  },
+  "Reacciones adversas": {
+   "fr": "Effets indésirables",
+   "en": "Adverse reactions"
+  },
+  "Signos": {
+   "fr": "Signes",
+   "en": "Signs"
+  },
+  "Qué hacer": {
+   "fr": "Conduite à tenir",
+   "en": "What to do"
+  },
+  "Extravasación": {
+   "fr": "Extravasation",
+   "en": "Extravasation"
+  },
+  "Premedicación": {
+   "fr": "Prémédication",
+   "en": "Premedication"
+  },
+  "Calcular TFGe": {
+   "fr": "Calculer le DFGe",
+   "en": "Calculate eGFR"
+  },
+  "Gadolinio": {
+   "fr": "Gadolinium",
+   "en": "Gadolinium"
+  },
+  "Dosis": {
+   "fr": "Dose",
+   "en": "Dose"
+  },
+  "Embarazo": {
+   "fr": "Grossesse",
+   "en": "Pregnancy"
+  },
+  "Riesgos": {
+   "fr": "Risques",
+   "en": "Risks"
+  },
+  "Contraste oral": {
+   "fr": "Contraste oral",
+   "en": "Oral contrast"
+  },
+  "Bario": {
+   "fr": "Baryum",
+   "en": "Barium"
+  },
+  "Contraindicaciones": {
+   "fr": "Contre-indications",
+   "en": "Contraindications"
+  },
+  "{n} términos": {
+   "fr": "{n} termes",
+   "en": "{n} terms"
+  },
+  "Buscar término…": {
+   "fr": "Chercher un terme…",
+   "en": "Search terms…"
+  },
+  "Créditos": {
+   "fr": "Crédits",
+   "en": "Credits"
+  },
+  "Créditos y licencias": {
+   "fr": "Crédits et licences",
+   "en": "Credits and licenses"
+  },
+  "Modelo anatómico 3D": {
+   "fr": "Modèle anatomique 3D",
+   "en": "3D anatomical model"
+  },
+  "BodyParts3D, © The Database Center for Life Science, bajo licencia CC Atribución-CompartirIgual 2.1 Japón. Las mallas fueron simplificadas y agrupadas por capas para esta aplicación; la versión derivada se comparte bajo la misma licencia.": {
+   "fr": "BodyParts3D, © The Database Center for Life Science, sous licence CC Attribution - Partage dans les mêmes conditions 2.1 Japon. Les maillages ont été simplifiés et regroupés par couches pour cette application ; la version dérivée est partagée sous la même licence.",
+   "en": "BodyParts3D, © The Database Center for Life Science, licensed under CC Attribution-ShareAlike 2.1 Japan. The meshes were simplified and grouped into layers for this app; the derived version is shared under the same license."
+  },
+  "Capa de ligamentos y articulaciones: Z-Anatomy (Gauthier Kervyn y colaboradores, a partir de BodyParts3D), bajo licencia CC Atribución-CompartirIgual 4.0. Las mallas fueron alineadas con el modelo y simplificadas; la versión derivada se comparte bajo la misma licencia.": {
+   "fr": "Couche des ligaments et articulations : Z-Anatomy (Gauthier Kervyn et collaborateurs, d'après BodyParts3D), sous licence CC Attribution - Partage dans les mêmes conditions 4.0. Les maillages ont été alignés sur le modèle et simplifiés ; la version dérivée est partagée sous la même licence.",
+   "en": "Ligament and joint layer: Z-Anatomy (Gauthier Kervyn and contributors, based on BodyParts3D), licensed under CC Attribution-ShareAlike 4.0. The meshes were aligned to the model and simplified; the derived version is shared under the same license."
+  },
+  "Fuente": {
+   "fr": "Source",
+   "en": "Source"
+  },
+  "Licencia": {
+   "fr": "Licence",
+   "en": "License"
+  },
+  "Órganos femeninos (modelo «Mujer»): HuBMAP CCF 3D Reference Object Library, Visible Human Female (Human Reference Atlas, HuBMAP Consortium), bajo licencia CC Atribución 4.0. Las mallas fueron alineadas con el modelo base y simplificadas; su ubicación es aproximada.": {
+   "fr": "Organes féminins (modèle « Femme ») : HuBMAP CCF 3D Reference Object Library, Visible Human Female (Human Reference Atlas, HuBMAP Consortium), sous licence CC Attribution 4.0. Les maillages ont été alignés sur le modèle de base et simplifiés ; leur position est approximative.",
+   "en": "Female organs (\"Female\" model): HuBMAP CCF 3D Reference Object Library, Visible Human Female (Human Reference Atlas, HuBMAP Consortium), licensed under CC Attribution 4.0. The meshes were aligned to the base model and simplified; their position is approximate."
+  },
+  "Ver la licencia": {
+   "fr": "Voir la licence",
+   "en": "View the license"
+  },
+  "Estudios del visor de cortes ({n})": {
+   "fr": "Examens de la visionneuse de coupes ({n})",
+   "en": "Slice viewer studies ({n})"
+  },
+  "Estudios anonimizados y reducidos para el teléfono. Sirven para estudiar anatomía y ventanas, no para diagnóstico.": {
+   "fr": "Examens anonymisés et allégés pour le téléphone. Ils servent à étudier l'anatomie et le fenêtrage, pas à diagnostiquer.",
+   "en": "Studies anonymized and downsized for phones. For studying anatomy and windowing, not for diagnosis."
+  },
+  "Imágenes ({n})": {
+   "fr": "Images ({n})",
+   "en": "Images ({n})"
+  },
+  "Las radiografías reales con defecto del control de calidad figuran en esta lista con su autor. Las demás se generaron para Placa a partir de las radiografías normales: el defecto técnico está simulado digitalmente, con fines didácticos.": {
+   "fr": "Les radiographies réelles avec défaut du contrôle qualité figurent dans cette liste avec leur auteur. Les autres ont été générées pour Placa à partir des radiographies normales : le défaut technique est simulé numériquement, à des fins pédagogiques.",
+   "en": "Real quality-control radiographs with defects are listed here with their author. The others were generated for Placa from normal radiographs: the technical defect is digitally simulated for teaching purposes."
+  },
+  "Tipografía Inter (SIL OFL). Íconos Lucide (ISC). Motor 3D three.js (MIT).": {
+   "fr": "Police Inter (SIL OFL). Icônes Lucide (ISC). Moteur 3D three.js (MIT).",
+   "en": "Inter typeface (SIL OFL). Lucide icons (ISC). three.js 3D engine (MIT)."
+  },
+  "Imágenes": {
+   "fr": "Images",
+   "en": "Images"
+  },
+  "Rx": {
+   "fr": "Rx",
+   "en": "X-ray"
+  },
+  "TC": {
+   "fr": "TDM",
+   "en": "CT"
+  },
+  "RM": {
+   "fr": "IRM",
+   "en": "MRI"
+  },
+  "Ecografía": {
+   "fr": "Échographie",
+   "en": "Ultrasound"
+  },
+  "Fluoroscopía": {
+   "fr": "Fluoroscopie",
+   "en": "Fluoroscopy"
+  },
+  "Banco de imágenes": {
+   "fr": "Banque d'images",
+   "en": "Image library"
+  },
+  "Tocá una imagen para ampliarla, invertirla o ajustar brillo y contraste.": {
+   "fr": "Touche une image pour l'agrandir, l'inverser ou régler luminosité et contraste.",
+   "en": "Tap an image to enlarge it, invert it or adjust brightness and contrast."
+  },
+  "Herramientas y ajustes": {
+   "fr": "Outils et réglages",
+   "en": "Tools and settings"
+  },
+  "Simulador de exposición": {
+   "fr": "Simulateur d'exposition",
+   "en": "Exposure simulator"
+  },
+  "kV, mAs, distancia y parrilla sobre una placa": {
+   "fr": "kV, mAs, distance et grille sur un cliché",
+   "en": "kV, mAs, distance and grid on a radiograph"
+  },
+  "Mi cuaderno": {
+   "fr": "Mon carnet",
+   "en": "My notebook"
+  },
+  "Mis incidencias, técnicas y notas": {
+   "fr": "Mes incidences, constantes et notes",
+   "en": "My projections, techniques and notes"
+  },
+  "Calculadoras": {
+   "fr": "Calculateurs",
+   "en": "Calculators"
+  },
+  "Buscar en toda la app": {
+   "fr": "Chercher dans toute l'appli",
+   "en": "Search the whole app"
+  },
+  "Incidencias, protocolos, términos y estructuras": {
+   "fr": "Incidences, protocoles, termes et structures",
+   "en": "Projections, protocols, terms and structures"
+  },
+  "Copia de seguridad": {
+   "fr": "Sauvegarde",
+   "en": "Backup"
+  },
+  "Guardar o recuperar tu avance": {
+   "fr": "Enregistrer ou restaurer ta progression",
+   "en": "Save or restore your progress"
+  },
+  "Todas las placas, cortes y secuencias de la app": {
+   "fr": "Tous les clichés, coupes et séquences de l'appli",
+   "en": "All radiographs, slices and sequences in the app"
+  },
+  "Términos y abreviaturas": {
+   "fr": "Termes et abréviations",
+   "en": "Terms and abbreviations"
+  },
+  "Modelo 3D, imágenes y estudios": {
+   "fr": "Modèle 3D, images et examens",
+   "en": "3D model, images and studies"
+  },
+  "Instalar en el iPhone": {
+   "fr": "Installer sur l'iPhone",
+   "en": "Install on iPhone"
+  },
+  "Safari → Compartir → Agregar a inicio": {
+   "fr": "Safari → Partager → Sur l'écran d'accueil",
+   "en": "Safari → Share → Add to Home Screen"
+  },
+  "Borrar mi progreso": {
+   "fr": "Effacer ma progression",
+   "en": "Delete my progress"
+  },
+  "Preguntas, casos y racha": {
+   "fr": "Questions, cas et série",
+   "en": "Questions, cases and streak"
+  },
+  "Material de estudio. No reemplaza los protocolos de tu servicio, la indicación médica ni las normas de la autoridad regulatoria.": {
+   "fr": "Support d'étude. Il ne remplace ni les protocoles de ton service, ni la prescription médicale, ni les règles de l'autorité de régulation.",
+   "en": "Study material. It does not replace your department's protocols, medical orders or regulatory authority rules."
+  },
+  "En Safari: Compartir → Agregar a inicio": {
+   "fr": "Dans Safari : Partager → Sur l'écran d'accueil",
+   "en": "In Safari: Share → Add to Home Screen"
+  },
+  "¿Borrar todo tu progreso? No se puede deshacer.": {
+   "fr": "Effacer toute ta progression ? Action irréversible.",
+   "en": "Delete all your progress? This cannot be undone."
+  },
+  "Este contenido todavía no está disponible.": {
+   "fr": "Ce contenu n'est pas encore disponible.",
+   "en": "This content is not available yet."
+  },
+  "Quiz 3D": {
+   "fr": "Quiz 3D",
+   "en": "3D Quiz"
+  },
+  "Idioma": {
+   "fr": "Langue",
+   "en": "Language"
+  },
+  "Protocolo de TC · Cabeza": {
+   "fr": "Protocole scanner · Tête",
+   "en": "CT protocol · Head"
+  },
+  "Protocolo de TC · Cuello": {
+   "fr": "Protocole scanner · Cou",
+   "en": "CT protocol · Neck"
+  },
+  "Protocolo de TC · Tórax": {
+   "fr": "Protocole scanner · Thorax",
+   "en": "CT protocol · Chest"
+  },
+  "Protocolo de TC · Abdomen": {
+   "fr": "Protocole scanner · Abdomen",
+   "en": "CT protocol · Abdomen"
+  },
+  "Protocolo de TC · Columna": {
+   "fr": "Protocole scanner · Rachis",
+   "en": "CT protocol · Spine"
+  },
+  "Protocolo de TC · Musculoesquelético": {
+   "fr": "Protocole scanner · Ostéo-articulaire",
+   "en": "CT protocol · Musculoskeletal"
+  },
+  "Protocolo de TC · Vascular": {
+   "fr": "Protocole scanner · Vasculaire",
+   "en": "CT protocol · Vascular"
+  },
+  "Protocolo de TC · Pelvis": {
+   "fr": "Protocole scanner · Bassin",
+   "en": "CT protocol · Pelvis"
+  },
+  "Protocolo de TC · Mama": {
+   "fr": "Protocole scanner · Sein",
+   "en": "CT protocol · Breast"
+  },
+  "Protocolo de RM · Cabeza": {
+   "fr": "Protocole IRM · Tête",
+   "en": "MRI protocol · Head"
+  },
+  "Protocolo de RM · Cuello": {
+   "fr": "Protocole IRM · Cou",
+   "en": "MRI protocol · Neck"
+  },
+  "Protocolo de RM · Tórax": {
+   "fr": "Protocole IRM · Thorax",
+   "en": "MRI protocol · Chest"
+  },
+  "Protocolo de RM · Abdomen": {
+   "fr": "Protocole IRM · Abdomen",
+   "en": "MRI protocol · Abdomen"
+  },
+  "Protocolo de RM · Columna": {
+   "fr": "Protocole IRM · Rachis",
+   "en": "MRI protocol · Spine"
+  },
+  "Protocolo de RM · Musculoesquelético": {
+   "fr": "Protocole IRM · Ostéo-articulaire",
+   "en": "MRI protocol · Musculoskeletal"
+  },
+  "Protocolo de RM · Vascular": {
+   "fr": "Protocole IRM · Vasculaire",
+   "en": "MRI protocol · Vascular"
+  },
+  "Protocolo de RM · Pelvis": {
+   "fr": "Protocole IRM · Bassin",
+   "en": "MRI protocol · Pelvis"
+  },
+  "Protocolo de RM · Mama": {
+   "fr": "Protocole IRM · Sein",
+   "en": "MRI protocol · Breast"
+  }
+ },
+ "code": [
+  {
+   "file": "js/app.js",
+   "line": 57,
+   "source": "`Incidencia del día: ${day.name}`",
+   "fr": "Incidence du jour : {0}",
+   "en": "Projection of the day: {0}"
+  },
+  {
+   "file": "js/app.js",
+   "line": 58,
+   "source": "`Caso pendiente: ${todo.title}`",
+   "fr": "Cas à faire : {0}",
+   "en": "Pending case: {0}"
+  }
+ ]
+}
